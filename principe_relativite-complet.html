@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Le principe de relativité – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a><ol><li><a href="#relativite-galileenne"><b>A</b> Relativité galiléenne</a><ol><li><a href="#espace-et-temps-newtoniens"><b>1</b> Espace et temps newtoniens</a></li><li><a href="#referentiels-inertiels"><b>2</b> Référentiels inertiels</a></li><li><a href="#transformation-de-galilee"><b>3</b> Transformation de Galilée</a></li></ol></li><li><a href="#la-vitesse-de-la-lumiere"><b>B</b> La vitesse de la lumière</a><ol><li><a href="#invariance-de-la-vitesse-de-la-lumiere"><b>1</b> Invariance de la vitesse de la lumière</a></li><li><a href="#rømer"><b>2</b> Rømer</a></li><li><a href="#aberration-des-etoiles"><b>3</b> Aberration des étoiles</a></li><li><a href="#mesures-terrestres-de-la-vitesse-de-la-lumiere"><b>4</b> Mesures terrestres de la vitesse de la lumière</a></li></ol></li><li><a href="#experience-de-michelson-et-morley"><b>C</b> Expérience de Michelson et Morley</a></li><li><a href="#problemes1"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="principe_relativite.html">Une page par section</a></p></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="le-principe-de-relativite"></a><a id="x10-100002"></a><span class="num">2</span> Le principe de relativité</h1>
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch2.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="relativite-galileenne"><span class="num">A</span>   <a id="x11-11000A"></a>Relativité galiléenne</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="espace-et-temps-newtoniens"><span class="num">1</span>   <a id="x11-120001"></a>Espace et temps newtoniens</h4></summary>
+<p>Newton a introduit une conception très mathématique de l’espace et du temps. Avant lui, la plupart des
+philosophes (incluant notablement Descartes) ne pouvaient pas concevoir l’espace indépendamment de la matière
+qu’il contient. Ils croyaient donc que l’espace vide était impossible. Newton, au contraire, conçoit l’espace comme
+un cadre géométrique dans lequel les évènements se déroulent au cours du temps, et il conçoit le temps comme
+une variable s’écoulant de la même manière partout, indépendamment de l’état du mouvement de
+                                                                                         
+                                                                                         
+l’observateur.
+</p><p>Par contre, Galilée, dans l’un de ses célèbres <em>dialogues</em>, explique que le mouvement peut être adéquatement décrit
+de plusieurs points de vue différents. On dirait aujourd’hui que la description des phénomènes physiques peut se
+faire de manière équivalente dans plusieurs <em>référentiels</em>. Premièrement, qu’est-ce qu’un référentiel?
+On pourrait le définir simplement comme un observateur sophistiqué, dans un état de mouvement
+déterminé, qui possède les moyens de mesurer le temps, ainsi que les distances aux autres objets. Deux
+observateurs en mouvement l’un par rapport à l’autre étudient les phénomènes à partir de référentiels
+différents.
+</p><p><span class="marge">Définition opératoire d’un référentiel </span>Soyons plus précis ici. Afin de pouvoir affirmer qu’un évènement distant s’est bel
+et bien produit à un instant <span class="m">\(t\)</span>, il faut être en mesure de détecter cet évènement, ce qui implique généralement d’être situé à
+proximité. Il faudrait donc, théoriquement, une armée d’observateurs distribués dans l’espace, chacun d’entre eux étant
+équipé d’une horloge standardisée qui puisse mesurer le temps, le même «temps standard» pour tous les observateurs. On
+peut supposer, par exemple, que tous les observateurs ont initialement synchronisé leurs horloges identiques
+avant de migrer vers leurs positions d’attache, pour ensuite échanger les résultats de leurs observations après
+coup, soit en se déplaçant vers une position commune ou en échangeant des signaux. Bref, on ne peut pas
+naïvement supposer qu’on peut mesurer la coordonnée temporelle d’un évènement distant, à moins d’avoir une
+théorie sur la propagation des signaux de communication (la propagation de la lumière), ce qui constitue un <em>a
+priori</em>.
+</p><p>Le <em>principe de relativité </em>stipule que les lois de la physique s’expriment de la même manière dans tous les
+référentiels <em>inertiels</em>. Autrement dit, il n’y a pas de référentiel particulier qu’on puisse qualifier d’<em>absolu</em>. Ce
+principe est avant tout un <em>fait d’expérience </em>et non pas un préjugé philosophique. Concrètement, il
+signifie qu’un observateur placé dans une «boite noire» au milieu de l’espace – un vaisseau spatial, si
+vous préférez – ne pourrait mener aucune expérience lui permettant d’affirmer qu’il se déplace à
+une vitesse absolue. Par exemple, s’il mesure la période d’un pendule à un certain instant, que son
+vaisseau accélère ensuite pendant une courte période pour se retrouver à une vitesse différente (mais
+constante), une nouvelle mesure de la période du pendule donnerait exactement le même résultat
+qu’auparavant.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="referentiels-inertiels"><span class="num">2</span>   <a id="x11-130002"></a>Référentiels inertiels</h4></summary>
+<p>Mais qu’entend-on au juste par <em>référentiel inertiel </em>? La question a été posée par Ernst <span class="nom">Mach </span>(1838/1916) qui, en
+dépit de ses idées parfois extrêmes, a eu le mérite de poser des questions profondes sur les fondements de la
+mécanique, en particulier sur les hypothèses sous-jacentes aux lois du mouvement de Newton. Un référentiel est
+<em>inertiel </em>si la première loi de Newton s’y applique : un objet qui ne subit aucune force s’y déplace à vitesse
+constante. Comment sait-on que l’objet ne subit aucune force? Nous devons supposer que les forces que les corps
+exercent les uns sur les autres décroissent assez rapidement en fonction de leur séparation, de sorte
+qu’on puisse imaginer un objet sur lequel les forces externes sont négligeables, s’il est assez éloigné
+des autres corps. Donc, dans un élan d’idéalisation, nous pouvons affirmer qu’un référentiel dans
+lequel un objet isolé se déplace à vitesse constante (en grandeur et en direction) est un référentiel
+inertiel.
+
+                                                                                         
+                                                                                         
+</p>
+</details><details class="sous-section" open><summary><h4 id="transformation-de-galilee"><span class="num">3</span>   <a id="x11-140003"></a>Transformation de Galilée</h4></summary>
+<p>Pour appliquer ce principe de relativité et lui donner un contenu pratique, il faut connaitre la transformation des
+coordonnées et du temps qui nous permet de passer d’un référentiel inertiel à un autre. Soit <span class="m">\((\rv ,t)\)</span> la position et le
+temps d’un évènement observé dans un référentiel <span class="m">\(S\)</span>, et <span class="m">\((\rv ',t')\)</span> les quantités correspondantes vues d’un
+référentiel <span class="m">\(S'\)</span> se déplaçant par rapport à <span class="m">\(S\)</span> à une vitesse constante <span class="m">\(\Vv \)</span>. Si en outre les origines <span class="m">\(O\)</span> et <span class="m">\(O'\)</span> des deux
+référentiels coïncident au temps <span class="m">\(t=0\)</span>, alors la position de <span class="m">\(O'\)</span> par rapport à <span class="m">\(O\)</span> est <span class="m">\(\rv _0 = \Vv t\)</span> (voir fig. <a href="#fig-2.1">2.1</a>). Comme <span class="m">\(\rv = \rv _0 + \rv '\)</span>, on trouve
+</p><div class="equation" id="eq-eq-galilee"><a id="x11-14001r1"></a>\begin{equation} \boxEq {\rv ' = \rv -\Vv t \Quad t' = t}~~. \tag{2.1}\end{equation}</div>
+<p>Cette relation porte le nom de <em>transformation de Galilée</em>. Autrement dit, le temps est le même dans les deux
+référentiels (c’est le temps absolu de Newton), mais les positions diffèrent. Il découle de la transformation
+ci-dessus que la vitesse d’un objet se transforme ainsi : </p><div class="equation" id="eq-eq-galilee2"><a id="x11-14002r2"></a>\begin{equation} \vv ' = \vv -\Vv \tag{2.2}\end{equation}</div>
+<p>Il suffit pour cela de dériver l’éq. (<a href="#eq-eq-galilee">2.1</a>) par rapport au temps, sachant que <span class="m">\(\Vv \)</span> est constant. Une deuxième dérivation
+par rapport au temps nous dit que l’accélération de l’objet est la même dans les deux référentiels :
+<span class="m">\(\av '=\av \)</span>.
+</p>
+<figure class="cote" id="fig-2.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/galilee.svg" alt="Figure 2.1 – Deux repères dont les origines \(O\) et \(O&#x27;\) et les axes coïncident à \(t=0\), alors que \(O&#x27;\) est animé d’une vitesse \(\Vv \) par rapport à \(O\)." loading="lazy" style="width:21.8em;aspect-ratio:234.99/110.06"><a id="x11-14003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 2.1 – </span><span class="content">Deux repères dont les origines <span class="m">\(O\) </span>et <span class="m">\(O'\) </span>et les axes coïncident à <span class="m">\(t=0\)</span>, alors que <span class="m">\(O'\) </span>est animé d’une vitesse <span class="m">\(\Vv \) </span>par rapport à <span class="m">\(O\)</span>.        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Voyons comment les lois du mouvement de Newton sont invariantes par rapport à la transformation de Galilée
+(<a href="#eq-eq-galilee">2.1</a>). La deuxième loi de Newton, <span class="m">\(\Fv =m\av \)</span>, sera aussi invariante par transformation de Galilée si la masse est la même
+dans les deux référentiels (on considère la masse comme une propriété intrinsèque de l’objet, indépendante de sa
+vitesse) et si <span class="m">\(\Fv '=\Fv \)</span>. Pour que cette dernière condition soit réalisée, il faut que la force exercée sur un objet ne
+dépende pas de la vitesse de cet objet par rapport au référentiel, mais uniquement par rapport aux
+autres objets en interaction avec lui. En général, si on considère un système de <span class="m">\(N\)</span> particules à des
+positions <span class="m">\(\rv _i\)</span> et ayant des vitesses <span class="m">\(\vv _i\)</span>, on doit supposer que la force totale <span class="m">\(\Fv _i\)</span> exercée sur la <span class="m">\(i\)</span>e particule ne
+dépend que des positions relatives <span class="m">\(\rv _i-\rv _j\)</span> et des vitesses relatives <span class="m">\(\vv _i-\vv _j\)</span> à un temps donné <span class="m">\(t\)</span> (ceci est vrai pour
+toutes les forces connues). En effet, ces quantités sont invariantes par transformation de Galilée :
+</p><div class="equation"><a id="x11-14004r3"></a>\begin{equation} \rv '_i-\rv '_j = \rv _i-\rv _j \Quad \vv '_i-\vv '_j = \vv _i-\vv _j \tag{2.3}\end{equation}</div>
+<p>Pour des lois de force respectant ces conditions, les lois du mouvement de Newton sont donc invariantes par
+transformation de Galilée. On appelle cet état de fait <em>l’invariance galiléenne</em>, qu’on élève en mécanique
+newtonienne au rang de principe : le <em>principe de relativité galiléenne</em>.
+</p><p>Il faut cependant noter que ce principe est en apparence violé si une particule se déplace, par exemple, dans un
+champ magnétique <span class="m">\(\Bv \)</span> et qu’on omet de transformer le champ en <span class="m">\(\Bv '\)</span>, le champ magnétique dans le référentiel <span class="m">\(S'\)</span>. De
+même, un objet en mouvement dans un milieu et qui subit une force dépendant de sa vitesse dans le milieu
+n’obéira pas (en apparence) au principe de Galilée si on omet d’effectuer également la transformation de Galilée
+sur le milieu. Il faut donc transformer toutes les composantes du système étudié lorsqu’on applique le principe de
+relativité galiléenne.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse6.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="la-vitesse-de-la-lumiere"><span class="num">B</span>   <a id="x12-15000B"></a>La vitesse de la lumière</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="invariance-de-la-vitesse-de-la-lumiere"><span class="num">1</span>   <a id="x12-160001"></a>Invariance de la vitesse de la lumière</h4></summary>
+<p>Le fait capital qui rend invalide la relativité galiléenne est que <em>la vitesse de la lumière est la même dans tous les
+référentiels inertiels</em>. C’est un fait expérimental, démontré en premier par l’expérience de Michelson et Morley et
+ses rééditions, ainsi que par les nombreuses applications quotidiennes de la théorie de la relativité
+restreinte, en particulier dans les accélérateurs de particules. C’est aussi une nécessité théorique si on
+accepte le principe de relativité et les lois de l’électromagnétisme de Maxwell. C’est d’ailleurs cette
+nécessité théorique qui motiva les travaux d’Einstein, bien plus que l’expérience de Michelson et
+Morley.
+</p><p>Comme mentionné au chapitre <a href="classique.html#la-physique-classique">1</a>, les lois de l’électromagnétisme formulées par Maxwell mènent à l’existence
+d’ondes électromagnétiques dont la vitesse est dictée par les constantes qui figurent dans ces lois, soit
+</p><div class="equation"><a id="x12-16001r4"></a>\begin{equation} c = \frac 1{\sqrt {\epsilon _0\mu _0}} \Quad \mtext {(système SI)} \tag{2.4}\end{equation}</div>
+<p>Pour que les lois de Maxwell soient les mêmes dans tous les référentiels inertiels, il faut donc que la vitesse de la
+lumière aussi soit la même.
+</p><p>Logiquement, on doit soit (1) supposer que le principe de relativité est incorrect et qu’il y a donc un référentiel
+absolu (celui de l’éther, milieu hypothétique dans lequel se propage la lumière), soit (2) admettre que la
+transformation de Galilée (<a href="#eq-eq-galilee">2.1</a>) est incorrecte, en particulier en ce qui concerne le temps. C’est ce dernier choix
+qu’a fait Einstein et que l’expérience a démontré être le bon.
+</p><p>Avant de tirer les conséquences de l’invariance de la vitesse de la lumière, expliquons les différentes méthodes qui
+ont permis de la mesurer et de constater son invariance.
+</p><p>La première tentative connue de mesurer la vitesse de la lumière est attribuée à Galilée, qui basa son estimation
+sur la vitesse de transmission d’un signal lumineux entre les sommets de deux collines, telle que perçue par le
+temps de réaction d’un humain. Il va sans dire qu’il en conclut que la vitesse de la lumière était très grande, sinon
+infinie.
+
+                                                                                         
+                                                                                         
+</p>
+</details><details class="sous-section" open><summary><h4 id="rømer"><span class="num">2</span>   <a id="x12-170002"></a>Rømer</h4></summary>
+<p>On doit la première estimation réelle de la vitesse de la lumière à l’astronome Ole <span class="nom">Rømer </span>(1644/1710) en 1676. Il
+observa que la période de révolution d’Io (l’un des quatre principaux satellites de Jupiter) n’est pas
+constante en apparence : elle augmente quand la Terre s’éloigne de Jupiter et diminue quand la Terre
+s’en rapproche. La variation de cette période par rapport à la période moyenne, accumulée sur six
+mois, fut mesurée par Rømer, qui obtint <span class="m">\(\Delta T={22\,\mathrm{min}}\)</span>. Si <span class="m">\(D\)</span> est le diamètre de l’orbite terrestre, il conclut que la
+vitesse de la lumière est <span class="m">\(c=D/\Delta T\)</span>. À son époque, <span class="m">\(D\)</span> n’était pas connu avec grande précision et il obtint la valeur
+</p><div class="equation"><a id="x12-17001r5"></a>\begin{equation} c = {214\,300\,\mathrm{km/s}} \Quad \text {(Rømer, 1676)} \tag{2.5}\end{equation}</div>
+<p>Notons que la même mesure du retard par les méthodes actuelles donne <span class="m">\(\Delta T={17\,\mathrm{min}}\)</span>.
+</p>
+<figure class="dessous" id="fig-2.2"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/aberration2.svg" alt="Figure 2.2 – À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente d’une étoile au cours d’une année. [source: wikimedia (modifié).]" loading="lazy" style="width:4.9em;aspect-ratio:57.38/161.237"><img src="figs/aberration.svg" alt="Figure 2.2 – À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente d’une étoile au cours d’une année. [source: wikimedia (modifié).]" loading="lazy" style="width:13.6em;aspect-ratio:216.75/336.75">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 2.2 – </span><span class="content">À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente
+ des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente
+ d’une étoile au cours d’une année.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Aberration3.svg">wikimedia</a> (modifié).]</span>                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="aberration-des-etoiles"><span class="num">3</span>   <a id="x12-180003"></a>Aberration des étoiles</h4></summary>
+<p>La vitesse finie de la lumière donne lieu à un autre phénomène astronomique : l’aberration des étoiles, découverte
+par l’astronome James <span class="nom">Bradley </span>(1692/1762) en 1725. Il s’agit d’un mouvement apparent des étoiles, qui décrivent
+des orbites circulaires (ou elliptiques) d’un diamètre apparent de <span class="m">\(41''\)</span> et d’une période d’un an (fig. <a href="#fig-2.2">2.2</a>). Comme ce
+mouvement apparent est commun à toutes les étoiles, il doit évidemment être attribué à la rotation de la Terre
+autour du Soleil et non à un mouvement propre des étoiles. Supposons, pour simplifier, que l’étoile est au pôle
+Nord de l’écliptique, de sorte que la lumière qui nous en parvient suit un rayon perpendiculaire au
+mouvement de la Terre autour du Soleil. Les grains de lumière qui nous parviennent du zénith de
+l’écliptique, dans le référentiel du Soleil, font un angle <span class="m">\(\alpha \)</span> avec le zénith quand on les observe à partir du
+référentiel terrestre, où <span class="m">\(\alpha \)</span> est déterminé par le rapport de la vitesse <span class="m">\(v\)</span> de la Terre à celle de la lumière :
+</p><div class="equation"><a id="x12-18001r6"></a>\begin{equation} \tan \alpha = \frac vc \tag{2.6}\end{equation}</div>
+<p>Connaissant <span class="m">\(v\)</span>, on trouve effectivement une aberration de <span class="m">\(41''\)</span>, avec la valeur moderne de <span class="m">\(c\)</span>. Bien sûr, si on mesure
+l’aberration, comme l’a fait Bradley, on peut en déduire une valeur de <span class="m">\(c\)</span> si on connait suffisamment bien la vitesse
+de la Terre par rapport au Soleil.
+</p>
+<figure class="dessous" id="fig-2.3"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Fizeau_appareil.svg" alt="Figure 2.3 – À gauche : schéma de l’expérience de Fizeau pour mesurer \(c\). [source: wikimedia] À droite : configuration d’une onde stationnaire du champ électrique dans une cavité électromagnétique de longueur \(L\)." loading="lazy" style="width:16.4em;aspect-ratio:691/572"><img src="figs/cavite.svg" alt="Figure 2.3 – À gauche : schéma de l’expérience de Fizeau pour mesurer \(c\). [source: wikimedia] À droite : configuration d’une onde stationnaire du champ électrique dans une cavité électromagnétique de longueur \(L\)." loading="lazy" style="width:13.6em;aspect-ratio:202/124.262">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 2.3 – </span><span class="content">À gauche : schéma de l’expérience de Fizeau pour mesurer <span class="m">\(c\)</span>.   <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Fizeau-int.svg">wikimedia</a>]</span> À droite : configuration d’une onde
+ stationnaire du champ électrique dans une cavité électromagnétique de longueur <span class="m">\(L\)</span>.                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="mesures-terrestres-de-la-vitesse-de-la-lumiere"><span class="num">4</span>   <a id="x12-190004"></a>Mesures terrestres de la vitesse de la lumière</h4></summary>
+<p>En 1849, Hippolyte <span class="nom">Fizeau </span>(1819/1896) effectua une mesure directe de la vitesse de la lumière à l’aide d’une roue
+dentée hachant un faisceau lumineux parcourant un trajet de <span class="m">\(2\times {8633\,\mathrm{m}}\)</span> (comprenant une réflexion sur un miroir). Par la
+suite, Léon <span class="nom">Foucault </span>(1819/1868) et Albert <span class="nom">Michelson </span>(1852/1931) améliorèrent la méthode en utilisant un
+miroir tournant et des réflexions multiples afin d’augmenter le chemin parcouru par la lumière (voir fig. <a href="#fig-2.3">2.3</a>). La
+page wikipédia <a href="https://fr.wikipedia.org/wiki/Vitesse_de_la_lumière"><em>vitesse de la lumière</em></a> contient plus de détails.
+</p><p>Les valeurs de quelques mesures modernes de <span class="m">\(c\)</span> sont données au tableau <a href="#tab-2.1">2.1</a>. En particulier, la méthode de la cavité
+résonante consiste à mesurer la fréquence de résonance <span class="m">\(\nu \)</span> d’une cavité électromagnétique (donc une mesure de
+temps, reliée à la définition de la seconde). Dans une cavité résonante, une onde électromagnétique
+stationnaire est établie dans un espace délimité par des parois conductrices sur lesquelles l’amplitude du
+champ électrique doit s’annuler (voir fig. <a href="#fig-2.3">2.3</a>). Si on connait la longueur <span class="m">\(L\)</span> de cette cavité (donc une
+mesure de distance, reliée à la définition du mètre), alors la longueur d’onde <span class="m">\(\lambda \)</span> de l’onde stationnaire
+fondamentale supportée par la cavité est <span class="m">\(\lambda =2L\)</span>. On peut alors en déduire la vitesse de la lumière via la relation
+<span class="m">\(c=\la \nu \)</span>.<span class="footnote-mark"><a href="#fn1x5" id="fn1x5-bk"><sup class="textsuperscript">1</sup></a></span><a id="x12-19001f1"></a> En
+réalité, c’est un peu plus compliqué que cela car le champ électrique pénètre un peu dans la paroi en raison de la
+conductivité finie de cette dernière et donc <span class="m">\(\lambda \)</span> n’est pas exactement <span class="m">\(2L\)</span> : on doit appliquer certaines corrections. Mais le
+principe reste le même.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-2.1"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 2.1 – </span><span class="content">Histoire des mesures de <span class="m">\(c\)</span>. <span class="source">[source: wikimedia]</span>                                                   </span></figcaption>
+<div class="tabular"> <table><tr><td> Année</td><td> <p>Auteur                                    </p></td><td> <p>Méthode                                 </p></td><td> valeur (km/s)        </td><td> erreur         </td>
+</tr><tr><td> 1638      </td><td> <p>Galilée                                    </p></td><td> <p>lanternes masquées                </p></td><td> non concluant       </td><td> NA             </td>
+</tr><tr><td> 1667      </td><td> <p>Accademia del Cimento         </p></td><td> <p>lanternes masquées                </p></td><td> non concluant       </td><td> NA             </td>
+</tr><tr><td> 1675      </td><td> <p>Rømer et Huygens                 </p></td><td> <p>lune Io de Jupiter                    </p></td><td> 220 000                 </td><td> 27%             </td>
+</tr><tr><td> 1729      </td><td> <p>Bradley                                   </p></td><td> <p>aberration de la lumière         </p></td><td> 301 000                 </td><td> 0,40%          </td>
+</tr><tr><td> 1849      </td><td> <p>Hippolyte Fizeau                    </p></td><td> <p>roue dentelée en rotation       </p></td><td> 315 000                 </td><td> 5,1%            </td>
+</tr><tr><td> 1862      </td><td> <p>Léon Foucault                         </p></td><td> <p>miroirs rotatifs                       </p></td><td> 298 000(500)         </td><td> 0,60%          </td>
+</tr><tr><td> 1907      </td><td> <p>Rosa et Dorsey                       </p></td><td> <p>constantes
+  électromagnétiques                </p></td><td> 299 710(30)           </td><td> 280 ppm     </td>
+</tr><tr><td> 1926      </td><td> <p>Albert Michelson                    </p></td><td> <p>miroir rotatif                          </p></td><td> 299 796(4)             </td><td> 12 ppm       </td>
+</tr><tr><td> 1950      </td><td> <p>Essen et Gordon-Smith          </p></td><td> <p>cavité résonante                     </p></td><td> 299 792,5(3,0)       </td><td> 0,14 ppm    </td>
+</tr><tr><td> 1958      </td><td> <p>K. D. Froome                           </p></td><td> <p>interférométrie radio             </p></td><td> 299 792,50(10)      </td><td> 0,14 ppm    </td>
+</tr><tr><td> 1972      </td><td> <p>Evenson <em>et al.</em>                         </p></td><td> <p>interférométrie laser              </p></td><td> 299 792,4562(11)  </td><td> 0,006 ppm  </td>
+</tr><tr><td> 1983      </td><td> <p>Conférence    générale    des
+  poids et mesures                     </p></td><td> <p>définition du mètre                </p></td><td> 299 792,458          </td><td> exact           </td>
+</tr></table>                                                                                  </div>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+<p>Depuis 1983, la vitesse de la lumière est une quantité <em>définie</em>, c’est-à-dire que la définition du mètre se fait par
+rapport à celle de la seconde, moyennant un facteur de conversion qui n’est autre que <span class="m">\(c\)</span>. Cet état de fait provient de
+ce que les méthodes de mesure de <span class="m">\(c\)</span> sont devenues plus précises que les méthodes de mesure directe des
+distances.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x12-19002x4"></a><span class="note-num"><a href="#fn1x5-bk" id="fn1x5">1.</a></span>Voir <a href="https://royalsocietypublishing.org/doi/10.1098/rspa.1948.0085">l’article d’Essen &amp; Gordon-Smith (1948)</a>.</p></aside> 
+                                                         </div> 
+<a id="tailtse7.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="experience-de-michelson-et-morley"><span class="num">C</span>   <a id="x13-20000C"></a>Expérience de Michelson et Morley</h2></summary>
+
+
+<p>L’expérience  de  Michelson  et  Morley
+(1887)<span class="footnote-mark"><a href="#fn2x5" id="fn2x5-bk"><sup class="textsuperscript">2</sup></a></span><a id="x13-20001f2"></a> <span class="footnote-mark"><a href="#fn3x5" id="fn3x5-bk"><sup class="textsuperscript">3</sup></a></span><a id="x13-20003f3"></a>
+avait pour but de détecter le mouvement de la Terre dans l’<em>éther</em>, ce milieu hypothétique reposant dans un
+référentiel absolu, dans lequel devait se propager la lumière. Le résultat négatif de l’expérience démontra
+l’inexistence de l’éther. Expliquons-en le principe.
+</p><p>Michelson est l’inventeur de l’appareil qui porte son nom : l’<em>interféromètre de Michelson</em>. Cet appareil comporte un diviseur
+de faisceau, c’est-à-dire un miroir semi-réfléchissant, qui laisse passer la moitié d’un faisceau lumineux et réfléchit
+l’autre moitié. Ce diviseur est disposé à 45<span class="m">\(^\circ \)</span> au milieu d’un ensemble de miroirs, source et détecteur, comme schématisé à
+la fig. <a href="#fig-2.5">2.5</a>.<span class="footnote-mark"><a href="#fn4x5" id="fn4x5-bk"><sup class="textsuperscript">4</sup></a></span><a id="x13-20005f4"></a>
+</p><p>Un faisceau lumineux est émis du point <span class="m">\(A\)</span> en direction de <span class="m">\(C\)</span>, mais frappe un miroir semi-transparent au centre du
+dispositif (point <span class="m">\(O\)</span>), qui dévie la moitié du faisceau vers <span class="m">\(B\)</span>. Des miroirs aux points <span class="m">\(B\)</span> et <span class="m">\(C\)</span> réfléchissent le faisceau scindé
+vers le miroir semi-transparent qui envoie une partie des faisceaux vers le détecteur situé en <span class="m">\(D\)</span>. Supposons que
+l’éther existe et que la Terre se déplace à une vitesse <span class="m">\(V\)</span> par rapport à l’éther, dans la direction <span class="m">\(AC\)</span>. La vitesse de la
+lumière (par rapport à la Terre) est donc <span class="m">\(c-V\)</span> quand le faisceau se dirige vers la droite, <span class="m">\(c+V\)</span> quand il se dirige vers la
+gauche. Quand le faisceau se dirige vers le haut ou vers le bas, la composante verticale de sa vitesse est <span class="m">\(\sqrt {c^2-V^2}\)</span>
+(fig. <a href="#fig-2.4">2.4</a>).
+</p>
+<figure class="dessous" id="fig-2.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/pythagore.svg" alt="Figure 2.4 – La composante verticale de la vitesse de la lumière dans l’interféromètre de Michelson est \(\sqrt {c^2-V^2}\)." loading="lazy" style="width:5.5em;aspect-ratio:58.266/113.724"><a id="x13-20007r4"></a>
+
+<figcaption><span class="fig-num"> Figure 2.4 – </span><span class="content">La composante verticale de la vitesse de la lumière dans l’interféromètre de Michelson est <span class="m">\(\sqrt {c^2-V^2}\)</span>.                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-2.5"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Michelson.svg" alt="Figure 2.5 – À gauche : Schéma de l’expérience de Michelson et Morley (1887). À droite : résultat publié par Michelson et Morley : le déphasage est indiqué en trait plein et la prédiction théorique du vent d’éther est en trait pointillé, à une échelle 8 fois plus petite. On montre le résultat de l’observation à midi (en haut) et le soir (en bas). [source: wikimedia]" loading="lazy" style="width:13.6em;aspect-ratio:149.246/149.511"><img src="figs/Michelson_resultats.png" alt="Figure 2.5 – À gauche : Schéma de l’expérience de Michelson et Morley (1887). À droite : résultat publié par Michelson et Morley : le déphasage est indiqué en trait plein et la prédiction théorique du vent d’éther est en trait pointillé, à une échelle 8 fois plus petite. On montre le résultat de l’observation à midi (en haut) et le soir (en bas). [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:770/396">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 2.5 – </span><span class="content">À gauche : Schéma de l’expérience de Michelson et Morley (1887). À droite : résultat publié par Michelson et Morley : le
+ déphasage est indiqué en trait plein et la prédiction théorique du vent d’éther est en trait pointillé, à une échelle 8 fois plus petite. On
+ montre le résultat de l’observation à midi (en haut) et le soir (en bas). <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Michelson_Morley_1887_Figure_6.png">wikimedia</a>]</span>                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les deux faisceaux lumineux qui se superposent en <span class="m">\(D\)</span> sont cohérents et peuvent interférer. La différence de phase
+entre ces deux faisceaux est déterminée par la différence de temps <span class="m">\(\Delta T\)</span> entre l’arrivée des deux faisceaux en <span class="m">\(D\)</span>, à partir
+de leur point de départ en <span class="m">\(A\)</span>. Appelons <span class="m">\(L_x = \dist {OC}\)</span> la longueur du bras horizontal commun aux deux faisceaux et <span class="m">\(L_y = \dist {OB}\)</span> la
+longueur du bras vertical. Les temps de parcours sont les suivants, en fonction de ces longueurs :
+</p><div class="equation"><a id="x13-20009r7"></a>\begin{align} &amp;t_{OC} = \frac {L_x}{c-V}\Quad t_{CO} = \frac {L_x}{c+V}\notag \\ &amp;t_{OC}+t_{CO} = L_x\left [ \frac 1{c-V}+\frac 1{c+V}\right ] =L_x\frac {2c}{c^2-V^2}\notag \\ &amp;t_{OB} = t_{BO} = \frac {L_y}{\sqrt {c^2-V^2}} \tag{2.7}\end{align}</div>
+<p>La différence de temps entre les deux trajets possibles du faisceau lumineux est donc </p><div class="equation" id="eq-eq-DeltaT"><a id="x13-20010r8"></a>\begin{equation} \Delta T = t_{OC}+t_{CO}-t_{OB}-t_{BO} = 2L_x\frac c{c^2-V^2} - 2L_y\frac 1{\sqrt {c^2-V^2}} \tag{2.8}\end{equation}</div>
+<p>Cette différence de temps produit un certain patron d’interférence en <span class="m">\(D\)</span> entre les deux demi-faisceaux : elle
+correspond à une différence de phase </p><div class="equation"><a id="x13-20011r9"></a>\begin{equation} \Delta \phi = 2\pi \nu \Delta T \tag{2.9}\end{equation}</div>
+<p>où <span class="m">\(\nu \)</span> est la fréquence de la lumière utilisée.
+</p><p>Faisons maintenant tourner tout l’appareil de <span class="m">\(90^\circ \)</span>. On peut refaire le même calcul (la direction de la vitesse <span class="m">\(\Vv \)</span> a changé)
+mais cela revient à échanger les rôles de <span class="m">\(OC\)</span> et de <span class="m">\(OB\)</span>, donc de <span class="m">\(L_x\)</span> et <span class="m">\(L_y\)</span>, et à changer le signe du résultat. On obtiendrait alors
+la différence des temps </p><div class="equation"><a id="x13-20012r10"></a>\begin{equation} \Delta T' = 2L_x\frac 1{\sqrt {c^2-V^2}} -2L_y\frac c{c^2-V^2} \tag{2.10}\end{equation}</div>
+<p>Cette situation produirait un patron d’interférence différent. Le changement dans le patron d’interférence serait
+caractérisé par la différence des différences de phase : </p><div class="equation"><a id="x13-20013r11"></a>\begin{equation} \Delta \phi = 2\pi \nu (\Delta T-\Delta T') = 4\pi \nu (L_x+L_y)\left [ \frac c{c^2-V^2} - \frac 1{\sqrt {c^2-V^2}} \right ] \tag{2.11}\end{equation}</div>
+<p>En supposant que <span class="m">\(V\ll c\)</span>, on peut effectuer un développement de Taylor au premier ordre en <span class="m">\((V/c)^2\)</span> et on obtient
+</p><div class="equation"><a id="x13-20014r12"></a>\begin{equation} \Delta \phi = (L_x+L_y)\frac {2\pi \nu }c \frac {V^2}{c^2} \tag{2.12}\end{equation}</div>
+<p>Cette «différence des différences» devrait se traduire par un déplacement des franges d’interférence lorsque
+l’appareil est tourné de <span class="m">\(90^\circ \)</span>. Or, un tel déplacement n’est pas observé. Bien sûr, l’effet escompté est très petit et
+l’expérience est très délicate. En pratique, il faut utiliser les distances les plus grandes possible (on peut les
+augmenter par des miroirs multiples) et disposer d’une table d’optique libre de toutes vibrations (celle de
+Michelson et Morley flottait sur du mercure). Il faut également penser à refaire l’expérience six mois plus tard, au
+cas où, par un hasard incroyable, la Terre aurait été au repos par rapport à l’éther au moment de la première
+expérience!
+</p><p>Après bien des précautions et des vérifications, le résultat de l’expérience est négatif : aucun mouvement de la
+Terre par rapport à l’éther ne peut être détecté. Nous avons donc une contradiction entre l’hypothèse de l’éther
+luminifère, augmentée de la transformation de Galilée (<a href="#eq-eq-galilee2">2.2</a>), et l’expérience.
+</p><p><span class="marge">Contraction de FitzGeraldProb. <a href="#x14-21004x2">2.2</a></span>Afin d’expliquer le résultat nul de l’expérience de Michelson-Morley, George
+Francis <span class="nom">FitzGerald </span>(1851/1901) émit l’hypothèse que l’éther a la singulière propriété de contracter physiquement
+les objets qui se déplacent à une vitesse <span class="m">\(V\)</span> par rapport à lui, d’un facteur <span class="m">\(\sqrt {1-V^2/c^2}\)</span>. Si tel est le cas, notre démonstration
+ci-haut doit être modifiée, en remplaçant <span class="m">\(L_x\)</span> par <span class="m">\(L_x\sqrt {1-V^2/c^2}\)</span>, ce qui produit une différence de temps de parcours
+</p><div class="equation"><a id="x13-20015r13"></a>\begin{equation} \Delta T = t_{OC}+t_{CO}-t_{OB}-t_{BO} = 2(L_x-L_y)\frac 1{\sqrt {c^2-V^2}} \tag{2.13}\end{equation}</div>
+<p>En tournant l’interféromètre de 90 degrés, on trouve exactement la même différence : </p><div class="equation"><a id="x13-20016r14"></a>\begin{equation} \Delta T' = 2(L_x-L_y)\frac 1{\sqrt {c^2-V^2}}~~, \tag{2.14}\end{equation}</div>
+<p>de sorte que <span class="m">\(\Delta T - \Delta T'=0\)</span>, un résultat nul, qui s’explique donc par cette hypothétique contraction.
+</p><p><span class="marge">Expérience de Kennedy-Thorndike</span>Pour réfuter cette possibilité, Roy J. Kennedy and Edward M. Thorndike ont mené en 1932
+une expérience<span class="footnote-mark"><a href="#fn5x5" id="fn5x5-bk"><sup class="textsuperscript">5</sup></a></span><a id="x13-20017f5"></a>
+semblable à celle de Michelson &amp; Morley, cette fois sans rotation de l’interféromètre, mais en suivant le patron
+d’interférence sur une longue période, au cours de laquelle la vitesse de la Terre par rapport à l’éther passe de <span class="m">\(V_1\)</span> à <span class="m">\(V_2\)</span>
+(on peut supposer dans les deux cas que cette vitesse est dirigée le long de l’axe des <span class="m">\(x\)</span>, sur un intervalle
+de 6 mois, pour inverser la vitesse de la Terre par rapport au Soleil). Dans ce cas, on ne considère
+que le <span class="m">\(\Delta T\)</span> de l’éq. (<a href="#eq-eq-DeltaT">2.8</a>), mais on doit calculer la différence entre <span class="m">\(\Delta T_1\)</span> (au début de l’expérience) et <span class="m">\(\Delta T_2\)</span> (à la
+fin de l’expérience). En supposant en outre que la contraction de FitzGerald s’applique, on trouve
+</p><div class="equation"><a id="x13-20019r15"></a>\begin{equation} \Delta T_1 - \Delta T_2 = 2(L_x-L_y)\left \{ \frac 1{\sqrt {c^2-V_1^2}} - \frac 1{\sqrt {c^2-V_2^2}} \right \}~~. \tag{2.15}\end{equation}</div>
+<p>Or le résultat de l’expérience de Kennedy-Thorndike est aussi négatif et ce fait ne peut pas être expliqué par la
+seule contraction de FitzGerald. Kennedy &amp; Thorndike se sont assurés que les longueurs des bras <span class="m">\(L_x\)</span> et <span class="m">\(L_y\)</span>, étaient très
+différentes, de manière à maximiser le signal. Cette conclusion est plus forte que celle de la seule expérience
+de Michelson &amp; Morley, mais requiert de mener l’expérience sur une longue période. Bien sûr, si
+on suppose que la vitesse de la lumière est la même en tout temps et dans toutes les directions, le
+résultat de cette expérience est nécessairement nul, comme celui de l’expérience de Michelson &amp;
+Morley.
+</p><p><span class="marge">Relativité galiléenne et électromagnétisme</span>D’autre part, sans avoir recours à l’expérience, une analyse des lois de
+l’électromagnétisme (les équations de Maxwell) révèle une contradiction interne avec la transformation de
+Galilée (<a href="#eq-eq-galilee2">2.2</a>). Cela est évident si on considère que les équations de Maxwell prédisent la valeur de la vitesse de
+la lumière sur la base des constantes électromagnétiques, alors que cette vitesse doit dépendre du
+référentiel si on applique la transformation de Galilée (<a href="#eq-eq-galilee2">2.2</a>). Bref, on peut se baser sur le principe
+relativité :
+</p>
+<div class="boite exergue"><div class="boite-titre">
+<p>Postulat de la relativité restreinte
+</p>
+</div>
+<p>Les lois de la physique, y compris celles de l’électromagnétisme, sont les mêmes dans tous les référentiels
+inertiels. Par conséquent, la vitesse de la lumière <span class="m">\(c\)</span> est aussi la même dans tous les référentiels inertiels, sans égard
+à l’état de mouvement de l’émetteur ou de l’observateur.
+</p>
+</div>
+<p>C’est le raisonnement suivi par Einstein, qui n’était pas motivé principalement par le résultat négatif de
+l’expérience de Michelson-Morley. Il a suivi l’option (2) mentionnée à la page <span class="renvoi-page"><a href="#invariance-de-la-vitesse-de-la-lumiere">2.B</a></span> : la transformation
+de Galilée doit être remplacée par une autre transformation qui, elle, ne suppose pas que le temps
+s’écoule de la même manière dans tous les référentiels : c’est la <em>transformation de Lorentz </em>(prochain
+chapitre).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+                                                                                         
+                                                                                         
+</p>
+</div>
+     <ol><li>Un référentiel est <em>inertiel </em>si un objet isolé s’y déplace à vitesse constante. Le <em>principe de relativité</em>
+     affirme  que  les  lois  de  la  physique  s’expriment  de  la  même  manière  dans  tous  les  référentiels
+     inertiels : aucun d’entre eux n’est absolu.
+     </li><li>En  mécanique  newtonienne,  le  passage  d’un  référentiel  inertiel  à  un  autre  se  fait  par  la
+     transformation  de  Galilée (<a href="#eq-eq-galilee">2.1</a>),  d’où  découlent  l’addition  des  vitesses (<a href="#eq-eq-galilee2">2.2</a>)  et  l’invariance  de
+     l’accélération.
+     </li><li>Les lois de Newton sont invariantes sous cette transformation pourvu que la masse ne dépende pas
+     du référentiel et que les forces ne dépendent que des positions et des vitesses <em>relatives </em>des particules.
+     Il faut alors prendre soin de transformer toutes les composantes du système, y compris les champs
+     et les milieux.
+     </li><li>Les lois de Maxwell fixent la vitesse de la lumière par <span class="m">\(c=1/\sqrt {\eps _0\mu _0}\)</span>. Il faut donc choisir : soit renoncer au principe
+     de relativité au profit d’un référentiel absolu (l’éther), soit renoncer à la transformation de Galilée,
+     et en particulier au temps absolu. C’est le second choix qu’a fait Einstein.
+     </li><li>La mesure de <span class="m">\(c\)</span> a une longue histoire : méthode astronomique de Rømer, aberration des étoiles, puis
+     mesures terrestres de Fizeau (roue dentée), de Foucault et de Michelson (miroir tournant), et enfin
+     cavités résonantes.
+     </li><li>Les  expériences  de  Michelson  et  Morley  (1887)  et  de  Kennedy-Thorndike  (1932)  cherchaient  à
+     détecter le mouvement de la Terre dans l’éther par le déplacement des franges d’un interféromètre
+     tourné de <span class="m">\(90^\circ \)</span> (MM) ou suivi pendant une longue période de temps (KT). Leur résultat est négatif :
+     l’éther n’existe pas, et la transformation de Galilée doit céder la place à la transformation de Lorentz.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x13-20002xC"></a><span class="note-num"><a href="#fn2x5-bk" id="fn2x5">2.</a></span>Michelson effectua seul une version plus simple de cette expérience dès 1881.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x13-20004xC"></a><span class="note-num"><a href="#fn3x5-bk" id="fn3x5">3.</a></span>Michelson, Albert A. et Morley, Edward W., <em>On the Relative Motion of the Earth and the Luminiferous Ether</em>, American Journal of Science.
+<strong>34 </strong>(203) : 333–345 (1887).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x13-20006xC"></a><span class="note-num"><a href="#fn4x5-bk" id="fn4x5">4.</a></span>L’appareil utilisé par Michelson comportait quatre miroirs par côté afin d’allonger le chemin parcouru par la lumière ; nous simplifions
+ici.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x13-20018xC"></a><span class="note-num"><a href="#fn5x5-bk" id="fn5x5">5.</a></span>R. J. Kennedy and E. M. Thorndike, <em>Experimental Establishment of the Relativity of Time</em>, <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.42.400">Phys. Rev. <strong>42</strong>, 400 (1932)</a>. </p></aside> 
+         </div> 
+<a id="tailtse8.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes1"><span class="num">D</span>   <a id="x14-21000D"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x14-21001r1"></a>
+<a id="x14-21002x1"></a>
+<p><span class="boite-num">Problème 2.1</span> Expérience de Michelson-Morley
+</p>
+</div>
+<p>Dans l’expérience de Michelson-Morley, quelle doit être la distance <span class="m">\(L_x+L_y\)</span> pour produire une différence de phase <span class="m">\(\Delta \phi \)</span> de 1%,
+étant donné que la Terre se déplace à une vitesse <span class="m">\(V={30\,\mathrm{km/s}}\)</span> dans le référentiel du Soleil (en supposant bien sûr
+que le Soleil soit au repos par rapport à l’éther)? Supposez qu’une lumière de longueur d’onde <span class="m">\(\la ={500\,\mathrm{nm}}\)</span> est
+utilisée.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>D’après le calcul effectué dans le texte, la différence de phase entre les deux orientations de l’interféromètre est,
+au premier ordre en <span class="m">\((V/c)^2\)</span>, </p><div class="equation">\begin{equation*} \Delta \phi = (L_x+L_y)\frac {2\pi \nu }c \frac {V^2}{c^2} = \frac {2\pi (L_x+L_y)}{\la }\frac {V^2}{c^2} \end{equation*}</div>
+<p>puisque <span class="m">\(\nu /c = 1/\la \)</span>. Interprétons une différence de phase de 1% comme un déplacement des franges d’interférence de 1%
+d’une frange, soit <span class="m">\(\Delta \phi = 0,01\times 2\pi \)</span>. Alors </p><div class="equation">\begin{equation*} L_x+L_y = 0,01\,\la \left (\frac cV\right )^2 = 0,01\times {500\times 10^{-9}\,\mathrm{m}}\times \left (\frac {{3\times 10^{8}\,\mathrm{m/s}}}{{3\times 10^{4}\,\mathrm{m/s}}}\right )^2 = {0{,}5\,\mathrm{m}} \end{equation*}</div>
+<p>(Si on interprète plutôt l’énoncé comme <span class="m">\(\Delta \phi = {0{,}01\,\mathrm{rad}}\)</span>, on trouve une longueur <span class="m">\(2\pi \)</span> fois plus petite, soit environ \(8\) \(\mathrm {cm}\).)
+</p><p>Une telle longueur est facilement réalisable. Dans l’expérience de 1887, Michelson et Morley utilisaient des
+réflexions multiples pour obtenir des bras de longueur effective d’environ \(11\) \(\mathrm {m}\), ce qui aurait dû produire un
+déplacement d’environ <span class="m">\(0,4\)</span> frange, quarante fois plus que le seuil considéré ici. Leur appareil était sensible à un
+déplacement d’environ <span class="m">\(0,01\)</span> frange; le résultat nul est donc très significatif.
+                                                                                         
+                                                                                         
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x14-21003r2"></a>
+<a id="x14-21004x2"></a>
+<p><span class="boite-num">Problème 2.2</span> Contraction de FitzGerald
+</p>
+</div>
+<p>Montrez qu’on peut théoriquement expliquer le résultat nul de l’expérience de Michelson-Morley sans renoncer à
+l’existence de l’éther si on suppose que les objets qui se déplacent à une vitesse <span class="m">\(v\)</span> par rapport à l’éther sont
+physiquement <em>contractés </em>d’un facteur <span class="m">\(\sqrt {1-v^2/c^2}\)</span> dans la direction de leur déplacement, mais pas dans les autres
+directions.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Reprenons le calcul des temps de parcours dans l’interféromètre, en supposant que la Terre se déplace à
+une vitesse <span class="m">\(V\)</span> par rapport à l’éther, dans la direction du bras <span class="m">\(OC\)</span> (longueur au repos <span class="m">\(L_x\)</span>), le bras <span class="m">\(OB\)</span> (longueur
+au repos <span class="m">\(L_y\)</span>) étant perpendiculaire au mouvement. Si les objets en mouvement sont contractés d’un
+facteur <span class="m">\(\sqrt {1-V^2/c^2}\)</span> dans la direction du mouvement, la longueur du bras <span class="m">\(OC\)</span> devient <span class="m">\(L_x\sqrt {1-V^2/c^2}\)</span>, alors que celle du bras <span class="m">\(OB\)</span> est
+inchangée.
+
+</p>
+<p><span class="paragraphHead" id="premiere-orientation"> <a id="x14-22000"></a><strong>Première orientation.</strong></span>
+L’aller-retour le long du bras parallèle au mouvement dure </p><div class="equation">\begin{equation*} t_{OC}+t_{CO} = L_x\sqrt {1-V^2/c^2}\,\frac {2c}{c^2-V^2} = \frac {2L_x}{\sqrt {c^2-V^2}} \end{equation*}</div>
+<p>puisque <span class="m">\(c\sqrt {1-V^2/c^2} = \sqrt {c^2-V^2}\)</span>. Le long du bras perpendiculaire, la lumière se propage à la vitesse <span class="m">\(\sqrt {c^2-V^2}\)</span> par rapport à l’appareil (fig. <a href="#fig-2.4">2.4</a>), d’où
+<span class="m">\(t_{OB}+t_{BO} = 2L_y/\sqrt {c^2-V^2}\)</span>. Donc </p><div class="equation">\begin{equation*} \Delta T = \frac {2(L_x-L_y)}{\sqrt {c^2-V^2}} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="apres-une-rotation-de-90"> <a id="x14-23000"></a><strong>Après une rotation de </strong>\(90\)\(\mathrm {{}^{\circ}}\)<strong>.</strong></span>
+C’est maintenant le bras <span class="m">\(OB\)</span> qui est parallèle au mouvement, donc contracté, alors que le bras <span class="m">\(OC\)</span> retrouve sa longueur <span class="m">\(L_x\)</span>.
+Le même calcul donne </p><div class="equation">\begin{equation*} t_{OC}+t_{CO} = \frac {2L_x}{\sqrt {c^2-V^2}} \Quad t_{OB}+t_{BO} = L_y\sqrt {1-V^2/c^2}\,\frac {2c}{c^2-V^2} = \frac {2L_y}{\sqrt {c^2-V^2}} \end{equation*}</div>
+<p>d’où </p><div class="equation">\begin{equation*} \Delta T' = \frac {2(L_x-L_y)}{\sqrt {c^2-V^2}} = \Delta T \end{equation*}</div>
+
+<p><span class="paragraphHead" id="conclusion"> <a id="x14-24000"></a><strong>Conclusion.</strong></span>
+La différence de temps de parcours est la même dans les deux orientations, quelle que soit la vitesse <span class="m">\(V\)</span> : la rotation
+                                                                                         
+                                                                                         
+de l’appareil ne produit aucun déplacement des franges, <span class="m">\(\Delta \phi = 2\pi \nu (\Delta T-\Delta T') = 0\)</span>. Ce résultat est exact, et pas seulement valable au
+premier ordre en <span class="m">\(V^2/c^2\)</span>. L’hypothèse de la contraction permet donc d’expliquer le résultat nul de Michelson et
+Morley tout en conservant l’éther. Notons cependant que <span class="m">\(\Delta T\)</span> lui-même dépend encore de <span class="m">\(V\)</span> si <span class="m">\(L_x\ne L_y\)</span>; c’est ce
+que l’expérience de Kennedy et Thorndike (1932) a exploité pour réfuter cette explication : aucune
+variation du patron d’interférence n’a été observée lorsque la vitesse de la Terre change au cours de
+l’année.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x14-24001r3"></a>
+<a id="x14-24002x3"></a>
+<p><span class="boite-num">Problème 2.3</span> Dilatation du temps
+</p>
+</div>
+<div class="habillage" style="width:5.5em">
+<img src="figs/horloge_miroir.svg" alt="Figure" loading="lazy" style="width:4.1em;aspect-ratio:44.739/139.221">
+
+</div>
+<p>Considérons une horloge simplifiée reposant sur le principe de la propagation de la lumière. Une source
+lumineuse A émet un rayon vers le haut qui est réfléchi vers A par un miroir en B, à une distance fixe <span class="m">\(L\)</span> de la source
+(voir figure). La source réfléchit le rayon de nouveau vers B et ainsi de suite. À chaque fois que le rayon retourne à
+la source A, l’horloge émet un «tic». Le temps requis pour faire l’aller-retour A-B-A (entre deux
+«tics») est la période <span class="m">\(T\)</span> de l’horloge. Comparez la période <span class="m">\(T_0\)</span> de l’horloge, telle qu’observée dans son
+propre référentiel <span class="m">\(S\)</span>, à la période <span class="m">\(T\)</span> observée lorsqu’elle se déplace vers la droite à une vitesse <span class="m">\(V\)</span>, dans un
+référentiel <span class="m">\(S'\)</span>. Supposez que la vitesse de la lumière est la même dans tous les référentiels. Montrez que
+</p><div class="equation">\begin{equation*} T = \frac {T_0}{\sqrt {1-V^2/c^2}} \end{equation*}</div>
+<p>Indice : vous devez faire un schéma de la propagation du rayon lumineux à trois instants quand l’horloge se
+déplace; à son émission en A, à sa réflexion en B et à son retour en A. Le rayon lumineux n’est donc pas vertical
+dans le référentiel <span class="m">\(S'\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="dans-le-referentiel-s-de-lhorloge"> <a id="x14-25000"></a><strong>Dans le référentiel </strong><span class="m">\(S\) </span><strong>de l’horloge.</strong></span>
+La lumière parcourt la distance <span class="m">\(L\)</span> à l’aller et la même distance au retour, à la vitesse <span class="m">\(c\)</span>. La période de l’horloge au
+repos est donc </p><div class="equation">\begin{equation*} T_0 = \frac {2L}c \end{equation*}</div>
+
+                                                                                         
+                                                                                         
+<p><span class="paragraphHead" id="dans-le-referentiel-s"> <a id="x14-26000"></a><strong>Dans le référentiel </strong><span class="m">\(S'\)</span><strong>.</strong></span>
+L’horloge se déplace vers la droite à la vitesse <span class="m">\(V\)</span>. Considérons trois instants : l’émission du rayon en A, sa réflexion
+en B et son retour en A. Entre l’émission et la réflexion, qui durent un temps <span class="m">\(T/2\)</span> (le trajet de retour est
+symétrique), l’horloge s’est déplacée de <span class="m">\(VT/2\)</span> vers la droite. Le rayon suit donc une trajectoire oblique, qui
+forme l’hypoténuse d’un triangle rectangle dont les côtés sont <span class="m">\(L\)</span> (verticalement) et <span class="m">\(VT/2\)</span> (horizontalement) :
+</p>
+<div class="center">
+<img src="figs/t0x.svg" alt="Figure" loading="lazy" style="width:22.9em;aspect-ratio:238.379/144.984"></div>
+<p>La longueur <span class="m">\(L\)</span> est perpendiculaire au mouvement et n’est pas affectée par
+celui-ci.<span class="footnote-mark"><a href="#fn6x5" id="fn6x5-bk"><sup class="textsuperscript">6</sup></a></span><a id="x14-26001f6"></a>
+Comme la vitesse de la lumière est <span class="m">\(c\)</span> aussi dans <span class="m">\(S'\)</span>, la longueur de l’hypoténuse est <span class="m">\(cT/2\)</span>. Selon le théorème de Pythagore,
+</p><div class="equation">\begin{equation*} \left (\frac {cT}2\right )^2 = L^2 + \left (\frac {VT}2\right )^2 \quad \implies \quad \frac {T^2}4\left (c^2-V^2\right ) = L^2 \quad \implies \quad T = \frac {2L}{\sqrt {c^2-V^2}} \end{equation*}</div>
+<p>En comparant avec <span class="m">\(T_0 = 2L/c\)</span>, on trouve </p><div class="equation">\begin{equation*} T = \frac {2L}{c\sqrt {1-V^2/c^2}} = \frac {T_0}{\sqrt {1-V^2/c^2}} \end{equation*}</div>
+<p>Comme <span class="m">\(\sqrt {1-V^2/c^2}&lt;1\)</span>, on a <span class="m">\(T&gt;T_0\)</span> : l’horloge en mouvement bat plus lentement que l’horloge au repos. C’est la dilatation du
+temps. Puisque n’importe quel autre type d’horloge, au repos à côté de l’horloge à lumière, doit rester
+synchronisé avec elle (sinon on pourrait détecter le mouvement absolu, ce qui contredirait le principe
+de relativité), ce résultat s’applique à tout phénomène physique, et non seulement à cette horloge
+particulière.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x14-26002x"></a><span class="note-num"><a href="#fn6x5-bk" id="fn6x5">6.</a></span>On peut s’en convaincre par un argument de symétrie : si deux règles de même longueur au repos, perpendiculaires à leur vitesse
+relative, se croisent, aucune ne peut paraitre plus courte que l’autre sans violer l’équivalence des deux référentiels.</p></aside> 
+         </div> 
+<a id="tailtse9.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="classique-complet.html">← 1. La physique classique</a><a class="apres" href="Lorentz-complet.html">3. La transformation de Lorentz →</a></nav>
+</main>
+</div>
+</body>
+</html>

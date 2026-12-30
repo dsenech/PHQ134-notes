@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16.B Algèbre linéaire : opérateurs et matrices – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a><ol><li><a href="annexes-A.html"><b>A</b> Rotations</a></li><li><a aria-current="page" href="annexes-B.html"><b>B</b> Algèbre linéaire : opérateurs et matrices</a></li><li><a href="annexes-C.html"><b>C</b> L’alphabet grec</a></li></ol><p class="vue"><a href="annexes-complet.html">Tout le chapitre sur une page</a></p></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="annexes.html">16. Annexes</a></p>
+
+<h2 id="algebre-lineaire-operateurs-et-matrices"><span class="num">B</span>   <a id="x97-251000B"></a>Algèbre linéaire : opérateurs et matrices</h2>
+<p><span class="marge">Opérateurs en algèbre linéaire</span>En algèbre linéaire, un <em>opérateur </em><span class="m">\(\hat A\)</span> est une application linéaire d’un espace vectoriel <span class="m">\(V\)</span>
+vers un autre espace vectoriel <span class="m">\(V'\)</span>. On note la chose <span class="m">\(\hat A:V\to V'\)</span>. L’espace <span class="m">\(V'\)</span> peut bien sûr être le même que <span class="m">\(V\)</span>, auquel cas l’opérateur
+transforme un vecteur <span class="m">\(\xv \in V\)</span> vers un autre vecteur <span class="m">\(\yv \in V\)</span>; c’est le cas que nous allons considérer ici. L’application étant
+linéaire, elle jouit des propriétés suivantes : </p><div class="equation"><a id="x97-251001r9"></a>\begin{equation} \hat A(\xv _1+\xv _2) = \hat A \xv _1 + \hat A \xv _2 \Quad \hat A (\lambda \xv ) = \lambda \hat A \xv ~~. \tag{16.9}\end{equation}</div>
+<p>Exprimons le vecteur <span class="m">\(\xv \)</span> en fonction d’une base <span class="m">\(\ev _i\)</span> (<span class="m">\(i=1,2,\dots ,d\)</span>, où <span class="m">\(d\)</span> est la dimension de l’espace vectoriel <span class="m">\(V\;\)</span>) : </p><div class="equation"><a id="x97-251002r10"></a>\begin{equation} \xv = \sum _{i=1}^d x_i \ev _i \tag{16.10}\end{equation}</div>
+<p>où <span class="m">\(x_i\)</span> désigne la composante de <span class="m">\(\xv \)</span> le long du vecteur de base <span class="m">\(\ev _i\)</span>. Comme l’application <span class="m">\(\hat A\)</span> est linéaire, on trouve
+</p><div class="equation"><a id="x97-251003r11"></a>\begin{equation} \yv = \hat A\xv = \hat A \sum _{i=1}^d x_i \ev _i = \sum _{i=1}^d x_i \hat A \ev _i~~. \tag{16.11}\end{equation}</div>
+<p>Le résultat de l’application d’un opérateur <span class="m">\(\hat A\)</span> sur <span class="m">\(\ev _i\)</span> peut aussi être exprimé en fonction de la même base :
+</p><div class="equation"><a id="x97-251004r12"></a>\begin{equation} \hat A\ev _i = \sum _{j=1}^d A_{ji} \ev _j \tag{16.12}\end{equation}</div>
+<p>où les <span class="m">\(d^2\)</span> nombres <span class="m">\(A_{ji}\)</span> forment une matrice, qui représente l’action de l’opérateur <span class="m">\(\hat A\)</span> sur <span class="m">\(V\)</span>. En somme, on peut écrire
+l’action de <span class="m">\(\hat A\)</span> sur un vecteur <span class="m">\(\xv \)</span> comme suit : </p><div class="equation"><a id="x97-251005r13"></a>\begin{equation} \yv = \hat A\xv = \sum _{i,j=1}^d A_{ji} x_i \ev _j \implies y_j = \sum _{i=1}^d A_{ji} x_i ~~. \tag{16.13}\end{equation}</div>
+<p>Essentiellement, les composantes <span class="m">\(y_j\)</span> s’obtiennent des composantes <span class="m">\(x_i\)</span> de <span class="m">\(\xv \)</span> via l’application d’une matrice :
+</p><div class="equation"><a id="x97-251006r14"></a>\begin{equation} \begin{pmatrix} y_1\\ y_2\\ \vdots \\ y_d \end{pmatrix} = \begin{pmatrix} A_{11} &amp; A_{12} &amp; \cdots &amp; A_{1d} \\ A_{21} &amp; A_{22} &amp; \cdots &amp; A_{2d} \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ A_{d1} &amp; A_{d2} &amp; \cdots &amp; A_{dd} \end{pmatrix} \begin{pmatrix} x_1\\ x_2\\ \vdots \\ x_d \end{pmatrix}~~. \tag{16.14}\end{equation}</div>
+<p>Si on dispose les composantes <span class="m">\(x_i\)</span> dans un vecteur-colonne <span class="m">\(X\)</span> et les composantes <span class="m">\(y_i\)</span> dans un vecteur-colonne <span class="m">\(Y\)</span>, cette
+équation devient <span class="m">\(Y=AX\)</span> en notation matricielle.
+</p><p><span class="marge">Changements de base</span>La matrice <span class="m">\(A\)</span> représente l’action de l’opérateur <span class="m">\(\hat A\)</span> dans une base particulière. Par contre, si on
+change de base, vers une base différente <span class="m">\(\ev '_i\)</span>, la matrice qui représente le même opérateur <span class="m">\(\hat A\)</span> sera différente. Le
+changement de base lui-même s’exprime par une matrice (appelons-la <span class="m">\(S\)</span>) : </p><div class="equation"><a id="x97-251007r15"></a>\begin{equation} \ev '_i = \sum _{j=1}^d S_{ji}\ev _j~~. \tag{16.15}\end{equation}</div>
+<p>Les composantes <span class="m">\(x_i\)</span> d’un vecteur <span class="m">\(\xv \)</span> dans la base originale sont obtenues des composantes <span class="m">\(x'_j\)</span> dans la base <span class="m">\(\{\ev '_i\}\)</span> par
+application de la matrice <span class="m">\(S\)</span> : </p><div class="equation"><a id="x97-251008r16"></a>\begin{equation} \xv = \sum _{j=1}^d x'_j \ev '_j = \sum _{i,j=1}^d x'_j S_{ij}\ev _i = \sum _{i=1}^d x_i \ev _i \implies x_i = \sum _{j=1}^d S_{ij} x'_j ~~. \tag{16.16}\end{equation}</div>
+<p>En notation matricielle, cette équation devient <span class="m">\(X=SX'\)</span> ou encore <span class="m">\(X'=S^{-1}X\)</span>. La matrice <span class="m">\(S\)</span> a forcément un inverse <span class="m">\(S^{-1}\)</span>, sinon le
+changement de base ne serait pas légitime. De même, on peut écrire <span class="m">\(Y=SY'\)</span> et <span class="m">\(Y'=S^{-1}Y\)</span>. L’action de l’opérateur <span class="m">\(\hat A\)</span> dans la nouvelle
+                                                                                         
+                                                                                         
+base est donc décrite par une matrice <span class="m">\(A'\)</span> comme suit : </p><div class="equation"><a id="x97-251009r17"></a>\begin{equation} Y' = S^{-1}Y = S^{-1}AX = S^{-1}ASX' \implies A' = S^{-1}AS~~. \tag{16.17}\end{equation}</div>
+<p>Il est important de distinguer l’opérateur abstrait <span class="m">\(\hat A\)</span> de la matrice qui le représente dans une base particulière. Cette
+dernière dépend de la base et change comme indiqué ci-dessus lorsqu’on passe d’une base à une
+autre.
+</p><p><span class="marge">Vecteurs et valeurs propres</span>Les notions de vecteur propre et de valeur propre d’une matrice s’appliquent avant
+tout aux opérateurs linéaires, car elles sont indépendantes de la base utilisée. Un vecteur <span class="m">\(\xv \)</span> est un <em>vecteur propre </em>de
+l’opérateur <span class="m">\(\hat A\)</span> avec valeur propre <span class="m">\(a\)</span> si <span class="m">\(\hat A \xv = a\xv \)</span>. Si on traduit cette équation en fonction de la matrice <span class="m">\(A\)</span> et du vecteur-colonne <span class="m">\(X\)</span>
+qui représente <span class="m">\(\xv \)</span> dans une base particulière, alors on trouve <span class="m">\(AX=aX\)</span>. On retrouve donc la notion de vecteur propre et de
+valeur propre d’une matrice. Mais dans une base différente, le même vecteur propre (avec la même valeur
+propre) serait représenté par le vecteur-colonne <span class="m">\(X'=S^{-1}X\)</span> et l’équation aux valeurs propres prendrait la forme
+</p><div class="equation"><a id="x97-251010r18"></a>\begin{equation} A'X' = aX' \mtext {ou encore} S^{-1}AS S^{-1}X = aS^{-1}X \implies S^{-1}AX = aS^{-1}X \implies AX = aX~~. \tag{16.18}\end{equation}</div>
+
+<a id="tailtse78.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="annexes-A.html">← Rotations</a><a class="apres" href="annexes-C.html">L’alphabet grec →</a></nav>
+</main>
+</div>
+</body>
+</html>

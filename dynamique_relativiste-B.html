@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.B Force et quadriforce – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a><ol><li><a href="dynamique_relativiste-A.html"><b>A</b> Quantité de mouvement et énergie</a><ol><li><a href="dynamique_relativiste-A.html#quadrivecteur-energieimpulsion"><b>1</b> Quadrivecteur énergie-impulsion</a></li><li><a href="dynamique_relativiste-A.html#travail-et-energie"><b>2</b> Travail et énergie</a></li><li><a href="dynamique_relativiste-A.html#particules-de-masse-nulle"><b>3</b> Particules de masse nulle</a></li></ol></li><li><a aria-current="page" href="dynamique_relativiste-B.html"><b>B</b> Force et quadriforce</a><ol><li><a href="dynamique_relativiste-B.html#quadriforce"><b>1</b> Quadriforce</a></li></ol></li><li><a href="dynamique_relativiste-C.html"><b>C</b> Collisions relativistes et équivalence masse-énergie</a></li><li><a href="dynamique_relativiste-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="dynamique_relativiste-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="dynamique_relativiste.html">5. Dynamique relativiste</a></p>
+
+<h2 id="force-et-quadriforce"><span class="num">B</span>   <a id="x29-63000B"></a>Force et quadriforce</h2>
+<p>La relation entre la force appliquée et la quantité de mouvement est </p><div class="equation" id="eq-eqmouvRel"><a id="x29-63001r18"></a>\begin{equation} \boxEq {\Fv = \del \pv t = \del {}t (m\g \vv )} \tag{5.18}\end{equation}</div>
+<p>C’est cette relation qui remplace <span class="m">\(\Fv =m\av \)</span> dans la dynamique relativiste.
+</p><p>Si on calcule explicitement la dérivée temporelle dans (<a href="#eq-eqmouvRel">5.18</a>), notamment en utilisant la relation (<a href="quadrivecteurs-C.html#eq-eq-dgammadt">4.27</a>), on trouve
+</p><div class="equation" id="eq-eq-forcerel"><a id="x29-63002r19"></a>\begin{equation} \Fv = m\g \av + m\g ^3\betav (\av \cdot \betav ) \tag{5.19}\end{equation}</div>
+<p>Dans le cas où la vitesse est parallèle à l’accélération, <span class="m">\(\betav (\av \cdot \betav ) = \av \beta ^2\)</span> et on obtient </p><div class="equation"><a id="x29-63003r20"></a>\begin{equation} \Fv = m\g \av + m\g ^3\b ^2\av = m\g \av (1+\b ^2\g ^2) = m\av \g ^3 \Quad (\av \|\vv ) \tag{5.20}\end{equation}</div>
+<p>car <span class="m">\((1+\b ^2\g ^2) = \g ^2\)</span>. Par contre, si la vitesse est perpendiculaire à l’accélération, alors <span class="m">\(\betav \cdot \av =0\)</span> et on obtient </p><div class="equation"><a id="x29-63004r21"></a>\begin{equation} \Fv = m\av \g \Quad (\av \bot \vv ) \tag{5.21}\end{equation}</div>
+<p>Les facteurs <span class="m">\(\g \)</span> et <span class="m">\(\g ^3\)</span> font qu’il est beaucoup plus difficile d’accélérer un objet (avec une force donnée) quand sa vitesse
+s’approche de <span class="m">\(c\)</span>. On apprend ici que ceci est encore plus vrai si <span class="m">\(\av \|\vv \)</span> que si <span class="m">\(\av \bot \vv \)</span>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x29-63005r1"></a>
+<a id="x29-63006x1"></a>
+<p><span class="boite-num">Calcul 5.1</span> Fréquence cyclotron relativiste
+</p>
+</div>
+<p>Considérons comme exemple le mouvement d’une particule de charge <span class="m">\(q\)</span> et de masse <span class="m">\(m\)</span> dans un champ magnétique
+uniforme <span class="m">\(\Bv =B\zh \)</span>. En relativité, la force magnétique est encore donnée par la formule <span class="m">\(\Fv = q\vv \pvec \Bv \)</span>. Donc, la dérivée <span class="m">\(\dr \pv /\dr t\)</span> est
+perpendiculaire à <span class="m">\(\vv \)</span>, c’est-à-dire à <span class="m">\(\pv \)</span>, et sa grandeur <span class="m">\(|\pv |\)</span> est donc constante, ainsi que la grandeur de <span class="m">\(\vv \)</span>. Donc l’accélération
+est toujours perpendiculaire à la vitesse et la particule a une trajectoire en hélice, comme dans le cas non
+                                                                                         
+                                                                                         
+relativiste. Cependant, la fréquence <span class="m">\(\om _c\)</span> de ce mouvement en hélice n’est plus donnée par <span class="m">\(qB/m\)</span>. En effet,
+</p><div class="equation"><a id="x29-63007r22"></a>\begin{equation} \del \pv t = m\av \g = q\vv \pvec \Bv \tag{5.22}\end{equation}</div>
+
+<p>L’accélération centripète associée à un mouvement circulaire uniforme de rayon <span class="m">\(r\)</span> est de grandeur <span class="m">\(v^2/r\)</span>. On peut donc
+écrire </p><div class="equation"><a id="x29-63008r23"></a>\begin{equation} \frac {m\g v^2}{r} = qvB \implies v = \frac {qBr}{m\g v}~~. \tag{5.23}\end{equation}</div>
+
+<p>Comme la fréquence de révolution est reliée à la vitesse et au rayon par la relation <span class="m">\(\om _c = v/r\)</span>, on trouve immédiatement
+</p><div class="equation"><a id="x29-63009r24"></a>\begin{equation} \om _c = \frac {qB}{m\g } = \frac {qB}{m}\sqrt {1-\b ^2} ~~. \tag{5.24}\end{equation}</div>
+
+<p>Dans l’approximation non-relativiste, cette fréquence, dite <em>fréquence cyclotron</em>, est indépendante de la vitesse, car <span class="m">\(\g \approx 1\)</span>.
+C’est cette indépendance qui permet au cyclotron de fonctionner, aux vitesses non-relativistes (voir à cet effet la
+section <a href="instruments-F.html#le-cyclotron">13.F.1</a>). Lorsque la vitesse de la particule accélérée dépasse environ 1% de la vitesse de la lumière, le
+schéma classique du cyclotron ne fonctionne plus.
+</p><p>Notons cependant la relation entre le rayon <span class="m">\(R\)</span> de la trajectoire et l’impulsion : </p><div class="equation"><a id="x29-63010r25"></a>\begin{equation} R = v/\om _c = \frac {mv\g }{qB} = \frac {|\pv |}{qB} \tag{5.25}\end{equation}</div>
+
+<p>La mesure de ce rayon, dans un détecteur de particules sous champ magnétique, permet de mesurer directement
+l’impulsion <span class="m">\(|\pv |\)</span>, et donc la vitesse et l’énergie.
+</p>
+</div>
+
+<details class="sous-section" open><summary><h4 id="quadriforce"><span class="num">1</span>   <a id="x29-640001"></a>Quadriforce</h4></summary>
+<p>On définit le quadrivecteur force, ou quadriforce, comme </p><div class="equation"><a id="x29-64001r26"></a>\begin{equation} \fq = m\aq = \del \pq \tau \tag{5.26}\end{equation}</div>
+<p>Cette expression constitue manifestement un quadrivecteur, proportionnel à la quadriaccélération. Comme <span class="m">\(\dr t/\dr \tau = \g \)</span>, on
+peut écrire </p><div class="equation"><a id="x29-64002r27"></a>\begin{equation} \fq = \g \del \pq t = \g \left ( \frac 1c \del Et, \Fv \right ) \tag{5.27}\end{equation}</div>
+<p>La composante temporelle est donc proportionnelle à la puissance <span class="m">\(P=\dr E/\dr t\)</span> impartie à la particule, alors que la composante
+spatiale est, à un facteur <span class="m">\(\g \)</span> près, la force habituelle.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse21.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="dynamique_relativiste-A.html">← Quantité de mouvement et énergie</a><a class="apres" href="dynamique_relativiste-C.html">Collisions relativistes et équivalence masse-énergie →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.C Contraction des longueurs et dilatation du temps – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a><ol><li><a href="Lorentz-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="Lorentz-B.html"><b>B</b> Espace-temps et intervalle</a><ol><li><a href="Lorentz-B.html#espacetemps"><b>1</b> Espace-temps</a></li><li><a href="Lorentz-B.html#rapidite"><b>2</b> Rapidité</a></li><li><a href="Lorentz-B.html#intervalle"><b>3</b> Intervalle</a></li></ol></li><li><a aria-current="page" href="Lorentz-C.html"><b>C</b> Contraction des longueurs et dilatation du temps</a><ol><li><a href="Lorentz-C.html#contraction-des-longueurs"><b>1</b> Contraction des longueurs</a></li><li><a href="Lorentz-C.html#dilatation-du-temps"><b>2</b> Dilatation du temps</a></li><li><a href="Lorentz-C.html#paradoxe-des-jumeaux"><b>3</b> Paradoxe des jumeaux</a></li></ol></li><li><a href="Lorentz-D.html"><b>D</b> Transformation des vitesses</a></li><li><a href="Lorentz-E.html"><b>E</b> Effet Doppler</a><ol><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-source-en-mouvement"><b>1</b> Effet Doppler non relativiste : source en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-observateur-en-mouvement"><b>2</b> Effet Doppler non relativiste : observateur en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-relativiste"><b>3</b> Effet Doppler relativiste</a></li><li><a href="Lorentz-E.html#effet-doppler-transverse"><b>4</b> Effet Doppler transverse</a></li></ol></li><li><a href="Lorentz-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="Lorentz-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Lorentz.html">3. La transformation de Lorentz</a></p>
+
+<h2 id="contraction-des-longueurs-et-dilatation-du-temps"><span class="num">C</span>   <a id="x18-33000C"></a>Contraction des longueurs et dilatation du temps</h2>
+
+<details class="sous-section" open><summary><h4 id="contraction-des-longueurs"><span class="num">1</span>   <a id="x18-340001"></a>Contraction des longueurs</h4></summary>
+<p>Il est notoire que la théorie de la relativité prévoit que les objets en mouvement sont contractés. Voyons ce que
+cette affirmation signifie vraiment et comment elle se déduit de la transformation de Lorentz (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>). Considérons
+un objet de longueur <span class="m">\(L_0\)</span> au repos dans le référentiel <span class="m">\(S'\)</span>. Cet objet se déplace à une vitesse <span class="m">\(\Vv =V\xh \)</span> par rapport à <span class="m">\(S\)</span>. Sa longueur
+dans <span class="m">\(S\)</span> doit être définie comme la différence des coordonnées associées aux deux extrémités de l’objet, lorsqu’elles
+sont mesurées au même moment dans <span class="m">\(S\)</span>, disons au temps <span class="m">\(t\)</span>. Soit <span class="m">\((x_1,t)\)</span> et <span class="m">\((x_2,t)\)</span> les coordonnées d’espace-temps associées à ces
+deux mesures dans <span class="m">\(S\)</span>. Dans le référentiel <span class="m">\(S'\)</span>, ces deux mesures correspondent plutôt aux coordonnées
+</p><div class="equation"><a id="x18-34001r30"></a>\begin{equation} (x'_1,t'_1) = \g (x_1-Vt~,~t-Vx_1/c^2)\Quad (x'_2,t'_2) = \g (x_2-Vt~,~t-Vx_2/c^2) \tag{3.30}\end{equation}</div>
+<p>La différence <span class="m">\(x'_2-x'_1\)</span> est bien sûr la longueur au repos de l’objet. Puisque celui-ci est stationnaire dans <span class="m">\(S'\)</span>, le fait que <span class="m">\(t'_1\ne t'_2\)</span> n’est
+pas important. Donc </p><div class="equation"><a id="x18-34002r31"></a>\begin{equation} L_0 = x'_2-x'_1 = \g (x_2-Vt-x_1+Vt) = \g (x_2-x_1) = \g L \tag{3.31}\end{equation}</div>
+<p>où <span class="m">\(L=x_2-x_1\)</span> est la longueur de l’objet telle que mesurée dans le référentiel <span class="m">\(S\)</span>; elle est donc plus petite que <span class="m">\(L_0\)</span> :
+</p><div class="equation" id="eq-contractionL"><a id="x18-34003r32"></a>\begin{equation} \boxEq { L = \frac {L_0}{\g } = L_0\sqrt {1-V^2/c^2}}  \tag{3.32}\end{equation}</div>
+<p>Notons que les deux mesures de position, qui sont simultanées dans <span class="m">\(S\)</span>, ne le sont pas dans <span class="m">\(S'\)</span>, car <span class="m">\(t'_2\ne t'_1\)</span>.
+</p><p><span class="marge">Apparence des objets en mouvement</span>Il faut remarquer ici que si on pouvait «photographier» un objet en
+mouvement très rapide, il n’apparaitrait pas contracté : il faut bien distinguer la «longueur de l’objet dans
+le référentiel <span class="m">\(S\)</span>», qui est une propriété de l’objet et du référentiel d’observation, de son apparence
+visuelle, qui est un phénomène plus complexe puisqu’il nécessite l’émission de lumière par l’objet et la
+réception de cette lumière par un observateur après un certain temps de transit. En fait, un objet en
+mouvement rapide apparaitrait «pivoté» par rapport à l’objet au repos, et non contracté. De plus,
+en raison de l’effet Doppler, ses couleurs seraient modifiées selon qu’il s’approche ou s’éloigne de
+l’observateur.<span class="footnote-mark"><a href="#fn2x6" id="fn2x6-bk"><sup class="textsuperscript">2</sup></a></span><a id="x18-34004f2"></a>
+                                                                                         
+                                                                                         
+</p><p><span class="marge">Contraction de FitzGerald</span> La contraction des longueurs est parfois appelée «contraction de FitzGerald» d’après
+George Francis <span class="nom">FitzGerald</span>, qui avança en 1889 une explication du résultat négatif de l’expérience de Michelson
+et Morley () <span class="marge">Prob. <a href="principe_relativite-D.html#x14-21004x2">2.2</a></span> Selon FitzGerald, l’éther existe réellement, mais a la singulière propriété de contracter
+physiquement les objets qui se déplacent par rapport à lui, d’un facteur <span class="m">\(\sqrt {1-V^2/c^2}\)</span>. On montre facilement que cela suffit à
+expliquer le résultat de l’expérience de Michelson et Morley, sans toutefois qu’une cause mécanique précise de
+cette contraction des objets soit établie. Cette explication est fondamentalement différente de celle que nous avons
+apportée ci-dessus et est en contradiction totale avec l’idée même de la transformation de Lorentz, qui affecte
+également le temps. En réalité, les objets ne peuvent pas «ressentir» la contraction : ce serait bien sûr
+contraire au principe de relativité car un «capteur de contraction» pourrait nous permettre de définir un
+référentiel absolu (celui de l’éther, naturellement, où la contraction s’annulerait). Mais même en
+admettant que le principe de relativité soit faux, une telle contraction physique devrait avoir une
+conséquence sur les propriétés internes aux objets, à la pression (toutes les substances ne sont pas
+compressibles au même degré), etc. Il s’agit de l’exemple typique d’une hypothèse avancée dans le but de
+résoudre une seule difficulté (le résultat négatif de l’expérience de Michelson et Morley) sans que cette
+hypothèse puisse à son tour expliquer (ou prédire) quoi que ce soit d’autre. Ce n’est pas le cas de la
+théorie de la relativité restreinte qui, elle, a des conséquences beaucoup plus vastes, mesurables et
+vérifiées.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x18-34006r1"></a>
+<a id="x18-34007x1"></a>
+<p><span class="boite-num">Calcul 3.1</span> Paradoxe du sauteur à la perche
+</p>
+</div>
+<p>Un sauteur à la perche court à une vitesse <span class="m">\(v\)</span> proche de celle de la lumière en tenant sa perche de longueur <span class="m">\(L\)</span> bien
+horizontale. Il entre dans une grange ouverte aux deux bouts, elle aussi de longueur <span class="m">\(L\)</span>. Le fermier qui l’observe se
+dit : «puisque la perche est contractée d’un facteur <span class="m">\(\sqrt {1-v^2/c^2}\)</span> en raison de sa vitesse, elle va pouvoir entrer tout entière dans
+la grange à un moment donné». Le coureur, au contraire, se dit : «La grange se dirige vers moi à une vitesse <span class="m">\(v\)</span>; elle
+est donc contractée d’un facteur <span class="m">\(\sqrt {1-v^2/c^2}\)</span> et la perche ne pourra entrer tout entière dans la grange à aucun moment».
+Lequel des deux a raison? <span class="marge">Prob. <a href="Lorentz-F.html#x21-43004x2">3.2</a></span>
+</p><p>Les deux ont raison, et leurs affirmations ne sont pas contradictoires. Le fermier a raison de dire qu’à un moment
+donné de son référentiel, les deux extrémités de la perche seront à l’intérieur de la grange. Le coureur a aussi
+raison d’affirmer qu’à aucun moment de son référentiel la perche ne sera contenue dans la grange. En effet,
+supposons que le fermier arrive à mesurer la position <span class="m">\(x\)</span> du début de la perche au moment où la fin de la perche
+vient de franchir la porte. Plaçons l’origine à la première porte (<span class="m">\(x=0\)</span>) et appelons ce moment <span class="m">\(t=0\)</span>. Les deux évènements <span class="m">\((x,0)\)</span>
+et <span class="m">\((0,0)\)</span> sont simultanés dans le référentiel du fermier et la perche est entièrement comprise dans la grange à
+ce moment. Mais ces deux évènements ne sont jamais simultanés dans le référentiel du coureur.
+C’est la relativité de la simultanéité.<span class="marge">Relativité de la simultanéité</span>Ils sont en fait séparés par un temps
+</p><div class="equation">\[ \Delta t' = \g (vx/c^2) = {vL\over c^2} \mtext {car} x = {L\over \g } \]</div>
+<p>La même analyse peut être répétée en inversant les points de vue : à un moment donné dans le
+référentiel du coureur, la perche semblera dépasser la grange par ses deux extrémités, mais les deux
+évènements associés à cet instant et aux deux extrémités ne seront pas simultanés dans le référentiel du
+fermier.
+</p>
+                                                                                         
+                                                                                         
+</div>
+
+</details><details class="sous-section" open><summary><h4 id="dilatation-du-temps"><span class="num">2</span>   <a id="x18-350002"></a>Dilatation du temps</h4></summary>
+<p>Une autre conséquence notoire de la relativité est qu’une horloge en mouvement retarde par rapport à une
+horloge au repos. Pour démontrer cette assertion, utilisons encore une fois la transformation de Lorentz (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>).
+Considérons une horloge au repos dans le référentiel <span class="m">\(S'\)</span> (à une position <span class="m">\(x'\)</span>) qui produit des «tics» à un intervalle
+régulier. Cet intervalle est la période <span class="m">\(T_0\)</span> de l’horloge au repos. Dans le référentiel <span class="m">\(S\)</span>, l’horloge se déplace à une vitesse
+<span class="m">\(\Vv =V\xh \)</span>. Soit <span class="m">\((x_1,t_1)\)</span> et <span class="m">\((x_2,t_2)\)</span> les coordonnées associées à deux tics successifs de l’horloge. En utilisant la transformation de Lorentz
+inverse (<a href="Lorentz-A.html#eq-Lorentz2">3.12</a>), on trouve </p><div class="equation"><a id="x18-35001r33"></a>\begin{equation} (x_1,t_1) = \g (x'+Vt'_1,t'_1+Vx'/c^2)\qquad (x_2,t_2) = \g (x'+Vt'_2,t'_2+Vx'/c^2) \tag{3.33}\end{equation}</div>
+<p>La période <span class="m">\(T\)</span> de l’horloge dans <span class="m">\(S\)</span> est la différence entre les temps des deux tics successifs : </p><div class="equation"><a id="x18-35002r34"></a>\begin{equation} T = t_2-t_1 = \g (t'_2+Vx'/c^2 - t'_1-Vx'/c^2) = \g (t'_2-t'_1) = \g T_0 \tag{3.34}\end{equation}</div>
+<p>La période <span class="m">\(T\)</span> est donc plus longue que la période au repos; il y a «dilatation du temps» : </p><div class="equation" id="eq-dilatT"><a id="x18-35003r35"></a>\begin{equation} \boxEq {T = \g T_0 = \frac {T_0}{\sqrt {1-V^2/c^2}}}  \tag{3.35}\end{equation}</div>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x18-35004r2"></a>
+<a id="x18-35005x2"></a>
+<p><span class="boite-num">Calcul 3.2</span> Désintégration des muons
+</p>
+</div>
+<p>Le muon (<span class="m">\(\mu \)</span>) est une particule élémentaire instable de
+masse<span class="footnote-mark"><a href="#fn3x6" id="fn3x6-bk"><sup class="textsuperscript">3</sup></a></span><a id="x18-35006f3"></a> <span class="m">\(m_\mu ={105{,}7\,\mathrm{MeV/c^2}}\)</span>
+et de vie moyenne <span class="m">\(\tau _\mu ={2{,}197\times 10^{-6}\,\mathrm{s}}\)</span> (voir section <a href="subatomique-B.html#le-meson-et-le-muon">14.B</a>). On détecte une grande quantité de muons au niveau du sol. Le flux moyen
+des muons au niveau de la mer est d’environ <span class="m">\({1\,\mathrm{cm^{-2}\,min^{-1}}}\)</span>, ce qui se traduit par environ <span class="m">\(10^4\)</span> muons par minute sur un être humain
+moyen. Ces muons sont créés dans la haute atmosphère quand des rayons cosmiques (par exemple
+des protons ou des photons) entrent en collision avec les noyaux des molécules de l’atmosphère.
+Lors de ces collisions, des mésons <span class="m">\(\pi \)</span> (ou <em>pions</em>) sont créés. Ces mésons ont une vie moyenne <span class="m">\(\tau _\pi =2,6 \ala {-8}\)</span> s et
+se désintègrent en muons. D’autre part, les muons se désintègrent en électrons et en neutrinos :
+</p><div class="equation"><a id="x18-35008r36"></a>\begin{equation} \begin{aligned} \pi ^- &amp;\to \mu ^- + \bar \nu _\mu + 34~{\rm MeV} \qquad &amp; \tau _\pi = 2,6 \ala {-8}{\rm s}\\ \mu ^- &amp;\to e^- + \bar \nu _e + \nu _\mu + 105,2~{\rm MeV} \qquad &amp; \tau _\mu = 2,197\ala {-6}{\rm s} \end{aligned} \tag{3.36}\end{equation}</div>
+
+<p>(les mêmes processus, mais avec les antiparticules correspondantes, sont également possibles). La signification de
+la <em>vie moyenne </em>d’une particule instable est la suivante : étant donné un nombre <span class="m">\(N(0)\)</span> de particules au temps <span class="m">\(t=0\)</span>, le nombre
+de particules au temps <span class="m">\(t\)</span> est </p><div class="equation"><a id="x18-35009r37"></a>\begin{equation} N(t) = N(0) \exp -\frac t\tau \tag{3.37}\end{equation}</div>
+
+<p>On définit aussi la <em>demi-vie </em><span class="m">\(T_{1/2}\)</span> d’une particule instable comme le temps après lequel la moitié des particules se sont
+désintégrées. La demi-vie est proportionnelle à la vie moyenne, car </p><div class="equation"><a id="x18-35010r38"></a>\begin{equation} N(T_{1/2})=\hf N(0) = N(0)\exp -\frac {T_{1/2}}\tau \implies T_{1/2} = \ln 2\;\tau \approx 0,693\tau \tag{3.38}\end{equation}</div>
+
+<p>La loi exponentielle de désintégration a ceci de particulier qu’elle est homogène dans le temps : qu’importe le
+moment où on observe un muon, la vie moyenne qui lui reste est la même, soit <span class="m">\(\tau \)</span>. Autrement dit, les muons qui ont
+                                                                                         
+                                                                                         
+survécu jusqu’à un temps <span class="m">\(t_0&gt;0\)</span> sont moins nombreux que ceux qui existaient au temps <span class="m">\(t=0\)</span>, mais en moyenne un temps <span class="m">\(\tau \)</span>
+va s’écouler à partir de <span class="m">\(t_0\)</span> avant qu’ils se désintègrent. Plus précisément, le temps écoulé depuis <span class="m">\(t_0\)</span> est <span class="m">\(t'=t-t_0\)</span>. La population
+restante en fonction de <span class="m">\(t'\)</span> est </p><div class="equation"><a id="x18-35011r39"></a>\begin{equation} N(0)\exp -\frac t\tau = N(0)\exp -\frac {t'+t_0}\tau = N(t_0) \exp -\frac {t'}\tau ~. \tag{3.39}\end{equation}</div>
+
+<p>À première vue, il est difficile de comprendre pourquoi il y a tant de muons détectés au niveau de la mer, en
+comparaison de ce qu’on détecte à haute altitude. Supposons qu’on mesure le flux de muons au niveau de la mer
+et au sommet d’une montagne de <span class="m">\({2000\,\mathrm{m}}\)</span> d’altitude. Même en supposant que les muons se déplacent à la vitesse de la
+lumière (un maximum), la distance qu’ils pourraient parcourir en une vie moyenne <span class="m">\(\tau _\mu \)</span> serait <span class="m">\(c\tau _\mu \approx {659\,\mathrm{m}}\)</span>. Le rapport entre le flux
+observé en altitude et au niveau de la mer serait </p><div class="equation"><a id="x18-35012r40"></a>\begin{equation} \frac {\text {flux à $2000\,\mathrm{m}$}}{\text {flux au niveau de la mer}} = \er ^{-2000/659} = 0,048 \tag{3.40}\end{equation}</div>
+
+<p>Or, le rapport mesuré des flux est plutôt de <span class="m">\(0,7\)</span>, ce qui correspond à une vie moyenne dix fois plus longue que la vie
+moyenne mesurée sur des muons au repos (stoppés dans un cristal, par exemple). La raison de ce paradoxe est la
+dilatation du temps. La vie moyenne du muon en mouvement est plus longue parce que son horloge interne nous
+parait ralentir par un facteur <span class="m">\(\g \)</span>. On peut donc conclure de cette expérience que le muon moyen en provenance de la
+haute atmosphère a un <span class="m">\(\g \)</span> moyen égal à 10 (en fait, les muons nous parviennent avec une certaine distribution
+statistique de vitesses).
+</p><p>On peut aussi considérer le même phénomène, cette fois du point de vue du muon, c’est-à-dire dans un
+référentiel se déplaçant avec le muon. Dans ce cas, la vie moyenne du muon n’est pas affectée par la
+dilatation du temps, mais la distance à parcourir entre l’altitude de <span class="m">\({2000\,\mathrm{m}}\)</span> et le niveau de la mer est réduite
+par la contraction des longueurs, d’un facteur <span class="m">\(\g \)</span>. En moyenne, cette distance est réduite de <span class="m">\({2000\,\mathrm{m}}\)</span> à <span class="m">\({200\,\mathrm{m}}\)</span> (le <span class="m">\(\g \)</span>
+moyen est de 10). La plupart des muons ont donc le temps de franchir cette distance avant de se
+désintégrer.
+</p>
+</div>
+
+</details><details class="sous-section" open><summary><h4 id="paradoxe-des-jumeaux"><span class="num">3</span>   <a id="x18-360003"></a>Paradoxe des jumeaux</h4></summary>
+<p>Ce paradoxe célèbre, formulé par Paul <span class="nom">Langevin</span><span class="footnote-mark"><a href="#fn4x6" id="fn4x6-bk"><sup class="textsuperscript">4</sup></a></span><a id="x18-36001f4"></a>
+(1872/1946), raconte l’histoire de deux jumeaux identiques, dont l’un décide de partir en voyage
+interplanétaire à bord d’un vaisseau spatial qui se déplace très vite. Appelons <span class="m">\(S\)</span> le référentiel terrestre et <span class="m">\(S'\)</span> le
+référentiel du voyageur. Du point de vue de son frère resté sur la Terre, le voyageur se déplace à une
+grande vitesse et son «horloge interne» bat moins vite. Le voyageur semble donc vieillir moins vite.
+Après son séjour sur la planète X, le voyageur revient. Sa vitesse est toujours grande au retour, même
+si elle est dans la direction opposée. Encore une fois, il semble vieillir moins vite que son frère. À
+son retour, la différence d’âge doit être évidente (sans compter les horloges de bord qui ont retardé
+d’autant).
+</p><p>Le paradoxe vient de ce qu’il semble qu’on puisse servir cet argument dans l’autre sens, du point de vue du
+voyageur dans le référentiel <span class="m">\(S'\)</span>. De ce point de vue, la Terre se déplace à une grande vitesse (dans le sens opposé) et
+le temps s’écoule moins vite sur Terre. Du point de vue du voyageur, n’est-ce pas le jumeau resté sur la Terre qui
+devrait être plus jeune? Lequel a raison?
+</p><p>En réalité, c’est le voyageur qui est plus jeune. La raison en est que le référentiel <span class="m">\(S'\)</span> n’est pas toujours un référentiel
+                                                                                         
+                                                                                         
+inertiel. Si le voyageur revient à son point de départ, c’est qu’il a dû subir une accélération à un moment
+donné. Une accélération peut-être ressentie par le voyageur, qui est donc capable d’affirmer s’il a été
+accéléré ou non. Ce fait brise l’apparente symétrie entre les deux jumeaux. Les transformations de
+Lorentz ne sont pas applicables de manière immédiate en tout temps durant le trajet, mais seulement
+pendant les passages à vitesse constante. La Terre, contrairement au vaisseau spatial, a toujours été
+un référentiel inertiel (au moins en bonne approximation); donc le point de vue terrestre est plus
+valable.
+</p><p><span class="marge">Lien avec le principe d’équivalence en gravitation</span>La résolution de ce paradoxe nous enseigne quelque chose
+d’important : le voyageur qui a subi une accélération et qui revient à son point de départ est plus
+jeune. Or, nous verrons au chap. <a href="RG.html#la-relativite-generale">15</a> qu’il est impossible de distinguer localement une accélération
+d’un champ gravitationnel : c’est le <em>principe d’équivalence</em>. C’est donc qu’un champ gravitationnel
+produirait le même effet, s’il était suffisamment fort. C’est un phénomène prévu par la théorie de
+la <em>relativité générale </em>d’Einstein : le temps s’écoule moins vite dans un champ gravitationnel. Cet
+effet a non seulement été mesuré précisément, mais on doit aussi en tenir compte afin d’utiliser
+correctement le système GPS, sans quoi ce système de positionnement dériverait de plusieurs kilomètres par
+jour.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x18-34005x1"></a><span class="note-num"><a href="#fn2x6-bk" id="fn2x6">2.</a></span>Cette question est expliquée de manière simple par V. Weisskopf dans <em>Physics Today </em>(sept. 1960) p.24. Weisskopf se base
+sur un article plus détaillé de J. Terrell, Phys. Rev. <strong>116 </strong>(1959) 1041. Voir aussi <a href="https://arxiv.org/pdf/0708.3454">cet article</a> plus récent, accompagné de
+vidéos.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x18-35007x3"></a><span class="note-num"><a href="#fn3x6-bk" id="fn3x6">3.</a></span>Nous anticipons sur <span class="m">\(E=mc^2\) </span>ici et exprimons les masses des particules élémentaires en fonction de leur énergie de masse.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x18-36002x3"></a><span class="note-num"><a href="#fn4x6-bk" id="fn4x6">4.</a></span>Paul Langevin, <em>L’Évolution de l’espace et du temps</em>, Scientia <strong>10</strong>, 31–54 (1911).</p></aside> 
+                                   </div> 
+<a id="tailtse12.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Lorentz-B.html">← Espace-temps et intervalle</a><a class="apres" href="Lorentz-D.html">Transformation des vitesses →</a></nav>
+</main>
+</div>
+</body>
+</html>

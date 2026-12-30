@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.A Quantité de mouvement et énergie – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a><ol><li><a aria-current="page" href="dynamique_relativiste-A.html"><b>A</b> Quantité de mouvement et énergie</a><ol><li><a href="dynamique_relativiste-A.html#quadrivecteur-energieimpulsion"><b>1</b> Quadrivecteur énergie-impulsion</a></li><li><a href="dynamique_relativiste-A.html#travail-et-energie"><b>2</b> Travail et énergie</a></li><li><a href="dynamique_relativiste-A.html#particules-de-masse-nulle"><b>3</b> Particules de masse nulle</a></li></ol></li><li><a href="dynamique_relativiste-B.html"><b>B</b> Force et quadriforce</a><ol><li><a href="dynamique_relativiste-B.html#quadriforce"><b>1</b> Quadriforce</a></li></ol></li><li><a href="dynamique_relativiste-C.html"><b>C</b> Collisions relativistes et équivalence masse-énergie</a></li><li><a href="dynamique_relativiste-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="dynamique_relativiste-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="dynamique_relativiste.html">5. Dynamique relativiste</a></p>
+
+<h2 id="quantite-de-mouvement-et-energie"><span class="num">A</span>   <a id="x28-59000A"></a>Quantité de mouvement et énergie</h2>
+<p>Nous avons vu que la loi de Newton <span class="m">\(\Fv =m\av \)</span> est invariante par transformation de Galilée. Or, puisque la
+transformation de Galilée a été remplacée par la transformation de Lorentz, il faut également modifier la
+loi de Newton si on désire qu’elle demeure valable dans tous les référentiels inertiels. En fait, nous
+écrirons toujours la loi de Newton comme <span class="m">\(\Fv =\dot \pv \)</span>. C’est la définition de la quantité de mouvement <span class="m">\(\pv \)</span> qui va
+changer.
+</p><p>On sait que, lors d’une collision élastique, la quantité de mouvement et l’énergie sont conservées. Nous allons voir
+que ceci est impossible dans le cadre de la théorie de la relativité si on garde les définitions <span class="m">\(\pv =m\vv \)</span> et <span class="m">\(K=\hf mv^2\)</span>, et qu’il faut plutôt
+utiliser les expressions suivantes : </p><div class="equation" id="eq-pRel"><a id="x28-59001r1"></a>\begin{equation} \boxEq {\pv = \frac {m\vv }{\sqrt {1-v^2/c^2}} = mc\g \betav }  \tag{5.1}\end{equation}</div>
+<div class="equation" id="eq-eq-enerRel1"><a id="x28-59002r2"></a>\begin{equation} \boxEq {E = \frac {mc^2}{\sqrt {1-v^2/c^2}} = mc^2\g }  \tag{5.2}\end{equation}</div>
+<p>où <span class="m">\(K = E-mc^2\)</span>.
+</p><p><span class="marge">Incompatibilité de la forme newtonienne de la quantité de mouvement avec la relativité</span>Pour démontrer
+                                                                                         
+                                                                                         
+l’incompatibilité de la formule <span class="m">\(\pv =m\vv \)</span> avec la relativité, considérons le processus de collision illustré à la fig. <a href="#fig-5.1">5.1</a>. Deux
+particules identiques entrent en collision à la même vitesse <span class="m">\(v\)</span>, à un angle de <span class="m">\(45^\circ \)</span> par rapport à l’horizontale, dans le
+référentiel <span class="m">\(S\)</span>, et émergent de cette collision toujours avec le même angle. L’impulsion (ou quantité de mouvement)
+totale des deux particules est nulle, car <span class="m">\(S\)</span> est le référentiel du centre de masse du système. Autrement dit : <span class="m">\(v_x^A = -v_x^B\)</span> et <span class="m">\(v_y^A = -v_y^B\)</span>, où <span class="m">\(\vv ^A\)</span> et
+<span class="m">\(\vv ^B\)</span> représentent les vitesses des deux particules (<span class="m">\(A\)</span> et <span class="m">\(B\)</span>) avant la collision. Après la collision, le signe des composantes
+en <span class="m">\(y\)</span> des vitesses va s’inverser.
+</p><p>Déplaçons-nous maintenant dans un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(\Vv =V\xh \)</span> par rapport à <span class="m">\(S\)</span>. Calculons la
+composante verticale de l’impulsion totale avant et après la collision dans <span class="m">\(S'\)</span>, à l’aide de la relation (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) :
+</p><div class="equation"><a id="x28-59003r3"></a>\begin{equation} \begin{aligned} P_y^{\rm tot.} &amp;= \frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} + \frac 1\g \frac {mv^B_y}{1-v^B_xV/c^2} &amp; \\ &amp;= \frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} - \frac 1\g \frac {mv^A_y}{1+v^A_xV/c^2} &amp;\mtext {(avant)} \end{aligned} \tag{5.3}\end{equation}</div>
+<p>Cette quantité n’est pas nulle, contrairement à sa valeur dans le référentiel <span class="m">\(S\)</span>, en raison des signes différents devant <span class="m">\(v^A_x\)</span>
+au dénominateur. Après la collision, il faut simplement changer les signes des composantes en <span class="m">\(y\)</span> des vitesses :
+</p><div class="equation"><a id="x28-59004r4"></a>\begin{equation} \begin{aligned} P_y^{\rm tot.} &amp;= -\frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} - \frac 1\g \frac {mv^B_y}{1-v^B_xV/c^2} &amp; \\ &amp;= -\frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} + \frac 1\g \frac {mv^A_y}{1+v^A_xV/c^2} &amp;\mtext {(après)}\\ \end{aligned} \tag{5.4}\end{equation}</div>
+<p>Donc <span class="m">\(P_y^{\rm tot.}\)</span> est l’opposé de ce qu’il était avant la collision, et pourtant n’est pas nul. C’est donc que la quantité de
+mouvement n’est plus conservée dans <span class="m">\(S'\)</span> (par contre, elle est conservée dans la limite <span class="m">\(c\to \infty \)</span>). Il y a donc manifestement un
+problème avec l’expression newtonienne <span class="m">\(\pv = m\vv \)</span> de la quantité de mouvement.
+</p>
+<figure class="cote" id="fig-5.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/collRel.svg" alt="Figure 5.1 – Collision de deux particules à \(45^\circ \) dans le référentiel \(S\)." loading="lazy" style="width:13.6em;aspect-ratio:151.185/133.531"><a id="x28-59005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 5.1 – </span><span class="content">Collision de deux particules à <span class="m">\(45^\circ \) </span>dans le référentiel <span class="m">\(S\)</span>.                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>La modification qu’on doit apporter est de remplacer </p><div class="equation"><a id="x28-59006r5"></a>\begin{equation} \pv = m\del \rv t \mtext {par} \pv = m\del \rv \tau \tag{5.5}\end{equation}</div>
+<p>où <span class="m">\(\tau \)</span> est le temps propre de la particule, c’est-à-dire le temps tel qu’il s’écoule dans le référentiel de la particule.
+Ceci équivaut à la relation (<a href="#eq-pRel">5.1</a>), car <span class="m">\(\dr \tau /\dr t=\sqrt {1-v^2/c^2}\)</span>.
+</p><p><span class="marge">Concept de masse relativiste</span>Cette modification de l’expression de la quantité de mouvement en fonction de la
+vitesse est souvent représentée par le concept de <em>masse relativiste</em>, par lequel la masse d’une particule
+dépend de sa vitesse ainsi : <span class="m">\(m(v) = m_0\g \)</span>. Il est alors possible de conserver l’expression <span class="m">\(\pv = m\vv \)</span> à condition de remplacer la
+masse au repos <span class="m">\(m_0\)</span> par la masse relativiste <span class="m">\(m(v)\)</span>. Ce concept a le mérite de représenter l’augmentation de
+l’inertie d’une particule quand sa vitesse augmente, c’est-à-dire la difficulté croissante d’accélérer la
+particule à l’aide d’une force donnée. Cependant, au total, le concept de masse dépendante de la
+vitesse n’est pas utile et génère plus de confusion qu’autre chose. En particulier, si ce concept était
+suffisant, on pourrait simplement conserver la deuxième loi de Newton sous sa forme habituelle et
+écrire <span class="m">\(\Fv = m(v)\av \)</span>. Or cette dernière expression est erronée, comme on le confirmera plus loin : il faut tenir
+compte du fait que la vitesse change en fonction du temps, donc la masse aussi, ce qui fait que la
+formule correcte serait plutôt <span class="m">\(\Fv = m(v)\av + \dot m(v)\vv \)</span>. Bref, dans ce cours, la notion de masse dépendant de la vitesse ne
+sera jamais utilisée et le symbole <span class="m">\(m\)</span> sera réservé à la masse constante d’une particule, sa masse au
+repos.
+
+</p>
+<details class="sous-section" open><summary><h4 id="quadrivecteur-energieimpulsion"><span class="num">1</span>   <a id="x28-600001"></a>Quadrivecteur énergie-impulsion</h4></summary>
+<p>En fait, on doit considérer le quadrivecteur énergie-impulsion (ou simplement quadrivecteur impulsion) défini par
+</p><div class="equation"><a id="x28-60001r6"></a>\begin{equation} \pq = m\uq = \left ( \frac {mc}{\sqrt {1-v^2/c^2}},\frac {m\vv }{\sqrt {1-v^2/c^2}} \right ) = mc\g (1, \betav ) \tag{5.6}\end{equation}</div>
+<p>Les composantes spatiales de ce quadrivecteur forment la quantité de mouvement relativiste. La
+composante temporelle est <span class="m">\(p^0 = E/c\)</span>, où <span class="m">\(E\)</span> est défini par l’expression (<a href="#eq-eq-enerRel1">5.2</a>). Montrons la pertinence de cette
+expression en étudiant sa limite non relativiste : dans l’approximation <span class="m">\(\beta \ll 1\)</span>, on trouve le développement limité
+</p><div class="equation"><a id="x28-60002r7"></a>\begin{equation} E = \frac {mc^2}{\sqrt {1-v^2/c^2}} \approx mc^2 + \hf mv^2 + \cdots \tag{5.7}\end{equation}</div>
+<p>Donc, modulo la constante additive <span class="m">\(mc^2\)</span>, <span class="m">\(E=p^0c\)</span> est l’énergie cinétique de la particule. En fait, on définit l’énergie <em>cinétique</em>
+relativiste comme la différence entre <span class="m">\(E\)</span> et la constante <span class="m">\(mc^2\)</span> : </p><div class="equation"><a id="x28-60003r8"></a>\begin{equation} K = E - mc^2 = mc^2 \left ( \frac 1{\sqrt {1-v^2/c^2}}-1 \right ) = mc^2(\g - 1) \tag{5.8}\end{equation}</div>
+<p>L’énergie cinétique n’est non nulle que si la vitesse de la particule est non nulle et elle coïncide avec l’expression <span class="m">\(\hf mv^2\)</span>
+quand la vitesse <span class="m">\(v\)</span> est petite par rapport à <span class="m">\(c\)</span>.
+</p><p><span class="marge">Conservation de l’énergie-impulsion dans tous les référentiels</span>La raison qui nous amène à utiliser
+les formes (<a href="#eq-pRel">5.1</a>) et (<a href="#eq-eq-enerRel1">5.2</a>) de l’impulsion et de l’énergie est que la conservation de ces quantités est
+maintenant valable dans tous les référentiels. Considérons un processus de collision élastique dans
+lequel deux particules ont respectivement des quadrivecteurs impulsion <span class="m">\(\pq _1\)</span> et <span class="m">\(\pq _2\)</span> avant la collision et des
+quadrivecteurs impulsion <span class="m">\(\pq _3\)</span> et <span class="m">\(\pq _4\)</span> après la collision. La conservation de l’énergie et de l’impulsion s’écrit
+</p><div class="equation"><a id="x28-60004r9"></a>\begin{equation} \pq _1 + \pq _2 - \pq _3 - \pq _4 = 0 \tag{5.9}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le membre de gauche de cette équation est un quadrivecteur. Si toutes ses composantes sont nulles dans un
+référentiel, elles seront aussi nulles dans tout autre référentiel inertiel, en raison de la transformation de Lorentz
+(<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>). Autrement dit, si l’énergie et l’impulsion sont conservées dans un référentiel, elles seront aussi conservées
+dans tout autre référentiel. C’est le résultat recherché.
+</p><p>Remarquons ici l’importance de l’énergie de masse <span class="m">\(mc^2\)</span> dans l’expression du quadrivecteur énergie-impulsion. Si on
+omettait cette contribution dans la composante temporelle <span class="m">\(p^0\)</span>, c’est-à-dire si on n’incluait que l’énergie cinétique,
+l’ensemble des 4 composantes <span class="m">\(p^{0,1,2,3}\)</span> ne formerait pas un véritable quadrivecteur et la conservation de l’énergie et de
+l’impulsion ne serait pas respectée dans tous les référentiels.
+</p><p><span class="marge">Transformation de l’énergie-impulsion</span>En substituant dans la transformation (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>) la forme <span class="m">\(\pq = (E/c,\pv )\)</span>, on voit que les
+composantes de l’impulsion et l’énergie <span class="m">\(E\)</span> se transforment donc ainsi quand on passe du référentiel <span class="m">\(S\)</span> au référentiel <span class="m">\(S'\)</span> :
+</p><div class="equation" id="eq-LorentzEM"><a id="x28-60005r10"></a>\begin{equation} \boxEq { \begin{aligned} p_x' &amp;= \g _V(p_x-\beta _V E/c) &amp;\Quad p_y'&amp;=p_y\\ E' &amp;= \g _V(E-Vp_x) &amp; p_z'&amp;=p_z \\ \end{aligned}} \tag{5.10}\end{equation}</div>
+<p>Notons la relation suivante entre l’énergie et l’impulsion : </p><div class="equation" id="eq-eq-enerMom"><a id="x28-60006r11"></a>\begin{equation} \boxEq {E^2 = \pv ^2 c^2 + m^2 c^4}  \tag{5.11}\end{equation}</div>
+<p>Cette relation provient de l’invariant </p><div class="equation" id="eq-Pinvariant"><a id="x28-60007r12"></a>\begin{equation} \pq \cdot \pq = m^2 \uq \cdot \uq = m^2c^2  \tag{5.12}\end{equation}</div>
+</details><details class="sous-section" open><summary><h4 id="travail-et-energie"><span class="num">2</span>   <a id="x28-610002"></a>Travail et énergie</h4></summary>
+<p>L’expression (<a href="#eq-eq-enerRel1">5.2</a>) de l’énergie a été justifiée ci-haut en montrant que cette quantité est conservée dans tous les
+référentiels lors de collisions élastiques. Donnons maintenant un argument complémentaire, basé sur la relation
+entre travail et énergie. Le théorème travail-énergie affirme que le travail, défini comme l’intégrale définie
+</p><div class="equation"><a id="x28-61001r13"></a>\begin{equation} W = \int _{\rm C} \Fv \cdot \dr \rv \tag{5.13}\end{equation}</div>
+<p>le long d’une trajectoire C, est la différence d’énergie cinétique entre la fin et le début du parcours, si <span class="m">\(\Fv =\dot \pv \)</span> le long de ce
+parcours. Calculons cette intégrale, sans référence à une trajectoire précise, à l’aide de l’expression (<a href="#eq-pRel">5.1</a>) de la
+quantité de mouvement, en supposant que <span class="m">\(\Fv = \dot \pv \)</span> : </p><div class="equation"><a id="x28-61002r14"></a>\begin{equation}\begin{split} W &amp;= \int \Fv \cdot \dr \rv = \int \del \pv t\cdot \dr \rv = \int \dr \pv \cdot \del \rv t = \int \dr \pv \cdot \vv \\ &amp;= \pv \cdot \vv - \int \pv \cdot \dr \vv = \pv \cdot \vv - m\int \frac {\vv \cdot \dr \vv }{\sqrt {1-v^2/c^2}} \\ &amp;= \frac {mv^2}{\sqrt {1-v^2/c^2}} - \hff m\int \frac {\dr v^2}{\sqrt {1-v^2/c^2}} = \frac {mv^2}{\sqrt {1-v^2/c^2}} +mc^2\sqrt {1-v^2/c^2} \\ &amp;= \frac {mc^2}{\sqrt {1-v^2/c^2}} \end{split}\tag{5.14}\end{equation}</div>
+<p>Donc le travail est </p><div class="equation"><a id="x28-61003r15"></a>\begin{equation} W = E_f - E_i \mtext {où} E = \frac {mc^2}{\sqrt {1-v^2/c^2}} \tag{5.15}\end{equation}</div>
+<p>Ceci confirme l’expression (<a href="#eq-eq-enerRel1">5.2</a>) de l’énergie d’une particule.
+</p><p><span class="marge">Confirmation expérimentale de la relation masse-énergie</span>Einstein proposa l’équivalent de la formule <span class="m">\(E=mc^2\)</span> en
+1905.<span class="footnote-mark"><a href="#fn1x8" id="fn1x8-bk"><sup class="textsuperscript">1</sup></a></span><a id="x28-61004f1"></a>
+Il était clair pour tous que l’énergie dégagée par une réaction chimique était trop faible pour
+représenter une différence de masse appréciable, mesurable à l’époque. La confirmation expérimentale
+de cette équivalence attendra 1932, lors d’une expérience fameuse menée par Cockcroft et Walton
+à l’aide d’un accélérateur de particules nouveau qui a permis d’étudier la réaction nucléaire
+suivante :<span class="footnote-mark"><a href="#fn2x8" id="fn2x8-bk"><sup class="textsuperscript">2</sup></a></span><a id="x28-61006f2"></a>
+</p><div class="equation"><a id="x28-61008r16"></a>\begin{equation} p + \ce {^7Li -&gt; \ce {^4He} + \ce {^4He}} ~~, \tag{5.16}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p><span class="marge">Prob. <a href="dynamique_relativiste-D.html#x31-66016x8">5.8</a></span> au cours de laquelle des protons (<span class="m">\(p\)</span>) accélérés entrent en collision avec une cible fixe de <span class="m">\(\ce {^7Li}\)</span> et que deux
+particules alpha (<span class="m">\(\ce {^4He}\)</span>) sont émises. Cockcroft et Walton ont montré qu’une énergie supplémentaire de <span class="m">\({17{,}2\,\mathrm{MeV}}\)</span>
+était libérée par la réaction (voir problème <a href="dynamique_relativiste-D.html#x31-66016x8">5.8</a>). À l’inverse, ce sont Frédéric Joliot et Irène Curie qui
+ont démontré pour la première fois la conversion d’énergie vers de la masse, lors de la détection
+du processus de création d’une paire électron-positron par un rayon gamma (un photon) en
+1933.<span class="footnote-mark"><a href="#fn3x8" id="fn3x8-bk"><sup class="textsuperscript">3</sup></a></span><a id="x28-61009f3"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="particules-de-masse-nulle"><span class="num">3</span>   <a id="x28-620003"></a>Particules de masse nulle</h4></summary>
+<p>La relation (<a href="#eq-eq-enerMom">5.11</a>) nous permet d’envisager des particules de masse nulle, pour lesquelles la relation entre l’énergie
+et l’impulsion est </p><div class="equation"><a id="x28-62001r17"></a>\begin{equation} E = |\pv |c \qquad \mtext {(masse nulle)} \tag{5.17}\end{equation}</div>
+<p>Ces particules se déplacent nécessairement à la vitesse de la lumière, sinon la relation (<a href="#eq-eq-enerRel1">5.2</a>) leur donne une énergie
+nulle. Les particules élémentaires suivantes sont considérées de masse nulle :
+     </p><ol><li>Le photon, dont le symbole est <span class="m">\(\g \)</span> (pour <em>rayon gamma</em>). On montre que la masse nulle du photon est
+     étroitement reliée à la décroissance en <span class="m">\(1/r^2\)</span> de la force électrique. Des observations électromagnétiques
+     à l’échelle du système solaire placent une borne supérieure à la masse du photon : <span class="m">\(m_\g &lt; {1\times 10^{-18}\,\mathrm{eV/c^2}}\)</span>, soit environ <span class="m">\(10^{-24}\)</span>
+     fois la masse de l’électron.
+     </li><li>Les trois espèces de neutrinos : <span class="m">\(\nu _e\)</span>, <span class="m">\(\nu _\mu \)</span>, <span class="m">\(\nu _\tau \)</span>. Ceux-ci ont longtemps été considérés de masse nulle, mais
+     l’observation des <em>oscillations de neutrinos </em>– une espèce se transformant en une autre au cours de sa
+     propagation – a établi que leurs masses ne le sont pas. Ces oscillations ne donnent cependant accès
+     qu’aux différences des carrés des masses; elles impliquent qu’au moins un des neutrinos a une masse
+     supérieure à <span class="m">\({0{,}05\,\mathrm{eV/c^2}}\)</span>, alors que les mesures directes ne fournissent qu’une borne supérieure, soit <span class="m">\(m&lt;{0{,}45\,\mathrm{eV/c^2}}\)</span> pour le
+     neutrino électronique. Ces masses demeurent si petites devant les énergies typiques des neutrinos
+     que l’approximation de masse nulle reste excellente en pratique.
+     </li><li>Le  graviton,  la  particule  associée  à  la  force  de  gravité,  comme  le  photon  est  associé  à  la  force
+     électromagnétique. Le graviton n’a jamais été détecté en tant que particule, parce que l’interaction
+     gravitationnelle  est  beaucoup  trop  faible  pour  manifester  des  effets  quantiques.  Cependant,  des
+     théories prévoient son existence et sa masse devrait être nulle.</li></ol>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61005x2"></a><span class="note-num"><a href="#fn1x8-bk" id="fn1x8">1.</a></span>Einstein notait l’énergie <span class="m">\(L\) </span>et la vitesse de la lumière <span class="m">\(V\)</span>. Sa formule, énoncée textuellement, était plutôt <span class="m">\(m=L/V^2\)</span>. Voir l’<a href="https://myweb.rz.uni-augsburg.de/~eckern/adp/history/einstein-papers/1905_18_639-641.pdf">article original</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61007x2"></a><span class="note-num"><a href="#fn2x8-bk" id="fn2x8">2.</a></span>J. D. Cockcroft and E. T. S. Walton, Experiments with high velocity positive ions. II. The disintegration of elements by high velocity
+protons, <a href="https://royalsocietypublishing.org/rspa/article/137/831/229/3226/Experiments-with-high-velocity-positive-ions-II">Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character 137, 229
+(1932)</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61010x2"></a><span class="note-num"><a href="#fn3x8-bk" id="fn3x8">3.</a></span>I. Curie and F. Joliot, Électrons de matérialisation et de transmutation, <a href="https://hal.science/jpa-00233170/document">Journal de Physique et Le Radium <strong>4</strong>, 494 (1933)</a>.</p></aside> 
+      </div> 
+<a id="tailtse20.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="dynamique_relativiste.html">← 5. Dynamique relativiste</a><a class="apres" href="dynamique_relativiste-B.html">Force et quadriforce →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.D Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a><ol><li><a href="ondulatoire-A.html"><b>A</b> L’hypothèse de de Broglie</a><ol><li><a href="ondulatoire-A.html#les-ondes-de-matiere"><b>1</b> Les ondes de matière</a></li><li><a href="ondulatoire-A.html#explication-de-la-regle-de-bohr"><b>2</b> Explication de la règle de Bohr</a></li><li><a href="ondulatoire-A.html#leffet-compton"><b>3</b> L’effet Compton</a></li><li><a href="ondulatoire-A.html#la-diffraction-des-electrons"><b>4</b> La diffraction des électrons</a></li></ol></li><li><a href="ondulatoire-B.html"><b>B</b> L’équation de Schrödinger</a><ol><li><a href="ondulatoire-B.html#lequation-donde"><b>1</b> L’équation d’onde</a></li><li><a href="ondulatoire-B.html#solution-de-dalembert"><b>2</b> Solution de d’Alembert</a></li><li><a href="ondulatoire-B.html#lequation-de-kleingordon"><b>3</b> L’équation de Klein-Gordon</a></li><li><a href="ondulatoire-B.html#equation-de-schrodinger"><b>4</b> Équation de Schrödinger</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-infini"><b>5</b> Exemple : le puits de potentiel infini</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini"><b>6</b> Exemple : le puits de potentiel fini</a></li><li><a href="ondulatoire-B.html#barriere-de-potentiel-et-effet-tunnel"><b>7</b> Barrière de potentiel et effet tunnel</a></li></ol></li><li><a href="ondulatoire-C.html"><b>C</b> L’atome d’hydrogène</a></li><li><a aria-current="page" href="ondulatoire-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="ondulatoire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="ondulatoire.html">8. La mécanique ondulatoire</a></p>
+
+<h2 id="problemes6"><span class="num">D</span>   <a id="x49-116000D"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116001r1"></a>
+<a id="x49-116002x1"></a>
+<p><span class="boite-num">Problème 8.1</span> Neutron thermique et diffraction
+</p>
+</div>
+<p><span class="partie">A</span> Un neutron thermique est par définition en équilibre avec son environnement. Par exemple, il peut sortir d’un
+réacteur nucléaire à une température de <span class="m">\({600\,\mathrm{K}}\)</span>. Dans ce cas, en appliquant le principe d’équipartition,
+quelle serait (en moyenne) son énergie (en eV) et sa vitesse (en m/s)? La masse du neutron est de
+<span class="m">\({939\,\mathrm{MeV/c^2}}\)</span>.
+</p><p><span class="partie">B</span> Quelle est la longueur d’onde de de Broglie d’un tel neutron?
+</p><p><span class="partie">C</span> De tels neutrons peuvent-ils en pratique diffracter sur un cristal?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le principe d’équipartition stipule que chaque terme quadratique dans l’énergie contribue <span class="m">\(\hf k_BT\)</span> à l’énergie moyenne
+d’un système. Un neutron non relativiste possède une énergie cinétique <span class="m">\(\hf m(v_x^2+v_y^2+v_z^2)\)</span>, soit trois termes quadratiques; donc son
+énergie moyenne est <span class="m">\(\frac 32 k_BT\)</span>. Pour une température <span class="m">\(T={600\,\mathrm{K}}\)</span>, cela se traduit par </p><div class="equation">\[ \frac 32 \times {8{,}6\times 10^{-5}\,\mathrm{eV/K}} \times {600\,\mathrm{K}} = {0{,}077\,\mathrm{eV}} \]</div>
+<p>La vitesse est alors </p><div class="equation">\[ v = \sqrt {2E/m} = \sqrt {\frac {2 \times {0{,}077\,\mathrm{eV}}}{{939\times 10^{6}\,\mathrm{eV/c^2}}}} = 1,28 \ala {-5} c = {3800\,\mathrm{m/s}} \]</div>
+<p><span class="partie">B</span> La longueur d’onde est </p><div class="equation">\[ \lambda = \frac hp = 2\pi \frac \hbar {mv} = 2\pi \frac {\hbar c}{{939\,\mathrm{MeV}} \times 1,28 \ala {-5}} = 2\pi \frac {{197\,\mathrm{MeV\,fm}}}{{939\,\mathrm{MeV}}\times 1,28 \ala {-5}} \approx {1\times 10^{5}\,\mathrm{fm}} = {1\,\mathrm{Å}}~~. \]</div>
+<p><span class="partie">C</span> Oui, car la longueur d’onde est comparable à la distance interatomique dans un cristal.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116003r2"></a>
+<a id="x49-116004x2"></a>
+<p><span class="boite-num">Problème 8.2</span> Neutron lent dans le champ gravitationnel
+</p>
+</div>
+                                                                                         
+                                                                                         
+<p>Un neutron de longueur d’onde <span class="m">\(\la ={5\,\mathrm{nm}}\)</span> se dirige vers le haut sous la seule influence de la gravité terrestre. Quelle
+hauteur atteindra-t-il avant de retomber? Négligez la possibilité des collisions avec les molécules de
+l’atmosphère.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Si <span class="m">\(p\)</span> est la quantité de mouvement du neutron, alors la conservation de l’énergie totale nous donne immédiatement
+la réponse : </p><div class="equation">\[ \frac {p^2}{2m_n} = m_n g d \]</div>
+<p>Or <span class="m">\(p = h/\la \)</span>, donc </p><div class="equation">\[ d = \frac {h^2}{2g m_n^2 \la ^2} = {319\,\mathrm{m}} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116005r3"></a>
+<a id="x49-116006x3"></a>
+<p><span class="boite-num">Problème 8.3</span> Diffraction de molécules de fullerène
+</p>
+</div>
+<p>En 1999, l’équipe d’Anton Zeilinger a observé la diffraction de molécules de fullerène \(\ce {C60}\) (masse <span class="m">\(M={720\,\mathrm{u}}\)</span>,
+soit <span class="m">\(Mc^2\approx {7\times 10^{5}\,\mathrm{MeV}}\)</span>, et diamètre d’environ <span class="m">\({1\,\mathrm{nm}}\)</span>) par un réseau. Les molécules sont produites par sublimation dans un
+four.
+</p><p><span class="partie">A</span> Exprimez la vitesse quadratique moyenne des molécules en fonction de la température <span class="m">\(T\)</span> du four, à l’aide du
+principe d’équipartition. Estimez-la pour <span class="m">\(T={900\,\mathrm{K}}\)</span>.
+</p><p><span class="partie">B</span> Les molécules sélectionnées ont une vitesse de <span class="m">\({200\,\mathrm{m/s}}\)</span>. Estimez leur longueur d’onde de de Broglie. Indice : écrivez <span class="m">\(\la = hc/(Mc^2\,v/c)\)</span>,
+avec <span class="m">\(hc=2\pi \hbar c\)</span>. Comparez-la à la taille de la molécule.
+</p><p><span class="partie">C</span> Le réseau a une période <span class="m">\(d={100\,\mathrm{nm}}\)</span> et le détecteur est placé à <span class="m">\({1\,\mathrm{m}}\)</span> du réseau. Estimez la distance, sur le détecteur, entre le pic
+central et le premier pic de diffraction. Pourquoi est-il beaucoup plus difficile d’observer le caractère ondulatoire
+de molécules plus grosses?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’équipartition donne <span class="m">\(\hf Mv_{\rm qm}^2 = \frac 32k_BT\)</span>, d’où </p><div class="equation">\[ \boxed {v_{\rm qm} = \sqrt {\frac {3k_BT}{M}}} \qquad \text {soit}\qquad \frac {v_{\rm qm}}c = \sqrt {\frac {3k_BT}{Mc^2}} \]</div>
+<p>À <span class="m">\({900\,\mathrm{K}}\)</span>, <span class="m">\(k_BT\approx {8{,}6\times 10^{-5}\,\mathrm{eV/K}}\times {900\,\mathrm{K}}\approx {0{,}08\,\mathrm{eV}}\)</span>, d’où </p><div class="equation">\[ \frac {v_{\rm qm}}c \approx \sqrt {\frac {{0{,}24\,\mathrm{eV}}}{{7\times 10^{11}\,\mathrm{eV}}}} \approx \sqrt {{3{,}4\times 10^{-13}\,\mathrm{}}} \approx {6\times 10^{-7}\,\mathrm{}} \qquad \Rightarrow \qquad \boxed {v_{\rm qm}\approx {180\,\mathrm{m/s}}} \]</div>
+<p><span class="partie">B</span> Avec <span class="m">\(v/c = 200/({3\times 10^{8}\,\mathrm{}}) \approx {6{,}7\times 10^{-7}\,\mathrm{}}\)</span>, on a <span class="m">\(pc = Mc^2\,v/c \approx {7\times 10^{5}\,\mathrm{MeV}}\times {6{,}7\times 10^{-7}\,\mathrm{}}\approx {0{,}47\,\mathrm{MeV}}\)</span>, et <span class="m">\(hc = 2\pi \times {197\,\mathrm{MeV\,fm}}\approx {1240\,\mathrm{MeV\,fm}}\)</span> : </p><div class="equation">\[ \la = \frac {hc}{pc} \approx \frac {{1240\,\mathrm{MeV\,fm}}}{{0{,}47\,\mathrm{MeV}}} \approx {2600\,\mathrm{fm}} \approx \boxed {{3\,\mathrm{pm}}} \]</div>
+<p>C’est environ 400 fois plus petit que la molécule elle-même : la longueur d’onde n’a rien à voir avec la taille de
+l’objet.
+</p><p><span class="partie">C</span> Le premier pic de diffraction est à l’angle <span class="m">\(\t \approx \la /d \approx {3\times 10^{-12}\,\mathrm{m}}/{1\times 10^{-7}\,\mathrm{m}} = {3\times 10^{-5}\,\mathrm{rad}}\)</span>. Sur un écran à <span class="m">\({1\,\mathrm{m}}\)</span> : </p><div class="equation">\[ \boxed {\Delta y \approx {1\,\mathrm{m}}\times {3\times 10^{-5}\,\mathrm{}} = {30\,\mathrm{\mu  m}}} \]</div>
+<p>La longueur d’onde est inversement proportionnelle à la quantité de mouvement, <span class="m">\(\la \propto 1/Mv\)</span>, et pour des molécules
+thermiques <span class="m">\(\la \propto 1/\sqrt {MT}\)</span> : plus la molécule est massive, plus les franges sont rapprochées et difficiles à résoudre. De plus, une
+                                                                                         
+                                                                                         
+grosse molécule interagit plus facilement avec son environnement (collisions avec le gaz résiduel, émission de
+rayonnement thermique), ce qui détruit la cohérence de l’onde (décohérence).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116007r4"></a>
+<a id="x49-116008x4"></a>
+<p><span class="boite-num">Problème 8.4</span> Recul de l’électron dans l’effet Compton
+</p>
+</div>
+<p>Montrez que l’électron de l’état final dans le processus de diffusion Compton possède une énergie cinétique
+</p><div class="equation">\[ T = \frac {\Frac {\Delta \la }{\la }}{1+\Frac {\Delta \la }{\la }}h\nu \]</div>
+<p>où <span class="m">\(\Delta \la \)</span> est la variation de longueur d’onde du photon et <span class="m">\(\nu \)</span> sa fréquence initiale. Montrez en outre que l’angle de recul <span class="m">\(\phi \)</span>
+de l’électron par rapport à la direction du photon initial est tel que </p><div class="equation">\[ \cot \phi = \left ( 1 + \frac {h\nu }{m_ec^2}\right )\tan \frac \t 2 \]</div>
+<p>où <span class="m">\(\t \)</span> est l’angle de diffusion du photon.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La relation entre l’énergie du photon initial et celle du photon final se trouve via la relation (<a href="ondulatoire-A.html#eq-eq-compton_theta">8.9</a>) :
+</p><div class="equation">\[ \la ' = \la + \la _c (1-\cos \t ) \]</div>
+<p>ou encore </p><div class="equation">\[ \frac {hc}{E'} = \frac {hc}{E} + \frac {h}{m_ec}(1-\cos \t ) \]</div>
+<p>L’énergie cinétique de l’électron final est <span class="m">\(T = E-E'\)</span>, soit l’énergie perdue par le photon. Soit <span class="m">\(\Delta \la = \la '-\la = \la _c (1-\cos \t )\)</span>. On constate que
+</p><div class="equation">\[ T = \frac {hc}\la - \frac {hc}{\la '} = hc\frac {\Delta \la }{\la \la '} = hc\frac {\Delta \la }{\la (\la +\Delta \la )} = \frac {hc}\la \frac {\Frac {\Delta \la }\la }{1+\Frac {\Delta \la }\la } = h\nu \frac {\Frac {\Delta \la }\la }{1+\Frac {\Delta \la }\la } \]</div>
+<p>L’angle <span class="m">\(\phi \)</span> se trouve en appliquant la conservation de la composante en <span class="m">\(y\)</span> de la quantité de mouvement, soit
+</p><div class="equation">\[ p'\sin \t = p_e'\sin \phi \]</div>
+<p>où <span class="m">\(p'_e\)</span> est la grandeur de la quantité de mouvement de l’électron après la collision. Pour la composante en <span class="m">\(x\)</span>, on a
+plutôt </p><div class="equation">\[ p_e'\cos \phi = p - p'\cos \t \]</div>
+<p>En divisant cette équation par la précédente, de manière à éliminer <span class="m">\(p'_e\)</span>, on trouve </p><div class="equation">\[ \cot \phi = \frac {p - p'\cos \t }{p'\sin \t } = \frac {\la ' - \la \cos \t }{\la \sin \t } \]</div>
+<p>(on a divisé par <span class="m">\(pp'\)</span> au numérateur et au dénominateur et converti <span class="m">\(1/p\)</span> en longueur d’onde). Il reste </p><div class="equation">\[ \cot \phi = \frac {\la + \la _c (1-\cos \t ) - \la \cos \t }{\la \sin \t } = \frac {(\la + \la _c)(1-\cos \t )}{\la \sin \t } = \left (1 + \frac {h\nu }{mc^2}\right )\tan \frac \t 2 \]</div>
+<p>où on a utilisé l’identité </p><div class="equation">\[ \frac {1-\cos \t }{\sin \t } = \frac {2\sin ^2(\t /2)}{2\sin (\t /2)\cos (\t /2)} = \frac {\sin (\t /2)}{\cos (\t /2)} = \tan \frac \t 2 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116009r5"></a>
+<a id="x49-116010x5"></a>
+<p><span class="boite-num">Problème 8.5</span> État lié d’un puits très peu profond
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Solutionnez approximativement les équations qui déterminent l’énergie de l’état fondamental du puits fini
+(page <span class="renvoi-page"><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini">8.B</a></span>), dans la limite d’un puits très peu profond. Exprimez l’énergie <span class="m">\(E\)</span> en fonction de <span class="m">\(V_0\)</span> dans cette
+limite.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Les relations à résoudre approximativement sont </p><div class="equation">\[ qa = ka\tan ka \mtext {et} (ka)^2+(qa)^2 = \frac {2mV_0a^2}{\hbar ^2} \]</div>
+<p>quand <span class="m">\(V_0\)</span> est petit, c’est-à-dire quand le membre de droite de la deuxième équation, qui est un nombre sans unités,
+est petit. Notez que nous avons exprimé ces relations en fonction de quantités sans unités, soit <span class="m">\(qa\)</span> et <span class="m">\(ka\)</span>. Dans ce cas, <span class="m">\(ka\)</span>
+est nécessairement très petit aussi et <span class="m">\(\tan ka\approx ka\)</span>, de sorte que la première équation devient <span class="m">\(qa \approx (ka)^2 \ll ka\)</span> et donc la deuxième devient, si
+on néglige <span class="m">\(qa\)</span> devant <span class="m">\(ka\)</span>, </p><div class="equation">\[ (ka)^2 = qa = \frac {2mV_0a^2}{\hbar ^2} \]</div>
+<p>Comme l’énergie totale est <span class="m">\(E = -\hbar ^2 q^2/2m\)</span>, on trouve </p><div class="equation">\[ E = -\frac {\hbar ^2 (qa)^2}{2ma^2} = -\frac {\hbar ^2 (2mV_0a^2)^2}{2ma^2\hbar ^4} = -\frac {2mV_0^2a^2}{\hbar ^2} \]</div>
+<p>Donc l’énergie varie comme le carré de la profondeur <span class="m">\(V_0\)</span> du puits.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116011r6"></a>
+<a id="x49-116012x6"></a>
+<p><span class="boite-num">Problème 8.6</span> Marche de potentiel
+</p>
+</div>
+<p>Une particule de masse <span class="m">\(m\)</span> se déplace en une dimension, en provenance de <span class="m">\(x\to -\infty \)</span> et frappe, à <span class="m">\(x=0\)</span>, une marche de potentiel de
+hauteur <span class="m">\(V_0\)</span>. Autrement dit, le potentiel <span class="m">\(V(x)\)</span> a la forme suivante : </p><div class="equation">\begin{equation*} V(x) = \begin{cases} 0 \Quad &amp; x&lt; 0 \\ V_0 &amp; x\geq 0 \end{cases} \end{equation*}</div>
+<p><span class="partie">A</span> Décrivez le mouvement classique de la particule dans les cas <span class="m">\(E&gt;V_0\)</span> et <span class="m">\(E&lt;V_0\)</span>.
+</p><p><span class="partie">B</span> Écrivez l’équation de Schrödinger indépendante du temps pour chaque région de l’espace.
+</p><p><span class="partie">C</span> En supposant <span class="m">\(E&gt;V_0\)</span>, écrivez la solution générale à ces équations, en imposant que la fonction d’onde et sa dérivée
+sont continues à <span class="m">\(x=0\)</span>. Quelle est l’intensité relative <span class="m">\(R\)</span> de l’onde réfléchie vers la gauche par rapport à l’onde incidente?
+(l’intensité est le module au carré de l’amplitude). <span class="m">\(R\)</span> est appelé <em>coefficient de réflexion</em>. Faites un graphique sommaire
+de <span class="m">\(R\)</span> en fonction de l’énergie <span class="m">\(E\)</span>.
+</p><p><span class="partie">D</span> Répétez l’exercice pour <span class="m">\(E&lt;V_0\)</span>. Quel est le coefficient de réflexion dans ce cas?
+</p><p>Une <a class="animation" href="animations/reflexion_marche.html" target="_blank" rel="noopener">animation</a> illustre ce problème à l’aide d’un paquet d’ondes, plutôt que d’une onde plane, dans les deux cas (<span class="m">\(E&gt;V_0\)</span>
+et <span class="m">\(E&lt;V_0\)</span>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Si <span class="m">\(E&gt;V_0\)</span> la particule franchit la marche avec une baisse instantanée de son énergie cinétique égale à <span class="m">\(V_0\)</span>. Si <span class="m">\(E&lt;V_0\)</span>
+                                                                                         
+                                                                                         
+la particule frappe le mur et est instantanément réfléchie vers son point de départ avec la même
+énergie.
+</p><p><span class="partie">B</span> </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} = E\psi \qquad (x&lt;0) \Quad -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} + V_0\psi = E\psi \qquad (x\geq 0) \]</div>
+<p><span class="partie">C</span> </p><div class="equation">\[ \psi (x) = \er ^{ikx} + A\er ^{-ikx} \quad (x&lt;0)\qquad \psi (x) = B\er ^{iqx}\quad (x\geq 0) \]</div>
+<p>où <span class="m">\(\hbar ^2k^2/2m=E\)</span> et <span class="m">\(\hbar ^2q^2/2m=E-V_0\)</span>. Donc </p><div class="equation">\[ k^2 - q^2 = \frac {2mV_0}{\hbar ^2} \]</div>
+<p>Les conditions de continuité sont </p><div class="equation">\[ 1 + A = B \qquad k(1-A) = qB \]</div>
+<p>d’où on tire la solution </p><div class="equation">\[ 2k = (k+q)B \implies B = \frac {2k}{k+q} \mtext {et donc} A = B-1 = \frac {k-q}{k+q} \]</div>
+<p>Si <span class="m">\(E&gt;V_0\)</span>, alors <span class="m">\(q\)</span> est réel. Le coefficient de réflexion est </p><div class="equation">\[ R = |A|^2 = \left ( \frac {k-q}{k+q} \right )^2 \]</div>
+<div class="rangee">
+<img src="figs/SOL-marche.svg" alt="Figure" loading="lazy" style="width:26.9em;aspect-ratio:311.76/198">
+
+</div>
+<p><span class="partie">D</span> La formule ci-dessus vaut aussi pour <span class="m">\(E&lt;V_0\)</span>, sauf que dans ce cas <span class="m">\(q=i\kappa \)</span> est purement imaginaire (<span class="m">\(\kappa \in \RR \)</span>). Il s’ensuit que
+</p><div class="equation">\[ R = \left | \frac {k-i\kappa }{k+i\kappa } \right |^2 = 1 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116013r7"></a>
+<a id="x49-116014x7"></a>
+<p><span class="boite-num">Problème 8.7</span> Réflexion quantique sur une falaise de potentiel
+</p>
+</div>
+<p>Une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E&gt;0\)</span>, en provenance de <span class="m">\(x\to -\infty \)</span>, rencontre une <em>descente </em>abrupte de potentiel :
+</p><div class="equation">\begin{equation*} V(x) = \begin{cases} 0 \Quad &amp; x&lt; 0 \\ -U &amp; x\geq 0 \end{cases} \Quad (U&gt;0) \end{equation*}</div>
+<p><span class="partie">A</span> Décrivez le mouvement classique de la particule.
+</p><p><span class="partie">B</span> Écrivez la solution de l’équation de Schrödinger dans chaque région, en introduisant les nombres
+d’onde <span class="m">\(k\)</span> (<span class="m">\(x&lt;0\)</span>) et <span class="m">\(k'\)</span> (<span class="m">\(x&gt;0\)</span>), et imposez les conditions de continuité en <span class="m">\(x=0\)</span>. Montrez que le coefficient de réflexion est
+</p><div class="equation">\[ R = \left (\frac {k-k'}{k+k'}\right )^2 \]</div>
+<p><span class="partie">C</span> Exprimez <span class="m">\(R\)</span> en fonction du rapport <span class="m">\(U/E\)</span> seulement. Dans un modèle unidimensionnel très simplifié, un neutron qui
+entre dans un noyau subit une telle descente de potentiel, avec <span class="m">\(U\approx {40\,\mathrm{MeV}}\)</span>. Calculez <span class="m">\(R\)</span> pour un neutron de <span class="m">\({5\,\mathrm{MeV}}\)</span>. Que devient <span class="m">\(R\)</span>
+lorsque <span class="m">\(E\to 0\)</span>? Ce résultat a-t-il un équivalent classique?
+</p><p>Une <a class="animation" href="animations/marche_negative.html" target="_blank" rel="noopener">animation</a> illustre ce problème à l’aide d’un paquet d’ondes, partiellement réfléchi, alors qu’une particule
+classique ne le serait jamais.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’énergie se conserve : pour <span class="m">\(x&lt;0\)</span>, l’énergie cinétique est <span class="m">\(E\)</span>; pour <span class="m">\(x&gt;0\)</span>, elle est <span class="m">\(E+U&gt;E\)</span>. En <span class="m">\(x=0\)</span>, la particule subit une force impulsive
+                                                                                         
+                                                                                         
+dirigée vers <span class="m">\(+x\)</span> (<span class="m">\(F=-\dr V/\dr x\)</span>) et sa vitesse passe brusquement de <span class="m">\(\sqrt {2E/m}\)</span> à <span class="m">\(\sqrt {2(E+U)/m}\)</span>. Elle poursuit sa route vers la droite et n’est <em>jamais </em>réfléchie :
+classiquement, <span class="m">\(R=0\)</span>.
+</p><p><span class="partie">B</span> L’équation de Schrödinger indépendante du temps s’écrit </p><div class="equation">\[ x&lt;0:\quad -\frac {\hbar ^2}{2m}\psi '' = E\psi \qquad \qquad x\geq 0:\quad -\frac {\hbar ^2}{2m}\psi '' - U\psi = E\psi \]</div>
+<p>soit <span class="m">\(\psi ''=-k^2\psi \)</span> et <span class="m">\(\psi ''=-k'^2\psi \)</span>, avec </p><div class="equation">\[ k = \frac {\sqrt {2mE}}{\hbar } \qquad k' = \frac {\sqrt {2m(E+U)}}{\hbar } &gt; k \]</div>
+<p>La particule vient de la gauche : à gauche, on a une onde incidente (d’amplitude 1) et une onde réfléchie; à droite,
+seulement une onde transmise, aucune onde ne provenant de <span class="m">\(x\to +\infty \)</span> : </p><div class="equation">\[ \psi (x) = \begin{cases} \er ^{ikx} + A\,\er ^{-ikx} &amp; x&lt;0 \\ C\,\er ^{ik'x} &amp; x\geq 0 \end{cases} \]</div>
+<p>Continuité de <span class="m">\(\psi \)</span> et de <span class="m">\(\psi '\)</span> en <span class="m">\(x=0\)</span> : </p><div class="equation">\[ 1 + A = C \qquad ik(1-A) = ik'C \]</div>
+<p>En substituant la première équation dans la seconde, <span class="m">\(k(1-A) = k'(1+A)\)</span>, d’où </p><div class="equation">\[ A = \frac {k-k'}{k+k'} \qquad C = 1 + A = \frac {2k}{k+k'} \]</div>
+<p>Le coefficient de réflexion est le rapport des intensités réfléchie et incidente : </p><div class="equation">\[ \boxed {R = |A|^2 = \left (\frac {k-k'}{k+k'}\right )^2} \]</div>
+<p>On peut vérifier que le coefficient de transmission (rapport des flux, compte tenu du changement
+de vitesse) est <span class="m">\(T = \frac {k'}{k}|C|^2 = \frac {4kk'}{(k+k')^2}\)</span>, et que <span class="m">\(R+T=1\)</span>. L’expression de <span class="m">\(R\)</span> est symétrique en <span class="m">\(k\leftrightarrow k'\)</span> : c’est la même que pour une marche
+montante.
+</p><p><span class="partie">C</span> Comme <span class="m">\(k'/k = \sqrt {(E+U)/E} = \sqrt {1+U/E}\)</span>, en divisant numérateur et dénominateur par <span class="m">\(k\)</span> : </p><div class="equation">\[ \boxed {R = \left (\frac {\sqrt {1+U/E}-1}{\sqrt {1+U/E}+1}\right )^2} \]</div>
+<p>Pour <span class="m">\(E={5\,\mathrm{MeV}}\)</span> et <span class="m">\(U={40\,\mathrm{MeV}}\)</span> : <span class="m">\(1+U/E = 9\)</span>, donc <span class="m">\(k'/k=3\)</span> et </p><div class="equation">\[ R = \left (\frac {3-1}{3+1}\right )^2 = \boxed {\frac 14} \]</div>
+<p>Le quart des neutrons est réfléchi, alors que la force est attractive!
+</p><p>Lorsque <span class="m">\(E\to 0\)</span>, <span class="m">\(k'/k\to \infty \)</span> et <span class="m">\(R\to 1\)</span>. Plus précisément, si <span class="m">\(x=k'/k\gg 1\)</span>, <span class="m">\((x-1)/(x+1)\approx 1-2/x\)</span> et </p><div class="equation">\[ R \approx 1-\frac 4x \approx 1-4\sqrt {\frac EU} \]</div>
+<p>La particule est presque totalement réfléchie à basse énergie. Ce résultat n’a aucun équivalent pour une particule
+classique. C’est un phénomène purement ondulatoire, analogue à la réflexion partielle de la lumière à
+l’interface entre deux milieux d’indices différents : toute variation brusque de la longueur d’onde
+(ici, de <span class="m">\(2\pi /k\)</span> à <span class="m">\(2\pi /k'\)</span>) produit une onde réfléchie, d’autant plus importante que les deux longueurs d’onde sont
+différentes.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116015r8"></a>
+<a id="x49-116016x8"></a>
+<p><span class="boite-num">Problème 8.8</span> Coefficient de transmission d’une barrière de potentiel
+</p>
+</div>
+<p>On reprend le problème de la barrière de potentiel de hauteur <span class="m">\(V_0&gt;0\)</span> et de largeur <span class="m">\(a\)</span> traité dans la section sur l’effet
+tunnel : </p><div class="equation"><a id="x49-116017r88"></a>\begin{equation} V(x) = \begin{cases} 0 &amp; (x\leq 0) \\ V_0 &amp; (0&lt;x&lt;a) \\ 0 &amp; (x\geq a) \end{cases} \tag{8.88}\end{equation}</div>
+
+<p>Une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E&lt;V_0\)</span> provient de <span class="m">\(x\to -\infty \)</span>. La fonction d’onde a la forme </p><div class="equation"><a id="x49-116018r89"></a>\begin{equation} \psi (x) = \begin{cases} \er ^{ikx} + A\er ^{-ikx} &amp; (x\leq 0) \\ B\er ^{qx} + C\er ^{-qx} &amp; (0&lt;x&lt;a) \\ D\er ^{ikx} &amp; (x\geq a) \end{cases} \Quad k = \frac {\sqrt {2mE}}{\hbar } \Quad q = \frac {\sqrt {2m(V_0-E)}}{\hbar } \tag{8.89}\end{equation}</div>
+
+<p>et les conditions de continuité de <span class="m">\(\psi \)</span> et de <span class="m">\(\psi '\)</span> à <span class="m">\(x=0\)</span> et <span class="m">\(x=a\)</span> s’écrivent </p><div class="equation"><a id="x49-116019r90"></a>\begin{align} 1 + A &amp;= B + C \notag \\ B\er ^{qa} + C\er ^{-qa} &amp;= D\er ^{ika} \notag \\ ik(1-A) &amp;= q(B-C) \notag \\ q(B\er ^{qa} - C\er ^{-qa}) &amp;= ik D\er ^{ika} \tag{8.90}\end{align}</div>
+
+<p>Le but de ce problème est de résoudre ce système analytiquement afin d’obtenir le coefficient de transmission
+                                                                                         
+                                                                                         
+<span class="m">\(T=|D|^2\)</span>.
+</p><p><span class="partie">A</span> À l’aide des deux conditions de continuité à <span class="m">\(x=a\)</span>, exprimez <span class="m">\(B\)</span> et <span class="m">\(C\)</span> en fonction de <span class="m">\(D\)</span>.
+</p><p><span class="partie">B</span> Substituez ces expressions dans les deux conditions à <span class="m">\(x=0\)</span> et éliminez <span class="m">\(A\)</span>. Montrez que </p><div class="equation"><a id="x49-116020r91"></a>\begin{equation} D\er ^{ika} = \frac {1}{\cosh qa + i\dfrac {q^2-k^2}{2kq}\sinh qa} \tag{8.91}\end{equation}</div>
+
+<p><span class="partie">C</span> Déduisez-en le coefficient de transmission et montrez qu’il peut s’écrire </p><div class="equation"><a id="x49-116021r92"></a>\begin{equation} T = \left [ 1 + \frac {V_0^2 \sinh ^2(qa)}{4E\,(V_0 - E)} \right ]^{-1} \tag{8.92}\end{equation}</div>
+
+<p>Indice : utilisez l’identité <span class="m">\(\cosh ^2 x = 1+\sinh ^2 x\)</span>.
+</p><p><span class="partie">D</span> Calculez l’amplitude réfléchie <span class="m">\(A\)</span> et vérifiez explicitement que <span class="m">\(R+T=1\)</span>, où <span class="m">\(R=|A|^2\)</span> est le coefficient de réflexion.
+</p><p><span class="partie">E</span> Montrez que, dans la limite d’une barrière épaisse (<span class="m">\(qa\gg 1\)</span>), le coefficient de transmission se comporte comme
+</p><div class="equation"><a id="x49-116022r93"></a>\begin{equation} T \approx \frac {16E\,(V_0 - E)}{V_0^2}\, \er ^{-2qa} \tag{8.93}\end{equation}</div>
+
+<p>Pour un électron d’énergie <span class="m">\(E={1\,\mathrm{eV}}\)</span> frappant une barrière de hauteur <span class="m">\(V_0={5\,\mathrm{eV}}\)</span>, de combien le coefficient <span class="m">\(T\)</span> est-il réduit si on
+augmente la largeur de la barrière de \(0\mathord {,}1\) \(\mathrm {nm}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Les deux conditions à <span class="m">\(x=a\)</span> s’écrivent </p><div class="equation">\begin{equation*} B\er ^{qa} + C\er ^{-qa} = D\er ^{ika} \Quad B\er ^{qa} - C\er ^{-qa} = \frac {ik}{q} D\er ^{ika} \end{equation*}</div>
+<p>En additionnant et en soustrayant ces deux équations, on trouve </p><div class="equation">\begin{equation*} B = \frac 12\left (1+\frac {ik}{q}\right )\er ^{-qa}\,D\er ^{ika} \Quad C = \frac 12\left (1-\frac {ik}{q}\right )\er ^{qa}\,D\er ^{ika} \end{equation*}</div>
+<p><span class="partie">B</span> Les conditions à <span class="m">\(x=0\)</span> s’écrivent </p><div class="equation">\begin{equation*} 1 + A = B + C \Quad 1 - A = \frac {q}{ik}(B-C) = -i\frac {q}{k}(B-C) \end{equation*}</div>
+<p>En les additionnant, on élimine <span class="m">\(A\)</span> : </p><div class="equation">\begin{equation*} 2 = (B+C) - i\frac {q}{k}(B-C) \end{equation*}</div>
+<p>Or, d’après la partie précédente, </p><div class="equation">\begin{align*} B + C &amp;= \frac 12 D\er ^{ika}\left [ \er ^{qa}+\er ^{-qa} - \frac {ik}{q}\left (\er ^{qa}-\er ^{-qa}\right )\right ] = D\er ^{ika}\left [\cosh qa - i\frac {k}{q}\sinh qa\right ] \\ B - C &amp;= \frac 12 D\er ^{ika}\left [ -\left (\er ^{qa}-\er ^{-qa}\right ) + \frac {ik}{q}\left (\er ^{qa}+\er ^{-qa}\right )\right ] = D\er ^{ika}\left [-\sinh qa + i\frac {k}{q}\cosh qa\right ] \end{align*}</div>
+<p>donc </p><div class="equation">\begin{equation*} -i\frac {q}{k}(B-C) = D\er ^{ika}\left [\cosh qa + i\frac {q}{k}\sinh qa\right ] \end{equation*}</div>
+<p>En substituant, on trouve </p><div class="equation">\begin{equation*} 2 = D\er ^{ika}\left [2\cosh qa + i\left (\frac {q}{k}-\frac {k}{q}\right )\sinh qa\right ] \implies D\er ^{ika} = \frac {1}{\cosh qa + i\dfrac {q^2-k^2}{2kq}\sinh qa} \end{equation*}</div>
+<p><span class="partie">C</span> Comme <span class="m">\(|\er ^{ika}|=1\)</span>, le coefficient de transmission est </p><div class="equation">\begin{equation*} T = |D|^2 = \frac {1}{\cosh ^2 qa + \left (\dfrac {q^2-k^2}{2kq}\right )^2\sinh ^2 qa} = \frac {1}{1 + \left [1 + \dfrac {(q^2-k^2)^2}{4k^2q^2}\right ]\sinh ^2 qa} \end{equation*}</div>
+<p>où on a utilisé <span class="m">\(\cosh ^2 qa = 1+\sinh ^2 qa\)</span>. Or </p><div class="equation">\begin{equation*} 1 + \frac {(q^2-k^2)^2}{4k^2q^2} = \frac {4k^2q^2 + (q^2-k^2)^2}{4k^2q^2} = \frac {(k^2+q^2)^2}{4k^2q^2} \end{equation*}</div>
+<p>et, d’après les définitions de <span class="m">\(k\)</span> et de <span class="m">\(q\)</span>, </p><div class="equation">\begin{equation*} k^2+q^2 = \frac {2mV_0}{\hbar ^2} \Quad k^2q^2 = \frac {4m^2}{\hbar ^4}E(V_0-E) \implies \frac {(k^2+q^2)^2}{4k^2q^2} = \frac {V_0^2}{4E(V_0-E)} \end{equation*}</div>
+<p>On obtient donc bien </p><div class="equation">\begin{equation*} T = \left [ 1 + \frac {V_0^2 \sinh ^2(qa)}{4E\,(V_0 - E)} \right ]^{-1} \end{equation*}</div>
+<p>Notons que le coefficient de transmission est bien <span class="m">\(|D|^2\)</span> (et non <span class="m">\(|D|^2\)</span> multiplié par un rapport de vitesses), car l’onde
+transmise et l’onde incidente ont le même nombre d’onde <span class="m">\(k\)</span>, donc la même vitesse.
+</p><p><span class="partie">D</span> D’après la première condition à <span class="m">\(x=0\)</span>, <span class="m">\(A = B + C - 1\)</span>, soit </p><div class="equation">\begin{equation*} A = D\er ^{ika}\left [\cosh qa - i\frac {k}{q}\sinh qa\right ] - 1 = \frac {\cosh qa - i\dfrac {k}{q}\sinh qa - \cosh qa - i\dfrac {q^2-k^2}{2kq}\sinh qa}{\cosh qa + i\dfrac {q^2-k^2}{2kq}\sinh qa} \end{equation*}</div>
+<p>Comme <span class="m">\(\dfrac {k}{q} + \dfrac {q^2-k^2}{2kq} = \dfrac {k^2+q^2}{2kq}\)</span>, cela se simplifie en </p><div class="equation">\begin{equation*} A = \frac {-i\dfrac {k^2+q^2}{2kq}\sinh qa}{\cosh qa + i\dfrac {q^2-k^2}{2kq}\sinh qa} \end{equation*}</div>
+<p>Le dénominateur est le même que celui de <span class="m">\(D\er ^{ika}\)</span>; son module carré vaut <span class="m">\(1/T\)</span>, soit <span class="m">\(1+\beta ^2\sinh ^2 qa\)</span>, où on a posé <span class="m">\(\beta ^2 = (k^2+q^2)^2/4k^2q^2\)</span>. Donc </p><div class="equation">\begin{equation*} R = |A|^2 = \frac {\beta ^2\sinh ^2 qa}{1+\beta ^2\sinh ^2 qa} \mtext {et} R + T = \frac {\beta ^2\sinh ^2 qa + 1}{1+\beta ^2\sinh ^2 qa} = 1 \end{equation*}</div>
+<p><span class="partie">E</span> Si <span class="m">\(qa\gg 1\)</span>, alors <span class="m">\(\sinh qa \approx \frac 12\er ^{qa}\)</span> et <span class="m">\(\sinh ^2 qa \approx \frac 14\er ^{2qa}\gg 1\)</span>. On peut donc négliger le 1 au dénominateur de <span class="m">\(T\)</span> et écrire </p><div class="equation">\begin{equation*} T \approx \frac {4E(V_0-E)}{V_0^2\sinh ^2 qa} \approx \frac {16E\,(V_0 - E)}{V_0^2}\, \er ^{-2qa} \end{equation*}</div>
+<p>Le coefficient de transmission décroit donc exponentiellement avec la largeur de la barrière. Si on augmente la
+                                                                                         
+                                                                                         
+largeur de <span class="m">\(\Delta a\)</span>, alors <span class="m">\(T\)</span> est multiplié par <span class="m">\(\er ^{-2q\Delta a}\)</span>. Pour un électron avec <span class="m">\(V_0-E={4\,\mathrm{eV}}\)</span>, </p><div class="equation">\begin{equation*} q = \frac {\sqrt {2m(V_0-E)}}{\hbar } = \frac {\sqrt {2\times {0{,}511\times 10^{6}\,\mathrm{eV}}\times {4\,\mathrm{eV}}}}{{197{,}3\,\mathrm{eV\,nm}}} = {10{,}2\,\mathrm{nm^{-1}}} \end{equation*}</div>
+<p>(on a utilisé <span class="m">\(\hbar c = {197{,}3\,\mathrm{eV\,nm}}\)</span> et <span class="m">\(mc^2={0{,}511\,\mathrm{MeV}}\)</span>). Avec <span class="m">\(\Delta a = {0{,}1\,\mathrm{nm}}\)</span>, on trouve <span class="m">\(2q\Delta a \approx 2,05\)</span> et <span class="m">\(\er ^{-2q\Delta a}\approx 0,13\)</span> : le coefficient de transmission est divisé par environ 8 pour une
+augmentation de largeur de seulement \(1\) \(\mathrm {\text{Å}}\). C’est cette extrême sensibilité qui est mise à profit dans le microscope à
+effet tunnel.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116023r9"></a>
+<a id="x49-116024x9"></a>
+<p><span class="boite-num">Problème 8.9</span> Microscope à effet tunnel
+</p>
+</div>
+<p>Dans un microscope à effet tunnel, une pointe métallique est approchée à une distance <span class="m">\(a\)</span> de l’ordre de <span class="m">\({0{,}5\,\mathrm{nm}}\)</span> d’une
+surface conductrice. Les électrons doivent franchir le vide séparant la pointe de la surface, qui agit comme une
+barrière de potentiel de hauteur <span class="m">\(V_0-E=\phi \)</span>, où <span class="m">\(\phi \approx {4\,\mathrm{eV}}\)</span> est le travail d’extraction du métal. Le coefficient de transmission d’une
+barrière rectangulaire est </p><div class="equation">\[ T = \left [ 1 + \frac {V_0^2 \sinh ^2(qa)}{4E\,(V_0 - E)} \right ]^{-1} \Quad q = \frac {\sqrt {2m(V_0-E)}}{\hbar } \]</div>
+<p><span class="partie">A</span> Exprimez <span class="m">\(q\)</span> en fonction de <span class="m">\(m_ec^2\)</span>, <span class="m">\(\phi \)</span> et <span class="m">\(\hbar c\)</span>, et estimez-le pour un électron (en <span class="m">\({\mathrm{nm^{-1}}}\)</span>). Montrez que, dans ces conditions, <span class="m">\(T\)</span> est
+essentiellement proportionnel à <span class="m">\(\er ^{-2qa}\)</span>.
+</p><p><span class="partie">B</span> Le courant tunnel est proportionnel à <span class="m">\(T\)</span>. Par quel facteur le courant change-t-il si la distance pointe-surface
+augmente de <span class="m">\({0{,}1\,\mathrm{nm}}\)</span> (le diamètre d’un atome est d’environ <span class="m">\({0{,}2\,\mathrm{nm}}\)</span>)? De <span class="m">\({0{,}01\,\mathrm{nm}}\)</span>? (Utilisez <span class="m">\(\er ^{-2}\approx 0,14\)</span> et <span class="m">\(\er ^{-x}\approx 1-x\)</span> pour <span class="m">\(x\ll 1\)</span>.) Pourquoi cet instrument permet-il
+de «voir» des atomes individuels?
+</p><p><span class="partie">C</span> Si les porteurs de charge étaient des protons plutôt que des électrons, par quel facteur <span class="m">\(q\)</span> serait-il multiplié? Que
+deviendrait alors <span class="m">\(\er ^{-2qa}\)</span> pour <span class="m">\(a={0{,}5\,\mathrm{nm}}\)</span>? Commentez.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ \boxed {q = \frac {\sqrt {2m_e\phi }}{\hbar } = \frac {\sqrt {2m_ec^2\phi }}{\hbar c}} \approx \frac {\sqrt {2\times {0{,}5\times 10^{6}\,\mathrm{eV}}\times {4\,\mathrm{eV}}}}{{197\,\mathrm{eV\,nm}}} = \frac {{2000\,\mathrm{eV}}}{{197\,\mathrm{eV\,nm}}} \approx \boxed {{10\,\mathrm{nm^{-1}}}} \]</div>
+<p>(avec <span class="m">\(\hbar c = {197\,\mathrm{MeV\,fm}} = {197\,\mathrm{eV\,nm}}\)</span>). Pour <span class="m">\(a={0{,}5\,\mathrm{nm}}\)</span>, <span class="m">\(qa\approx 5\gg 1\)</span>, donc <span class="m">\(\sinh (qa)\approx \hf \er ^{qa}\)</span> et le terme 1 est négligeable devant le second : </p><div class="equation">\[ T\approx \frac {16E(V_0-E)}{V_0^2}\,\er ^{-2qa} \]</div>
+<p>Le préfacteur varie lentement; toute la dépendance importante en <span class="m">\(a\)</span> est dans <span class="m">\(\er ^{-2qa}\)</span>.
+</p><p><span class="partie">B</span> Si <span class="m">\(a\to a+\Delta a\)</span>, le courant est multiplié par <span class="m">\(\er ^{-2q\Delta a}\)</span> : </p><div class="equation">\[ \Delta a = {0{,}1\,\mathrm{nm}}:\quad \er ^{-2\times 10\times 0,1} = \er ^{-2}\approx \boxed {0,14} \qquad \Delta a = {0{,}01\,\mathrm{nm}}:\quad \er ^{-0,2}\approx \boxed {0,8} \]</div>
+<p>Le courant est divisé par 7 quand la distance augmente d’un demi-diamètre atomique, et diminue de 20% pour un
+vingtième de diamètre atomique. Cette sensibilité exponentielle permet de détecter des variations de hauteur très
+inférieures à la taille d’un atome : en balayant la surface à courant constant, la pointe en suit le relief atome par
+atome. De plus, le courant passe essentiellement par l’atome le plus proche au bout de la pointe, ce qui donne une
+excellente résolution latérale.
+</p><p><span class="partie">C </span><span class="m">\(q\propto \sqrt m\)</span> : pour des protons, <span class="m">\(q\)</span> est multiplié par <span class="m">\(\sqrt {m_p/m_e}\approx \sqrt {1836}\approx 43\)</span>, donc <span class="m">\(2qa\approx 2\times 430\times 0,5\approx 430\)</span> et </p><div class="equation">\[ \er ^{-2qa}\approx \er ^{-430}\sim 10^{-190} \]</div>
+<p>(car <span class="m">\(\er ^{-430} = 10^{-430/\ln 10}\approx 10^{-430/2,3}\)</span>). L’effet tunnel est alors totalement négligeable : il n’est significatif que pour des particules légères ou des
+barrières extrêmement minces (comme dans le noyau, pour l’émission alpha, où la largeur de la barrière se mesure
+                                                                                         
+                                                                                         
+en femtomètres).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116025r10"></a>
+<a id="x49-116026x10"></a>
+<p><span class="boite-num">Problème 8.10</span> Transmission résonante au travers d’une double barrière
+</p>
+</div>
+<p>Ce problème représente un défi particulier, de plus longue haleine, et requiert d’avoir au préalable résolu
+le problème <a href="#x49-116016x8">8.8</a>, ou d’avoir compris sa solution. Il peut être considéré comme un mini-projet de
+groupe.
+</p><p>Une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E\)</span> provient de <span class="m">\(x\to -\infty \)</span> et rencontre deux barrières de potentiel identiques, de hauteur <span class="m">\(V\)</span>
+et de largeur <span class="m">\(a\)</span>, séparées par une distance <span class="m">\(L\)</span> (voir figure). On suppose que <span class="m">\(0&lt;E&lt;V\)</span> et on pose, comme dans la section sur
+l’effet tunnel, </p><div class="equation">\begin{equation*} k = \frac {\sqrt {2mE}}{\hbar } \Quad q = \frac {\sqrt {2m(V-E)}}{\hbar } \Quad \gamma = \frac {q^2-k^2}{2kq} \Quad \beta = \frac {q^2+k^2}{2kq} \end{equation*}</div>
+<div class="center">
+<img src="figs/t1x.svg" alt="Figure" loading="lazy" style="width:28.7em;aspect-ratio:299.13/109.365"></div>
+<p>Le but du problème est de montrer que, pour certaines énergies, la particule traverse les deux barrières avec une
+probabilité égale à 1, même si chaque barrière prise isolément est presque opaque. Une <a class="animation" href="animations/double_barriere.html" target="_blank" rel="noopener">animation</a> illustre ce
+phénomène à l’aide d’un paquet d’ondes. On utilisera les résultats du problème <a href="#x49-116016x8">8.8</a> sur la barrière
+simple.
+</p><p><span class="partie">A</span> Considérons d’abord une seule barrière, centrée à l’origine (<span class="m">\(-a/2&lt;x&lt;a/2\)</span>). La fonction d’onde à l’extérieur de la barrière
+s’écrit </p><div class="equation">\begin{equation*} \psi (x) = \begin{cases} \er ^{ikx} + \rho \,\er ^{-ikx} &amp; (x\leq -a/2) \\ \tau \,\er ^{ikx} &amp; (x\geq a/2) \end{cases} \end{equation*}</div>
+<p>En effectuant un simple changement d’origine dans les résultats du problème <a href="#x49-116016x8">8.8</a>, montrez que </p><div class="equation">\begin{equation*} \tau = \frac {\er ^{-ika}}{\Delta } \Quad \rho = \frac {-i\beta \sinh (qa)\,\er ^{-ika}}{\Delta } \mtext {où} \Delta = \cosh qa + i\gamma \sinh qa \end{equation*}</div>
+<p>Expliquez aussi pourquoi, par symétrie, une onde <span class="m">\(\er ^{-ikx}\)</span> incidente de la droite est réfléchie avec l’amplitude <span class="m">\(\rho \)</span> (onde <span class="m">\(\rho \,\er ^{ikx}\)</span>) et
+transmise avec l’amplitude <span class="m">\(\tau \)</span> (onde <span class="m">\(\tau \,\er ^{-ikx}\)</span>). On note <span class="m">\(T_1=|\tau |^2\)</span> et <span class="m">\(R_1=|\rho |^2\)</span> les coefficients de transmission et de réflexion de la barrière
+simple; rappelons que <span class="m">\(R_1+T_1=1\)</span>.
+</p><p><span class="partie">B</span> Plaçons maintenant l’origine au centre de la première barrière; la deuxième barrière est alors centrée en <span class="m">\(x=d\)</span>, avec <span class="m">\(d=L+a\)</span>.
+En dehors des barrières, la fonction d’onde s’écrit </p><div class="equation">\begin{equation*} \psi (x) = \begin{cases} \er ^{ikx} + A\er ^{-ikx} &amp; (x\leq -a/2) \\ F\er ^{ikx} + G\er ^{-ikx} &amp; (a/2 \leq x \leq d-a/2) \\ D\er ^{ikx} &amp; (x\geq d+a/2) \end{cases} \end{equation*}</div>
+<p>En considérant chaque barrière comme un objet qui réfléchit et transmet les ondes qui lui arrivent dessus, selon
+les amplitudes <span class="m">\(\rho \)</span> et <span class="m">\(\tau \)</span> de la partie (a), justifiez les relations suivantes : </p><div class="equation">\begin{equation*} G = \rho \,\er ^{2ikd}F \Quad D = \tau F \Quad F = \tau + \rho G \Quad A = \rho + \tau G \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p>Indice : l’onde <span class="m">\(F\er ^{ikx}\)</span> s’écrit aussi <span class="m">\(F\er ^{ikd}\,\er ^{ik(x-d)}\)</span>; c’est la forme appropriée pour une barrière centrée en <span class="m">\(x=d\)</span>. De plus, l’équation de
+Schrödinger est linéaire : les effets des ondes incidentes de gauche et de droite sur la première barrière
+s’additionnent.
+</p><p><span class="partie">C</span> Résolvez ces relations pour <span class="m">\(D\)</span> et montrez que le coefficient de transmission de la double barrière est
+</p><div class="equation">\begin{equation*} T = |D|^2 = \left [1 + \frac {4R_1}{T_1^2}\sin ^2(kd+\phi )\right ]^{-1} \end{equation*}</div>
+<p>où <span class="m">\(\phi \)</span> est la phase de l’amplitude de réflexion : <span class="m">\(\rho = \sqrt {R_1}\,\er ^{i\phi }\)</span>.
+</p><p><span class="partie">D</span> Développez l’expression de <span class="m">\(D\)</span> obtenue en (c) en série géométrique et interprétez chaque terme de la série en
+matière de réflexions multiples entre les deux barrières. Quel serait le coefficient de transmission si on
+additionnait les <em>probabilités </em>associées à chaque terme plutôt que les <em>amplitudes </em>? Comparez-le aux valeurs
+maximale et minimale de <span class="m">\(T\)</span> obtenu en (c).
+</p><p><span class="partie">E</span> On pose <span class="m">\(\Delta = |\Delta |\er ^{i\theta }\)</span>, avec <span class="m">\(-\pi /2&lt;\theta &lt;\pi /2\)</span>. Montrez que <span class="m">\(\phi = -ka-\theta -\pi /2\)</span> et que, par conséquent, </p><div class="equation">\begin{equation*} T = \left [1 + \frac {4R_1}{T_1^2}\cos ^2(kL-\theta )\right ]^{-1} \Quad \tan \theta = \gamma \tanh qa \end{equation*}</div>
+<p>Déduisez-en la condition de <em>résonance</em>, c’est-à-dire la condition sur l’énergie pour que <span class="m">\(T=1\)</span>. Qu’y a-t-il de remarquable
+dans ce résultat?
+</p><p><span class="partie">F</span> Considérons la limite de barrières épaisses (<span class="m">\(qa\gg 1\)</span>). En posant <span class="m">\(\alpha = \arctan (q/k)\)</span>, montrez que la condition de résonance devient
+</p><div class="equation">\begin{equation*} kL = n\pi + 2\alpha \qquad (n=0,1,2,\dots ) \end{equation*}</div>
+<p>Montrez que cette condition coïncide avec celle qui détermine les états liés d’un puits fini de largeur <span class="m">\(L\)</span> et de
+profondeur <span class="m">\(V\)</span> (éq. (<a href="ondulatoire-B.html#eq-eq-puits_fini_eq_pair">8.66</a>) et (<a href="ondulatoire-B.html#eq-eq-puits_fini_eq_impair">8.69</a>), avec la demi-largeur <span class="m">\(L/2\)</span> au lieu de <span class="m">\(a\)</span>). Interprétez.
+</p><p><span class="partie">G</span> Au voisinage d’une énergie de résonance <span class="m">\(E_n\)</span>, posons <span class="m">\(\delta (E) = kL-\theta -(n+\frac 12)\pi \approx \delta '(E_n)(E-E_n)\)</span>, où <span class="m">\(\delta '\)</span> est la dérivée de <span class="m">\(\delta \)</span> par rapport à <span class="m">\(E\)</span>. En négligeant la
+variation de <span class="m">\(R_1\)</span> et <span class="m">\(T_1\)</span> avec l’énergie dans cet intervalle, montrez que la courbe de transmission a une forme
+lorentzienne : </p><div class="equation">\begin{equation*} T \approx \frac {(\Gamma /2)^2}{(E-E_n)^2 + (\Gamma /2)^2} \Quad \Gamma = \frac {T_1}{\sqrt {R_1}\,\delta '(E_n)} \end{equation*}</div>
+<p>Dans la limite de barrières épaisses et peu transparentes (<span class="m">\(qa\gg 1\)</span>, <span class="m">\(T_1\ll 1\)</span>), montrez ensuite que </p><div class="equation">\begin{equation*} \Gamma \approx \frac {\hbar v\, T_1}{L+2/q} \Quad v = \frac {\hbar k}{m} \end{equation*}</div>
+<p>Indice : utilisez la relation <span class="m">\(k^2+q^2=2mV/\hbar ^2\)</span> pour calculer <span class="m">\(\dr \alpha /\dr k\)</span>. Interprétez ce résultat en fonction de la durée de vie <span class="m">\(\hbar /\Gamma \)</span> d’une particule
+prisonnière entre les deux barrières.
+</p><p><span class="partie">H</span> Considérons un électron, avec <span class="m">\(V={1\,\mathrm{eV}}\)</span>, <span class="m">\(a={0{,}5\,\mathrm{nm}}\)</span> et <span class="m">\(L={1\,\mathrm{nm}}\)</span>. À l’aide de Python (ou d’un autre outil), tracez <span class="m">\(T\)</span> en fonction de <span class="m">\(E\)</span> (<span class="m">\(0&lt;E&lt;V\)</span>) en échelle
+logarithmique, en comparaison avec <span class="m">\(T_1^2\)</span>. Trouvez numériquement les énergies de résonance, comparez-les aux
+niveaux d’énergie du puits fini de la partie (f) et estimez la largeur <span class="m">\(\Gamma \)</span> et la durée de vie <span class="m">\(\hbar /\Gamma \)</span> de la première
+résonance.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Dans le problème <a href="#x49-116016x8">8.8</a>, la barrière occupe l’intervalle <span class="m">\(0&lt;x&lt;a\)</span>. Posons <span class="m">\(x = y + a/2\)</span>, de sorte que la barrière occupe <span class="m">\(-a/2&lt;y&lt;a/2\)</span> dans la nouvelle
+coordonnée <span class="m">\(y\)</span>. À gauche de la barrière, la fonction d’onde devient </p><div class="equation">\begin{equation*} \er ^{ikx} + A\er ^{-ikx} = \er ^{ika/2}\left [\er ^{iky} + A\er ^{-ika}\,\er ^{-iky}\right ] \end{equation*}</div>
+<p>et à droite </p><div class="equation">\begin{equation*} D\er ^{ikx} = \er ^{ika/2}\, D\,\er ^{iky} \end{equation*}</div>
+<p>Comme la fonction d’onde est définie à une constante multiplicative près, on peut éliminer le facteur commun <span class="m">\(\er ^{ika/2}\)</span>, ce
+qui normalise à nouveau l’onde incidente à 1. On identifie donc <span class="m">\(\rho = A\er ^{-ika}\)</span> et <span class="m">\(\tau = D\)</span>. Le problème <a href="#x49-116016x8">8.8</a> nous donne
+</p><div class="equation">\begin{equation*} D\er ^{ika} = \frac {1}{\Delta } \Quad A = \frac {-i\beta \sinh qa}{\Delta } \end{equation*}</div>
+<p>d’où </p><div class="equation">\begin{equation*} \tau = \frac {\er ^{-ika}}{\Delta } \Quad \rho = \frac {-i\beta \sinh (qa)\,\er ^{-ika}}{\Delta } \end{equation*}</div>
+<p>Le potentiel centré est symétrique : <span class="m">\(V(-x)=V(x)\)</span>. Donc, si <span class="m">\(\psi (x)\)</span> est une solution, <span class="m">\(\psi (-x)\)</span> en est aussi une, à la même énergie. Or, <span class="m">\(\psi (-x)\)</span> vaut <span class="m">\(\er ^{-ikx}+\rho \,\er ^{ikx}\)</span>
+                                                                                         
+                                                                                         
+pour <span class="m">\(x\geq a/2\)</span> et <span class="m">\(\tau \,\er ^{-ikx}\)</span> pour <span class="m">\(x\leq -a/2\)</span> : c’est exactement la solution décrivant une onde incidente de la droite, réfléchie avec l’amplitude <span class="m">\(\rho \)</span>
+et transmise avec l’amplitude <span class="m">\(\tau \)</span>.
+</p><p>Notons que <span class="m">\(\rho /\tau = -i\beta \sinh qa\)</span> est purement imaginaire : les phases de <span class="m">\(\rho \)</span> et de <span class="m">\(\tau \)</span> diffèrent de <span class="m">\(\pi /2\)</span> exactement.
+</p><p><span class="partie">B </span><em>Deuxième barrière. </em>L’onde <span class="m">\(F\er ^{ikx} = F\er ^{ikd}\,\er ^{ik(x-d)}\)</span> est incidente de la gauche sur la deuxième barrière, avec une amplitude <span class="m">\(F\er ^{ikd}\)</span> par rapport
+au centre <span class="m">\(x=d\)</span> de cette barrière. D’après la partie (a) (avec <span class="m">\(x\)</span> remplacé par <span class="m">\(x-d\)</span>), elle produit une onde réfléchie
+</p><div class="equation">\begin{equation*} F\er ^{ikd}\,\rho \,\er ^{-ik(x-d)} = \rho \,\er ^{2ikd}F\,\er ^{-ikx} \end{equation*}</div>
+<p>et une onde transmise </p><div class="equation">\begin{equation*} F\er ^{ikd}\,\tau \,\er ^{ik(x-d)} = \tau F\,\er ^{ikx} \end{equation*}</div>
+<p>Aucune onde n’arrive de la droite sur la deuxième barrière (la particule provient de <span class="m">\(-\infty \)</span>). L’onde qui se
+propage vers la gauche entre les barrières est donc uniquement l’onde réfléchie : <span class="m">\(G = \rho \,\er ^{2ikd}F\)</span>; l’onde transmise est
+<span class="m">\(D=\tau F\)</span>.
+</p><p><em>Première barrière. </em>Deux ondes y arrivent : l’onde incidente <span class="m">\(\er ^{ikx}\)</span> (de la gauche) et l’onde <span class="m">\(G\er ^{-ikx}\)</span> (de la droite). L’équation de
+Schrödinger étant linéaire, la solution au voisinage de la première barrière est la somme des solutions associées à
+chacune de ces ondes incidentes. L’onde qui repart vers la droite est la somme de l’onde <span class="m">\(\er ^{ikx}\)</span> transmise et de l’onde <span class="m">\(G\er ^{-ikx}\)</span>
+réfléchie : <span class="m">\(F = \tau + \rho G\)</span>. L’onde qui repart vers la gauche est la somme de l’onde <span class="m">\(\er ^{ikx}\)</span> réfléchie et de l’onde <span class="m">\(G\er ^{-ikx}\)</span> transmise :
+<span class="m">\(A = \rho + \tau G\)</span>.
+</p><p>Les conditions de continuité de <span class="m">\(\psi \)</span> et de <span class="m">\(\psi '\)</span> aux quatre parois des barrières sont automatiquement satisfaites, car elles
+sont déjà incorporées dans les amplitudes <span class="m">\(\rho \)</span> et <span class="m">\(\tau \)</span>.
+</p><p><span class="partie">C</span> En substituant <span class="m">\(G=\rho \,\er ^{2ikd}F\)</span> dans <span class="m">\(F=\tau +\rho G\)</span>, on trouve </p><div class="equation">\begin{equation*} F = \tau + \rho ^2\er ^{2ikd}F \implies F = \frac {\tau }{1-\rho ^2\er ^{2ikd}} \implies D = \frac {\tau ^2}{1-\rho ^2\er ^{2ikd}} \end{equation*}</div>
+<p>Avec <span class="m">\(\rho ^2 = R_1\er ^{2i\phi }\)</span> et en posant <span class="m">\(\chi = 2(kd+\phi )\)</span>, on a </p><div class="equation">\begin{equation*} \left |1-R_1\er ^{i\chi }\right |^2 = 1 - 2R_1\cos \chi + R_1^2 = (1-R_1)^2 + 2R_1(1-\cos \chi ) = T_1^2 + 4R_1\sin ^2(\chi /2) \end{equation*}</div>
+<p>où on a utilisé <span class="m">\(1-R_1=T_1\)</span> et <span class="m">\(1-\cos \chi = 2\sin ^2(\chi /2)\)</span>. Donc </p><div class="equation">\begin{equation*} T = |D|^2 = \frac {T_1^2}{T_1^2+4R_1\sin ^2(kd+\phi )} = \left [1 + \frac {4R_1}{T_1^2}\sin ^2(kd+\phi )\right ]^{-1} \end{equation*}</div>
+<p><span class="partie">D</span> Comme <span class="m">\(|\rho ^2\er ^{2ikd}|=R_1&lt;1\)</span>, on peut écrire </p><div class="equation">\begin{equation*} D = \tau ^2\sum _{n=0}^\infty \left (\rho ^2\er ^{2ikd}\right )^n = \tau \cdot \tau + \tau \cdot \left (\rho \,\er ^{2ikd}\right )\cdot \rho \cdot \tau + \tau \cdot \left (\rho \,\er ^{2ikd}\right )\cdot \rho \cdot \left (\rho \,\er ^{2ikd}\right )\cdot \rho \cdot \tau + \cdots \end{equation*}</div>
+<p>Le terme <span class="m">\(n\)</span> correspond à une particule transmise par la première barrière (facteur <span class="m">\(\tau \)</span>), qui effectue ensuite <span class="m">\(n\)</span>
+allers-retours entre les barrières (chaque aller-retour comporte une réflexion sur la deuxième barrière, une
+réflexion sur la première et un déphasage dû à la propagation, d’où le facteur <span class="m">\(\rho ^2\er ^{2ikd}\)</span>), avant d’être transmise par
+la deuxième barrière (facteur <span class="m">\(\tau \)</span>). C’est exactement l’analogue de l’interféromètre de Fabry-Pérot en
+optique.
+</p><p>Si on additionnait les probabilités (<span class="m">\(|\text {terme}|^2\)</span>) au lieu des amplitudes, on obtiendrait </p><div class="equation">\begin{equation*} T_\text {incoh.} = T_1^2\sum _{n=0}^\infty R_1^{2n} = \frac {T_1^2}{1-R_1^2} = \frac {T_1}{1+R_1} \approx \frac {T_1}{2} \qquad (T_1\ll 1) \end{equation*}</div>
+<p>Ce résultat ne dépend pas de la distance <span class="m">\(L\)</span> et varie lentement avec l’énergie. Le vrai coefficient <span class="m">\(T\)</span>, au
+contraire, oscille entre la valeur maximale <span class="m">\(T=1\)</span> (lorsque <span class="m">\(\sin (kd+\phi )=0\)</span>) et la valeur minimale <span class="m">\(T_1^2/(T_1^2+4R_1)\approx T_1^2/4\)</span>. Ces oscillations sont dues
+à l’interférence entre les différents chemins, constructive dans le premier cas, destructive dans le
+second.
+</p><p><span class="partie">E</span> Comme <span class="m">\(\beta \sinh qa&gt;0\)</span>, la phase de <span class="m">\(\rho \)</span> est la somme des phases de <span class="m">\(-i\)</span> (<span class="m">\(-\pi /2\)</span>), de <span class="m">\(\er ^{-ika}\)</span> (<span class="m">\(-ka\)</span>) et de <span class="m">\(1/\Delta \)</span> (<span class="m">\(-\theta \)</span>) : </p><div class="equation">\begin{equation*} \phi = -\frac \pi 2 - ka - \theta \end{equation*}</div>
+<p>avec <span class="m">\(\tan \theta = \gamma \sinh qa/\cosh qa = \gamma \tanh qa\)</span> (comme <span class="m">\(\cosh qa&gt;0\)</span>, on a bien <span class="m">\(-\pi /2&lt;\theta &lt;\pi /2\)</span>). Comme <span class="m">\(d=L+a\)</span>, </p><div class="equation">\begin{equation*} kd + \phi = kL - \theta - \frac \pi 2 \implies \sin ^2(kd+\phi ) = \cos ^2(kL-\theta ) \end{equation*}</div>
+<p>d’où le résultat demandé. La transmission est totale (<span class="m">\(T=1\)</span>) lorsque <span class="m">\(\cos (kL-\theta )=0\)</span>, soit </p><div class="equation">\begin{equation*} kL - \theta = \left (n+\tfrac 12\right )\pi \qquad (n=0,1,2,\dots ) \end{equation*}</div>
+<p>Cette équation, où <span class="m">\(k\)</span>, <span class="m">\(q\)</span> et <span class="m">\(\theta \)</span> dépendent de <span class="m">\(E\)</span>, détermine une suite discrète d’énergies de résonance <span class="m">\(E_n\)</span>. Ce qui est
+remarquable, c’est que la transmission est totale <em>quelle que soit </em>l’opacité de chaque barrière : même si <span class="m">\(T_1\sim 10^{-10}\)</span>, la particule
+passe avec certitude au travers des deux barrières si son énergie est exactement <span class="m">\(E_n\)</span>, alors qu’on se serait attendu
+naïvement à une transmission de l’ordre de <span class="m">\(T_1^2\)</span>. En revanche, plus <span class="m">\(T_1\)</span> est petit, plus la résonance est étroite (voir partie
+                                                                                         
+                                                                                         
+(g)).
+</p><p><span class="partie">F</span> Si <span class="m">\(qa\gg 1\)</span>, alors <span class="m">\(\tanh qa\to 1\)</span> et <span class="m">\(\tan \theta = \gamma = (q^2-k^2)/2kq\)</span>. Avec <span class="m">\(\tan \alpha = q/k\)</span> (<span class="m">\(0&lt;\alpha &lt;\pi /2\)</span>), on a </p><div class="equation">\begin{equation*} \tan 2\alpha = \frac {2\tan \alpha }{1-\tan ^2\alpha } = \frac {2kq}{k^2-q^2} \implies \tan \left (2\alpha -\frac \pi 2\right ) = -\cot 2\alpha = \frac {q^2-k^2}{2kq} = \tan \theta \end{equation*}</div>
+<p>Comme <span class="m">\(2\alpha -\pi /2\)</span> et <span class="m">\(\theta \)</span> sont tous les deux dans l’intervalle <span class="m">\((-\pi /2,\pi /2)\)</span>, on conclut que <span class="m">\(\theta = 2\alpha -\pi /2\)</span>. La condition de résonance devient alors
+</p><div class="equation">\begin{equation*} kL = \left (n+\tfrac 12\right )\pi + 2\alpha - \frac \pi 2 = n\pi + 2\alpha \end{equation*}</div>
+<p>Pour un puits fini de largeur <span class="m">\(L\)</span> et de profondeur <span class="m">\(V\)</span>, avec <span class="m">\(k\)</span> le nombre d’onde à l’intérieur du puits et <span class="m">\(q\)</span>
+l’inverse de la longueur d’atténuation à l’extérieur (définis exactement comme ici, l’énergie étant
+mesurée à partir du fond du puits), les conditions sur les états liés sont, avec une demi-largeur <span class="m">\(L/2\)</span> :
+</p>
+     <ul class="itemize1">
+     <li class="itemize">États pairs : <span class="m">\(q = k\tan (kL/2)\)</span>, soit <span class="m">\(\tan (kL/2) = \tan \alpha \)</span>, donc <span class="m">\(kL/2 = \alpha + m\pi \)</span> ou <span class="m">\(kL = 2\alpha + 2m\pi \)</span>.
+     </li>
+     <li class="itemize">États impairs : <span class="m">\(q = -k\cot (kL/2)\)</span>, soit <span class="m">\(\tan (kL/2) = -k/q = -\cot \alpha = \tan (\alpha -\pi /2)\)</span>, donc <span class="m">\(kL/2 = \alpha -\pi /2+m\pi \)</span> ou <span class="m">\(kL = 2\alpha + (2m-1)\pi \)</span>.</li></ul>
+<p>Les deux familles se combinent en <span class="m">\(kL = n\pi +2\alpha \)</span>, <span class="m">\(n\)</span> pair correspondant aux états pairs et <span class="m">\(n\)</span> impair aux états impairs. C’est
+exactement la condition de résonance.
+</p><p>Interprétation : la région entre les deux barrières forme un puits de potentiel de largeur <span class="m">\(L\)</span>, mais ce puits n’est pas
+fermé, puisque la particule peut s’en échapper par effet tunnel. Ses états liés deviennent donc des états <em>quasi liés</em>
+(ou métastables), de durée de vie finie. La transmission est totale lorsque l’énergie de la particule incidente
+coïncide avec celle d’un de ces états quasi liés : la particule peut alors «s’installer» dans le puits, puis en ressortir
+de l’autre côté.
+</p><p><span class="partie">G</span> Au voisinage de <span class="m">\(E_n\)</span>, <span class="m">\(\cos (kL-\theta ) = \cos \left (\delta +(n+\frac 12)\pi \right ) = \pm \sin \delta \approx \pm \delta \)</span>, donc </p><div class="equation">\begin{equation*} T \approx \left [1 + \frac {4R_1}{T_1^2}\delta '^2(E-E_n)^2\right ]^{-1} = \frac {(\Gamma /2)^2}{(\Gamma /2)^2 + (E-E_n)^2} \mtext {avec} \left (\frac \Gamma 2\right )^2 = \frac {T_1^2}{4R_1\delta '^2} \implies \Gamma = \frac {T_1}{\sqrt {R_1}\,\delta '} \end{equation*}</div>
+<p>La quantité <span class="m">\(\Gamma \)</span> est la largeur à mi-hauteur de la résonance.
+</p><p>Dans la limite <span class="m">\(qa\gg 1\)</span>, on a <span class="m">\(\theta = 2\alpha -\pi /2\)</span>, donc <span class="m">\(\delta = kL - 2\alpha + \text {cte}\)</span>. Comme <span class="m">\(k^2+q^2\)</span> est constant, <span class="m">\(q\,\dr q = -k\,\dr k\)</span>, donc <span class="m">\(\dr q/\dr k = -k/q\)</span>, et </p><div class="equation">\begin{equation*} \frac {\dr \alpha }{\dr k} = \frac {1}{1+q^2/k^2}\cdot \frac {k\,\dr q/\dr k - q}{k^2} = \frac {k^2}{k^2+q^2}\cdot \frac {-k^2/q-q}{k^2} = -\frac 1q \end{equation*}</div>
+<p>Par conséquent </p><div class="equation">\begin{equation*} \frac {\dr \delta }{\dr k} = L + \frac 2q \mtext {et} \delta ' = \frac {\dr \delta }{\dr k}\frac {\dr k}{\dr E} = \frac {L+2/q}{\hbar v} \end{equation*}</div>
+<p>puisque <span class="m">\(E=\hbar ^2k^2/2m\)</span> entraine <span class="m">\(\dr E/\dr k = \hbar ^2k/m = \hbar v\)</span>. Si de plus <span class="m">\(T_1\ll 1\)</span>, alors <span class="m">\(R_1\approx 1\)</span> et </p><div class="equation">\begin{equation*} \Gamma \approx \frac {\hbar v\,T_1}{L+2/q} \end{equation*}</div>
+<p>Interprétation : la fonction d’onde pénètre sur une distance de l’ordre de <span class="m">\(1/q\)</span> dans chaque barrière; tout se passe
+comme si le puits avait une largeur effective <span class="m">\(L_\text {eff}=L+2/q\)</span>. Classiquement, une particule de vitesse <span class="m">\(v\)</span> prisonnière de ce puits
+frappe une des barrières à chaque intervalle de temps <span class="m">\(L_\text {eff}/v\)</span> et s’en échappe avec une probabilité <span class="m">\(T_1\)</span> à chaque fois. Son
+taux d’échappement est donc <span class="m">\(vT_1/L_\text {eff}\)</span>, et sa durée de vie moyenne </p><div class="equation">\begin{equation*} \tau _\text {vie} = \frac {L_\text {eff}}{vT_1} = \frac {\hbar }{\Gamma } \end{equation*}</div>
+<p>La largeur <span class="m">\(\Gamma \)</span> de la résonance est donc reliée à la durée de vie de l’état quasi lié par <span class="m">\(\Gamma \tau _\text {vie}=\hbar \)</span>, en accord avec la relation
+d’incertitude temps-énergie. On retrouvera cette forme lorentzienne et cette relation entre largeur et durée de vie
+dans l’étude des particules instables (résonances) en physique subatomique.
+</p><p><span class="partie">H</span> On trouve deux résonances sous la hauteur des barrières : </p>
+<div class="center">
+
+                                                                                         
+                                                                                         
+<div class="tabular"> <table><tr><td> <span class="m">\(n\)</span> </td><td>  <span class="m">\(E_n\)</span> (\(\mathrm {eV}\))     </td><td> puits fini (\(\mathrm {eV}\))  </td><td>   <span class="m">\(T_1\)</span>   </td><td> <span class="m">\(T_1^2\)</span> </td><td> <span class="m">\(\Gamma \)</span> exact (\(\mathrm {meV}\))  </td><td> <span class="m">\(\hbar v T_1/(L+2/q)\)</span> (\(\mathrm {meV}\))   </td>
+</tr><tr><td> 0  </td><td> 0,190  </td><td>   0,191       </td><td> 0,024  </td><td> \(5\mathord {,}9\times 10^{-4}\) </td><td>   2,9      </td><td> 2,9  </td>
+</tr><tr><td> 1  </td><td> 0,712  </td><td>   0,703       </td><td>  0,19   </td><td> \(3\mathord {,}7\times 10^{-2}\) </td><td>   45       </td><td> 37   </td>
+</tr></table>                                                                                         </div></div>
+<div class="rangee">
+<img src="figs/SOL-resonance.svg" alt="Figure" loading="lazy" style="width:26.9em;aspect-ratio:311.76/198">
+
+</div>
+<p>Les énergies de résonance sont très proches des niveaux du puits fini (la différence vient de ce que <span class="m">\(qa\)</span> n’est pas très
+grand : <span class="m">\(qa=2,3\)</span> pour <span class="m">\(n=0\)</span> et <span class="m">\(1,4\)</span> pour <span class="m">\(n=1\)</span>). Pour la première résonance, <span class="m">\(k={2{,}23\,\mathrm{nm^{-1}}}\)</span>, <span class="m">\(q={4{,}61\,\mathrm{nm^{-1}}}\)</span>, <span class="m">\(L+2/q = {1{,}43\,\mathrm{nm}}\)</span> et <span class="m">\(\hbar v = \hbar c\cdot \hbar ck/mc^2 = ({197{,}3\,\mathrm{eV\,nm}})^2\times {2{,}23\,\mathrm{nm^{-1}}}/{0{,}511\times 10^{6}\,\mathrm{eV}} = {0{,}170\,\mathrm{eV\,nm}}\)</span>, donc </p><div class="equation">\begin{equation*} \Gamma \approx \frac {{0{,}170\,\mathrm{eV\,nm}}\times 0,0243}{{1{,}43\,\mathrm{nm}}} = {2{,}9\,\mathrm{meV}} \Quad \tau _\text {vie} = \frac \hbar \Gamma = \frac {{6{,}58\times 10^{-16}\,\mathrm{eV\,s}}}{{2{,}9\times 10^{-3}\,\mathrm{eV}}} = {2{,}3\times 10^{-13}\,\mathrm{s}} \end{equation*}</div>
+<p>en excellent accord avec la largeur exacte tirée de la courbe <span class="m">\(T(E)\)</span>. L’approximation est moins bonne pour la deuxième
+résonance, car <span class="m">\(T_1\)</span> n’y est pas petit (<span class="m">\(R_1=0,81\)</span>) et la barrière n’est pas très épaisse; la formule <span class="m">\(\Gamma = T_1/(\sqrt {R_1}\,\delta ')\)</span>, avec <span class="m">\(\delta '\)</span> calculé numériquement,
+donne toutefois \(44\) \(\mathrm {meV}\), très proche de la valeur exacte. Notons que, sans le terme <span class="m">\(2/q\)</span> (c’est-à-dire avec <span class="m">\(\Gamma \approx \hbar vT_1/L\)</span>), on surestimerait la
+largeur de la première résonance de \(40\) \(\mathrm {\%}\).
+</p><p>Au sommet de la première résonance, la transmission est environ 1700 fois plus grande que la valeur naïve <span class="m">\(T_1^2\)</span>. Ce
+phénomène est exploité dans la <em>diode à effet tunnel résonant</em>, où une double barrière est réalisée à l’aide de
+couches minces de semiconducteurs (par ex. AlGaAs/GaAs/AlGaAs) : le courant traversant le dispositif
+passe par un maximum lorsque la tension appliquée amène l’énergie des électrons incidents vis-à-vis
+d’un niveau quasi lié, puis diminue lorsque la tension augmente davantage (résistance différentielle
+négative).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116027r11"></a>
+<a id="x49-116028x11"></a>
+<p><span class="boite-num">Problème 8.11</span> Coefficient de transmission d’un puits de potentiel fini
+</p>
+</div>
+<p>Une particule d’énergie positive (<span class="m">\(E&gt;0\)</span>) provenant de <span class="m">\(x\to -\infty \)</span> frappe le puits de potentiel fini décrit à la section <a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini">8.B.6</a>.
+Supposons que le puits s’étend de <span class="m">\(x=0\)</span> à <span class="m">\(x=L\)</span> plutôt que de <span class="m">\(-a\)</span> à <span class="m">\(a\)</span>.
+</p><p><span class="partie">A</span> En vous inspirant de la solution au problème de la barrière de potentiel, montrez que le coefficient de
+transmission <span class="m">\(T\)</span> est </p><div class="equation" id="eq-eq-puits_fini_T"><a id="x49-116029r94"></a>\begin{equation} T = \left [ 1 + \frac {V_0^2 \sin ^2(k' L)}{4E\,(V_0 + E)} \right ]^{-1} \qquad \hbar k' = \sqrt {2m(E+V_0)}~~. \tag{8.94}\end{equation}</div>
+
+<p>Indice : aucun calcul complexe n’est nécessaire, si on connait l’expression (<a href="ondulatoire-B.html#eq-eq-barriere_T">8.76</a>) du coefficient de
+transmission <span class="m">\(T\)</span> pour la barrière. Il suffit d’adapter cette réponse à la situation présente par les substitutions
+appropriées.
+</p><p><span class="partie">B</span> Dans quelles circonstances <span class="m">\(T\)</span> est-il égal à 1 (particule transmise avec une probabilité égale à 1)? Interprétez ce
+résultat en fonction d’une interférence destructive.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le puits s’étend de <span class="m">\(x=0\)</span> à <span class="m">\(x=L\)</span> et le potentiel <span class="m">\(V(x)\)</span> vaut <span class="m">\(-V_0\)</span> : </p><div class="equation">\begin{equation*} V(x) = \begin{cases} 0 &amp; (x\leq 0) \\ -V_0 &amp; (0&lt;x&lt;L) \\ 0 &amp; (x\geq L) \end{cases} \end{equation*}</div>
+<p>C’est exactement la barrière de potentiel de la section sur l’effet tunnel, avec les substitutions <span class="m">\(V_0\to -V_0\)</span> et <span class="m">\(a\to L\)</span>. Pour la barrière,
+la constante <span class="m">\(q\)</span> est définie par </p><div class="equation">\begin{equation*} \frac {\hbar ^2q^2}{2m} = V_0 - E \quad \longrightarrow \quad \frac {\hbar ^2q^2}{2m} = -V_0 - E = -\frac {\hbar ^2k'^2}{2m} \end{equation*}</div>
+<p>On doit donc remplacer <span class="m">\(q^2\)</span> par <span class="m">\(-k'^2\)</span>, c’est-à-dire <span class="m">\(q\)</span> par <span class="m">\(ik'\)</span>. La solution dans la région centrale, <span class="m">\(B\er ^{qx}+C\er ^{-qx}\)</span>, devient alors <span class="m">\(B\er ^{ik'x}+C\er ^{-ik'x}\)</span>, soit une
+superposition d’ondes progressives de nombre d’onde <span class="m">\(k'\)</span>, ce qui est bien la forme attendue à l’intérieur du puits
+lorsque <span class="m">\(E&gt;0\)</span>. Les conditions de continuité à <span class="m">\(x=0\)</span> et <span class="m">\(x=L\)</span> sont formellement les mêmes que pour la barrière et,
+comme leur résolution est purement algébrique, elle demeure valable pour une valeur imaginaire de
+<span class="m">\(q\)</span>.
+</p><p>On peut donc effectuer les substitutions directement dans l’expression (<a href="ondulatoire-B.html#eq-eq-barriere_T">8.76</a>). Comme <span class="m">\(\sinh (ix) = i\sin x\)</span>, on a </p><div class="equation">\begin{equation*} \sinh ^2(qa) \to \sinh ^2(ik'L) = -\sin ^2(k'L) \end{equation*}</div>
+<p>De plus, <span class="m">\(V_0^2\to V_0^2\)</span> et <span class="m">\(V_0-E\to -V_0-E = -(V_0+E)\)</span>. Les deux signes moins se compensent et on obtient </p><div class="equation">\begin{equation*} T = \left [ 1 + \frac {V_0^2\,\big (-\sin ^2(k'L)\big )}{4E\,\big (-(V_0+E)\big )} \right ]^{-1} = \left [ 1 + \frac {V_0^2 \sin ^2(k'L)}{4E\,(V_0 + E)} \right ]^{-1} \end{equation*}</div>
+<p>Comme pour la barrière, <span class="m">\(T=|D|^2\)</span> sans facteur correctif, car l’onde transmise et l’onde incidente ont le même nombre
+d’onde <span class="m">\(k\)</span>. Notons qu’au contraire de la situation classique, où la particule est toujours transmise, une partie de
+l’onde est en général réfléchie (<span class="m">\(T&lt;1\)</span>).
+</p><p><span class="partie">B</span> Le deuxième terme entre crochets est positif ou nul; il s’annule (et alors <span class="m">\(T=1\)</span>) si et seulement si <span class="m">\(\sin (k'L)=0\)</span>, c’est-à-dire si
+</p><div class="equation">\begin{equation*} k'L = n\pi \quad (n=1,2,3,\dots ) \mtext {ou} L = n\,\frac {\lambda '}{2} \end{equation*}</div>
+<p>où <span class="m">\(\lambda '=2\pi /k'\)</span> est la longueur d’onde de la particule à l’intérieur du puits. La transmission est donc parfaite lorsque la largeur
+du puits est un multiple entier de la demi-longueur d’onde à l’intérieur du puits. En fonction de l’énergie, cela se
+produit lorsque </p><div class="equation">\begin{equation*} E + V_0 = \frac {n^2\pi ^2\hbar ^2}{2mL^2} \end{equation*}</div>
+<p>c’est-à-dire lorsque l’énergie, mesurée à partir du fond du puits, coïncide avec l’un des niveaux du puits infini de
+même largeur.
+</p><p>Interprétation : l’onde incidente est partiellement réfléchie à chacune des deux discontinuités du potentiel, en <span class="m">\(x=0\)</span>
+et en <span class="m">\(x=L\)</span>. L’onde réfléchie en <span class="m">\(x=L\)</span> parcourt une distance supplémentaire <span class="m">\(2L\)</span> (aller-retour dans le puits) par
+rapport à celle réfléchie en <span class="m">\(x=0\)</span>, ce qui lui ajoute un déphasage <span class="m">\(2k'L\)</span>. D’autre part, les deux réflexions sont de
+nature opposée : en <span class="m">\(x=0\)</span> l’onde passe d’une région où le nombre d’onde est petit (<span class="m">\(k\)</span>) à une région où il est
+grand (<span class="m">\(k'\)</span>), alors qu’en <span class="m">\(x=L\)</span> c’est l’inverse. Les amplitudes réfléchies correspondantes, <span class="m">\((k-k')/(k+k')\)</span> et <span class="m">\((k'-k)/(k'+k)\)</span>, sont de signes
+opposés, ce qui ajoute un déphasage de <span class="m">\(\pi \)</span>. Lorsque <span class="m">\(2k'L = 2n\pi \)</span>, le déphasage total est un multiple impair de <span class="m">\(\pi \)</span> : les
+deux ondes réfléchies (ainsi que toutes les réflexions multiples à l’intérieur du puits) interfèrent
+destructivement, l’onde réfléchie totale s’annule et toute l’onde est transmise. C’est le même principe que celui
+des couches antireflet en optique. Ce phénomène est observé dans la diffusion d’électrons de basse
+énergie par des atomes de gaz rares, qui deviennent presque transparents à certaines énergies (effet
+Ramsauer-Townsend).
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116030r12"></a>
+<a id="x49-116031x12"></a>
+<p><span class="boite-num">Problème 8.12</span> Effet Ramsauer-Townsend
+</p>
+</div>
+                                                                                         
+                                                                                         
+<p>En 1921, Ramsauer et Townsend ont observé que des électrons d’environ <span class="m">\({0{,}7\,\mathrm{eV}}\)</span> traversent un gaz d’argon presque sans
+être diffusés, alors que les électrons d’énergie plus faible ou plus élevée le sont fortement. Modélisons un atome
+comme un puits de potentiel unidimensionnel de profondeur <span class="m">\(V_0\)</span> et de largeur <span class="m">\(L\)</span> (<span class="m">\(V=-V_0\)</span> pour <span class="m">\(0&lt;x&lt;L\)</span>, <span class="m">\(V=0\)</span> ailleurs). Le coefficient de
+transmission d’un électron d’énergie <span class="m">\(E&gt;0\)</span> est </p><div class="equation">\[ T = \left [ 1 + \frac {V_0^2 \sin ^2(k' L)}{4E\,(E+V_0)} \right ]^{-1} \Quad \hbar k' = \sqrt {2m(E+V_0)} \]</div>
+<p><span class="partie">A</span> À quelle condition sur <span class="m">\(k'L\)</span> le coefficient <span class="m">\(T\)</span> est-il égal à 1? Exprimez cette condition en fonction de la longueur d’onde <span class="m">\(\la '\)</span>
+de l’électron à l’intérieur du puits.
+</p><p><span class="partie">B</span> On suppose <span class="m">\(V_0\approx {16\,\mathrm{eV}}\)</span>, de sorte que <span class="m">\(E+V_0\approx {17\,\mathrm{eV}}\)</span> pour <span class="m">\(E={0{,}7\,\mathrm{eV}}\)</span>. Estimez <span class="m">\(\la '\)</span>, puis les largeurs <span class="m">\(L\)</span> du puits compatibles avec une transmission parfaite
+à cette énergie. Laquelle est compatible avec la taille d’un atome d’argon (environ <span class="m">\({0{,}3\,\mathrm{nm}}\)</span>)?
+</p><p><span class="partie">C</span> Interprétez la condition de transmission parfaite en termes d’interférence entre les ondes réfléchies aux
+deux bords du puits. Exprimez la valeur minimale de <span class="m">\(T\)</span> à l’énergie <span class="m">\(E\)</span> (lorsque <span class="m">\(L\)</span> varie) et estimez-la pour
+<span class="m">\(E={0{,}7\,\mathrm{eV}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A </span><span class="m">\(T=1\)</span> si et seulement si <span class="m">\(\sin (k'L) = 0\)</span>, soit </p><div class="equation">\[ \boxed {k'L = n\pi \quad \Leftrightarrow \quad L = n\frac {\la '}2} \qquad n=1,2,3,\dots \]</div>
+<p>où <span class="m">\(\la ' = 2\pi /k'\)</span> est la longueur d’onde de de Broglie dans le puits : la largeur du puits doit contenir un nombre entier de
+demi-longueurs d’onde.
+</p><p><span class="partie">B</span> </p><div class="equation">\[ \la ' = \frac {h}{p'} = \frac {hc}{\sqrt {2m_ec^2(E+V_0)}} \approx \frac {{1240\,\mathrm{eV\,nm}}}{\sqrt {2\times {0{,}5\times 10^{6}\,\mathrm{eV}}\times {17\,\mathrm{eV}}}} = \frac {{1240\,\mathrm{eV\,nm}}}{\sqrt {{1{,}7\times 10^{7}\,\mathrm{eV^2}}}} \approx \frac {{1240\,\mathrm{eV\,nm}}}{{4100\,\mathrm{eV}}} \approx \boxed {{0{,}3\,\mathrm{nm}}} \]</div>
+<p>Les largeurs permises sont <span class="m">\(L = n\la '/2 \approx {0{,}15\,\mathrm{nm}}, {0{,}3\,\mathrm{nm}}, {0{,}45\,\mathrm{nm}},\dots \)</span> La valeur <span class="m">\(n=2\)</span>, <span class="m">\(L=\la '\approx {0{,}3\,\mathrm{nm}}\)</span>, correspond à la taille d’un atome d’argon.
+</p><p><span class="partie">C</span> Une onde est réfléchie à chaque bord du puits. Les deux réflexions ont des signes opposés (en <span class="m">\(x=0\)</span> l’onde passe
+d’une région de grande longueur d’onde à une région de petite longueur d’onde, et l’inverse en <span class="m">\(x=L\)</span>). L’onde réfléchie
+en <span class="m">\(x=L\)</span> a parcouru un aller-retour supplémentaire <span class="m">\(2L\)</span> dans le puits, soit un déphasage <span class="m">\(2k'L\)</span>. Si <span class="m">\(2k'L = 2n\pi \)</span>, ce déphasage est
+sans effet et les deux ondes réfléchies, de signes opposés, s’annulent : il n’y a pas de réflexion, et
+<span class="m">\(T=1\)</span>.
+</p><p>Le minimum de <span class="m">\(T\)</span> correspond à <span class="m">\(\sin ^2(k'L)=1\)</span> : </p><div class="equation">\[ \boxed {T_{\rm min} = \left [1+\frac {V_0^2}{4E(E+V_0)}\right ]^{-1}} \approx \left [1+\frac {256}{4\times 0,7\times 17}\right ]^{-1} \approx \left [1+\frac {256}{48}\right ]^{-1} \approx \frac 1{6,3} \approx \boxed {0,16} \]</div>
+<p>L’électron est donc fortement diffusé sauf au voisinage des énergies de transparence.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116032r13"></a>
+<a id="x49-116033x13"></a>
+<p><span class="boite-num">Problème 8.13</span> Fonctions d’onde de l’oscillateur harmonique
+</p>
+</div>
+<p>Une particule se déplace dans un puits de potentiel harmonique en une dimension : <span class="m">\(V(x)=\hf m\om ^2 x^2\)</span>.
+</p><p><span class="partie">A</span> Vérifiez que la fonction d’onde <span class="m">\(\psi (x) = A \exp -\alpha x^2\)</span> est une solution à l’équation de Schrödinger pour une valeur bien précise de <span class="m">\(\alpha \)</span>
+(trouvez-la). Quelle est l’énergie de cet état?
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> Refaites l’exercice pour une fonction d’onde de la forme <span class="m">\(\psi (x) = A x\exp -\alpha x^2\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’équation de Schrödinger dans ce cas est </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} + \hf m\om ^2 x^2\psi = E\psi \]</div>
+<p>Calculons les dérivées de <span class="m">\(\psi (x) = A \exp -\alpha x^2\)</span> :
+</p>
+<div class="equation"><a id="x49-116034r4"></a>\begin{align} \psi '(x) &amp;= -2\alpha x A\er ^{-\alpha x^2} \tag{S.4}\\ \psi ''(x) &amp;= (2\alpha x)^2 A\er ^{-\alpha x^2} -2\alpha A\er ^{-\alpha x^2} \tag{S.5}\end{align}</div>
+
+<p>Enfin, en substituant dans l’équation de Schrödinger et en divisant par <span class="m">\(\psi \)</span> : </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\left [ (2\alpha x)^2 -2\alpha \right ] + \hf m\om ^2 x^2 = E \]</div>
+<p>La relation ne peut être vraie que si </p><div class="equation">\[ \frac {\hbar ^2\alpha }{m} = E \mtext {et} \frac {2\hbar ^2\alpha ^2}{m} = \hf m\om ^2 \]</div>
+<p>Donc </p><div class="equation">\[ \alpha = \frac {m\om }{2\hbar } \mtext {et} E = \frac {\hbar \om }{2} \]</div>
+<p><span class="partie">B</span> Calculons les dérivées de <span class="m">\(\psi (x) = A x\exp -\alpha x^2\)</span> : </p><div class="equation"><a id="x49-116035r5"></a>\begin{align} \psi '(x) &amp;= A\er ^{-\alpha x^2} - 2\alpha x^2 A\er ^{-\alpha x^2} \tag{S.6}\\ \psi ''(x) &amp;= - 6\alpha x A\er ^{-\alpha x^2} +4\alpha ^2 x^3 A\er ^{-\alpha x^2} \tag{S.7}\end{align}</div>
+
+<p>Encore une fois, en substituant dans l’équation de Schrödinger et en divisant par <span class="m">\(\psi \)</span> : </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\left [-6\alpha x +4\alpha ^2 x^3 \right ] + \hf m\om ^2 x^3 = E x \]</div>
+<p>La relation ne peut être vraie que si </p><div class="equation">\[ \frac {3\hbar ^2\alpha }{m} = E \mtext {et} \frac {2\hbar ^2\alpha ^2}{m} = \hf m\om ^2 \]</div>
+<p>Donc </p><div class="equation">\[ \alpha = \frac {m\om }{2\hbar } \mtext {et} E = \frac {3\hbar \om }{2} \]</div>
+<p>La valeur de <span class="m">\(\alpha \)</span> est la même qu’en <span class="partie">A</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116036r14"></a>
+<a id="x49-116037x14"></a>
+<p><span class="boite-num">Problème 8.14</span> Quantification de Bohr-Sommerfeld d’une balle qui rebondit
+</p>
+</div>
+<p><span class="partie">A</span> Une particule de masse <span class="m">\(m\)</span> rebondit élastiquement sur un sol parfaitement réfléchissant (en <span class="m">\(z=0\)</span>), dans le champ
+gravitationnel terrestre : <span class="m">\(V(z) = mgz\)</span> pour <span class="m">\(z&gt;0\)</span>. Montrez que la règle de Bohr-Sommerfeld mène aux niveaux d’énergie
+</p><div class="equation">\[ E_n = \left (\frac {mg^2\hbar ^2}2\right )^{1/3}\left (\frac {3\pi n}{2}\right )^{2/3} \]</div>
+<p>Indice : exprimez <span class="m">\(p\)</span> en fonction de <span class="m">\(E\)</span> et de <span class="m">\(z\)</span> et identifiez la hauteur maximale atteinte.
+</p><p><span class="partie">B</span> Exprimez la hauteur maximale <span class="m">\(h_n\)</span> atteinte par la particule dans l’état <span class="m">\(n\)</span>. Comment dépend-elle de <span class="m">\(n\)</span>
+et de la masse <span class="m">\(m\)</span>? Cette expérience a été réalisée avec des neutrons ultrafroids. Estimez l’ordre de
+grandeur de <span class="m">\(h_1\)</span> pour un neutron, en prenant <span class="m">\(m_n\approx {1{,}7\times 10^{-27}\,\mathrm{kg}}\)</span>, <span class="m">\(g\approx {10\,\mathrm{m/s^2}}\)</span> et <span class="m">\((3\pi /2)^{2/3}\approx 3\)</span>. Pourquoi utilise-t-on des neutrons plutôt que des
+électrons?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’énergie est <span class="m">\(E = p^2/2m + mgz\)</span>, d’où </p><div class="equation">\[ p(z) = \pm \sqrt {2m(E-mgz)} \]</div>
+<p>La particule monte de <span class="m">\(z=0\)</span> jusqu’à la hauteur maximale <span class="m">\(h=E/mg\)</span> (où <span class="m">\(p=0\)</span>), puis redescend. Comme en A, la montée et la descente
+contribuent également : </p><div class="equation">\[ \oint p\,\dr z = 2\int _0^{E/mg}\sqrt {2m(E-mgz)}\,\dr z \]</div>
+<p>Avec le changement de variable <span class="m">\(u=E-mgz\)</span> (<span class="m">\(\dr z = -\dr u/mg\)</span>) : </p><div class="equation">\[ \oint p\,\dr z = \frac {2\sqrt {2m}}{mg}\int _0^E u^{1/2}\,\dr u = \frac {2\sqrt {2m}}{mg}\cdot \frac 23E^{3/2} = \frac {4\sqrt {2m}}{3mg}E^{3/2} \]</div>
+<p>La règle de quantification <span class="m">\(\oint p\,\dr z = nh = 2\pi n\hbar \)</span> donne alors </p><div class="equation">\[ E_n^{3/2} = \frac {3\pi n\hbar \,mg}{2\sqrt {2m}} = \frac {3\pi n}{2}\,\hbar g\sqrt {\frac m2} \quad \Rightarrow \quad \boxed {E_n = \left (\frac {mg^2\hbar ^2}{2}\right )^{1/3}\left (\frac {3\pi n}{2}\right )^{2/3}} \]</div>
+<p>Contrairement au puits infini, les niveaux se rapprochent quand <span class="m">\(n\)</span> augmente (<span class="m">\(E_n\propto n^{2/3}\)</span>), car le «puits» gravitationnel
+s’élargit avec l’énergie.
+</p><p><span class="partie">B</span> La hauteur maximale est atteinte quand toute l’énergie est potentielle : </p><div class="equation">\[ h_n = \frac {E_n}{mg} = \left (\frac {\hbar ^2}{2m^2g}\right )^{1/3}\left (\frac {3\pi n}{2}\right )^{2/3} \qquad \Rightarrow \qquad \boxed {h_n\propto n^{2/3}\,m^{-2/3}} \]</div>
+<p>Plus la particule est légère, plus les états quantiques sont étendus. Pour un neutron : </p><div class="equation">\[ \frac \hbar {m_n} \approx \frac {{1\times 10^{-34}\,\mathrm{J\,s}}}{{1{,}7\times 10^{-27}\,\mathrm{kg}}} \approx {6\times 10^{-8}\,\mathrm{m^2/s}} \quad \Rightarrow \quad \frac {\hbar ^2}{2m_n^2g} \approx \frac {{36\times 10^{-16}\,\mathrm{}}}{20}{\mathrm{m^3}} \approx {2\times 10^{-16}\,\mathrm{m^3}} = {200\times 10^{-18}\,\mathrm{m^3}} \]</div>
+<p>dont la racine cubique est d’environ <span class="m">\({6\times 10^{-6}\,\mathrm{m}}\)</span> (car <span class="m">\(6^3\approx 200\)</span>). Ainsi </p><div class="equation">\[ h_1 \approx 3\times {6\,\mathrm{\mu  m}} \sim \boxed {{20\,\mathrm{\mu  m}}} \]</div>
+<p>(La valeur précise de Bohr-Sommerfeld est <span class="m">\({16{,}5\,\mathrm{\mu  m}}\)</span>; la solution exacte de l’équation de Schrödinger donne <span class="m">\({13{,}7\,\mathrm{\mu  m}}\)</span>. La règle de
+Bohr-Sommerfeld est une approximation semi-classique, qui devient précise pour les grandes valeurs de
+<span class="m">\(n\)</span>.)
+</p><p>On utilise des neutrons parce qu’ils sont électriquement neutres : un électron, bien que plus léger, serait soumis à
+des forces électriques parasites (charges sur les surfaces, champs résiduels) beaucoup plus grandes que son poids,
+qui est minuscule. Le neutron est la particule la plus légère, neutre et facile à manipuler qui ne ressente
+essentiellement que la gravité.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x49-116038r15"></a>
+<a id="x49-116039x15"></a>
+<p><span class="boite-num">Problème 8.15</span> Puits de potentiel infini en trois dimensions
+</p>
+</div>
+<p>Une particule se déplace en trois dimensions dans un puits de potentiel infini dont les dimensions latérales sont <span class="m">\(L_x\)</span>, <span class="m">\(L_y\)</span>
+et <span class="m">\(L_z\)</span> dans chacune des trois dimensions de l’espace.
+</p><p><span class="partie">A</span> Donnez une expression des niveaux d’énergie et des fonctions d’ondes pour des valeurs quelconques de <span class="m">\(L_x\)</span>, <span class="m">\(L_y\)</span> et <span class="m">\(L_z\)</span>.
+Indice : on peut supposer dans ce cas que la fonction d’onde est le produit de trois facteurs, un pour chaque
+coordonnée cartésienne : <span class="m">\(\psi (x,y,z)=X(x)Y(y)Z(z)\)</span>; pour cette raison, on dit que le problème est <em>séparable</em>.
+</p><p><span class="partie">B</span> Dans le cas <span class="m">\(L_x=L_y=L_z=L\)</span> (puits cubique), faites un schéma des 4 premiers niveaux d’énergie en indiquant le nombre d’états
+distincts pour chacun d’entre eux.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’équation de Schrödinger prend la forme suivante dans le puits : </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\pdel {^2\psi }{x^2} - \frac {\hbar ^2}{2m}\pdel {^2\psi }{y^2} - \frac {\hbar ^2}{2m}\pdel {^2\psi }{z^2} = E\psi \]</div>
+                                                                                         
+                                                                                         
+<p>En substituant la forme <span class="m">\(\psi = X(x)Y(y)Z(z)\)</span>, on trouve </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\left [ X'' YZ + XY''Z + XYZ''\right ] = E XYZ \]</div>
+<p>En divisant par <span class="m">\(XYZ\)</span>, on trouve, au sein du puits (là où <span class="m">\(V=0\)</span>) </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\left [\frac {X''}X + \frac {Y''}Y +\frac {Z''}Z\right ] = E \]</div>
+<p>Chacun des trois termes du membre de gauche doit être séparément constant, car chacun ne dépend que de sa
+propre variable (<span class="m">\(x\)</span>, <span class="m">\(y\)</span> ou <span class="m">\(z\)</span>). On a donc </p><div class="equation">\[ -\frac {\hbar ^2}{2m}\frac {X''}X = E_x \Quad -\frac {\hbar ^2}{2m}\frac {Y''}Y = E_y \Quad -\frac {\hbar ^2}{2m}\frac {Z''}Z = E_z \]</div>
+<p>où <span class="m">\(E_x+E_y+E_z=E\)</span>. Il est crucial de noter que les conditions aux limites sont </p><div class="equation">\[ X(0) = X(L_x) = 0 \Quad Y(0) = Y(L_y) = 0 \Quad Z(0) = Z(L_z) = 0\]</div>
+<p>car c’est ici qu’intervient aussi la séparabilité des coordonnées. On se retrouve avec trois copies du problème du
+puits unidimensionnel, dont on connait la solution. On peut donc écrire </p><div class="equation">\[ \psi (x,y,z) = A \sin k_x x \;\sin k_y y \;\sin k_z z \; \]</div>
+<p>où <span class="m">\(A\)</span> est une constante de normalisation et où les composantes du vecteur d’onde <span class="m">\(\kv \)</span> sont quantifiées ainsi :
+</p><div class="equation">\[ k_x = \frac {n_x\pi }{L_x}\Quad k_y = \frac {n_y\pi }{L_y}\Quad k_z = \frac {n_z\pi }{L_z} \]</div>
+<p>où <span class="m">\((n_x, n_y, n_z)\)</span> sont des entiers positifs. L’énergie de l’état est alors </p><div class="equation">\[ E = \frac {\hbar ^2\pi ^2}{2m}\left (\frac {n_x^2}{L_x^2} + \frac {n_y^2}{L_y^2} + \frac {n_z^2}{L_z^2}\right ) \]</div>
+<p><span class="partie">B</span> Si toutes les dimensions du puits sont égales à <span class="m">\(L\)</span>, on trouve </p><div class="equation">\[ E = E_0(n_x^2 + n_y^2 + n_z^2) \Quad E_0 := \frac {\hbar ^2\pi ^2}{2mL^2}~~. \]</div>
+<p>Les quatre premiers niveaux d’énergie et les entiers qui définissent les états associés sont : </p><div class="equation">\begin{align*} E &amp;= 3E_0 &amp;&amp; (1,1,1) \\ E &amp;= 6E_0 &amp;&amp; (2,1,1)~,~(1,2,1)~,~(1,1,2) \\ E &amp;= 9E_0 &amp;&amp; (2,2,1)~,~(2,1,2)~,~(1,2,2) \\ E &amp;= 11E_0 &amp;&amp; (3,1,1)~,~(1,3,1)~,~(1,1,3) \end{align*}</div>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse38.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="ondulatoire-C.html">← L’atome d’hydrogène</a><a class="apres" href="quantique.html">9. La mécanique quantique →</a></nav>
+</main>
+</div>
+</body>
+</html>

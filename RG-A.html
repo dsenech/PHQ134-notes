@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.A Le principe d’équivalence – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a><ol><li><a aria-current="page" href="RG-A.html"><b>A</b> Le principe d’équivalence</a><ol><li><a href="RG-A.html#referentiels-acceleres-en-mecanique-newtonienne"><b>1</b> Référentiels accélérés en mécanique newtonienne</a></li><li><a href="RG-A.html#principe-dequivalence"><b>2</b> Principe d’équivalence</a></li><li><a href="RG-A.html#effet-doppler-gravitationnel"><b>3</b> Effet Doppler gravitationnel</a></li></ol></li><li><a href="RG-B.html"><b>B</b> La relativité générale et les trous noirs</a><ol><li><a href="RG-B.html#decalage-gravitationnel-dans-la-metrique-de-schwarzschild"><b>1</b> Décalage gravitationnel dans la métrique de Schwarzschild</a></li><li><a href="RG-B.html#trous-noirs"><b>2</b> Trous noirs</a></li><li><a href="RG-B.html#preuves-experimentales-de-la-relativite-generale"><b>3</b> Preuves expérimentales de la relativité générale</a></li></ol></li><li><a href="RG-C.html"><b>C</b> Problèmes</a></li></ol><p class="vue"><a href="RG-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="RG.html">15. La relativité générale</a></p>
+
+<h2 id="le-principe-dequivalence"><span class="num">A</span>   <a id="x92-240000A"></a>Le principe d’équivalence</h2>
+
+                                                                                         
+                                                                                         
+<details class="sous-section" open><summary><h4 id="referentiels-acceleres-en-mecanique-newtonienne"><span class="num">1</span>   <a id="x92-2410001"></a>Référentiels accélérés en mécanique newtonienne</h4></summary>
+<p>En mécanique newtonienne, un référentiel est dit <em>accéléré </em>s’il n’est pas inertiel, c’est-à-dire si son origine ou ses
+axes sont en mouvement accéléré par rapport à un référentiel inertiel. Considérons le cas d’un référentiel
+accéléré <span class="m">\(S_a\)</span> dont les axes ont la même orientation que les axes d’un référentiel inertiel <span class="m">\(S_i\)</span>. L’origine du référentiel <span class="m">\(S_a\)</span> par
+rapport à <span class="m">\(S_i\)</span> est le vecteur <span class="m">\(\rv _0(t)\)</span> et peut dépendre du temps d’une manière quelconque. Un objet en mouvement
+est caractérisé par une position <span class="m">\(\rv _i\)</span> dans le référentiel <span class="m">\(S_i\)</span> et une position <span class="m">\(\rv _a\)</span> dans le référentiel <span class="m">\(S_a\)</span>. Bien sûr,
+</p><div class="equation"><a id="x92-241001r1"></a>\begin{equation} \rv _a = \rv _i - \rv _0(t) \tag{15.1}\end{equation}</div>
+<p>En prenant la dérivée par rapport au temps de cette relation, on trouve </p><div class="equation"><a id="x92-241002r2"></a>\begin{equation} \vv _a = \vv _i - \vv _0(t)~, \tag{15.2}\end{equation}</div>
+<p>où <span class="m">\(\vv _0\)</span> est la vitesse instantanée du référentiel <span class="m">\(S_a\)</span> par rapport à <span class="m">\(S_i\)</span>. Si <span class="m">\(\vv _0\)</span> est constant, c’est que <span class="m">\(S_a\)</span> n’est pas accéléré, mais
+constitue un autre référentiel inertiel. Dans le cas contraire, on peut dériver de nouveau par rapport au temps
+pour trouver l’accélération : </p><div class="equation"><a id="x92-241003r3"></a>\begin{equation} \av _a = \av _i - \av _0(t)~, \tag{15.3}\end{equation}</div>
+<p>où <span class="m">\(\av _0\)</span> est l’accélération de l’origine de <span class="m">\(S_a\)</span> par rapport à <span class="m">\(S_i\)</span>. Par exemple, si un objet est au repos dans <span class="m">\(S_a\)</span> (<span class="m">\(\vv _a=0\)</span>, <span class="m">\(\av _a=0\)</span>), alors son
+accélération par rapport à <span class="m">\(S_i\)</span> est <span class="m">\(\av _i=\av _0\)</span>. Si, au contraire, il est au repos par rapport à <span class="m">\(S_i\)</span> (<span class="m">\(\vv _i=0\)</span>, <span class="m">\(\av _i=0\)</span>), alors son accélération telle que
+mesurée dans <span class="m">\(S_a\)</span> est <span class="m">\(\av _a=-\av _0\)</span>.
+</p><p><span class="marge">Forces d’inertie</span>La première loi de Newton n’est valable que dans un référentiel inertiel. La deuxième aussi
+d’ailleurs, car les lois de forces ne dépendent que des positions et vitesses relatives des particules, ce qui fait que la
+force agissant sur une particule et causée par un autre objet est la même, quel que soit le référentiel utilisé. On
+doit donc écrire </p><div class="equation"><a id="x92-241004r4"></a>\begin{equation} \Fv = m\av _i = m(\av _a+\av _0) \tag{15.4}\end{equation}</div>
+<p>Cependant, dans le but de conserver à la loi de Newton sa validité apparente dans le référentiel <span class="m">\(S_a\)</span>, on définit une
+<em>force d’inertie </em>(ou <em>force fictive</em>, ou <em>pseudo-force</em>) </p><div class="equation"><a id="x92-241005r5"></a>\begin{equation} \Fv _0 = -m\av _0 \tag{15.5}\end{equation}</div>
+<p>et on écrit la deuxième loi sous la forme </p><div class="equation"><a id="x92-241006r6"></a>\begin{equation} \Fv _{\rm r\acute eel} + \Fv _0 = \Fv _{\rm app.} = m\av _a \tag{15.6}\end{equation}</div>
+<p>Nous avons affublé la force <span class="m">\(\Fv \)</span> de l’indice ‘réel’ pour insister sur le fait qu’il s’agit de la force associée aux
+interactions avec d’autres objets, celle qui apparait dans un référentiel inertiel. La force apparente <span class="m">\(\Fv _{\rm app.}\)</span> est la force
+réelle, plus la force d’inertie, telle que ressentie dans un référentiel accéléré. La force d’inertie s’ajoute donc aux
+autres forces dans la loi de Newton. Notons cependant que cette force n’est pas associée à la proximité des autres
+objets (elle ne résulte pas d’une interaction) mais est simplement un artifice du référentiel accéléré
+choisi.
+</p><p>Notons que si les deux référentiels ont les mêmes axes cartésiens, indépendamment de la position ou du temps,
+alors la force d’inertie est la même partout, car <span class="m">\(\av _0\)</span> ne dépend pas de la position, mais uniquement du temps, à la
+rigueur.
+</p>
+<figure class="cote" id="fig-15.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fusee.svg" alt="Figure 15.1 – Un observateur dans une fusée en accélération \(\av _0\) vers le haut ne peut faire la différence entre cette situation et la présence d’un champ gravitationnel \(\gv =-\av _0\) dirigé vers le bas, s’il s’en tient à des expériences ou observations locales." loading="lazy" style="width:10.9em;aspect-ratio:135.144/202.551"><a id="x92-241007r1"></a>
+
+<figcaption><span class="fig-num"> Figure 15.1 – </span><span class="content">Un observateur dans une fusée en accélération <span class="m">\(\av _0\) </span>vers le haut ne peut faire la différence entre cette situation et la présence
+ d’un champ gravitationnel <span class="m">\(\gv =-\av _0\) </span>dirigé vers le bas, s’il s’en tient à des expériences ou observations locales.                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="principe-dequivalence"><span class="num">2</span>   <a id="x92-2420002"></a>Principe d’équivalence</h4></summary>
+<p>Considérons une particule sous l’influence d’un champ gravitationnel <span class="m">\(\gv \)</span>, observée à partir d’un référentiel accéléré.
+La force apparente s’exerçant sur cette particule est </p><div class="equation" id="eq-equiv1"><a id="x92-242001r7"></a>\begin{equation} \Fv _{\rm app.} = m\av _a = m(\gv - \av _0)  \tag{15.7}\end{equation}</div>
+<p>Ceci signifie que l’accélération du référentiel produit le même effet qu’un champ gravitationnel. Un observateur
+qui ne ressent que <span class="m">\(\Fv _{\rm app.}\)</span> ne pourrait affirmer si cette force est causée par un vrai champ gravitationnel ou par le fait
+d’être dans un référentiel accéléré, à moins de savoir a priori qu’il y a une masse importante à proximité! Cette
+impossibilité de distinguer l’effet d’un champ de gravitation d’une force d’inertie a été élevée au rang de principe
+par A. Einstein. C’est le <em>principe d’équivalence </em>:
+</p>
+<div class="boite exergue"><div class="boite-titre">
+</div>
+<p>On ne peut distinguer localement une force d’inertie d’une force gravitationnelle.
+</p>
+</div>
+<p><span class="marge">Masses inertielle vs gravitationnelle</span>L’origine physique de ce principe est que la masse gravitationnelle <span class="m">\(m_g\)</span> – celle qui
+figure dans la formule de gravitation de Newton <span class="m">\(GMm_g/r^2\)</span> – est la même que la masse inertielle <span class="m">\(m_i\)</span>, qui figure dans <span class="m">\(\Fv =m_i\av \)</span>. Plus
+précisément, la constante de Cavendish <span class="m">\(G\)</span> étant universelle, le rapport <span class="m">\(m_i/m_g\)</span> de la masse inertielle à la masse
+gravitationnelle est le même pour tous les objets, en fait pour toutes les particules massives, des particules
+élémentaires aux objets plus complexes. C’est en vertu de cette égalité des deux types de masses que le temps de
+chute des corps est le même, indépendamment de leurs masses ou de leur composition, si on fait abstraction de la
+résistance de l’air.
+</p><p><span class="marge">Expériences sur la chute des corps</span>Plusieurs expériences ont tenté de détecter une différence entre les deux
+masses. Déjà en 1610, Galilée n’a pas détecté de différence observable entre le temps pris par deux boules de
+masses différentes pour descendre un plan incliné sous l’effet de la gravité. Newton, vers 1680, fit une
+expérience similaire, cette fois en mesurant les périodes de pendules de masses et de compositions
+différentes. Il faut souligner ici l’importance de varier la composition des objets étudiés et non pas
+seulement leur masse : il est concevable à priori que la force gravitationnelle dépende aussi de la
+composition chimique, ou nucléaire, des objets. L’expérience la plus célèbre à cet effet est celle menée
+par le physicien hongrois Loránd <span class="nom">Eötvös </span>(1848/1919) en 1908 à l’aide d’une balance à torsion. Il
+arriva à la conclusion que la différence des deux masses est inférieure à une partie sur <span class="m">\(10^9\)</span>. Des reprises
+plus sophistiquées de cette expérience en 1971 et en 1987 ont repoussé cette limite à une partie sur
+<span class="m">\(10^{12}\)</span>.<span class="footnote-mark"><a href="#fn1x20" id="fn1x20-bk"><sup class="textsuperscript">1</sup></a></span><a id="x92-242002f1"></a>
+</p><p><span class="marge">L’expérience MICROSCOPE</span>Enfin, signalons l’expérience <a href="https://fr.wikipedia.org/wiki/MICROSCOPE_(satellite)">MICROSCOPE</a>, effectuée dans un satellite artificiel en orbite
+héliosynchrone.<span class="footnote-mark"><a href="#fn2x20" id="fn2x20-bk"><sup class="textsuperscript">2</sup></a></span><a id="x92-242004f2"></a>
+Dans cette expérience, deux accéléromètres sont utilisés, tous deux composés de deux masses cylindriques
+concentriques. L’un des deux accéléromètres comporte deux masses en platine et sert de référence, alors que
+                                                                                         
+                                                                                         
+l’autre comporte une masse en platine et une en titane. Si le rapport <span class="m">\(m_i/m_g\)</span> dépendait de la composition, alors un
+mouvement relatif des deux masses serait observé à la longue dans l’accéléromètre platine-titane, ce qui n’est pas
+le cas. Cette expérience, conclue en 2018, repousse la limite de <span class="m">\((m_i-m_g)/m_g\)</span> à une partie sur <span class="m">\(2,7\ala {15}\)</span>.
+</p><p><span class="marge">Énoncé du principe d’équivalence</span>Précisons le sens du principe d’équivalence : un observateur disposant d’une
+batterie d’instruments scientifiques dans un espace restreint, isolé du monde extérieur, ne pourrait, par une
+expérience, déterminer s’il est dans un champ gravitationnel ou dans un référentiel accéléré. Le mot ‘localement’
+dans le principe d’équivalence est important, car il existe une différence entre un vrai champ de
+gravitation et une force d’inertie : le champ de gravitation a besoin de sources pour exister. L’observateur
+pourrait faire la différence entre les deux en mesurant comment la force apparente varie finement d’un
+point à un autre et c’est pour cela qu’on le restreint à un espace petit. Par exemple, le champ <span class="m">\(\gv \)</span> autour
+de la Terre pointe vers le centre de la Terre. Aucun référentiel accéléré ne peut produire cet effet
+partout. La force d’inertie ne peut annuler une force gravitationnelle que dans un voisinage assez
+restreint à l’échelle de la planète, par exemple à l’intérieur d’une capsule spatiale en orbite autour de la
+Terre.
+</p><p><span class="marge">Apesanteur</span>On se trouve en état d’<em>apesanteur </em>lorsque l’accélération du référentiel compense exactement le champ
+gravitationnel (<span class="m">\(\av _0=\gv \)</span>). Cette définition peut paraitre arbitraire, mais le fait est qu’une personne en chute libre ne ressent
+pas les effets de la gravité, par exemple les astronautes en orbite autour de la Terre. Par contre, une
+personne sur le «plancher des vaches» ressent une force sur ses pieds (ou sur toute autre partie de
+son corps en contact avec le sol) qui compense exactement la force gravitationnelle. La sensation
+de pesanteur est étroitement liée à cette force normale (on la ressent moins lorsqu’on nage sous
+l’eau).<span class="footnote-mark"><a href="#fn3x20" id="fn3x20-bk"><sup class="textsuperscript">3</sup></a></span><a id="x92-242006f3"></a>
+En somme, la sensation de pesanteur est causée par à peu près toutes les forces <em>sauf </em>la force de gravité,
+affirmation qui peut sembler paradoxale, mais qui demeure néanmoins exacte!
+</p><p>L’entrainement des astronautes en apesanteur se fait souvent à l’intérieur d’avions qui, pendant une fraction de
+minute, suivent une trajectoire parabolique comme celle d’un projectile. Autrement dit, le long de cette trajectoire
+parabolique, les moteurs de l’avion ne font que compenser exactement la force de résistance de l’air agissant sur
+l’avion et le tout suit une trajectoire identique à celle que suivrait l’avion en l’absence d’atmosphère, tous moteurs
+coupés. L’avion constitue alors un référentiel en «chute libre», dont l’accélération est <span class="m">\(\av _0=\gv \)</span> et ses occupants sont en
+état d’apesanteur.
+</p>
+<figure class="cote" id="fig-15.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/dopplergrav.svg" alt="Figure 15.2 – Schéma de l’effet Doppler gravitationnel." loading="lazy" style="width:8.2em;aspect-ratio:78.247/152.669"><a id="x92-242008r2"></a>
+
+<figcaption><span class="fig-num"> Figure 15.2 – </span><span class="content">Schéma de l’effet Doppler gravitationnel.                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="effet-doppler-gravitationnel"><span class="num">3</span>   <a id="x92-2430003"></a>Effet Doppler gravitationnel</h4></summary>
+<p>L’effet Doppler et le principe d’équivalence peuvent nous aider à comprendre comment un champ
+gravitationnel peut affecter l’écoulement du temps. Considérons la figure <a href="#fig-15.2">15.2</a>, qui représente une source
+S qui émet un signal lumineux de fréquence <span class="m">\(f_0\)</span> vers un détecteur D situé à une distance <span class="m">\(L\)</span> plus bas.
+On peut considérer que la source et le détecteur sont en repos relatif, dans le champ gravitationnel
+terrestre <span class="m">\(\gv \)</span>. Selon le principe d’équivalence, cette situation est équivalente à celle d’un laboratoire
+situé dans un référentiel en accélération <span class="m">\(a=g\)</span> vers le haut. Considérons donc cette dernière situation.
+Supposons que le signal lumineux est émis au temps <span class="m">\(t=0\)</span>. Soit <span class="m">\(R\)</span> le référentiel (inertiel) du montage à ce
+moment-là. Comme le montage est accéléré, il n’est plus au repos par rapport à <span class="m">\(R\)</span> l’instant d’après.
+Cependant, la vitesse du montage étant initialement zéro par rapport à <span class="m">\(R\)</span>, elle n’a pas le temps de
+changer beaucoup pendant que le signal lumineux franchit la distance <span class="m">\(L\)</span>, de sorte que le temps nécessaire
+pour franchir cette distance est approximativement <span class="m">\(t = L/c\)</span> et la vitesse du montage (vers le haut) quand le
+détecteur reçoit le signal est <span class="m">\(v=at=aL/c\)</span>. À ce moment-là, le signal lumineux est perçu à une fréquence différente
+(plus grande) en raison de l’effet Doppler habituel. Au premier ordre en <span class="m">\(v/c\)</span>, la fréquence détectée est
+</p><div class="equation"><a id="x92-243001r8"></a>\begin{equation} f = f_0 \left ( 1+\Frac vc \right ) = f_0 \left ( 1+\Frac {aL}{c^2} \right ) \tag{15.8}\end{equation}</div>
+<p>Sur la Terre (<span class="m">\(a=g\)</span>), on devrait donc observer une variation relative de fréquence </p><div class="equation" id="eq-Dopplergrav1"><a id="x92-243002r9"></a>\begin{equation} \left |\frac {\Delta f}f\right | = \frac {gL}{c^2} \tag{15.9}\end{equation}</div>
+<p>Cette variation est positive (<span class="m">\(\Delta f&gt;0\)</span>) si la source est située au-dessus du détecteur (<span class="m">\(L&gt;0\)</span>) et négative dans le cas contraire
+(<span class="m">\(L&lt;0\)</span>).
+</p><p><span class="marge">Expérience de Pound et Rebka</span>Cette variation a été observée expérimentalement par Pound et Rebka (1959) et
+Pound et Snider (1965), en plaçant une source au sous-sol d’une tour de l’Université Harvard et en plaçant le
+détecteur au sommet de la tour (<span class="m">\({22{,}5\,\mathrm{m}}\)</span> plus haut). La variation attendue alors est de </p><div class="equation"><a id="x92-243003r10"></a>\begin{equation} \frac {\Delta f}f = -\frac {{9{,}8\,\mathrm{m/s^2}}\cdot {22{,}5\,\mathrm{m}}}{({3\times 10^{8}\,\mathrm{m/s}})^2} = -2,5\ala {-15} \tag{15.10}\end{equation}</div>
+<p><span class="marge">Prob. <a href="RG-C.html#x94-248004x2">15.2</a></span> Cette différence est minuscule, mais peut être détectée par effet Mössbauer (un effet de résonance de
+rayons gamma émis par des noyaux). Cette différence a été confirmée à 1% près, ce qui constitue
+une preuve convaincante de la validité du principe d’équivalence et, indirectement, de la théorie
+de la relativité générale d’Einstein. Plus généralement, l’effet démontre que le temps s’écoule plus
+lentement dans une région de plus petit potentiel gravitationnel : le photon perd de l’énergie – donc sa
+fréquence diminue – lorsqu’il se dirige vers une zone d’énergie potentielle gravitationnelle plus
+élevée.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242003x2"></a><span class="note-num"><a href="#fn1x20-bk" id="fn1x20">1.</a></span>Voir à cet effet la <a href="https://fr.wikipedia.org/wiki/Principe_d%27équivalence">page wikipédia</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242005x2"></a><span class="note-num"><a href="#fn2x20-bk" id="fn2x20">2.</a></span>Une orbite est héliosynchrone si l’angle entre le plan orbital et la direction du Soleil est constant. Une telle orbite est très proche d’une
+orbite polaire.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242007x2"></a><span class="note-num"><a href="#fn3x20-bk" id="fn3x20">3.</a></span>D’autres facteurs physiologiques sont aussi impliqués, en particulier les mouvements des particules en suspension dans le colimaçon de
+l’oreille interne, responsable de la sensation d’équilibre.</p></aside> 
+                                                   </div> 
+<a id="tailtse74.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="RG.html">← 15. La relativité générale</a><a class="apres" href="RG-B.html">La relativité générale et les trous noirs →</a></nav>
+</main>
+</div>
+</body>
+</html>

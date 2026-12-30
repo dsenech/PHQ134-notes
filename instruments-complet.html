@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13. Accélérateurs et détecteurs – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a><ol><li><a href="#detecteurs-electroniques"><b>A</b> Détecteurs électroniques</a></li><li><a href="#detecteurs-physicochimiques"><b>B</b> Détecteurs physico-chimiques</a><ol><li><a href="#chambre-a-brouillard"><b>1</b> Chambre à brouillard</a></li><li><a href="#chambre-a-bulles"><b>2</b> Chambre à bulles</a></li></ol></li><li><a href="#atlas-un-grand-detecteur-moderne"><b>C</b> ATLAS, un grand détecteur moderne</a></li><li><a href="#les-rayons-cosmiques"><b>D</b> Les rayons cosmiques</a></li><li><a href="#accelerateurs-electrostatiques"><b>E</b> Accélérateurs électrostatiques</a><ol><li><a href="#generateur-van-de-graaff"><b>1</b> Générateur Van de Graaff</a></li><li><a href="#generateur-cockcroftwalton"><b>2</b> Générateur Cockcroft-Walton</a></li></ol></li><li><a href="#cyclotrons-et-synchrotrons"><b>F</b> Cyclotrons et synchrotrons</a><ol><li><a href="#le-cyclotron"><b>1</b> Le cyclotron</a></li><li><a href="#laccelerateur-lineaire"><b>2</b> L’accélérateur linéaire</a></li><li><a href="#le-synchrotron"><b>3</b> Le synchrotron</a></li><li><a href="#les-collisionneurs"><b>4</b> Les collisionneurs</a></li><li><a href="#le-complexe-du-cern"><b>5</b> Le complexe du CERN</a></li></ol></li><li><a href="#problemes11"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="instruments.html">Une page par section</a></p></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="accelerateurs-et-detecteurs"></a><a id="x77-20900013"></a><span class="num">13</span> Accélérateurs et détecteurs</h1>
+
+
+
+<p>Nous avons vu comment le modèle nucléaire de l’atome a été proposé suite à une expérience dans laquelle des
+particules alpha issues d’une source radioactive entraient en collision avec des atomes d’or (expérience de
+Geiger-Marsden). Les particules alpha déviées par les noyaux d’or étaient détectées sur un écran phosphorescent,
+lui-même lu par l’œil humain, et comptées individuellement. Les statistiques de déviation des particules alpha
+constituaient l’essentiel de la mesure effectuée. Ces statistiques, couplées à une prédiction théorique de la section
+efficace associée à ces collisions, ont permis d’inférer la taille de la partie massive de l’atome (le
+noyau).
+</p><p>Cette expérience est le prototype de la plupart des expériences qui ont suivi et qui ont permis de lever le voile sur
+le monde subatomique. Une expérience de physique atomique comporte généralement les éléments
+suivants :
+     </p><ol><li>Une  source  de  projectiles.  Les  plus  simples  sont  naturelles  :  sources  radioactives  ou  rayons
+     cosmiques. Ensuite, on mettra au point des accélérateurs de particules, qui pourront produire un
+     faisceau mono-énergétique de projectiles.
+     </li><li>Un détecteur de particules. La découverte de la radioactivité s’est faite via l’impact des particules <span class="m">\(\alpha \)</span>,
+     <span class="m">\(\b \)</span> et <span class="m">\(\g \)</span> sur une plaque photographique, ou encore sur un écran phosphorescent. La particule détectée
+     doit déposer son énergie dans un matériau, qui réagit soit chimiquement (plaque photographique),
+     soit en émettant de la lumière, ou en émettant un signal électrique.
+     </li><li>Une  interaction.  Le  projectile  doit  interagir  avec  une  cible,  ou  avec  un  autre  projectile.  Cette
+     interaction  est  souvent  l’objet  même  de  l’expérience.  Des  hypothèses  théoriques  dictent  parfois
+     la forme de la section efficace attendue ou la nature des produits de la réaction provoquée par la
+     collision
+     </li><li>Ces  expériences  ont  toujours  un  caractère  statistique.  La  physique  quantique  énonce  des  lois
+     probabilistes,  qui  ne  peuvent  être  testées  ou  confirmées  qu’en  accumulant  des  statistiques
+     suffisantes.</li></ol>
+<p>Les progrès dans notre compréhension du monde subatomique dépendent de notre capacité à contrôler et à
+détecter les particules subatomiques. Dans ce chapitre, nous allons passer en revue quelques techniques visant à
+accomplir ces deux tâches, en nous concentrant sur les plus simples et les plus importantes sur le plan
+historique.
+
+</p>
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch13.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="detecteurs-electroniques"><span class="num">A</span>   <a id="x78-210000A"></a>Détecteurs électroniques</h2></summary>
+
+
+<p>L’une des techniques les plus répandues pour détecter une particule énergétique est basée sur sa capacité
+d’ioniser un ou plusieurs atomes d’un milieu. Cette ionisation rend le milieu conducteur et permet la détection
+d’un courant suite à l’application d’un voltage, ou la variation temporaire d’un champ électrique ayant un effet
+mécanique. Les premiers détecteurs de ce type furent des <em>électromètres</em>, développés notamment par Pierre
+Curie<span class="footnote-mark"><a href="#fn1x18" id="fn1x18-bk"><sup class="textsuperscript">1</sup></a></span><a id="x78-210001f1"></a>
+et Theodor <span class="nom">Wulf </span>(1868/1946). Généralement, l’effet est proportionnel à la cause, donc la mesure de l’instrument
+est proportionnelle au nombre d’ionisations par unité de temps, donc au flux et à l’énergie des particules
+incidentes.
+</p>
+<figure class="dessous" id="fig-13.1"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/avalanche.svg" alt="Figure 13.1 – À gauche : Principe de l’avalanche, ou décharge de Townsend. Une première ionisation causée par un rayonnement ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son énergie. C’est un compteur. [source: wikimedia (adapté).] À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la particule incidente. [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:1154/635"><img src="figs/chambre_ionisation.svg" alt="Figure 13.1 – À gauche : Principe de l’avalanche, ou décharge de Townsend. Une première ionisation causée par un rayonnement ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son énergie. C’est un compteur. [source: wikimedia (adapté).] À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la particule incidente. [source: wikimedia]" loading="lazy" style="width:13.6em;aspect-ratio:539/550">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.1 – </span><span class="content">À gauche : Principe de l’avalanche, ou <em>décharge de Townsend</em>. Une première ionisation causée par un rayonnement
+ ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour
+ qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une
+ décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son
+ énergie. C’est un <em>compteur</em>. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Electron_avalanche.gif">wikimedia</a> (adapté).]</span> À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant
+ pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou
+ \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la
+ particule incidente. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Ionization_chamber.svg">wikimedia</a>]</span>                                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le plus connu parmi les premiers détecteurs de particules est le <em>compteur Geiger </em>ou <em>Geiger-Müller</em>, développé à
+partir de 1908. Il est basé sur le principe de l’avalanche (fig. <a href="#fig-13.1">13.1</a>). Généralement, le détecteur affecte la forme
+d’un cylindre, l’anode étant située le long de l’axe du cylindre et la cathode sur sa périphérie. Le compteur Geiger
+est robuste et simple, mais ne peut pas distinguer les différents types de rayonnement ionisant et
+ne peut pas compter au-delà d’un certain nombre maximal d’évènements par seconde (il y a un
+temps mort minimal entre chaque détection, temps nécessaire pour que le gaz revienne à l’équilibre
+électrique).
+</p><p>Afin de pouvoir mesurer l’énergie de la particule incidente, on a plutôt recours à une chambre d’ionisation
+(fig. <a href="#fig-13.1">13.1</a>), dans laquelle un voltage plus modeste est appliqué, ce qui ne provoque pas d’amplification par
+avalanche. Par contre, la géométrie de la chambre, plus volumineuse, peut permettre à la particule incidente d’y
+perdre toute son énergie par ionisation multiple et donc de produire un signal électrique proportionnel à cette
+énergie perdue.
+</p><p>Les principes du compteur Geiger et de la chambre d’ionisation peuvent être combinés dans un <em>compteur
+proportionnel</em>, qui fonctionne à la base comme une chambre d’ionisation, mais qui comporte une
+petite région, très proche de l’anode, où le champ électrique est suffisamment fort pour permettre
+l’effet avalanche et donc assurer un signal à la fois clair et proportionnel à l’énergie perdue dans la
+chambre.
+</p><p>Un raffinement du compteur proportionnel est la <em>chambre à fils </em>(ou <em>chambre proportionnelle multifilaire</em>), inventée
+par Georges <span class="nom">Charpak </span>en 1968, qui lui a valu le prix Nobel de physique de 1992. Une telle chambre est
+beaucoup plus vaste et permet aussi de différentier spatialement les différentes ionisations, donc de
+reconstruire électroniquement la trajectoire de la particule ionisante qui traverse la chambre. Les chambres
+à fils sont une composante importante des détecteurs de particules complexes depuis les années
+1970.<span class="footnote-mark"><a href="#fn2x18" id="fn2x18-bk"><sup class="textsuperscript">2</sup></a></span><a id="x78-210004f2"></a>
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x78-210002xA"></a><span class="note-num"><a href="#fn1x18-bk" id="fn1x18">1.</a></span>Voir ce <a href="https://lamethodecurie.fr/article23.html">site</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x78-210005xA"></a><span class="note-num"><a href="#fn2x18-bk" id="fn2x18">2.</a></span>Elles ont aussi un analogue solide, les <em>détecteurs à l’état solide</em>, qui sont aux chambres à fils ce que le transistor était à la
+triode. Le milieu gazeux est alors remplacé par un semiconducteur et l’ionisation est remplacée par la création de paires
+électron-trou.</p></aside> 
+                                                                                </div> 
+<a id="tailtse62.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="detecteurs-physicochimiques"><span class="num">B</span>   <a id="x79-211000B"></a>Détecteurs physico-chimiques</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="chambre-a-brouillard"><span class="num">1</span>   <a id="x79-2120001"></a>Chambre à brouillard</h4></summary>
+<p>Un type de détecteur important dans la période 1910-1940 est la chambre à brouillard, ou chambre de Wilson,
+inventée par Charles <span class="nom">Wilson </span>(1869/1959), pour laquelle il reçut le prix Nobel en 1927. Il s’agit en fait du premier
+<em>trajectographe</em>, c’est-à-dire d’un détecteur capable d’imager la trajectoire de la particule. Le principe est le suivant :
+une chambre contenant de la vapeur d’eau (ou d’un mélange eau-alcool) est sujette à une détente soudaine à l’aide
+d’un piston, c’est-à-dire que la pression est abaissée soudainement. Cela refroidit la vapeur et la
+rend <em>métastable </em>: une gouttelette de liquide peut alors se former autour d’un centre de nucléation,
+comme par exemple une poussière ou un ion. Or une particule de haute énergie qui pénètre dans la
+chambre va laisser sur son passage une trainée de molécules ionisées qui vont causer la formation
+d’autant de gouttelettes microscopiques qui forment alors une espèce de collier de perles le long de la
+trajectoire.<span class="footnote-mark"><a href="#fn3x18" id="fn3x18-bk"><sup class="textsuperscript">3</sup></a></span><a id="x79-212001f3"></a>
+</p>
+<figure class="dessous" id="fig-13.2"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/chambre_brouillard.jpg" alt="Figure 13.2 – À gauche : exemple de traces dans une chambre à brouillard. La ligne droite épaisse est la trace d’une particule alpha, peu déviée par le champ magnétique ambiant. Les lignes circulaires pâles sont des trajectoires d’électrons, fortement déviés par le champ magnétique. [source: wikimedia]. À droite : la chambre à bulle Gargamelle, exposée dans le jardin du CERN. [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:806/500"><img src="figs/Gargamelle.jpg" alt="Figure 13.2 – À gauche : exemple de traces dans une chambre à brouillard. La ligne droite épaisse est la trace d’une particule alpha, peu déviée par le champ magnétique ambiant. Les lignes circulaires pâles sont des trajectoires d’électrons, fortement déviés par le champ magnétique. [source: wikimedia]. À droite : la chambre à bulle Gargamelle, exposée dans le jardin du CERN. [source: wikimedia]" loading="lazy" style="width:18.6em;aspect-ratio:2332/1902">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.2 – </span><span class="content">À gauche : exemple de traces dans une chambre à brouillard. La ligne droite épaisse est la trace d’une particule alpha, peu
+ déviée par le champ magnétique ambiant. Les lignes circulaires pâles sont des trajectoires d’électrons, fortement déviés par le champ
+ magnétique. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Alpha_particle_and_electrons_from_a_thorium_rod_in_a_cloud_chamber.jpg">wikimedia</a>]</span>. À droite : la chambre à bulle Gargamelle, exposée dans le jardin du CERN. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:CERN-20060225-24.jpg">wikimedia</a>]</span>      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="chambre-a-bulles"><span class="num">2</span>   <a id="x79-2130002"></a>Chambre à bulles</h4></summary>
+<p>Le principe de la chambre à bulle est l’opposé de celui de la chambre à brouillard : la chambre est remplie de
+liquide et non de gaz; une détente soudaine de la chambre rend ce liquide instable vers l’état gazeux et des bulles
+de gaz sont nucléées autour de molécules ionisées par le passage de particules de haute énergie. La chambre à
+bulle a été inventée en 1952 par Donald A. <span class="nom">Glaser </span>(1926/2013) qui fut récompensé par le prix Nobel en 1960 et
+perfectionnée par Luis <span class="nom">Alvarez </span>(1911/1988), qui reçut le prix Nobel de physique en 1968 en partie en raison de ces
+perfectionnements. La plus grande, surnommée <em>Gargamelle</em>, fut opérée au CERN de 1970 à 1979. Elle permit une
+découverte majeure sur les interactions faibles en 1973 (une découverte indirecte de la particule
+<span class="m">\(Z\)</span>).
+</p><p>Le désavantage des trajectographes physico-chimiques est qu’ils nécessitent un intervalle assez long (de l’ordre de
+la seconde) entre les différentes détections, et que celles-ci doivent être photographiées et ensuite analysées
+par des humains. Tout le processus est donc lourd et peu efficace. Les trajectographes électroniques
+sont beaucoup plus rapides (des milliers d’évènements par seconde) et se prêtent à des analyses
+automatisées.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x79-212002x1"></a><span class="note-num"><a href="#fn3x18-bk" id="fn3x18">3.</a></span>Pour une démonstration de chambre à brouillard, voir cette <a href="https://www.youtube.com/watch?v=ZiscokCGOhs">vidéo</a>.</p></aside> 
+                                          </div> 
+<a id="tailtse63.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="atlas-un-grand-detecteur-moderne"><span class="num">C</span>   <a id="x80-214000C"></a>ATLAS, un grand détecteur moderne</h2></summary>
+
+
+<p>Les détecteurs à grande échelle actuels sont des instruments extrêmement complexes qui comportent plusieurs
+composantes ayant des fonctions différentes. Ils se greffent à des collisionneurs, c’est-à-dire à des accélérateurs
+qui produisent deux faisceaux de particules de sens contraires, de sorte que le détecteur est dans le référentiel du
+centre de masse des particules qui collisionnent. La fig. <a href="#fig-13.3">13.3</a> illustre le plan du détecteur le plus complexe en
+opération actuellement, ATLAS, attaché au LHC, au CERN. Les figures humaines démontrent la
+taille démesurée du détecteur. Globalement, le détecteur affecte la forme d’une boite de conserve
+dont l’axe coïncide avec celui du faisceau de particules. Un fort champ magnétique est appliqué à
+l’ensemble du détecteur, dans le but d’incurver les trajectoires des particules chargées et de permettre
+ainsi une mesure de leur quantité de mouvement. Certaines particules plus pénétrantes, les muons,
+sont détectées dans les couches extérieures. Les trajectographes principaux sont situés très près du
+faisceau.
+</p>
+<figure class="dessous" id="fig-13.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ATLAS.svg" alt="Figure 13.3 – Représentation schématique du détecteur ATLAS, attaché au LHC (CERN). Les différentes composantes numérotées sont : Le détecteur de muons (1); un aimant toroïdal (2) et un solénoïde (3). Le détecteur interne est composé d’un trajectographe de transition (4), d’un trajectographe au silicium (5) et d’un détecteur à pixel (6). De deux calorimètres, l’un à base d’argon liquide (7) et l’autre solide, spécifique aux hadrons (8). [source: wikimedia]" loading="lazy" style="width:32.7em;aspect-ratio:996/611"><a id="x80-214001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 13.3 – </span><span class="content">Représentation schématique du détecteur ATLAS, attaché au LHC (CERN). Les différentes composantes numérotées sont :
+ Le détecteur de muons (1); un aimant toroïdal (2) et un solénoïde (3). Le détecteur interne est composé d’un trajectographe de transition
+ (4), d’un trajectographe au silicium (5) et d’un détecteur à pixel (6). De deux calorimètres, l’un à base d’argon liquide (7) et l’autre solide,
+ spécifique aux hadrons (8).  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:ATLAS_Drawing_with_Labels.svg">wikimedia</a>]</span>                                                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+
+<a id="tailtse64.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="les-rayons-cosmiques"><span class="num">D</span>   <a id="x81-215000D"></a>Les rayons cosmiques</h2></summary>
+
+
+<p>Les premières sources de particules subatomiques furent des échantillons radioactifs. Les sources alpha sont
+mono-énergétiques, c’est-à-dire que les particules alpha qui sont émises ont toujours la même énergie,
+déterminée par la différence d’énergie entre le noyau instable et les deux produits de sa désintégration.
+Les sources bêta ne sont pas mono-énergétiques (voir section <a href="radioactivite-C.html#emission-beta">11.C</a>). Les sources gamma sont aussi
+mono-énergétiques, car elles sont le fruit d’une transition d’un état excité vers l’état fondamental d’un noyau
+produit par désintégration alpha ou bêta.
+</p><p><span class="marge">Découverte des rayons cosmiques</span>Peu après la découverte de la radioactivité, on s’aperçut qu’il y avait de la
+radioactivité partout, en particulier à l’extérieur, dans les villes et les campagnes. En 1909 Theodor Wulf observa
+que la quantité de radioactivité était plus intense au sommet de la tour Eiffel qu’à sa base, ce qui invalidait
+l’hypothèse selon laquelle cette <em>radioactivité naturelle </em>provenait du sol. En 1912, Victor <span class="nom">Hess </span>(1883/1964) fit une
+ascension en ballon à <span class="m">\({5300\,\mathrm{m}}\)</span> d’altitude et confirma que la densité de rayonnement augmente avec l’altitude. Il répéta
+sa mesure lors d’une éclipse solaire, ainsi que la nuit, pour démontrer que le Soleil n’était pas en
+cause dans la plupart des cas. Les rayons provenaient de l’espace et furent appelés <em>rayons cosmiques</em>.
+Hess reçut le prix Nobel de physique en 1936 pour cette découverte marquante. L’étude des rayons
+cosmiques devint rapidement une industrie scientifique dans laquelle plusieurs physiciens se sont
+illustrés.
+</p><p><span class="marge">Rayons primaires et secondaires</span>Les rayons cosmiques sont soit des <em>primaires</em>, issus de l’extérieur
+du système solaire ou du Soleil, soit des <em>secondaires</em>, produits par la collision des primaires sur les
+molécules de l’atmosphère. Parmi les primaires extra-solaires, on compte principalement des protons et
+des noyaux d’éléments légers. Le pourcentage en masse d’hélium (28%) est proche de l’abondance
+primordiale (24%). Les autres noyaux principalement représentés sont le lithium, le béryllium et le
+bore.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="fig-13.1"><span></span>
+                                                                                         
+                                                                                         
+<div class="tabular"> <table><tr><td> <span class="m">\(\mbox {énergie (eV)}\)</span> </td><td> <span class="m">\(\mbox {flux} ({\mathrm{m^{-2}s^{-1}}})\)</span> </td></tr><tr><td> <span class="m">\(10^9 ({1\,\mathrm{GeV}})\)</span> </td><td> <span class="m">\(10^4\)</span></td>
+</tr><tr><td> <span class="m">\(10^{12} ({1\,\mathrm{TeV}})\)</span>  </td><td> <span class="m">\(1\)</span> </td>
+</tr><tr><td> <span class="m">\(10^{16} ({10\,\mathrm{PeV}})\)</span>  </td><td> <span class="m">\(10^{-7} \mtext {(quelques fois par an)}\)</span> </td>
+</tr><tr><td> <span class="m">\(10^{20} ({100\,\mathrm{EeV}})\)</span>  </td><td> <span class="m">\(10^{-15} \mtext {(une fois par siècle)}\)</span> </td>
+</tr></table>                                                                                     </div>
+
+<figcaption><span class="fig-num"> Table 13.1 – </span><span class="content">Flux des rayons cosmiques en fonction de leur énergie.                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+<p>Certains rayons cosmiques peuvent avoir des énergies de loin supérieures à ce que les plus puissants
+accélérateurs contemporains peuvent produire. Le record à ce jour est détenu par la particule surnommée <a href="https://fr.wikipedia.org/wiki/Particule_Oh-My-God"><em>Oh my
+god</em></a>, détectée en 1991, avec une énergie de <span class="m">\({3{,}2\times 10^{20}\,\mathrm{eV}}\)</span>, ce qui correspondrait à un facteur <span class="m">\(\g \)</span> de <span class="m">\(3,2\ala {11}\)</span>. Un photon qui voyagerait dans
+le vide aux côtés de cette particule prendrait une avance de <span class="m">\({1\,\mathrm{cm}}\)</span> en <span class="m">\({215\,000\,\mathrm{ans}}\)</span>.
+</p><p>Avant que les accélérateurs puissants ne soient perfectionnés, les rayons cosmiques furent une source importante
+de particules dans les expériences, même si leur énergie était incontrôlée.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse65.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="accelerateurs-electrostatiques"><span class="num">E</span>   <a id="x82-216000E"></a>Accélérateurs électrostatiques</h2></summary>
+
+
+<p>La façon la plus simple d’accélérer une particule chargée jusqu’à une énergie choisie à l’avance est de la
+soumettre à une différence de potentiel donnée. Pour cela il faut réussir à accumuler une charge
+électrique dans une région donnée afin que cette charge soit la source du champ électrique désiré.
+Deux dispositifs notables ont été inventés à cette fin : le générateur van de Graaff et le générateur
+Cockcroft-Walton.
+</p>
+<figure class="cote" id="fig-13.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Van_de_Graaff.svg" alt="Figure 13.4 – Schéma du générateur Van de Graaff : (1) Sphère creuse portant les charges positives; (2) peigne collecteur agissant sur la courroie et relié à la sphère; (3) poulie supérieure; sections de la courroie chargées positivement (4) et négativement (5); (6) poulie motorisée; (7) électrode inférieure, collectant les charges négatives. [source: wikimedia]" loading="lazy" style="width:13.6em;aspect-ratio:225/363"><a id="x82-216001r4"></a>
+
+<figcaption><span class="fig-num"> Figure 13.4 – </span><span class="content">Schéma du générateur Van de Graaff : (1) Sphère creuse portant les charges positives; (2) peigne collecteur agissant sur
+ la courroie et relié à la sphère; (3) poulie supérieure; sections de la courroie chargées positivement (4) et négativement (5); (6) poulie
+ motorisée; (7) électrode inférieure, collectant les charges négatives. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Van_de_Graaff_generator.svg">wikimedia</a>]</span>                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="generateur-van-de-graaff"><span class="num">1</span>   <a id="x82-2170001"></a>Générateur Van de Graaff</h4></summary>
+<p>Cet appareil fut mis au point par Robert J. <span class="nom">Van de Graaff </span>(1901/1967) en 1927. Son principe repose sur la
+<em>triboélectricité</em>, c’est-à-dire l’électricité statique, le transfert de charge entre deux corps différents qui entrent en
+contact. Une courroie flexible et isolante recueille des charges et est mue entre deux poulies, dont
+l’une est motorisée et effectue le travail nécessaire. Des peignes en mode «corona» (sans contact)
+permettent l’extraction (ou le dépôt) des charges sur la courroie à partir des électrodes. Des charges
+opposées s’accumulent sur les côtés opposés de la courroie. Sur le schéma, le peigne inférieur extrait des
+charges négatives de la surface extérieure de la courroie, qui développe alors une charge positive,
+qui est à son tour extraite par un autre peigne attaché à la sphère supérieure. La charge négative
+nette est alors ramenée par la courroie vers l’électrode inférieure, où elle est extraite par le premier
+peigne, etc. Plus la sphère supérieure est grande, plus la différence de potentiel peut être élevée sans
+que le champ électrique à la surface de cette sphère devienne excessif et cause une décharge du gaz
+environnant.<span class="footnote-mark"><a href="#fn4x18" id="fn4x18-bk"><sup class="textsuperscript">4</sup></a></span><a id="x82-217001f4"></a>
+Le record de différence de potentiel établi est d’environ <span class="m">\({1\times 10^{7}\,\mathrm{V}}\)</span>, pouvant donc accélérer des protons jusqu’à une énergie
+cinétique de <span class="m">\({10\,\mathrm{MeV}}\)</span>. Le générateur Van de Graaff devient accélérateur si un conduit évacué est aménagé entre les deux
+électrodes, de manière à accélérer des particules chargées émises par une source chauffée. L’énergie de cet
+accélérateur peut être doublée en mode <em>tandem</em>, si un ion négatif est accéléré sur la différence de potentiel avant
+de passer au travers d’une mince couche de matériau qui lui enlève des électrons et le transforme
+en ion positif, ce qui lui permet de continuer d’être accéléré sur la même différence de potentiel,
+mais appliquée du milieu du trajet jusqu’à une dernière électrode au même potentiel que l’électrode
+initiale.
+</p>
+<figure class="dessous" id="fig-13.5"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Cockcroft_Walton.svg" alt="Figure 13.5 – À gauche : schéma électrique du générateur de Cockcroft-Walton : Un circuit composé de condensateurs et de redresseurs (diodes) permet de pomper de la charge à l’aide d’une source de courant alternatif, par analogie avec une pompe à eau manuelle. [source: wikimedia] À droite : le générateur Cockcroft-Walton du laboratoire Clarendon à Oxford vers 1950. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:903/398"><img src="figs/Cockcroft_Walton_Clarendon.jpg" alt="Figure 13.5 – À gauche : schéma électrique du générateur de Cockcroft-Walton : Un circuit composé de condensateurs et de redresseurs (diodes) permet de pomper de la charge à l’aide d’une source de courant alternatif, par analogie avec une pompe à eau manuelle. [source: wikimedia] À droite : le générateur Cockcroft-Walton du laboratoire Clarendon à Oxford vers 1950. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:527/667">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.5 – </span><span class="content">À gauche : schéma électrique du générateur de Cockcroft-Walton : Un circuit composé de condensateurs et de redresseurs
+ (diodes) permet de pomper de la charge à l’aide d’une source de courant alternatif, par analogie avec une pompe à eau manuelle.  <span class="source">[source:
+ <a href="https://commons.wikimedia.org/wiki/File:Cockcroft_Walton_voltage_multiplier_circuit.svg">wikimedia</a>]</span> À droite : le générateur Cockcroft-Walton du laboratoire Clarendon à Oxford vers 1950.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Cockcroft-Walton_accelerator_Clarendon_Lab_Oxford.jpg">wikimedia</a>]</span>           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="generateur-cockcroftwalton"><span class="num">2</span>   <a id="x82-2180002"></a>Générateur Cockcroft-Walton</h4></summary>
+<p>Le générateur Cockcroft-Walton, élaboré par John <span class="nom">Cockcroft </span>(1897/1967) et Ernest <span class="nom">Walton </span>(1903/1975) en 1932,
+permit à ses inventeurs de procéder à la première transmutation artificielle d’un élément et leur valut le prix
+Nobel de physique en 1951. Son fonctionnement est simple en principe et ressemble à celui d’une
+pompe à eau munie d’une valve et actionnée dans un mouvement de va-et-vient. Une source de
+courant alternatif est utilisée pour charger le condensateur C1 pendant un demi-cycle, via la diode
+D1. Dans l’autre moitié du cycle, le condensateur C1 ne peut pas se décharger car la diode ne laisse
+passer le courant que dans un sens. Pendant le cycle suivant, C1 va continuer d’être chargé et va
+déborder dans le condensateur C2 via la diode D2, et ainsi de suite jusqu’à ce que tous les condensateurs
+soient chargés. La tension aux bornes de chaque condensateur est la même (<span class="m">\(2V_i\)</span>) et la différence de
+potentiel entre le dernier condensateur et la terre est donc <span class="m">\(2NV_i\)</span>, <span class="m">\(N\)</span> étant le nombre de condensateurs. La
+photo de droite illustre le générateur Cockcroft-Walton installé à Oxford vers 1950 et capable de
+fournir une différence de potentiel de 1,2 million de volts. Ces accélérateurs sont utilisés comme
+premiers stades d’accélération dans des ensembles plus complexes, mais aussi dans des appareils
+relativement courants qui nécessitent une tension élevée (lasers, photocopieurs et même pièges à
+insectes).
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x82-217002x1"></a><span class="note-num"><a href="#fn4x18-bk" id="fn4x18">4.</a></span>Pour de plus amples explications, la page <a href="https://fr.wikipedia.org/wiki/Générateur_de_Van_de_Graaff">wikimedia</a> est excellente.</p></aside> 
+                                          </div> 
+<a id="tailtse66.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="cyclotrons-et-synchrotrons"><span class="num">F</span>   <a id="x83-219000F"></a>Cyclotrons et synchrotrons</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="le-cyclotron"><span class="num">1</span>   <a id="x83-2200001"></a>Le cyclotron</h4></summary>
+<p>En 1931, Ernest <span class="nom">Lawrence </span>(1901/1958) mit au point le <em>cyclotron</em>, un accélérateur de particules basé sur le principe
+suivant (fig. <a href="#fig-13.6">13.6</a>) : Une différence de potentiel alternative d’amplitude <span class="m">\(V\)</span> est établie entre deux électrodes (1 et 2 sur
+le schéma). Les deux électrodes ont la forme d’un hémi-disque et sont plongées dans un champ magnétique <span class="m">\(\Bv \)</span>
+perpendiculaire et constant. Ce champ confère aux particules chargées une trajectoire circulaire, dont le
+rayon augmente avec la vitesse des particules. Cette vitesse augmente à chaque fois que les particules
+franchissent la différence de potentiel, et la polarité est toujours dans le sens d’une accélération si on
+choisit la fréquence de la source de tension comme étant identique à la fréquence de révolution des
+particules dans un champ magnétique. Cette fréquence, appelée <em>fréquence cyclotron</em>, est donnée par
+</p><div class="equation"><a id="x83-220001r1"></a>\begin{equation} \om _c = \frac {qB}{m}~~, \tag{13.1}\end{equation}</div>
+<p><span class="m">\(m\)</span> étant la masse de la particule, <span class="m">\(q\)</span> sa charge, et <span class="m">\(B\)</span> la grandeur du champ magnétique. Cette formule se démontre
+facilement : Comme la vitesse de la particule est perpendiculaire au champ magnétique, la grandeur de la force
+magnétique <span class="m">\(q\vv \times \Bv \)</span> est simplement <span class="m">\(qvB\)</span>. Ceci doit coïncider avec la force centripète nécessaire pour établir la trajectoire
+circulaire, soit <span class="m">\(mv^2/R\)</span>, <span class="m">\(R\)</span> étant le rayon de l’orbite circulaire. La fréquence de révolution étant telle que <span class="m">\(v=\om R\)</span>, on trouve
+</p><div class="equation"><a id="x83-220002r2"></a>\begin{equation} qvB = mv^2/R \implies q\om RB = m\frac {\om ^2 R^2}R \implies qB = m\om ~~, \tag{13.2}\end{equation}</div>
+<p>d’où l’expression de la fréquence cyclotron. Le point essentiel est que cette fréquence est indépendante du rayon <span class="m">\(R\)</span>
+ou de la vitesse <span class="m">\(v\)</span>, et ne dépend que des caractéristiques de la particule et du champ magnétique. Ainsi, au fur
+et à mesure que la particule accélère, son mouvement circulaire reste synchrone avec la source de
+tension alternative et la particule reçoit une poussée dans le bon sens à chaque passage entre les deux
+électrodes.
+</p><p><span class="marge">Échec du principe pour les particules relativistes</span>Le problème avec ce principe est qu’il n’est plus valable quand les
+particules deviennent relativistes. Dans ce cas, comme démontré en page <span class="renvoi-page"><a href="dynamique_relativiste-B.html#x29-63006x1">5.B</a></span>, la fréquence cyclotron devient <span class="m">\(qB/m\g \)</span>, où <span class="m">\(\g \)</span>
+est le facteur de Lorentz. Le cyclotron est donc utile seulement pour les particules «lourdes» comme le proton
+et les porte à des énergies non relativistes. En pratique, le facteur <span class="m">\(\g \)</span> ne doit pas excéder 1,02, ce qui
+correspond à une énergie cinétique d’environ <span class="m">\({18\,\mathrm{MeV}}\)</span> pour des protons. On peut modifier l’appareil pour
+                                                                                         
+                                                                                         
+tenir compte du défaut de synchronicité en changeant la forme des électrodes, spécifiquement en les
+séparant en plusieurs électrodes ayant la forme de boomerangs. On obtient alors ce qu’on appelle un
+<em>synchrocyclotron</em>, dont le plus grand est situé au centre TRIUMF à Vancouver (fig. <a href="#fig-13.6">13.6</a> à droite). L’énergie
+cinétique maximale atteinte par les protons à TRIUMF est de <span class="m">\({520\,\mathrm{MeV}}\)</span>, soit environ la moitié de leur énergie de
+masse.
+</p>
+<figure class="dessous" id="fig-13.6"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/cyclotron.svg" alt="Figure 13.6 – À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver)." loading="lazy" style="width:16.4em;aspect-ratio:150.365/123.936"><img src="figs/triumf.jpg" alt="Figure 13.6 – À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver)." loading="lazy" style="width:16.4em;aspect-ratio:1200/1202">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.6 – </span><span class="content">À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du
+ monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver).           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-13.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/linac.jpg" alt="Figure 13.7 – Vue interne d’un accélérateur linéaire. [source: wikimedia]" loading="lazy" style="width:15.0em;aspect-ratio:900/1200"><a id="x83-220004r7"></a>
+
+<figcaption><span class="fig-num"> Figure 13.7 – </span><span class="content">Vue interne d’un accélérateur linéaire.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:CERN_Linac1.jpg">wikimedia</a>]</span>                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="laccelerateur-lineaire"><span class="num">2</span>   <a id="x83-2210002"></a>L’accélérateur linéaire</h4></summary>
+<p>Une autre manière d’accélérer des particules chargées à l’aide d’une tension alternative, cette fois sans leur
+imposer une trajectoire circulaire, est de les mettre à l’abri du champ électrique quand celui-ci est dans le mauvais
+sens. Ceci peut s’accomplir dans ce qu’on appelle des <em>cavités électromagnétiques</em>, soit des enceintes conductrices
+dans lesquelles se propagent des ondes électromagnétiques dans le spectre des micro-ondes. Voir à cet effet la
+fig. <a href="#fig-13.7">13.7</a>. Un champ électrique oscillant est établi dans une cavité longitudinale au sein de laquelle existent de
+multiples écrans cylindriques (visibles sur la figure) qui servent à écranter les particules du champ
+électrique de la cavité quand il est dans le mauvais sens. Ce dispositif a été inventé par Luis Alvarez
+(mentionné plus haut en relation avec le perfectionnement de la chambre à bulle). Une version plus
+simple de ce dispositif, adéquate pour les électrons, fut inventée à peu près au même moment (vers
+1947) par William W. <span class="nom">Hansen </span>(1909/1949). L’accélérateur linéaire d’électrons le plus puissant jamais
+construit était situé près de Stanford (Californie), au laboratoire SLAC (Stanford Linear Accelerator
+Laboratory) et pouvait produire des électrons de <span class="m">\({50\,\mathrm{GeV}}\)</span>, soit 100 000 fois leur énergie de masse. Les accélérateurs
+linéaires ne sont généralement pas une fin en soi, mais font partie de complexes plus vastes, fournissant
+souvent une accélération intermédiaire entre un accélérateur électrostatique et un synchrotron (voir
+ci-dessous).
+</p>
+<figure class="cote" id="fig-13.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/synchrotron_small.svg" alt="Figure 13.8 – Schéma élémentaire d’un synchrotron. [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:792/612"><a id="x83-221001r8"></a>
+
+<figcaption><span class="fig-num"> Figure 13.8 – </span><span class="content">Schéma élémentaire d’un synchrotron.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Synchrotron.jpg">wikimedia</a>]</span>                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-synchrotron"><span class="num">3</span>   <a id="x83-2220003"></a>Le synchrotron</h4></summary>
+<p>La plupart des accélérateurs modernes pouvant atteindre de très hautes énergies sont des <em>synchrotrons</em>, soit des
+dispositifs composites comportant plusieurs composantes organisées autour d’une cavité quasi-circulaire très
+longue dans laquelle les particules (électrons ou protons) sont accélérées et maintenues dans une orbite
+stable (voir le schéma simplifié de la figure <a href="#fig-13.8">13.8</a>). Les trois principales composantes d’un synchrotron
+sont :
+     </p><ol><li>Des aimants dipolaires, dont le rôle est de dévier les particules. Au sein de l’aimant, les particules
+     suivent un arc de cercle.
+     </li><li>Des  cavités  accélératrices.  Ce  sont  des  accélérateurs  linéaires,  qui  augmentent  l’énergie  des
+     électrons,  ou  du  moins  qui  permettent  de  compenser  les  pertes  dues  au  rayonnement  d’ondes
+     électromagnétiques par ces particules.
+     </li><li>Des aimants quadripolaires, dont le rôle est de focaliser les particules afin que le faisceau de particules
+     ait un diamètre suffisamment petit (typiquement une fraction de millimètre, ou même quelques
+     microns).</li></ol>
+<p>Le synchrotron le plus puissant du monde est le LHC (Large Hadron Collider) en opération au CERN, près
+de Genève. Il peut accélérer des protons à une énergie de <span class="m">\({7\,\mathrm{TeV}}\)</span>, soit environ 7 000 fois leur énergie de
+masse.
+</p><p>Le plus puissant synchrotron à électrons jamais construit fut le LEP (<em>Large Electron-Positron Collider</em>), qui entra en
+service en 1989 et fut démantelé en 2001 pour faire place au LHC dans le même tunnel. Il pouvait accélérer des
+électrons à <span class="m">\({50\,\mathrm{GeV}}\)</span>, tout comme l’accélérateur linéaire de SLAC. L’une des caractéristiques de l’accélération des électrons
+dans un synchrotron est le rayonnement important d’ondes électromagnétiques, ce qui ne se produit pas lors
+d’une accélération linéaire. En fait, plusieurs synchrotrons à électrons sont en opération dans le monde dans le
+but précis de produire un rayonnement électromagnétique intense de haute énergie (des rayons X)
+utilisé dans des expériences situées physiquement en périphérie du synchrotron et qui nécessitent un
+tel rayonnement. Ces synchrotrons dédiés sont habituellement appelés <em>sources de lumière </em>(c’est un
+euphémisme).<span class="footnote-mark"><a href="#fn5x18" id="fn5x18-bk"><sup class="textsuperscript">5</sup></a></span><a id="x83-222004f5"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="les-collisionneurs"><span class="num">4</span>   <a id="x83-2230004"></a>Les collisionneurs</h4></summary>
+<p><span class="marge">Expériences à cible fixe</span>Jusque dans les années 1970 et 1980, les expériences de physique des particules étaient
+effectuées dans le <em>référentiel du laboratoire</em>, c’est-à-dire que des projectiles accélérés entraient en collision
+avec des cibles fixes. L’avantage de cette disposition est que le faisceau n’a pas besoin d’être très
+concentré et que la densité de cibles est très grande. Son immense désavantage est que l’énergie
+                                                                                         
+                                                                                         
+disponible pour créer de nouvelles particules, soit l’énergie totale des réactifs dans le référentiel du
+centre de masse, croit comme la racine carrée de l’énergie du faisceau. Voir à cet effet l’exemple
+<a href="#x83-223002x1">13.1</a>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x83-223001r1"></a>
+<a id="x83-223002x1"></a>
+<p><span class="boite-num">Calcul 13.1</span> Énergie disponible dans le référentiel du centre de masse
+</p>
+</div>
+<p>Supposons un projectile de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E\)</span> (comprenant son énergie de masse), et une cible identique (masse
+<span class="m">\(m\)</span>). Les quadri-impulsions des deux particules sont respectivement <span class="m">\(\pq _1 = (E/c,p,0,0)\)</span> et <span class="m">\(\pq _2 = (mc,0,0,0)\)</span>. La masse invariante de ce système est
+l’invariant </p><div class="equation"><a id="x83-223003r3"></a>\begin{equation} (\pq _1+\pq _2)^2 = \frac 1{c^2}(E+mc^2)^2 - p^2 = \frac {E^2}{c^2} + 2mE + m^2c^2 - p^2 = 2m(E + mc^2) \tag{13.3}\end{equation}</div>
+
+<p>Plaçons-nous maintenant dans le repère du centre de masse (ou du centre d’impulsion). Dans ce repère, la
+quantité de mouvement totale des deux particules est nulle. Par conservation de la quantité de mouvement, après
+la collision, la quantité de mouvement totale de toutes les particules (produites ou non) est aussi nulle. Dans la
+situation de <em>seuil</em>, c’est-à-dire quand cette énergie est tout juste bonne à créer des particules nouvelles, toutes les
+particules ont une énergie cinétique nulle après la collision. La quadri-impulsion totale est alors <span class="m">\((Mc,0,0,0)\)</span>, <span class="m">\(M\)</span>
+étant la masse totale de toutes les particules après la collision. Donc, dans ce référentiel, <span class="m">\(\pq '_1+\pq '_2=(Mc,0,0,0)\)</span>, le prime
+signifiant qu’on devrait considérer les composantes dans le référentiel du centre de masse. Or, comme <span class="m">\((\pq _1+\pq _2)^2\)</span>
+est un invariant, on peut le calculer dans n’importe quel référentiel et obtenir le même résultat,
+donc en particulier dans le référentiel initial (le laboratoire). Le calcul de l’invariant donne donc
+</p><div class="equation"><a id="x83-223004r4"></a>\begin{equation} M^2c^2 = (\pq '_1+\pq '_2)^2 = (\pq _1+\pq _2)^2 = 2m(E + mc^2) \tag{13.4}\end{equation}</div>
+
+<p>Donc <span class="m">\(M\)</span> croit bien comme la racine carrée de <span class="m">\(E\)</span>, comme annoncé. Cette propriété n’est manifeste que quand
+<span class="m">\(E\gg mc^2\)</span>.
+</p><p>Par contre, si <span class="m">\(E'\)</span> désigne l’énergie du projectile dans le référentiel du centre de masse, alors la cible (identique par
+hypothèse) a exactement la même énergie et la quadri-impulsion totale est simplement <span class="m">\((2E'/c,0,0,0)\)</span>, ce qui mène directement
+à la relation <span class="m">\(2E' = Mc^2\)</span>. Dans ce référentiel, la masse des produits augmente linéairement avec l’énergie <span class="m">\(E'\)</span> du
+faisceau.
+</p>
+</div>
+<p><span class="marge">Collisionneurs</span>Pour pallier ce problème, on s’efforça de construire des <em>collisionneurs</em>, soit des instruments qui
+accélèrent deux faisceaux en sens opposés, qui entrent en collision en un point donné autour duquel on aménage
+un détecteur. Le laboratoire et le détecteur sont alors dans le référentiel du centre de masse des deux faisceaux. La
+difficulté technique consiste à contrôler les faisceaux assez bien pour les concentrer en une région très petite au
+point de collision, afin d’avoir un flux de particules suffisant pour produire une quantité appréciable de collisions
+par seconde. Il faut aussi que les faisceaux se croisent effectivement. Dans un collisionneur comme
+le LHC (voir ci-dessous), la largeur de chaque faisceau au point de collision n’est que de quelques
+microns, une prouesse technique remarquable, surtout si on tient compte du fait que les particules
+de chaque faisceau se déplacent pratiquement à la vitesse de la lumière sur une circonférence de
+<span class="m">\({27\,\mathrm{km}}\)</span>.
+                                                                                         
+                                                                                         
+</p><p><span class="marge">Course à l’énergie</span>La figure <a href="#fig-13.9">13.9</a> résume l’évolution de l’énergie maximale atteinte par les accélérateurs depuis
+1930. Chaque type d’appareil finit par plafonner, mais il est relayé par une nouvelle technologie, de sorte que
+l’énergie a été multipliée par environ dix tous les huit ans pendant un demi-siècle. Depuis les années 1990, la
+croissance ralentit considérablement : le cout et la taille des installations (le LHC a une circonférence de <span class="m">\({27\,\mathrm{km}}\)</span>) en sont
+les principaux facteurs limitants.
+</p>
+<figure class="dessous" id="fig-13.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/accelerateurs_annees.svg" alt="Figure 13.9 – Énergie maximale atteinte par différents accélérateurs de particules en fonction de l’année de leur mise en service (ou de l’atteinte de l’énergie indiquée). Pour les accélérateurs à cible fixe, l’énergie indiquée est l’énergie cinétique du faisceau; pour les collisionneurs, c’est l’énergie totale \(\sqrt {s}\) dans le référentiel du centre d’impulsion. La droite pointillée correspond à une augmentation d’un facteur 10 tous les 8 ans." loading="lazy" style="width:32.7em;aspect-ratio:396.85/255.118"><a id="x83-223005r9"></a>
+
+<figcaption><span class="fig-num"> Figure 13.9 – </span><span class="content">Énergie maximale atteinte par différents accélérateurs de particules en fonction de l’année de leur mise en service (ou
+ de l’atteinte de l’énergie indiquée). Pour les accélérateurs à cible fixe, l’énergie indiquée est l’énergie cinétique du faisceau; pour les
+ collisionneurs, c’est l’énergie totale <span class="m">\(\sqrt {s}\) </span>dans le référentiel du centre d’impulsion. La droite pointillée correspond à une augmentation d’un
+ facteur 10 tous les 8 ans.                                                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-13.10"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Cern-accelerator-complex.png" alt="Figure 13.10 – Schéma du complexe d’accélérateurs de particules du CERN. [source: CERN]." loading="lazy" style="width:100%;aspect-ratio:2560/1344"><a id="x83-223006r10"></a>
+
+<figcaption><span class="fig-num"> Figure 13.10 – </span><span class="content">Schéma du complexe d’accélérateurs de particules du CERN. <span class="source">[source: <a href="https://cds.cern.ch/images/CERN-GRAPHICS-2022-001-1">CERN</a>]</span>.                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-complexe-du-cern"><span class="num">5</span>   <a id="x83-2240005"></a>Le complexe du CERN</h4></summary>
+<p>Le CERN (Conseil européen pour la recherche nucléaire) est une organisation internationale visant à
+fournir à de grandes équipes de recherche des installations (accélérateurs et détecteurs) pour la
+recherche de pointe en physique des particules. L’appareil central de l’organisation est le LHC, un
+collisionneur de protons (proton contre proton) en opération depuis 2010, construit dans un tunnel
+circulaire de <span class="m">\({27\,\mathrm{km}}\)</span> de circonférence. Le LHC accélère des protons jusqu’à <span class="m">\({7\,\mathrm{TeV}}\)</span> d’énergie, mais ne peut pas le
+faire à partir de zéro : il y a une chaine d’accélérations produites par des instruments différents,
+chacun recevant les protons d’un instrument inférieur en énergie et les injectant dans l’instrument
+suivant :
+     </p><ol><li>Le Linac4 accélère des ions hydrogène négatifs (H<span class="m">\(^-\)</span>) à <span class="m">\({160\,\mathrm{MeV}}\)</span>, qui sont ensuite dépouillés de leurs électrons
+     pour être injectés dans le PSB.
+     </li><li>Le PSB (proton synchrotron booster) reçoit les protons du Linac4 et les accélère jusqu’à <span class="m">\({2\,\mathrm{GeV}}\)</span> pour les
+     injecter dans le PS.
+     </li><li>Le PS (proton synchrotron), inauguré en 1959, accélère des protons jusqu’à <span class="m">\({28\,\mathrm{GeV}}\)</span>. Autrefois autonome, il
+     alimente maintenant le SPS.
+     </li><li>Le  SPS  (super  proton  synchrotron)  accélère  des  protons  jusqu’à  <span class="m">\({450\,\mathrm{GeV}}\)</span>.  Autrefois  autonome,  il  sert
+     maintenant d’injecteur au LHC.
+     </li><li>Le LHC reçoit des protons du SPS et les accélère jusqu’à <span class="m">\({7\,\mathrm{TeV}}\)</span>.</li></ol>
+<p>Le LHC comporte 4 expériences, ou détecteurs : ATLAS, LHCb, ALICE et CMS. Le CERN comporte
+aussi d’autres instruments qui ne sont pas directement utiles au LHC, par exemple pour étudier les
+neutrinos.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les détecteurs électroniques reposent tous sur l’ionisation produite par le passage d’une particule
+     chargée dans un milieu. Le compteur Geiger-Müller exploite l’avalanche et se contente de compter;
+     la chambre d’ionisation, à plus bas voltage, fournit un signal proportionnel à l’énergie perdue; le
+     compteur proportionnel combine les deux principes.
+     </li><li>La chambre à fils de Charpak (1968), et son analogue solide à semiconducteur, ajoutent la résolution
+     spatiale et permettent de reconstruire électroniquement les trajectoires.
+     </li><li>Les détecteurs physico-chimiques – chambre à brouillard de Wilson et chambre à bulles de Glaser
+     – rendent la trajectoire elle-même visible, par condensation ou par ébullition le long de la trace. Ce
+     sont les premiers trajectographes, mais ils sont lents et exigent une analyse photographique.
+     </li><li>Un grand détecteur moderne comme ATLAS combine ces principes en couches concentriques autour
+     du faisceau : trajectographes internes, calorimètres, puis détecteur de muons à l’extérieur, le tout
+     plongé dans un champ magnétique qui courbe les trajectoires et permet de mesurer les quantités de
+     mouvement.
+     </li><li>Les <em>rayons cosmiques  </em>constituent une source naturelle de particules dont les énergies dépassent
+     de  loin  celles  des  accélérateurs,  mais  avec  un  flux  qui  décroit  très  rapidement  avec  l’énergie
+     (tableau <a href="#fig-13.1">13.1</a>).
+     </li><li>Les  accélérateurs  électrostatiques  (Van  de  Graaff,  Cockcroft-Walton)  sont  limités  par  la  tension
+     maximale qu’on peut maintenir; ils servent aujourd’hui de premiers étages.
+     </li><li>Le <em>cyclotron </em>contourne cette limite en accélérant les particules à répétition, la fréquence cyclotron
+     <span class="m">\(qB/m\)</span>  étant  indépendante  du  rayon  de  l’orbite.  Ce  principe  échoue  dès  que  les  particules  deviennent
+     relativistes, car cette fréquence devient <span class="m">\(qB/m\g \)</span> : d’où le synchrocyclotron, l’accélérateur linéaire et surtout
+     le <em>synchrotron</em>, dans lequel le champ magnétique croit avec l’énergie.
+     </li><li>Les <em>collisionneurs </em>ont supplanté les expériences à cible fixe, pour lesquelles l’énergie disponible dans
+     le référentiel du centre d’impulsion ne croit que comme la racine carrée de l’énergie du faisceau. Le
+     complexe du CERN, qui culmine avec le LHC, illustre la chaine d’accélérateurs successifs nécessaire
+     pour atteindre les plus hautes énergies.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x83-222005x3"></a><span class="note-num"><a href="#fn5x18-bk" id="fn5x18">5.</a></span>Voir la liste des principales installations <a href="https://en.wikipedia.org/wiki/List_of_synchrotron_radiation_facilities">ici</a>.</p></aside> 
+                                                          </div> 
+<a id="tailtse67.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes11"><span class="num">G</span>   <a id="x84-225000G"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x84-225001r1"></a>
+<a id="x84-225002x1"></a>
+<p><span class="boite-num">Problème 13.1</span> Effet Tchérenkov
+</p>
+</div>
+<p>Une particule peut se déplacer plus vite que la lumière dans un milieu d’indice de réfraction <span class="m">\(n&gt;1\)</span>. Dans ce cas, il se
+produit un phénomène semblable au franchissement du mur du son par un avion supersonique (voir figure) : une
+onde de choc lumineuse se propage à un certain angle <span class="m">\(\theta \)</span> par rapport à la direction de la vitesse <span class="m">\(\vv \)</span> de la
+particule. Cette onde de choc est l’enveloppe des fronts d’ondes sphériques successifs émanant de
+la particule; ceux-ci prennent de l’expansion à une vitesse <span class="m">\(c/n\)</span>, alors que la particule se déplace plus
+rapidement encore (<span class="m">\(v&gt;c/n\)</span>). Trouvez la relation entre <span class="m">\(\theta \)</span>, <span class="m">\(v=|\vv |\)</span> et l’indice de réfraction <span class="m">\(n\)</span>. Il s’agit de <em>l’effet Tchérenkov</em>,
+responsable de la lumière bleue qu’on peut observer à proximité d’un réacteur nucléaire immergé dans
+l’eau.
+</p>
+</div>
+<div class="figure-nc">
+<img src="figs/tcherenkov.svg" alt="Figure" loading="lazy" style="width:17.3em;aspect-ratio:200.5/163.765">
+
+</div>
+<details class="solution"><summary>Solution</summary>
+<p>Considérons le triangle rectangle illustré sur la figure, en supposant qu’un temps <span class="m">\(t\)</span> s’est écoulé entre l’émission du
+front d’onde en rouge et la position actuelle de la particule (le sommet du cône). Le rayon du front d’onde
+est <span class="m">\(ct/n\)</span>, alors que la distance entre le centre de ce front d’onde et la position de la particule est <span class="m">\(vt\)</span>. Donc
+<span class="m">\(\cos \t = c/vn = 1/\beta n\)</span>.
+</p>
+</details>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse68.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="fission_fusion-complet.html">← 12. Fission et fusion</a><a class="apres" href="subatomique-complet.html">14. Les particules subatomiques →</a></nav>
+</main>
+</div>
+</body>
+</html>

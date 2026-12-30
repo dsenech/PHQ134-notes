@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.E Effet Doppler – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a><ol><li><a href="Lorentz-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="Lorentz-B.html"><b>B</b> Espace-temps et intervalle</a><ol><li><a href="Lorentz-B.html#espacetemps"><b>1</b> Espace-temps</a></li><li><a href="Lorentz-B.html#rapidite"><b>2</b> Rapidité</a></li><li><a href="Lorentz-B.html#intervalle"><b>3</b> Intervalle</a></li></ol></li><li><a href="Lorentz-C.html"><b>C</b> Contraction des longueurs et dilatation du temps</a><ol><li><a href="Lorentz-C.html#contraction-des-longueurs"><b>1</b> Contraction des longueurs</a></li><li><a href="Lorentz-C.html#dilatation-du-temps"><b>2</b> Dilatation du temps</a></li><li><a href="Lorentz-C.html#paradoxe-des-jumeaux"><b>3</b> Paradoxe des jumeaux</a></li></ol></li><li><a href="Lorentz-D.html"><b>D</b> Transformation des vitesses</a></li><li><a aria-current="page" href="Lorentz-E.html"><b>E</b> Effet Doppler</a><ol><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-source-en-mouvement"><b>1</b> Effet Doppler non relativiste : source en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-observateur-en-mouvement"><b>2</b> Effet Doppler non relativiste : observateur en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-relativiste"><b>3</b> Effet Doppler relativiste</a></li><li><a href="Lorentz-E.html#effet-doppler-transverse"><b>4</b> Effet Doppler transverse</a></li></ol></li><li><a href="Lorentz-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="Lorentz-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Lorentz.html">3. La transformation de Lorentz</a></p>
+
+<h2 id="effet-doppler"><span class="num">E</span>   <a id="x20-38000E"></a>Effet Doppler</h2>
+
+<details class="sous-section" open><summary><h4 id="effet-doppler-non-relativiste-source-en-mouvement"><span class="num">1</span>   <a id="x20-390001"></a>Effet Doppler non relativiste : source en mouvement</h4></summary>
+<p>Considérons une source d’impulsions (lumineuses ou sonores) se déplaçant à une vitesse <span class="m">\(v\)</span> vers la droite et un
+observateur au repos, à droite de la source (voir figure). Supposons ici que l’onde se déplace dans un milieu (l’air,
+pour le son) à une vitesse <span class="m">\(w\)</span> et que l’observateur est au repos par rapport à ce milieu. L’onde est émise par la source
+à une fréquence <span class="m">\(f_0\)</span>. La fréquence <span class="m">\(f\)</span> à laquelle les impulsions sont recueillies par l’observateur est différente :
+</p><div class="equation" id="eq-Doppler1"><a id="x20-39001r48"></a>\begin{equation} f = \frac {f_0}{1-v/w}  \tag{3.48}\end{equation}</div>
+<p>C’est l’<em>effet Doppler </em>pour une source en mouvement, découvert indépendamment par Christian <span class="nom">Doppler</span>
+(1803/1853) en 1842 et Hippolyte Fizeau en 1848.
+</p><p>Rappelons comment on démontre cette formule. La distance entre deux impulsions (ou deux fronts
+d’onde) dans le milieu est <span class="m">\(L=(w-v)T_0\)</span>, où <span class="m">\(T_0\)</span> est l’intervalle de temps entre l’émission de deux impulsions par la
+source. L’intervalle de temps entre deux réceptions par l’observateur est <span class="m">\(T=L/w\)</span>. Comme <span class="m">\(f=1/T\)</span> et <span class="m">\(f_0=1/T_0\)</span>, on trouve
+</p><div class="equation"><a id="x20-39002r49"></a>\begin{equation} f = \frac 1T = \frac wL = \frac w{(w-v)T_0} = \frac {f_0}{1-v/w} \tag{3.49}\end{equation}</div>
+<p>Autrement dit, la fréquence du signal est plus élevée quand la source se dirige vers l’observateur et plus faible
+quand elle s’en éloigne. </p><figure class="cote" id="fig-3.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Doppler.svg" alt="Figure 3.5 – Schéma de l’effet Doppler non relativiste. En (A), la source est en mouvement alors qu’en (B), c’est l’observateur qui est en mouvement. Dans les deux cas le milieu de propagation est au repos. Le signal se propage à la vitesse \(w\) vers la droite. Le signe de \(v\) est positif tel qu’illustré." loading="lazy" style="width:19.1em;aspect-ratio:373.287/277.968"><a id="x20-39003r5"></a>
+
+<figcaption><span class="fig-num"> Figure 3.5 – </span><span class="content">Schéma de l’effet Doppler non relativiste. En (A), la source est en mouvement alors qu’en (B), c’est l’observateur qui est en
+ mouvement. Dans les deux cas le milieu de propagation est au repos. Le signal se propage à la vitesse <span class="m">\(w\) </span>vers la droite. Le signe de <span class="m">\(v\) </span>est
+ positif tel qu’illustré.                                                                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="effet-doppler-non-relativiste-observateur-en-mouvement"><span class="num">2</span>   <a id="x20-400002"></a>Effet Doppler non relativiste : observateur en mouvement</h4></summary>
+<p>Considérons maintenant une source au repos par rapport au milieu de propagation du signal et un observateur
+qui se dirige vers la gauche à une vitesse <span class="m">\(v\)</span>. La fréquence perçue par l’observateur est maintenant
+</p><div class="equation" id="eq-Doppler2"><a id="x20-40001r50"></a>\begin{equation} f = f_0 \left ( 1+\frac vw \right )  \tag{3.50}\end{equation}</div>
+<p>Rappelons encore une fois la démonstration de cette formule : la distance <span class="m">\(L\)</span> entre deux impulsions est <span class="m">\(L=w T_0\)</span>, mais le
+temps <span class="m">\(T\)</span> écoulé entre deux réceptions par l’observateur est tel que <span class="m">\(L=(w+v)T\)</span>. Donc </p><div class="equation"><a id="x20-40002r51"></a>\begin{equation} f = \frac 1T = \frac {w+v}L = \frac {w+v}{w T_0} = f_0 \left ( 1+\frac vw \right ) \tag{3.51}\end{equation}</div>
+<p>Encore une fois, la fréquence apparait plus élevée à l’observateur qui s’approche de la source et moins élevée à
+celui qui s’en éloigne.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="effet-doppler-relativiste"><span class="num">3</span>   <a id="x20-410003"></a>Effet Doppler relativiste</h4></summary>
+<p>Les deux formules (<a href="#eq-Doppler1">3.48</a>) et (<a href="#eq-Doppler2">3.50</a>) sont différentes, ce qui signifie qu’on peut distinguer une source en mouvement
+d’un observateur en mouvement. La raison est qu’il existe un référentiel préférentiel, celui du milieu de
+propagation. Or, la théorie de la relativité part du principe qu’un tel référentiel (celui de l’éther) n’existe pas pour
+la lumière. Les formules (<a href="#eq-Doppler1">3.48</a>) et (<a href="#eq-Doppler2">3.50</a>) doivent donc être fausses pour la lumière se propageant dans
+le vide! En fait, la formule relativiste correcte pour l’effet Doppler de la lumière dans le vide est
+</p><div class="equation" id="eq-eq-Doppler3"><a id="x20-41001r52"></a>\begin{equation} f = f_0 \sqrt {\frac {1+v/c}{1-v/c}} \tag{3.52}\end{equation}</div>
+<p>Cette formule coïncide avec la moyenne géométrique de (<a href="#eq-Doppler1">3.48</a>) et (<a href="#eq-Doppler2">3.50</a>) pour <span class="m">\(w=c\)</span>. La démonstration est simple. On
+peut reprendre le raisonnement qui a mené à l’éq. (<a href="#eq-Doppler1">3.48</a>), sauf que la période <span class="m">\(T_0\)</span> doit être remplacée par la période
+mesurée dans le référentiel de l’observateur, c’est-à-dire <span class="m">\(T_0 \g &gt; T_0\)</span>, en raison de la dilatation du temps. Le résultat est donc
+</p><div class="equation"><a id="x20-41002r53"></a>\begin{equation} f = \frac 1T = \frac cL = \frac c{(c-v)T_0\g } = \frac {f_0}{1-v/c}\sqrt {1-v^2/c^2} = f_0 \sqrt {\frac {1+v/c}{1-v/c}} \tag{3.53}\end{equation}</div>
+<p>On pourrait également reprendre le raisonnement qui a mené à la formule (<a href="#eq-Doppler2">3.50</a>), sauf que la période <span class="m">\(T\)</span> devrait être
+remplacée par la période telle que perçue par l’observateur en mouvement, soit <span class="m">\(T/\g \)</span>, et on obtient alors
+</p><div class="equation"><a id="x20-41003r54"></a>\begin{equation} f = \frac 1{T/\g } = \frac {c+v}{L/\g } = f_0 \frac {1+v/c}{\sqrt {1-v^2/c^2}} = f_0 \sqrt {\frac {1+v/c}{1-v/c}} \tag{3.54}\end{equation}</div>
+<p>et donc le même résultat s’obtient que l’on considère la source en mouvement et l’observateur immobile, ou bien
+la source au repos et l’observateur en mouvement.
+</p><p>Remarquons que les formules (<a href="#eq-Doppler1">3.48</a>), (<a href="#eq-Doppler2">3.50</a>) et (<a href="#eq-eq-Doppler3">3.52</a>) sont en accord à l’ordre <span class="m">\(v/c\)</span>, mais que des différences apparaissent
+à l’ordre <span class="m">\((v/c)^2\)</span> : </p><div class="equation"><a id="x20-41004r55"></a>\begin{equation}\begin{split} \frac 1{1-v/c} &amp;= 1 + \frac vc + \left ( \frac vc \right )^2 + \cdots \\ {1 + v/c} &amp;= 1 + \frac vc \mtext {(exact)} \\ \sqrt {\frac {1+v/c}{1-v/c}} &amp;= 1 + \frac vc + \hf \left ( \frac vc \right )^2 + \cdots \end{split}\tag{3.55}\end{equation}</div>
+</details><details class="sous-section" open><summary><h4 id="effet-doppler-transverse"><span class="num">4</span>   <a id="x20-420004"></a>Effet Doppler transverse</h4></summary>
+<p>La relativité amène un effet Doppler supplémentaire, dit <em>transverse</em>, qui se manifeste quand la source se déplace
+perpendiculairement à la direction de propagation de l’onde. Comme la lumière se propage dans une direction
+perpendiculaire à la vitesse de la source, les longueurs dans la direction de propagation ne sont pas affectées par la
+transformation de Lorentz. La seule contribution au décalage des fréquences provient donc de la dilatation du
+temps, c’est-à-dire de la différence entre la fréquence observée de la source et sa fréquence intrinsèque :
+</p><div class="equation" id="eq-eq-DopplerTrans"><a id="x20-42001r56"></a>\begin{equation} f = f_0 \sqrt {1-v^2/c^2} ~~. \tag{3.56}\end{equation}</div>
+<p>Mesurer l’effet Doppler transverse revient donc à mesurer la dilatation du temps. C’est ce que parvint à accomplir
+l’expérience de Ives-Stilwell, réalisée en 1938, à l’aide de mesures précises du décalage des raies d’émission de
+l’hydrogène causées par une vitesse contrôlée des atome d’hydrogène dans la direction transverse au
+faisceau.<span class="footnote-mark"><a href="#fn5x6" id="fn5x6-bk"><sup class="textsuperscript">5</sup></a></span><a id="x20-42002f5"></a>
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>La transformation de Lorentz (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>), et son inverse (<a href="Lorentz-A.html#eq-Lorentz2">3.12</a>), découle de trois exigences : la linéarité,
+     l’invariance des coordonnées transverses et l’invariance de la vitesse de la lumière. Elle redonne la
+     transformation de Galilée dans la limite <span class="m">\(V/c\to 0\)</span> et fait du temps une coordonnée qui dépend du référentiel.
+     </li><li>En  introduisant  la  <em>rapidité  </em><span class="m">\(\eta \)</span>  définie  par  <span class="m">\(\tanh \eta =V/c\)</span>,  la  transformation  prend  la  forme (<a href="Lorentz-B.html#eq-Lorentz3">3.17</a>),  formellement
+     identique  à  une  rotation (<a href="Lorentz-B.html#eq-rota4">3.18</a>)  mais  avec  des  fonctions  hyperboliques  :  l’espace-temps  est
+     pseudo-euclidien. Les rapidités, contrairement aux vitesses, s’additionnent simplement.
+     </li><li>L’<em>intervalle</em> (<a href="Lorentz-B.html#eq-eq-intervalle">3.26</a>) entre deux évènements est le même dans tous les référentiels. Son signe distingue
+     les intervalles de genre temps, de genre lumière et de genre espace, ces derniers définissant <em>l’ailleurs</em>,
+     dont l’ordre temporel dépend de l’observateur.
+     </li><li>Les longueurs se contractent dans la direction du mouvement (<a href="Lorentz-C.html#eq-contractionL">3.32</a>) et les durées se dilatent (<a href="Lorentz-C.html#eq-dilatT">3.35</a>).
+     La désintégration des muons atmosphériques en est la vérification la plus directe. Le paradoxe des
+     jumeaux se résout en remarquant qu’un seul des deux jumeaux change de référentiel.
+     </li><li>La loi de transformation des vitesses (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) remplace la règle galiléenne et garantit qu’un objet se
+     déplaçant à la vitesse <span class="m">\(c\)</span> le fait dans tous les référentiels.
+     </li><li>L’effet                  Doppler                  relativiste (<a href="#eq-eq-Doppler3">3.52</a>)                  est                  la                  moyenne
+     géométrique des deux formules non relativistes (<a href="#eq-Doppler1">3.48</a>) et (<a href="#eq-Doppler2">3.50</a>), qui distinguaient le mouvement de
+                                                                                         
+                                                                                         
+     la source de celui de l’observateur. Cette distinction disparait en relativité : seule la vitesse relative
+     compte.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x20-42003x4"></a><span class="note-num"><a href="#fn5x6-bk" id="fn5x6">5.</a></span>H. E. Ives and G. R. Stilwell, <em>An Experimental Study of the Rate of a Moving Atomic Clock</em>, <a href="https://opg.optica.org/josa/fulltext.cfm?uri=josa-28-7-215">J. Opt. Soc. Am. 28, 215 (1938)</a>. Voir aussi
+<a href="https://fr.wikipedia.org/wiki/Expérience_d&#x27;Ives-Stilwell">wikipédia</a>.</p></aside> 
+                                                                                  </div> 
+<a id="tailtse14.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Lorentz-D.html">← Transformation des vitesses</a><a class="apres" href="Lorentz-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

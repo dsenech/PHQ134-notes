@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16.A Rotations – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a><ol><li><a aria-current="page" href="annexes-A.html"><b>A</b> Rotations</a></li><li><a href="annexes-B.html"><b>B</b> Algèbre linéaire : opérateurs et matrices</a></li><li><a href="annexes-C.html"><b>C</b> L’alphabet grec</a></li></ol><p class="vue"><a href="annexes-complet.html">Tout le chapitre sur une page</a></p></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="annexes.html">16. Annexes</a></p>
+
+<h2 id="rotations"><span class="num">A</span>   <a id="x96-250000A"></a>Rotations</h2>
+<p>Il arrive souvent qu’un problème tridimensionnel soit plus facile à étudier en utilisant successivement
+plus d’une base de vecteurs unitaires, reliées entre elles par des rotations. L’exemple le plus simple
+d’un tel changement de base est fourni par une rotation des axes <span class="m">\(x\)</span> et <span class="m">\(y\)</span> d’un angle <span class="m">\(\t \)</span> autour de l’axe <span class="m">\(z\)</span>.
+D’après la figure <a href="#fig-16.1">16.1</a>, la relation entre les vecteurs de base après et avant la rotation est la suivante :
+</p><div class="equation" id="eq-rota1"><a id="x96-250001r1"></a>\begin{equation} \begin{aligned} \xh ' &amp;= \phantom {-}\xh \cos \t + \yh \sin \t \\ \yh ' &amp;= -\xh \sin \t + \yh \cos \t \\ \zh ' &amp;= \phantom {-}\zh \end{aligned}\tag{16.1}\end{equation}</div>
+<figure class="cote" id="fig-16.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/rotation.svg" alt="Figure 16.1 – Rotation des axes cartésiens d’un angle \(\t \) autour de l’axe \(z\)." loading="lazy" style="width:19.1em;aspect-ratio:214.61/159.8"><a id="x96-250002r1"></a>
+
+<figcaption><span class="fig-num"> Figure 16.1 – </span><span class="content">Rotation des axes cartésiens d’un angle <span class="m">\(\t \) </span>autour de l’axe <span class="m">\(z\)</span>.                                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Un vecteur <span class="m">\(\Av \)</span> quelconque peut s’exprimer soit dans une base, soit dans l’autre : </p><div class="equation"><a id="x96-250003r2"></a>\begin{equation} \Av = A_x\xh + A_y\yh + A_z\zh = A_x'\xh ' + A_y'\yh ' + A_z'\zh ' \tag{16.2}\end{equation}</div>
+<p>En substituant dans cette expression la relation (<a href="#eq-rota1">16.1</a>), on trouve </p><div class="equation"><a id="x96-250004r3"></a>\begin{equation} \Av = (A_x'\cos \t -A'_y\sin \t )\xh + (A_x'\sin \t +A'_y\cos \t )\yh + A_z'\zh \tag{16.3}\end{equation}</div>
+<p>Il s’ensuit immédiatement que </p><div class="equation"><a id="x96-250005r4"></a>\begin{equation} \begin{aligned} A_x &amp;= A_x'\cos \t -A'_y\sin \t \\ A_y &amp;= A_x'\sin \t +A'_y\cos \t \\ A_z &amp;= A_z'\end{aligned} \tag{16.4}\end{equation}</div>
+<p>Cette relation peut se mettre sous forme matricielle : </p><div class="equation"><a id="x96-250006r5"></a>\begin{equation} \matrixp {A_x\\ A_y\\ A_z} = \matrixp {\cos \t &amp; -\sin \t &amp; 0\\ \sin \t &amp; \cos \t &amp; 0\\ 0&amp;0&amp; 1} \matrixp {A'_x\\ A'_y\\ A'_z} \tag{16.5}\end{equation}</div>
+<p>Si on veut maintenant exprimer les composantes primées en fonction des composantes non primées, il faut
+inverser cette matrice. Or, on vérifie facilement que l’inverse de cette matrice est obtenu simplement en inversant
+le signe de <span class="m">\(\t \)</span>, ce qui revient à prendre la transposée de la matrice : </p><div class="equation" id="eq-rota3"><a id="x96-250007r6"></a>\begin{equation} \matrixp {A'_x\\ A'_y\\ A'_z} = \matrixp {\cos \t &amp; \sin \t &amp; 0\\ -\sin \t &amp; \cos \t &amp; 0\\ 0&amp;0&amp; 1} \matrixp {A_x\\ A_y\\ A_z} \tag{16.6}\end{equation}</div>
+<p>Une matrice dont l’inverse est égal à sa transposée est dite <em>orthogonale</em>. Toutes les matrices de rotation sont
+orthogonales.
+</p><p>Une rotation par rapport à un autre axe s’exprime de manière similaire. Par exemple, une rotation d’un angle <span class="m">\(\t \)</span>
+par rapport à l’axe des <span class="m">\(x\)</span> correspond à la transformation suivante des composantes d’un vecteur :
+</p><div class="equation"><a id="x96-250008r7"></a>\begin{equation} \matrixp {A'_x\\ A'_y\\ A'_z} = \matrixp {1 &amp; 0 &amp; 0\\ 0 &amp; \cos \t &amp; \sin \t \\ 0 &amp; -\sin \t &amp; \cos \t } \matrixp {A_x\\ A_y\\ A_z} \tag{16.7}\end{equation}</div>
+<p>Les opérations de rotation exprimées ici sont qualifiées de <em>passives</em>, car le vecteur <span class="m">\(\Av \)</span> ne change pas : seuls les
+vecteurs de base changent, ce qui entraine un changement dans les composantes de <span class="m">\(\Av \)</span>. On peut également
+considérer des rotations <em>actives</em>, qui appliquent un changement réel au vecteur <span class="m">\(\Av \)</span>, les vecteurs de base étant fixes.
+Suite à une rotation active antihoraire d’angle <span class="m">\(\t \)</span> par rapport à l’axe des <span class="m">\(z\)</span>, les composantes de <span class="m">\(\Av \)</span> sont modifiées ainsi :
+</p><div class="equation" id="eq-eq-rotation_active"><a id="x96-250009r8"></a>\begin{equation} \matrixp {A'_x\\ A'_y\\ A'_z} = \matrixp {\cos \t &amp; -\sin \t &amp; 0\\ \sin \t &amp; \cos \t &amp; 0\\ 0&amp;0&amp; 1} \matrixp {A_x\\ A_y\\ A_z} \qquad \text {(rotation active)} \tag{16.8}\end{equation}</div>
+<p>La forme de la rotation est l’inverse d’une rotation passive.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse77.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="annexes.html">← 16. Annexes</a><a class="apres" href="annexes-B.html">Algèbre linéaire : opérateurs et matrices →</a></nav>
+</main>
+</div>
+</body>
+</html>

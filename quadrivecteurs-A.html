@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.A Quadrivecteurs – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a><ol><li><a aria-current="page" href="quadrivecteurs-A.html"><b>A</b> Quadrivecteurs</a></li><li><a href="quadrivecteurs-B.html"><b>B</b> Invariants et temps propre</a><ol><li><a href="quadrivecteurs-B.html#produit-scalaire-et-invariants"><b>1</b> Produit scalaire et invariants</a></li><li><a href="quadrivecteurs-B.html#ligne-dunivers-et-temps-propre"><b>2</b> Ligne d’univers et temps propre</a></li></ol></li><li><a href="quadrivecteurs-C.html"><b>C</b> Quadrivitesse et quadriaccélération</a><ol><li><a href="quadrivecteurs-C.html#quadrivitesse"><b>1</b> Quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#transformation-des-vitesses-a-laide-de-la-quadrivitesse"><b>2</b> Transformation des vitesses à l’aide de la quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#quadriacceleration"><b>3</b> Quadriaccélération</a></li></ol></li><li><a href="quadrivecteurs-D.html"><b>D</b> Quadrivecteur d’onde</a><ol><li><a href="quadrivecteurs-D.html#ondes-planes-monochromatiques-et-vecteur-donde"><b>1</b> Ondes planes monochromatiques et vecteur d’onde</a></li><li><a href="quadrivecteurs-D.html#retour-sur-leffet-doppler"><b>2</b> Retour sur l’effet Doppler</a></li></ol></li></ol><p class="vue"><a href="quadrivecteurs-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quadrivecteurs.html">4. Quadrivecteurs</a></p>
+
+<h2 id="quadrivecteurs1"><span class="num">A</span>   <a id="x23-47000A"></a>Quadrivecteurs</h2>
+<p><span class="marge">Utilité du concept de vecteur en 3 dimensions</span>La notion de vecteur en trois dimensions est utile parce qu’elle
+permet d’exprimer des quantités et des relations entre ces quantités sans avoir à spécifier, ou même supposer, un
+système d’axes. Par exemple, pour écrire la définition <span class="m">\(\Lv = m\rv \pvec \vv \)</span> du moment cinétique, il n’est pas nécessaire de spécifier
+l’orientation des axes <span class="m">\(x,y,z\)</span>, car cette relation est valable quel que soit le choix des axes. Un même vecteur <span class="m">\(\Av \)</span> possède des
+composantes <span class="m">\((A_x,A_y,A_z)\)</span> différentes dans des systèmes d’axes différents. Par exemple, si deux systèmes d’axes diffèrent par
+une rotation d’angle <span class="m">\(\t \)</span> dans le plan <span class="m">\(xy\)</span>, alors la relation entre les composantes de <span class="m">\(\Av \)</span> dans les deux systèmes est donnée
+par </p><div class="equation"><a id="x23-47001r1"></a>\begin{equation} \matrixp {A'_x\\ A'_y\\ A'_z} = \matrixp {\cos \t &amp; \sin \t &amp; 0\\ -\sin \t &amp; \cos \t &amp; 0\\ 0&amp;0&amp; 1} \matrixp {A_x\\ A_y\\ A_z} ~~. \tag{4.1}\end{equation}</div>
+<p>Bref, un vecteur a une existence indépendante du système d’axes (ou de la base) utilisé, ce qui est utile du point de
+vue conceptuel, même si les calculs pratiques doivent la plupart du temps être effectués dans une base
+                                                                                         
+                                                                                         
+donnée.
+</p><p><span class="marge">Généralisation à 4 dimensions</span>En relativité, la notion de vecteur peut être avantageusement étendue à des
+quantités comportant quatre composantes et se transformant de la même manière que les coordonnées
+d’espace-temps quand on passe d’un référentiel à l’autre. Plus précisément, un <em>quadrivecteur </em>est une quantité
+représentée par quatre composantes <span class="m">\((A^0,A^1,A^2,A^3)\)</span>. La composante <span class="m">\(A^0\)</span> est appelée <em>composante temporelle</em>, alors que les trois autres
+sont les <em>composantes spatiales</em>. La valeur précise de ces composantes dépend du référentiel. Lorsqu’on passe d’un
+référentiel <span class="m">\(S\)</span> à un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span>, les composantes se transforment de la
+manière suivante : </p><div class="equation" id="eq-4-vec"><a id="x23-47002r2"></a>\begin{equation} A'^0 = \g (A^0-\b A^1)\qquad A'^1 = \g (A^1-\b A^0)\qquad A'^2=A^2 \qquad A'^3 = A^3  \tag{4.2}\end{equation}</div>
+<p>où <span class="m">\(\b =V/c\)</span> et <span class="m">\(\g =(1-\b ^2)^{-1/2}\)</span>. En fait, un ensemble de quatre quantités <span class="m">\(A^\mu \)</span> (<span class="m">\(\mu =0,1,2,3\)</span>) <em>doit </em>se transformer de cette manière pour mériter le nom de
+quadrivecteur. Les trois composantes spatiales sont parfois regroupées en un vecteur tridimensionnel dans la
+notation, de sorte qu’on écrit souvent un quadrivecteur comme <span class="m">\((A^0,\Av )\)</span>. Dans ces notes, nous allons utiliser une
+police de caractères gras-italique pour désigner un quadrivecteur par un seul symbole, par exemple
+<span class="m">\(\Aq \)</span>.
+</p><p><span class="marge">Quadrivecteur position</span>L’exemple fondamental de quadrivecteur est la «position», dans l’espace-temps, d’un
+évènement : </p><div class="equation"><a id="x23-47003r3"></a>\begin{equation} x^0 = ct \qquad x^1=x \qquad x^2 = y \qquad x^3 = z \tag{4.3}\end{equation}</div>
+<p>ou encore <span class="m">\(\xq = (ct,\rv )\)</span>. La transformation (<a href="#eq-4-vec">4.2</a>) dans ce cas coïncide avec la transformation de Lorentz (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>). Notez que le
+temps a été multiplié par <span class="m">\(c\)</span> dans la composante temporelle, de sorte que les quatre composantes du quadrivecteur
+ont les mêmes unités.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse16.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quadrivecteurs.html">← 4. Quadrivecteurs</a><a class="apres" href="quadrivecteurs-B.html">Invariants et temps propre →</a></nav>
+</main>
+</div>
+</body>
+</html>

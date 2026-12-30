@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.B Invariants et temps propre – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a><ol><li><a href="quadrivecteurs-A.html"><b>A</b> Quadrivecteurs</a></li><li><a aria-current="page" href="quadrivecteurs-B.html"><b>B</b> Invariants et temps propre</a><ol><li><a href="quadrivecteurs-B.html#produit-scalaire-et-invariants"><b>1</b> Produit scalaire et invariants</a></li><li><a href="quadrivecteurs-B.html#ligne-dunivers-et-temps-propre"><b>2</b> Ligne d’univers et temps propre</a></li></ol></li><li><a href="quadrivecteurs-C.html"><b>C</b> Quadrivitesse et quadriaccélération</a><ol><li><a href="quadrivecteurs-C.html#quadrivitesse"><b>1</b> Quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#transformation-des-vitesses-a-laide-de-la-quadrivitesse"><b>2</b> Transformation des vitesses à l’aide de la quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#quadriacceleration"><b>3</b> Quadriaccélération</a></li></ol></li><li><a href="quadrivecteurs-D.html"><b>D</b> Quadrivecteur d’onde</a><ol><li><a href="quadrivecteurs-D.html#ondes-planes-monochromatiques-et-vecteur-donde"><b>1</b> Ondes planes monochromatiques et vecteur d’onde</a></li><li><a href="quadrivecteurs-D.html#retour-sur-leffet-doppler"><b>2</b> Retour sur l’effet Doppler</a></li></ol></li></ol><p class="vue"><a href="quadrivecteurs-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quadrivecteurs.html">4. Quadrivecteurs</a></p>
+
+<h2 id="invariants-et-temps-propre"><span class="num">B</span>   <a id="x24-48000B"></a>Invariants et temps propre</h2>
+
+<details class="sous-section" open><summary><h4 id="produit-scalaire-et-invariants"><span class="num">1</span>   <a id="x24-490001"></a>Produit scalaire et invariants</h4></summary>
+<p>Un <em>invariant </em>(ou encore <em>invariant de Lorentz</em>) est une expression qui a exactement la même valeur dans tous les
+référentiels. Étant donné un quadrivecteur <span class="m">\(\Aq \)</span>, on montre facilement que la quantité <span class="m">\((A^0)^2 - \Av ^2\)</span> est un invariant. En fait,
+étant donnés deux quadrivecteurs quelconques <span class="m">\(\Aq \)</span> et <span class="m">\(\Bq \)</span>, on peut définir un <em>produit scalaire </em>comme suit :
+</p><div class="equation"><a id="x24-49001r4"></a>\begin{equation} \boxEq {{\Aq \cdot \Bq } \equiv A^0 B^0 - \Av \cdot \Bv } \tag{4.4}\end{equation}</div>
+<p>Notez la différence cruciale d’avec le produit scalaire habituel : les composantes temporelles et spatiales
+apparaissent avec des signes opposés.
+</p><p>Montrons que ce produit scalaire est un invariant de Lorentz, c’est-à-dire que </p><div class="equation"><a id="x24-49002r5"></a>\begin{equation} \Aq ^2 = A^0 B^0 - \Av \cdot \Bv = A'^0 B'^0 - \Av '\cdot \Bv ' \tag{4.5}\end{equation}</div>
+<p>où les primes réfèrent aux composantes du quadrivecteur dans le référentiel <span class="m">\(S'\)</span>. Pour le démontrer, il suffit d’utiliser
+la transformation de Lorentz (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>) : </p><div class="equation"><a id="x24-49003r6"></a>\begin{equation}\begin{split} A'^0 B'^0 - \Av '\cdot \Bv ' &amp;= \g ^2(A^0-\b A^1)(B^0-\b B^1) \\ &amp;\qquad - \g ^2(A^1-\b A^0)(B^1-\b B^0)-A^2 B^2-A^3B^3 \\ &amp;= A^0B^0 \g ^2(1-\b ^2) - A^1B^1 \g ^2(1-\b ^2)-A^2 B^2-A^3 B^3\\ &amp;= A^0B^0 - \Av \cdot \Bv \end{split}\tag{4.6}\end{equation}</div>
+<p>car <span class="m">\(\g ^2(1-\b ^2)=1\)</span>.
+</p><p>L’exemple le plus simple d’invariant est obtenu à partir du quadrivecteur position : </p><div class="equation"><a id="x24-49004r7"></a>\begin{equation} {\xq \cdot \xq } = c^2 t^2 - \rv ^2 \tag{4.7}\end{equation}</div>
+<p>Il s’agit de l’intervalle (<a href="Lorentz-B.html#eq-eq-intervalle">3.26</a>) discuté précédemment.
+</p>
+<figure class="cote" id="fig-4.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ligne_univers.svg" alt="Figure 4.1 – La ligne d’univers d’une particule (en rouge) est le trajet qu’elle suit dans l’espace-temps." loading="lazy" style="width:16.4em;aspect-ratio:523/569"><a id="x24-49005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 4.1 – </span><span class="content">La ligne d’univers d’une particule (en rouge) est le trajet qu’elle suit dans l’espace-temps.                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="ligne-dunivers-et-temps-propre"><span class="num">2</span>   <a id="x24-500002"></a>Ligne d’univers et temps propre</h4></summary>
+<p>Lorsqu’une particule matérielle se déplace, elle trace dans l’espace-temps une courbe qu’on appelle sa <em>ligne
+d’univers</em>, comme illustré à la figure <a href="#fig-4.1">4.1</a>. En tant que courbe, la ligne d’univers peut être décrite
+mathématiquement par des équations paramétriques. Par exemple, on peut utiliser le temps <span class="m">\(t\)</span> comme
+paramètre et définir un quadrivecteur position <span class="m">\(\xq (t) = (ct, \rv (t))\)</span> en fonction du temps. Cependant, comme toute courbe,
+celle-ci pourrait être paramétrée différemment, c’est-à-dire à l’aide d’une variable autre que le temps
+<span class="m">\(t\)</span>.
+</p><p><span class="marge">Définition du temps propre</span>En particulier, on pourrait définir cette courbe en fonction du <em>temps propre </em><span class="m">\(\tau \)</span> de la
+particule, c’est-à-dire le temps tel qu’il s’écoule dans le référentiel de la particule. Comme en général la
+particule est accélérée de manière quelconque, ce référentiel propre n’est pas inertiel. Cependant, on
+peut utiliser à chaque instant un référentiel inertiel <span class="m">\(S'(t)\)</span> qui coïncide instantanément avec celui de la
+particule au temps <span class="m">\(t\)</span>, dans lequel la particule a une vitesse nulle à cet instant. Considérons donc la
+4-position <span class="m">\(\xq (t)\)</span> de la particule au temps <span class="m">\(t\)</span>, et sa 4-position un temps infinitésimal <span class="m">\(\dr t\)</span> plus tard, soit <span class="m">\(\xq (t+\dr t)\)</span>. Ces deux
+évènements infiniment rapprochés le long de la ligne d’univers sont séparés par l’intervalle suivant :
+</p><div class="equation"><a id="x24-50001r8"></a>\begin{equation} \dr s^2 = \dr \xq ^2 = c^2(\dr t)^2 - \dr \rv ^2 = c^2\dr \tau ^2~~, \tag{4.8}\end{equation}</div>
+<p>où <span class="m">\(\dr \tau \)</span> est la différence de temps propre entre les deux évènements. Cette dernière égalité est évidente car dans le
+référentiel <span class="m">\(S'(t)\)</span>, <span class="m">\(\dr \rv '=0\)</span> (la particule est immobile) et de plus l’intervalle est un invariant.
+</p><p>La relation ci-dessus mène à une relation simple entre la différentielle de temps propre <span class="m">\(\dr \tau \)</span> et la différentiel de temps
+<span class="m">\(\dr t\)</span> : </p><div class="equation"><a id="x24-50002r9"></a>\begin{equation} \dr \tau ^2 = \dr t^2\left ( 1 - \frac 1{c^2}\pfrac {\dr \rv }{\dr t}^2 \right ) = \dr t^2\left ( 1 -\frac {\vv ^2}{c^2} \right ) \tag{4.9}\end{equation}</div>
+<p>ou encore, en prenant la racine carrée, </p><div class="equation" id="eq-eq-dtau"><a id="x24-50003r10"></a>\begin{equation} \boxEq {\dr \tau = \frac {\dr t}{\gamma }}~~. \tag{4.10}\end{equation}</div>
+<p>Un point crucial : on suppose ici que la ligne d’univers <span class="m">\(\xq (t)\)</span> est entièrement contenue dans le cône de lumière attaché
+à tout évènement <span class="m">\(\xq (t_0)\)</span> de long de la ligne, soit dans le future (<span class="m">\(t&gt;t_0\)</span>), soit dans le passé (<span class="m">\(t&lt;t_0\)</span>). Cela entraine que <span class="m">\(\xq (t)\)</span> et <span class="m">\(\xq (t+\dr t)\)</span> sont séparés
+par un intervalle positif, c’est-à-dire de genre temps : <span class="m">\(\dr \xq ^2&gt;0\)</span>. la vitesse de la particule est alors inférieure à <span class="m">\(c\)</span> à tout
+moment et le temps propre est bien défini (<span class="m">\(\gamma \)</span> est réel). <span class="marge"><span class="m">\(c\)</span> comme vitesse limite</span>De plus, si on suit la ligne
+d’univers dans le sens habituel des temps croissants (<span class="m">\(\dr t&gt;0\)</span>), le temps propre correspondant sera aussi
+positif par définition (<span class="m">\(\dr \tau &gt;0\)</span>). Dans le cas contraire, la ligne d’univers traverserait le cône de lumière à un
+moment donné, sa vitesse serait alors supérieure à <span class="m">\(c\)</span> et l’ordonnancement temporel des différents
+évènements le long de la ligne dépendrait du référentiel utilisé! Autrement dit, deux évènements <span class="m">\(\xq _1\)</span> et <span class="m">\(\xq _2\)</span>
+le long de la ligne, qui sont consécutifs dans un référentiel (<span class="m">\(t_2&gt;t_1\)</span>), pourraient apparaitre dans l’ordre
+inverse dans un autre référentiel (<span class="m">\(t'_1&gt;t'_2\)</span>). On ne pourrait alors pas concevoir un lien causal entre les deux.
+<span class="marge">Causalité</span>Pour que la notion de <em>causalité </em>ait un sens, il est donc crucial que la ligne d’univers d’une particule
+physique ait cette propriété d’être entièrement contenue dans le cône de lumière de chacun de ses
+points.
+</p><p><span class="marge">Temps propre fini</span>Si on considère maintenant la ligne d’univers sur un intervalle de temps fini, entre deux temps <span class="m">\(t_1\)</span>
+et <span class="m">\(t_2\)</span>, le temps propre total écoulé entre ces deux points est </p><div class="equation" id="eq-eq-tautotal"><a id="x24-50004r11"></a>\begin{equation} \tau = \int _{t_1}^{t_2} \dr t \sqrt {1-\vv (t)^2/c^2} ~~. \tag{4.11}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Nous allons appliquer cette formule dans l’exemple qui suit.
+</p>
+<figure class="cote" id="fig-4.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/jumeaux.svg" alt="Figure 4.2 – Lignes d’univers des jumeaux dans l’exemple 4.1." loading="lazy" style="width:22.0em;aspect-ratio:254.88/254.88"><a id="x24-50005r2"></a>
+
+<figcaption><span class="fig-num"> Figure 4.2 – </span><span class="content">Lignes d’univers des jumeaux dans l’exemple <a href="#x24-50007x1">4.1</a>.                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x24-50006r1"></a>
+<a id="x24-50007x1"></a>
+<p><span class="boite-num">Calcul 4.1</span> Paradoxe des jumeaux
+</p>
+</div>
+<p>Nous allons étudier ici le paradoxe des jumeaux de Langevin, décrit à la page <span class="renvoi-page"><a href="Lorentz-C.html#paradoxe-des-jumeaux">3.C</a></span> ci-haut. Les jumeaux sont
+désignés par A (pour Arthur) et B (pour Boris). Alors que A reste sur Terre, à <span class="m">\(x=0\)</span>, B part dans un vaisseau spatial
+et sa position est donnée par la fonction <span class="m">\(x(t) = \frac 12 \ell (1-\cos \om t)\)</span>, entre les temps <span class="m">\(t=0\)</span> et <span class="m">\(t=2\pi /\om \)</span>, moment auquel B revient sur Terre
+(<span class="m">\(x\)</span> et <span class="m">\(t\)</span> sont des coordonnées dans le référentiel inertiel lié à A). Appelons <span class="m">\(\tau _A\)</span> et <span class="m">\(\tau _B\)</span> les temps propres de
+A et de B pendant ce voyage. Les deux lignes d’univers (de A et de B) sont illustrées sur la figure
+<a href="#fig-4.2">4.2</a>.
+</p><p>Comment peut-on calculer <span class="m">\(\tau _A\)</span> et <span class="m">\(\tau _B\)</span>? Premièrement, comme A est au repos dans ce référentiel, son temps propre
+coïncide avec le temps-coordonnée <span class="m">\(t\)</span> et donc <span class="m">\(\tau _A = 2\pi /\om \)</span>. Pour calculer <span class="m">\(\tau _B\)</span>, il faut calculer la vitesse de B, soit <span class="m">\(v(t) = \frac 12\ell \om \sin \om t\)</span>. On remarque que
+la vitesse maximale le long de la ligne d’univers est <span class="m">\(v_{\rm max} = \om \ell /2\)</span>. En particulier, cette vitesse maximale doit être inférieure à <span class="m">\(c\)</span>,
+d’où on tire la contrainte <span class="m">\(\om \ell &lt; 2c\)</span>.
+</p><p>Ensuite, on utilise la relation </p><div class="equation"><a id="x24-50008r12"></a>\begin{equation} \dr \tau = \dr t\sqrt {1-\b ^2} = \dr t\sqrt {1 - \Frac {\om ^2\ell ^2\sin ^2\om t}{4c^2}} = \dr t\sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \tag{4.12}\end{equation}</div>
+
+<p>où <span class="m">\(\beta =v/c\)</span>. Le temps propre écoulé serait donc </p><div class="equation"><a id="x24-50009r13"></a>\begin{equation} \tau _B = \int _0^{\tau _A} \dr t\sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \tag{4.13}\end{equation}</div>
+
+<p>On remarque immédiatement que <span class="m">\(\tau _B &lt; \tau _A\)</span>, car l’intégrande est inférieur à 1 en tout point. Donc B va vieillir moins vite
+que A. L’intégrale ne peut malheureusement pas se faire à l’aide de fonctions élémentaires, mais on peut procéder
+à l’approximation du binôme si <span class="m">\(\b _{\rm max}\)</span> n’est pas trop grand : </p><div class="equation"><a id="x24-50010r14"></a>\begin{equation} \sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \approx 1 - \hff \b _{\rm max}^2 \sin ^2\om t \tag{4.14}\end{equation}</div>
+
+<p>Comme la valeur moyenne de <span class="m">\(\sin ^2 x\)</span> est de <span class="m">\(\frac 12\)</span> dans une période, on trouve facilement, dans cette approximation,
+</p><div class="equation"><a id="x24-50011r15"></a>\begin{equation} \tau _B \approx \tau _A\left ( 1 - \b _{\rm max}^2/4\right ) \Quad \left (\b _{\rm max} \ll 1\right ) \tag{4.15}\end{equation}</div>
+
+<p>Pour pouvoir mesurer une différence d’âge de 1%, il faut que <span class="m">\(\b _{\rm max}^2/4 = 0,01\)</span>, donc que <span class="m">\(\b _{\rm max} = 0,2\)</span>, ce qui est considérable.
+</p>
+</div>
+<p><span class="marge">Temps propre en tant que caractéristique géométrique de la ligne d’univers</span>Le temps propre (<a href="#eq-eq-tautotal">4.11</a>) est en
+quelque sorte la «longueur» de la ligne d’univers. Pour une portion de ligne d’univers notée <span class="m">\(C\)</span>, le
+temps propres entre les deux évènements formant les extrémités de <span class="m">\(C\)</span> pourrait formellement s’écrire
+</p><div class="equation"><a id="x24-50012r16"></a>\begin{equation} \tau = \int _C \dr \tau ~~. \tag{4.16}\end{equation}</div>
+<p>Une ligne d’univers droite, c’est-à-dire celle qui n’est pas accélérée, maximise le temps propre écoulé. Tout autre
+ligne d’univers reliant les deux mêmes évènements a un temps propre moins élevé. C’est ce qui est démontré dans
+l’exemple <a href="#x24-50007x1">4.1</a> ci-dessus : si on se place dans le référentiel inertiel <span class="m">\(S\)</span> de la particule non accélérée, le temps propre de
+tout autre ligne d’univers contient un facteur <span class="m">\(\gamma ^{-1} &lt; 1\)</span> dans l’intégrande de (<a href="#eq-eq-tautotal">4.11</a>), ce qui rend le résultat nécessairement
+plus petit que le temps écoulé dans le référentiel <span class="m">\(S\)</span>. Ceci est l’inverse de la propriété correspondante
+                                                                                         
+                                                                                         
+pour la distance dans l’espace ordinaire, où la droite est la courbe de moindre longueur entre deux
+points.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse17.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quadrivecteurs-A.html">← Quadrivecteurs</a><a class="apres" href="quadrivecteurs-C.html">Quadrivitesse et quadriaccélération →</a></nav>
+</main>
+</div>
+</body>
+</html>

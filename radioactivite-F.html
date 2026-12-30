@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.F Éléments de radioprotection – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a><ol><li><a href="radioactivite-A.html"><b>A</b> Processus de désintégration</a><ol><li><a href="radioactivite-A.html#loi-exponentielle-de-desintegration"><b>1</b> Loi exponentielle de désintégration</a></li><li><a href="radioactivite-A.html#equilibre-seculaire"><b>2</b> Équilibre séculaire</a></li></ol></li><li><a href="radioactivite-B.html"><b>B</b> Émission gamma</a></li><li><a href="radioactivite-C.html"><b>C</b> Émission bêta</a><ol><li><a href="radioactivite-C.html#le-neutrino"><b>1</b> Le neutrino</a></li><li><a href="radioactivite-C.html#processus-croises"><b>2</b> Processus croisés</a></li><li><a href="radioactivite-C.html#bilan-energetique-de-lemission-beta"><b>3</b> Bilan énergétique de l’émission bêta</a></li><li><a href="radioactivite-C.html#stabilite-des-nucleides-par-emission-beta"><b>4</b> Stabilité des nucléides par émission bêta</a></li></ol></li><li><a href="radioactivite-D.html"><b>D</b> Émission alpha</a><ol><li><a href="radioactivite-D.html#sequences-demission-alpha-et-beta"><b>1</b> Séquences d’émission alpha et bêta</a></li><li><a href="radioactivite-D.html#mecanisme-de-lemission-alpha"><b>2</b> Mécanisme de l’émission alpha</a></li></ol></li><li><a href="radioactivite-E.html"><b>E</b> Sources radioactives communes</a><ol><li><a href="radioactivite-E.html#cobalt-60"><b>1</b> Cobalt 60</a></li><li><a href="radioactivite-E.html#cesium-137"><b>2</b> Césium 137</a></li><li><a href="radioactivite-E.html#iode-131"><b>3</b> Iode 131</a></li><li><a href="radioactivite-E.html#polonium-210"><b>4</b> Polonium 210</a></li><li><a href="radioactivite-E.html#carbone-14"><b>5</b> Carbone 14</a></li></ol></li><li><a aria-current="page" href="radioactivite-F.html"><b>F</b> Éléments de radioprotection</a></li><li><a href="radioactivite-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="radioactivite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="radioactivite.html">11. La radioactivité</a></p>
+
+<h2 id="elements-de-radioprotection"><span class="num">F</span>   <a id="x68-178000F"></a>Éléments de radioprotection</h2>
+<p>Les radiations émanant des nucléides actifs et les rayons X sont potentiellement néfastes pour la santé. Plusieurs
+scientifiques en ont fait les frais avant que la chose soit connue, ou bien caractérisée. Le premier cancer de la peau
+radio-induit, chez un opérateur de radiologie, est décrit en 1902. Pierre et Marie Curie ont subi des brulures
+causées par leur manipulation fréquente de produits radioactifs. Encore aujourd’hui, on détecte un excès de
+radiation sur la chaise utilisée par Marie Curie, à l’endroit même du dossier où elle la saisissait par la main, de
+même que sur la poignée d’armoire de son cabinet de travail. D’un autre côté, la peur des radiations,
+ou <em>radiophobie</em>, peut aussi être grandement exagérée et mener à des comportements irrationnels,
+voire à des choix de société mal avisés. Dans cette courte section, nous allons tenter d’éclairer cette
+situation.
+</p>
+<figure class="dessous" id="fig-11.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/doses_radiation.pdf.png" alt="Figure 11.9 – Doses de radiation (en \(\mu {\rm Sv}\), \({\mathrm{mSv}}\) ou \({\mathrm{Sv}}\)) associées à certains évènements ou comportements. [source: wikimedia (adapté).]" loading="lazy" style="width:100%;aspect-ratio:708.2/781.2"><a id="x68-178001r9"></a>
+
+<figcaption><span class="fig-num"> Figure 11.9 – </span><span class="content">Doses de radiation (en <span class="m">\(\mu {\rm Sv}\)</span>, <span class="m">\({\mathrm{mSv}}\) </span>ou <span class="m">\({\mathrm{Sv}}\)</span>) associées à certains évènements ou comportements. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Exposure_chart-fr-XKCD.svg">wikimedia</a> (adapté).]</span>      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le danger des radiations provient de la capacité des particules énergétiques à induire des changements chimiques,
+à créer des radicaux libres dans les tissus. En particulier, le support matériel du code génétique, l’ADN, peut subir
+des dommages. Il faut cependant noter que l’ADN subit constamment des dommages et qu’il existe des
+mécanismes naturels de réparation. La question n’est pas la possibilité de dommages, mais plutôt la possibilité que
+le nombre de bris par seconde soit supérieur à la capacité de réparation de l’organisme. Ainsi, le danger des
+radiations est lié au débit de dose (dose par unité de temps) beaucoup plus qu’à la dose proprement
+dite.
+</p><p>L’unité de dose de rayonnement pertinente à la radioprotection n’est pas le curie ou le becquerel, mais plutôt le
+<em>sievert</em>, mis de l’avant par le physicien suédois Rolf <span class="nom">Sievert </span>(1896/1966). Le sievert est une unité de <em>dose efficace</em>,
+notée <span class="m">\(E\)</span>, qui est différente de la <em>dose absorbée </em><span class="m">\(D\)</span>, qui elle se mesure en \(\mathrm {J}/\mathrm {kg}\), soit l’énergie déposée par unité de masse du
+sujet. La relation entre <span class="m">\(E\)</span> et <span class="m">\(D\)</span> est </p><div class="equation"><a id="x68-178002r26"></a>\begin{equation} E = w_R w_T D \tag{11.26}\end{equation}</div>
+<p>où <span class="m">\(w_R\)</span> est un facteur numérique qui dépend du type de rayonnement, alors que <span class="m">\(w_T\)</span> est un autre facteur numérique qui
+dépend du type de tissu biologique visé (voir fig. <a href="#tab-11.1">11.1</a>). Ainsi, le sievert est fondamentalement un \(\mathrm {J}/\mathrm {kg}\), mais corrigé
+par des facteurs adimensionnés. La figure <a href="#fig-11.9">11.9</a> donne de nombreux exemples de doses, des plus insignifiantes
+jusqu’aux doses mortelles.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-11.1"><span></span>
+                                                                                         
+                                                                                         
+<div class="rangee">
+<img src="figs/wr.svg" alt="Table 11.1 – À gauche : tableau du coefficient \(w_R\) pour différents types de rayonnement. Notons que la source \(\alpha \) doit être ingérée, car ce type de rayonnement ne peut pas traverser la peau. À droite : coefficients \(w_T\) pour les différents organes du corps (la somme doit être l’unité)." loading="lazy" style="width:19.9em;aspect-ratio:297/207"><img src="figs/wt.svg" alt="Table 11.1 – À gauche : tableau du coefficient \(w_R\) pour différents types de rayonnement. Notons que la source \(\alpha \) doit être ingérée, car ce type de rayonnement ne peut pas traverser la peau. À droite : coefficients \(w_T\) pour les différents organes du corps (la somme doit être l’unité)." loading="lazy" style="width:10.8em;aspect-ratio:188/394">
+
+</div>
+
+<figcaption><span class="fig-num"> Table 11.1 – </span><span class="content">À gauche : tableau du coefficient <span class="m">\(w_R\) </span>pour différents types de rayonnement. Notons que la source <span class="m">\(\alpha \) </span>doit être ingérée, car ce type
+ de rayonnement ne peut pas traverser la peau. À droite : coefficients <span class="m">\(w_T\) </span>pour les différents organes du corps (la somme doit être l’unité).  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+<p><span class="marge">Hypothèse LSS</span>Beaucoup de mesures traditionnelles face aux radiations sont basées sur l’hypothèse
+LSS (linéaire sans seuil), qui stipule que le dommage est proportionnel à la dose accumulée. Voir à
+cet effet la page <em>Linéaire sans seuil </em>de wikipédia. Cette hypothèse est fortement contestée par les
+radiobiologistes. On la compare souvent à l’effet d’autres substances, comme l’alcool. L’hypothèse
+LSS dans ce contexte signifierait que le danger de boire un verre de vin par jour pendant un mois
+équivaut à celui encouru en buvant une quantité équivalente d’alcool en une heure (ce qui serait en fait
+mortel).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>La désintégration d’un noyau est un processus aléatoire caractérisé par une probabilité par unité de
+     temps <span class="m">\(\Gamma \)</span>, d’où la loi exponentielle (<a href="radioactivite-A.html#eq-eq-loi_expo">11.2</a>). On lui associe la vie moyenne <span class="m">\(\tau =1/\Gamma \)</span> et la demi-vie <span class="m">\(T_{1/2}=\tau \ln 2\)</span>; l’<em>activité </em>est
+     le nombre de désintégrations par unité de temps.
+     </li><li>Le  nombre  de  désintégrations  observées  pendant  un  intervalle  donné  suit  la  distribution  de
+     Poisson (<a href="radioactivite-A.html#eq-eq-Poisson">11.3</a>), dont la moyenne et la variance sont égales. Dans une chaine de désintégrations, un
+     <em>équilibre séculaire </em>finit par s’établir : tous les descendants ont alors la même activité que l’ancêtre à
+     longue période.
+     </li><li>L’<em>émission gamma </em>est la désexcitation d’un noyau, sans changement de <span class="m">\(A\)</span> ni de <span class="m">\(Z\)</span>.
+     </li><li>L’<em>émission bêta </em>change <span class="m">\(Z\)</span> sans changer <span class="m">\(A\)</span>. Le spectre continu des électrons émis a mené Pauli à postuler
+     le <em>neutrino</em>. Elle se décline en trois processus croisés – <span class="m">\(\b ^-\)</span>, <span class="m">\(\b ^+\)</span> et capture électronique – dont le bilan
+     énergétique (<a href="radioactivite-C.html#eq-Qbeta">11.20</a>) détermine lesquels sont possibles; c’est ce mécanisme qui ramène les nucléides
+     vers la vallée de stabilité.
+     </li><li>L’<em>émission alpha </em>touche surtout les noyaux lourds; elle s’explique par l’effet tunnel d’une particule
+     <span class="m">\(\alpha \)</span> à travers la barrière de Coulomb, ce qui rend compte de l’énorme étendue des périodes observées.
+     Les émissions alpha et bêta s’enchainent en séquences qui relient les nucléides lourds naturels.
+     </li><li>Les  sources  radioactives  courantes  (\(\ce {^{60}_{}Co}\),  \(\ce {^{137}_{}Cs}\),  \(\ce
+     {^{131}_{}I}\),  \(\ce {^{210}_{}Po}\),  \(\ce {^{14}_{}C}\))  illustrent  la  variété  des
+     usages, dont la datation au carbone 14.
+     </li><li>La radioprotection distingue la dose absorbée (gray) de la dose équivalente (sievert), obtenue en
+     pondérant selon la nature du rayonnement et le tissu touché (tableau <a href="#tab-11.1">11.1</a>). L’hypothèse linéaire
+     sans seuil, qui sous-tend bien des normes, est contestée par les radiobiologistes.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse54.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="radioactivite-E.html">← Sources radioactives communes</a><a class="apres" href="radioactivite-G.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

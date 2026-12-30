@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.A Détecteurs électroniques – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a><ol><li><a aria-current="page" href="instruments-A.html"><b>A</b> Détecteurs électroniques</a></li><li><a href="instruments-B.html"><b>B</b> Détecteurs physico-chimiques</a><ol><li><a href="instruments-B.html#chambre-a-brouillard"><b>1</b> Chambre à brouillard</a></li><li><a href="instruments-B.html#chambre-a-bulles"><b>2</b> Chambre à bulles</a></li></ol></li><li><a href="instruments-C.html"><b>C</b> ATLAS, un grand détecteur moderne</a></li><li><a href="instruments-D.html"><b>D</b> Les rayons cosmiques</a></li><li><a href="instruments-E.html"><b>E</b> Accélérateurs électrostatiques</a><ol><li><a href="instruments-E.html#generateur-van-de-graaff"><b>1</b> Générateur Van de Graaff</a></li><li><a href="instruments-E.html#generateur-cockcroftwalton"><b>2</b> Générateur Cockcroft-Walton</a></li></ol></li><li><a href="instruments-F.html"><b>F</b> Cyclotrons et synchrotrons</a><ol><li><a href="instruments-F.html#le-cyclotron"><b>1</b> Le cyclotron</a></li><li><a href="instruments-F.html#laccelerateur-lineaire"><b>2</b> L’accélérateur linéaire</a></li><li><a href="instruments-F.html#le-synchrotron"><b>3</b> Le synchrotron</a></li><li><a href="instruments-F.html#les-collisionneurs"><b>4</b> Les collisionneurs</a></li><li><a href="instruments-F.html#le-complexe-du-cern"><b>5</b> Le complexe du CERN</a></li></ol></li><li><a href="instruments-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="instruments-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="instruments.html">13. Accélérateurs et détecteurs</a></p>
+
+<h2 id="detecteurs-electroniques"><span class="num">A</span>   <a id="x78-210000A"></a>Détecteurs électroniques</h2>
+<p>L’une des techniques les plus répandues pour détecter une particule énergétique est basée sur sa capacité
+d’ioniser un ou plusieurs atomes d’un milieu. Cette ionisation rend le milieu conducteur et permet la détection
+d’un courant suite à l’application d’un voltage, ou la variation temporaire d’un champ électrique ayant un effet
+mécanique. Les premiers détecteurs de ce type furent des <em>électromètres</em>, développés notamment par Pierre
+Curie<span class="footnote-mark"><a href="#fn1x18" id="fn1x18-bk"><sup class="textsuperscript">1</sup></a></span><a id="x78-210001f1"></a>
+et Theodor <span class="nom">Wulf </span>(1868/1946). Généralement, l’effet est proportionnel à la cause, donc la mesure de l’instrument
+est proportionnelle au nombre d’ionisations par unité de temps, donc au flux et à l’énergie des particules
+incidentes.
+</p>
+<figure class="dessous" id="fig-13.1"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/avalanche.svg" alt="Figure 13.1 – À gauche : Principe de l’avalanche, ou décharge de Townsend. Une première ionisation causée par un rayonnement ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son énergie. C’est un compteur. [source: wikimedia (adapté).] À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la particule incidente. [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:1154/635"><img src="figs/chambre_ionisation.svg" alt="Figure 13.1 – À gauche : Principe de l’avalanche, ou décharge de Townsend. Une première ionisation causée par un rayonnement ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son énergie. C’est un compteur. [source: wikimedia (adapté).] À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la particule incidente. [source: wikimedia]" loading="lazy" style="width:13.6em;aspect-ratio:539/550">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.1 – </span><span class="content">À gauche : Principe de l’avalanche, ou <em>décharge de Townsend</em>. Une première ionisation causée par un rayonnement
+ ionisant est multipliée par le champ électrique appliqué, qui communique suffisamment d’énergie cinétique à l’ion et à l’électron pour
+ qu’ils puissent à leur tour causer des ionisations secondaires, dont les produits causent des ionisations tertiaires, etc. Il en résulte une
+ décharge électrique macroscopique qui permet donc de détecter le passage de la particule initiale, sans toutefois pouvoir mesurer son
+ énergie. C’est un <em>compteur</em>. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Electron_avalanche.gif">wikimedia</a> (adapté).]</span> À droite : principe de la chambre d’ionisation. Le voltage n’est pas suffisant
+ pour déclencher une avalanche. En revanche, les multiples ionisations primaires agissent de concert pour créer un faible courant (\(\mathrm {fA}\) ou
+ \(\mathrm {pA}\)) qui doit ensuite être amplifié. Le courant est alors proportionnel au nombre d’ionisations primaires, donc à la perte d’énergie de la
+ particule incidente. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Ionization_chamber.svg">wikimedia</a>]</span>                                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le plus connu parmi les premiers détecteurs de particules est le <em>compteur Geiger </em>ou <em>Geiger-Müller</em>, développé à
+partir de 1908. Il est basé sur le principe de l’avalanche (fig. <a href="#fig-13.1">13.1</a>). Généralement, le détecteur affecte la forme
+d’un cylindre, l’anode étant située le long de l’axe du cylindre et la cathode sur sa périphérie. Le compteur Geiger
+est robuste et simple, mais ne peut pas distinguer les différents types de rayonnement ionisant et
+ne peut pas compter au-delà d’un certain nombre maximal d’évènements par seconde (il y a un
+temps mort minimal entre chaque détection, temps nécessaire pour que le gaz revienne à l’équilibre
+électrique).
+</p><p>Afin de pouvoir mesurer l’énergie de la particule incidente, on a plutôt recours à une chambre d’ionisation
+(fig. <a href="#fig-13.1">13.1</a>), dans laquelle un voltage plus modeste est appliqué, ce qui ne provoque pas d’amplification par
+avalanche. Par contre, la géométrie de la chambre, plus volumineuse, peut permettre à la particule incidente d’y
+perdre toute son énergie par ionisation multiple et donc de produire un signal électrique proportionnel à cette
+énergie perdue.
+</p><p>Les principes du compteur Geiger et de la chambre d’ionisation peuvent être combinés dans un <em>compteur
+proportionnel</em>, qui fonctionne à la base comme une chambre d’ionisation, mais qui comporte une
+petite région, très proche de l’anode, où le champ électrique est suffisamment fort pour permettre
+l’effet avalanche et donc assurer un signal à la fois clair et proportionnel à l’énergie perdue dans la
+chambre.
+</p><p>Un raffinement du compteur proportionnel est la <em>chambre à fils </em>(ou <em>chambre proportionnelle multifilaire</em>), inventée
+par Georges <span class="nom">Charpak </span>en 1968, qui lui a valu le prix Nobel de physique de 1992. Une telle chambre est
+beaucoup plus vaste et permet aussi de différentier spatialement les différentes ionisations, donc de
+reconstruire électroniquement la trajectoire de la particule ionisante qui traverse la chambre. Les chambres
+à fils sont une composante importante des détecteurs de particules complexes depuis les années
+1970.<span class="footnote-mark"><a href="#fn2x18" id="fn2x18-bk"><sup class="textsuperscript">2</sup></a></span><a id="x78-210004f2"></a>
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x78-210002xA"></a><span class="note-num"><a href="#fn1x18-bk" id="fn1x18">1.</a></span>Voir ce <a href="https://lamethodecurie.fr/article23.html">site</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x78-210005xA"></a><span class="note-num"><a href="#fn2x18-bk" id="fn2x18">2.</a></span>Elles ont aussi un analogue solide, les <em>détecteurs à l’état solide</em>, qui sont aux chambres à fils ce que le transistor était à la
+triode. Le milieu gazeux est alors remplacé par un semiconducteur et l’ionisation est remplacée par la création de paires
+électron-trou.</p></aside> 
+                                                                                </div> 
+<a id="tailtse62.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="instruments.html">← 13. Accélérateurs et détecteurs</a><a class="apres" href="instruments-B.html">Détecteurs physico-chimiques →</a></nav>
+</main>
+</div>
+</body>
+</html>

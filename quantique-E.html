@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.E L’équation de Dirac – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a aria-current="page" href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="lequation-de-dirac"><span class="num">E</span>   <a id="x55-137000E"></a>L’équation de Dirac</h2>
+<p>Nous avons raconté comment Schrödinger, dans ses efforts pour obtenir une équation différentielle décrivant les
+ondes de matière, commença par chercher une équation compatible avec la théorie de la relativité et obtint ainsi
+l’équation dite de <em>Klein-Gordon</em>. Il s’aperçut que cette équation ne pouvait pas décrire des électrons (elle
+n’expliquait pas correctement la structure fine de l’atome d’hydrogène) et donc l’abandonna au profit
+de l’équation non-relativiste qui porte son nom. Une caractéristique indésirable de l’équation de
+Klein-Gordon est qu’elle est du deuxième ordre en temps, ce qui fait que la fonction d’onde <span class="m">\(\psi \)</span>, si elle
+obéissait à cette équation, ne pourrait plus représenter l’état physique du système, comme expliqué à la
+page <span class="renvoi-page"><a href="quantique-E.html">9.E</a></span>.
+</p><p>La question de l’équation correcte qui pourrait décrire les électrons relativistes restait donc ouverte. Elle fut
+résolue par Paul Dirac en 1928. Il proposa une équation différentielle entièrement compatible avec la relativité
+restreinte, mais cette équation nécessite une fonction d’onde <span class="m">\(\psi \)</span> comportant quatre composantes et non une seule.
+On dispose ces 4 composantes dans un objet qu’on appelle un <em>spineur </em>: <span class="m">\(\psi =(\psi _1,\psi _2,\psi _3,\psi _4)\)</span>. Une description détaillée de cette
+équation et de ses propriétés est au-delà de la portée de ce cours, mais donnons-en quand même un aperçu :
+l’équation de Dirac est matricielle, et prend la forme suivante dans une certaine base conventionnelle pour le
+spineur : </p><div class="equation"><a id="x55-137001r100"></a>\begin{equation} i\hbar \pdel {}t \begin{pmatrix}\psi _1\\\psi _2\\\psi _3\\\psi _4\\ \end{pmatrix} = \begin{pmatrix} mc^2 &amp; 0 &amp; -i\hbar c\d _z &amp; -i\hbar c(\d _x-i\d _y) \\ 0 &amp; mc^2 &amp; -i\hbar c(\d _x+i\d _y) &amp; i\hbar c\d _z \\ -i\hbar c\d _z &amp; -i\hbar c(\d _x-i\d _y) &amp; -mc^2 &amp; 0 \\ -i\hbar c(\d _x+i\d _y) &amp; i\hbar c\d _z &amp; 0 &amp; -mc^2 \\ \end{pmatrix} \begin{pmatrix}\psi _1\\\psi _2\\\psi _3\\\psi _4\\ \end{pmatrix} \tag{9.100}\end{equation}</div>
+<p>Notons que l’équation est du premier ordre en dérivées spatiales, comme en dérivée temporelle, contrairement à
+l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>), qui est du deuxième ordre en dérivées spatiales. Comme les coordonnées
+temporelles et spatiales se mélangent lors d’une transformation de Lorentz, la dérivée temporelle et les dérivées
+spatiales vont aussi se mélanger de la même manière et il est important, si l’équation est compatible avec
+la relativité restreinte, que les dérivées spatiales et la dérivée temporelle y apparaissent au même
+ordre.
+</p><p>Quand on suppose une solution ayant la forme d’une onde plane, soit </p><div class="equation"><a id="x55-137002r101"></a>\begin{equation} \psi = u \er ^{-i\pq \cdot \xq /\hbar } = u \er ^{-iEt/\hbar +i\pv \cdot \rv /\hbar } \tag{9.101}\end{equation}</div>
+<p>où <span class="m">\(u\)</span> est un spineur constant, alors l’équation prend la forme suivante : </p><div class="equation"><a id="x55-137003r102"></a>\begin{equation} E \begin{pmatrix}u_1\\ u_2\\ u_3\\ u_4 \end{pmatrix} = \begin{pmatrix} mc^2 &amp; 0 &amp; cp_z &amp; c(p_x-ip_y) \\ 0 &amp; mc^2 &amp; c(p_x+ip_y) &amp; -cp_z \\ cp_z &amp; c(p_x-ip_y) &amp; -mc^2 &amp; 0 \\ c(p_x+ip_y) &amp; -cp_z &amp; 0 &amp; -mc^2 \\ \end{pmatrix} \begin{pmatrix}u_1\\ u_2\\ u_3\\ u_4 \end{pmatrix} \tag{9.102}\end{equation}</div>
+<p>Il s’agit en fait d’une équation aux valeurs propres, où <span class="m">\(E\)</span> est la valeur propre. On trouve quatre solutions possibles
+pour <span class="m">\(u\)</span>, mais toujours la même relation entre <span class="m">\(E\)</span> et <span class="m">\(\pv \)</span> : </p><div class="equation"><a id="x55-137004r103"></a>\begin{equation} E^2 -\pv ^2 c^2 = \pq ^2c^2 = m^2c^4 ~~, \tag{9.103}\end{equation}</div>
+<p>soit la relation de dispersion attendue pour une particule relativiste de masse <span class="m">\(m\)</span>.
+                                                                                         
+                                                                                         
+</p><p>Si on suppose que l’onde plane ne dépend pas de la position, c’est-à-dire que <span class="m">\(\pv =0\)</span>, l’équation de Dirac ci-dessus se
+réduit à </p><div class="equation"><a id="x55-137005r104"></a>\begin{equation} E \begin{pmatrix}\psi _1\\\psi _2\\\psi _3\\\psi _4\\ \end{pmatrix} = \begin{pmatrix} mc^2 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; mc^2 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -mc^2 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -mc^2 \\ \end{pmatrix} \begin{pmatrix}\psi _1\\\psi _2\\\psi _3\\\psi _4\\ \end{pmatrix} \tag{9.104}\end{equation}</div>
+<p>Cette situation décrit des particules au repos et on voit qu’il existe quatre solutions pour l’amplitude <span class="m">\(u\)</span> :
+</p><div class="equation"><a id="x55-137006r105"></a>\begin{equation} u^{(1)} = \begin{pmatrix}1\\ 0\\ 0\\ 0\end{pmatrix} \qquad u^{(2)} = \begin{pmatrix}0\\ 1\\ 0\\ 0\end{pmatrix} \qquad u^{(3)} = \begin{pmatrix}0\\ 0\\ 1\\ 0\end{pmatrix} \qquad u^{(4)} = \begin{pmatrix}0\\ 0\\ 0\\ 1\end{pmatrix} \qquad \tag{9.105}\end{equation}</div>
+<p>Les deux premières solutions correspondent à une énergie <span class="m">\(E=mc^2\)</span> et les deux dernières à une énergie <span class="m">\(E=-mc^2\)</span>. Si on ne suppose
+plus que la particule est au repos, alors il existe quand même 4 solutions pour chaque valeur de la quantité de
+mouvement <span class="m">\(\pv \)</span>. Deux des solutions ont une énergie <span class="m">\(E=\sqrt {\pv ^2c^2+m^2c^4}\)</span>, les deux autres ont une énergie <span class="m">\(E=-\sqrt {\pv ^2c^2+m^2c^4}\)</span>. La relation entre <span class="m">\(E\)</span> et <span class="m">\(p=|\pv |\)</span> est
+illustrée à la figure <a href="#fig-9.6">9.6</a>.
+</p><p>On montre que les deux solutions à énergie positive sont associées à des valeurs différentes du spin de l’électron.
+En fait, l’équation de Dirac incorpore de manière naturelle le spin <span class="m">\(\hff \)</span> de l’électron. Par contre, la question qui se pose
+est celle de la nature des deux solutions à énergie négative.
+</p>
+<figure class="cote" id="fig-9.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Dirac.svg" alt="Figure 9.6 – Relation de dispersion des solutions à l’équation de Dirac." loading="lazy" style="width:20.9em;aspect-ratio:256.118/269.918"><a id="x55-137007r6"></a>
+
+<figcaption><span class="fig-num"> Figure 9.6 – </span><span class="content">Relation de dispersion des solutions à l’équation de Dirac.                                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="mer-de-dirac-et-antimatiere"><span class="num">1</span>   <a id="x55-1380001"></a>Mer de Dirac et antimatière</h4></summary>
+<p><span class="marge">Problèmes causés par la notion de continuum</span> Si des solutions à énergie négative existent, c’est qu’il
+est avantageux du point de vue énergétique que ces niveaux d’énergie négative soient occupés. En
+fait, pour minimiser l’énergie totale de l’univers, il faudrait que tous ces niveaux d’énergie soient
+occupés. Évidemment, un problème de comptage se pose : le nombre de solutions à énergie négative est
+deux fois le nombre de vecteurs d’onde <span class="m">\(\pv \)</span> possibles, et ce nombre semble être infini. C’est le premier
+problème que rencontre la théorie des particules élémentaires avec l’infini (il y en a plusieurs) et
+invariablement ce problème ne peut se régler qu’en supposant que le nombre possible de vecteurs d’ondes est
+immense, mais fini. Or, on peut raisonner à partir de la forme de l’onde plane qu’un nombre fini de
+vecteurs d’onde possibles entraine forcément que le nombre de positions possibles aussi est fini,
+comme si l’espace formait une espèce de grille. Ceci est bien sûr en contradiction avec la notion de
+continuum d’espace, mais n’est pas physiquement absurde, en autant que la maille de cette grille
+soit beaucoup plus petite que les distances les plus petites auxquelles nous avons accès sur le plan
+expérimental.
+</p><p><span class="marge">La longueur de Planck</span>Quel pourrait être l’ordre de grandeur de la maille de cette grille? Sans prendre le concept
+de grille au sens littéral du terme, quelle serait une échelle de longueur caractéristique de cette perte de
+continuum? Est-ce que cette perte de continuum serait à l’espace ce que les phénomènes quantiques
+sont au mouvement? Autrement dit, pourrait-on définir un quantum de distance? Sachant que la
+géométrie de l’espace-temps est du domaine de la théorie de la relativité générale, qui est une théorie de
+la gravitation, une telle échelle de longueur devrait faire intervenir les constantes fondamentales
+de la physique reliées à la relativité générale (<span class="m">\(c\)</span> et <span class="m">\(G\)</span>), ainsi que la constante de Planck <span class="m">\(\hbar \)</span>. Sachant que
+</p><div class="equation"><a id="x55-138001r106"></a>\begin{equation} c \approx {2{,}998\times 10^{8}\,\mathrm{ms^{-1}}} \qquad G = {6{,}674\times 10^{-11}\,\mathrm{m^3kg^{-1}s^{-2}}} \qquad \hbar = {1{,}054\times 10^{-34}\,\mathrm{kg\,m^2\,s^{-1}}} \tag{9.106}\end{equation}</div>
+<p>on peut construire la combinaison suivante, dite <em>longueur de Planck </em>: </p><div class="equation"><a id="x55-138002r107"></a>\begin{equation} \ell _P = \sqrt {\Frac {\hbar G}{c^3}} = {1{,}616\times 10^{-35}\,\mathrm{m}} \tag{9.107}\end{equation}</div>
+<p>qui est la seule combinaison des trois constantes ci-dessus (à un facteur constant près) qui ait les unités d’une
+longueur. La longueur de Planck est 16 ordres de grandeur plus petite que la plus petite longueur jamais
+mesurée, soit l’étirement du détecteur LIGO lors du passage d’une onde gravitationnelle, qui équivaut
+à un dix-millième du diamètre d’un proton. Il est donc naturel de s’attendre à ce que la notion de
+continuum d’espace ait une limite autour de la longueur de Planck, mais cette limite est tellement loin
+de nos moyens de la percevoir qu’on peut sans dommage prétendre que l’espace est continu, mais
+quand même garder à l’esprit que le nombre de vecteurs d’onde possibles est, en dernière analyse,
+fini.
+</p><p>Revenons donc à la question des solutions à énergie négative de l’équation de Dirac. Il est donc possible d’occuper
+tous les états à énergie négative pour minimiser l’énergie, et l’état ainsi obtenu constitue en fait l’état
+fondamental de l’univers, du moins en autant que les électrons soient impliqués. Cet état porte le nom de <em>mer de
+Dirac</em>, car il y a figurativement un océan d’états d’énergie négative à remplir. Notons l’importance du principe
+d’exclusion de Pauli ici : si les électrons n’étaient pas des fermions, ce raisonnement serait impossible, car même
+un nombre infini d’électrons ne pourrait pas remplir tous les états d’énergie négative possibles. Mais dès lors que
+                                                                                         
+                                                                                         
+tous ces états sont occupés, comment peut-on concevoir un état excité du système? On peut soit ajouter
+un électron dans un état d’énergie positive, ou bien retrancher un électron dans un état d’énergie
+négative. Dans ce dernier cas, on dit prosaïquement qu’on a ajouté un <em>trou </em>dans la mer de Dirac.
+Or, retirer un électron de quantité de mouvement <span class="m">\(\pv \)</span>, d’énergie <span class="m">\(E\)</span>, de charge <span class="m">\(-e\)</span> et de spin <span class="m">\(\s =\pm \hbar /2\)</span> de la mer de
+Dirac équivaut, d’un point de vue comptable, à changer la quantité de mouvement du système par <span class="m">\(-\pv \)</span>,
+l’énergie par <span class="m">\(-E\)</span>, la charge par <span class="m">\(+e\)</span> et le spin par <span class="m">\(-\s \)</span>. Bref, on peut assimiler un trou à une particule d’énergie
+positive <span class="m">\(-E\)</span> (car <span class="m">\(E\)</span> était négatif, rappelons-le), de quantité de mouvement <span class="m">\(-\pv \)</span>, de spin <span class="m">\(-\s \)</span> et de charge positive
+<span class="m">\(+e\)</span>.
+</p><p><span class="marge">Antiparticules</span>Les trous sont bien réels. Initialement, Dirac était tenté de croire que les trous, particules de charge
+positive, étaient les protons, alors que les solutions à énergie positive représentaient les électrons.
+De cette manière, il aurait capturé dans son équation les deux particules matérielles connues à son
+époque (le proton et l’électron). Mais J. Robert <span class="nom">Oppenheimer </span>(1904/1967) démontra rapidement
+que la symétrie de l’équation de Dirac imposait que les trous et les électrons aient exactement la
+même masse, même en tenant compte des interactions électriques au sein de la mer de Dirac. Dirac
+se rabattit donc sur l’hypothèse que les trous représentent des «électrons positifs» qu’on appela
+<em>positrons</em>.<span class="footnote-mark"><a href="#fn7x14" id="fn7x14-bk"><sup class="textsuperscript">7</sup></a></span><a id="x55-138003f7"></a>
+</p>
+<figure class="cote" id="fig-9.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/positron.png" alt="Figure 9.7 – Photographie de la première trajectoire d’un positron dans une chambre de Wilson, obtenue par Carl Anderson en 1932. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:1215/1198"><a id="x55-138005r7"></a>
+
+<figcaption><span class="fig-num"> Figure 9.7 – </span><span class="content">Photographie de la première trajectoire d’un positron dans une chambre de Wilson, obtenue par Carl Anderson en 1932.
+ <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:PositronDiscovery.png">wikimedia</a>]</span>                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Découverte du positron</span>Cette hypothèse audacieuse fut confirmée en 1932 par les observations de Carl David
+<span class="nom">Anderson </span>(1905/1991) qui nota des traces de particules de charge positive mais de masse compatible avec celle de
+l’électron dans une chambre de Wilson exposée aux rayons cosmiques (voir fig. <a href="#fig-9.7">9.7</a>). Anderson n’est pas le
+premier à avoir observé de telles traces (les Joliot-Curie les avaient vues avant), mais il est le premier à les avoir
+correctement interprétées, et reçut pour cela le prix Nobel de physique en 1936. Dirac reçut le prix Nobel en 1933,
+soit un an après la découverte du positron. Notons que la trajectoire du positron dans un champ magnétique est
+incurvée à l’opposé de celle d’un électron et c’est ce qui permet de distinguer les deux particules.
+Appliquer un champ magnétique à un trajectographe comme la chambre de Wilson est donc une
+manière non seulement de mesurer la quantité de mouvement des particules impliquées (si on connait
+leur masse), mais aussi de distinguer les particules chargées positivement des particules chargées
+négativement.
+</p><p><span class="marge">Charge de la mer de Dirac</span>En principe, comme tous les électrons de l’univers sont indiscernables, ils constituent
+un seul système physique. La mer de Dirac constitue l’état fondamental de ce système. Cet état ne contenant
+aucun électron d’énergie positive, ni aucun positron, on l’appelle aussi le <em>vide</em>. Il est alors déroutant, à première
+vue, que cet état fondamental soit caractérisé par une charge électrique astronomique, chaque électron de la
+mer apportant une charge électrique <span class="m">\(-e\)</span>. En fait, l’ensemble des électrons de la mer de Dirac devrait
+contribuer à une charge par unité de volume de l’ordre de <span class="m">\(-10^{102}e\)</span> (voir Prob. <a href="quantique-F.html#x56-139053x22">9.22</a>). Cependant, il existe
+d’autres espèces de fermions. La contribution des électrons à la charge par unité de volume de l’univers
+est exactement compensée par celle des quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span> ou, comme on le penserait à l’époque de Dirac,
+par celle des protons. Il n’y a donc pas lieu de s’inquiéter de cette charge du vide, qui est nulle au
+total.
+</p><p><span class="marge">Énergie de la mer de Dirac</span>Il est aussi clair que l’énergie du vide est énorme et négative. On montre en fait (voir
+Prob. <a href="quantique-F.html#x56-139053x22">9.22</a>) qu’elle correspond à une densité d’énergie de l’ordre de <span class="m">\({1\times 10^{112}\,\mathrm{J/m^3}}\)</span>, un chiffre faramineux. Cette valeur devrait
+être multipliée par le nombre d’espèces de fermions dans le modèle standard des particules élémentaires. En
+revanche, elle pourrait être partiellement compensée par la contribution des bosons élémentaires, comme le
+photon par exemple. En effet, on peut montrer que les bosons aussi contribuent à l’énergie du vide, mais qu’ils
+apportent une contribution positive au lieu de négative. Cette contribution pourrait être du même ordre, en valeur
+absolue, que la contribution des fermions, mais ne pourrait pas la compenser exactement, car le nombre de types
+de bosons est inférieur au nombre de types de fermions, leurs masses ne concordent pas, etc. Bref, les
+considérations ci-dessus nous mènent de toute manière à une densité d’énergie du vide de l’ordre de
+<span class="m">\({1\times 10^{112}\,\mathrm{J/m^3}}\)</span>.
+</p><p><span class="marge">Impact de l’énergie du vide</span>On pourrait se dire que la valeur de l’énergie de l’état fondamental n’est pas
+physiquement observable. Après tout, ce sont les différences d’énergie qui importent dans les processus
+physiques, pas les valeurs absolues. Sauf que ceci n’est plus vrai si on s’intéresse aux phénomènes impliquant la
+gravitation : dans le cadre de la relativité générale, la théorie moderne de la gravitation, la densité absolue
+d’énergie est la source de la courbure de l’espace-temps. Au sein de cette théorie, il existe une constante <span class="m">\(\Lambda \)</span>, appelée
+<em>constante cosmologique</em>, qui représente précisément la densité d’énergie du vide. La valeur acceptée de cette
+constante, selon les observations, est de l’ordre de <span class="m">\({1\times 10^{-9}\,\mathrm{J/m^3}}\)</span>, soit une valeur très petite. Cette valeur est donc <span class="m">\(10^{121}\)</span> fois plus
+petite que celle à laquelle on s’attend d’après les considérations ci-haut. Cet énorme désaccord entre l’observation
+et la théorie (aussi naïve soit-elle) est un signe certain que la question de l’énergie du vide est totalement
+incomprise!
+</p><p><span class="marge">Symétrie matière-antimatière</span>L’Univers comporte une quantité nette de matière. Or, selon la théorie acceptée de
+l’évolution de l’Univers, la matière observée est le résultat d’une légère asymétrie entre matière et antimatière.
+Dans les premiers instants de l’Univers après le big bang, les quantités de matière et d’antimatière étaient
+                                                                                         
+                                                                                         
+identiques, sauf pour un léger surplus de matière équivalent à une partie sur un million. Pendant les premières
+minutes de l’expansion de l’Univers, l’antimatière et la matière se sont annihilées pour produire des photons et le
+léger surplus matériel d’une partie sur un million est devenu la matière observable aujourd’hui. Les photons, eux,
+ont subi un décalage vers le rouge au cours de l’expansion de l’Univers et forment maintenant le
+rayonnement fossile, un rayonnement du corps noir à une température de <span class="m">\({2{,}7\,\mathrm{K}}\)</span>, dans le domaine des
+micro-ondes.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>La mécanique des matrices de Born, Heisenberg et Jordan (1925) est mathématiquement équivalente
+     à la mécanique ondulatoire de Schrödinger.
+     </li><li>L’expérience des fentes de Young réalisée avec des électrons impose l’<em>interprétation statistique </em>de
+     Born  :  <span class="m">\(|\psi |^2\)</span>  est  une  densité  de  probabilité  de  présence,  normalisée  à  l’unité,  et  <span class="m">\(\psi \)</span>  une  amplitude  de
+     probabilité.  Chaque  particule  est  détectée  en  un  point,  mais  la  figure  d’interférence  émerge  de
+     l’accumulation des impacts.
+     </li><li>Une  mesure  d’énergie  effectuée  sur  une  superposition (<a href="quantique-A.html#eq-eq-etatNS">9.9</a>)  donne  l’une  des  valeurs  <span class="m">\(E_n\)</span>  avec  la
+     probabilité <span class="m">\(|a_n|^2\)</span> et laisse le système dans l’état correspondant : c’est l’<em>effondrement de la fonction d’onde</em>,
+     un processus qui n’est pas décrit par l’équation de Schrödinger.
+     </li><li>La position moyenne et sa variance se définissent à partir de <span class="m">\(|\psi |^2\)</span>. Le train d’onde gaussien (<a href="quantique-B.html#eq-eq-traindonde">9.15</a>) sature
+     la relation d’incertitude (<a href="quantique-B.html#eq-eq-incertitude">9.28</a>) : une fonction d’onde bien localisée dans l’espace est nécessairement
+     étalée  en  vecteur  d’onde.  Le  passage  d’une  description  à  l’autre  se  fait  par  la  transformée  de
+     Fourier (<a href="quantique-B.html#eq-eq-Fourier">9.21</a>) et son inverse (<a href="quantique-B.html#eq-eq-FourierI">9.22</a>). La notion de trajectoire perd alors son sens.
+     </li><li>L’état d’une particule est défini par sa fonction d’onde. Comme l’équation de Schrödinger est du
+     premier ordre en temps, cet état évolue de manière déterministe, sauf lors d’une mesure.
+     </li><li>L’équation de Schrödinger étant linéaire, les fonctions d’onde forment un espace vectoriel, muni
+     du produit scalaire (<a href="quantique-C.html#eq-eq-prod_scal_L2">9.31</a>) : l’espace <span class="m">\(\Lcal ^2\)</span> des fonctions de carré intégrable, de dimension infinie (espace
+     de Hilbert). Toute fonction d’onde se décompose sur une base orthonormée (<a href="quantique-C.html#eq-eq-base_Hilbert">9.36</a>), au moyen des
+     coefficients (<a href="quantique-C.html#eq-eq-base_Hilbert2">9.38</a>).
+     </li><li>Les opérateurs linéaires sont représentés par des matrices dans une base donnée. L’équation de
+     Schrödinger s’écrit au moyen du hamiltonien (<a href="quantique-C.html#eq-eq-H">9.48</a>), et sa version indépendante du temps devient
+     une équation aux valeurs propres. Les observables sont représentées par des opérateurs hermitiens,
+     dont les valeurs propres sont les seuls résultats de mesure possibles.
+     </li><li>Les  solutions  de  l’équation  indépendante  du  temps  associées  à  des  énergies  différentes  sont
+     orthogonales (<a href="quantique-C.html#eq-eq-ortho">9.53</a>),  ce  qu’on  vérifie  explicitement  pour  le  puits  infini (<a href="quantique-C.html#eq-eq-psi_puits">9.64</a>)  et  qu’on  démontre
+     pour un potentiel quelconque. Une fonction d’onde quelconque dans le puits se développe en série
+                                                                                         
+                                                                                         
+     de Fourier sur cette base, et son évolution s’obtient en faisant osciller chaque terme à sa propre
+     fréquence (<a href="quantique-C.html#eq-eq-evol_chi">9.67</a>).
+     </li><li>Pour plusieurs particules, la fonction d’onde est définie sur l’<em>espace des configurations </em>et non sur
+     l’espace ordinaire. Elle ne se factorise (<a href="quantique-D.html#eq-eq-nonintrique">9.74</a>) que si les particules sont indépendantes; sinon, l’état
+     est <em>intriqué</em>. Dans l’atome d’hydrogène, le mouvement du centre de masse se sépare du mouvement
+     relatif, gouverné par la masse réduite.
+     </li><li>Des  particules  identiques  sont  indiscernables  :  la  fonction  d’onde  doit  être  symétrique  (bosons)
+     ou antisymétrique (fermions) lors de leur échange. L’antisymétrie (<a href="quantique-D.html#eq-eq-slater1">9.93</a>), qu’on écrit comme un
+     déterminant de Slater (<a href="quantique-D.html#eq-eq-slater2">9.97</a>), contient le principe d’exclusion de Pauli. Le théorème spin-statistique
+     relie ce choix au spin de la particule.
+     </li><li>L’équation de Dirac, construite pour être compatible avec la relativité, incorpore naturellement le
+     spin <span class="m">\(\hf \)</span> de l’électron et prédit des états d’énergie négative dont l’interprétation – la «mer de Dirac» –
+     mène à la notion d’<em>antimatière</em>.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x55-138004x1"></a><span class="note-num"><a href="#fn7x14-bk" id="fn7x14">7.</a></span>En français, on disait initialement <em>positon</em>, mais la forme anglaise <em>positron </em>domine largement, même si la présence de la lettre «r» n’a pas
+de sens. On dit également <em>antiélectron</em>.</p></aside> 
+                                                              </div> 
+<a id="tailtse43.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantique-D.html">← États à plusieurs particules, bosons et fermions</a><a class="apres" href="quantique-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

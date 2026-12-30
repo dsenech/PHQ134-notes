@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.F Cyclotrons et synchrotrons – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a><ol><li><a href="instruments-A.html"><b>A</b> Détecteurs électroniques</a></li><li><a href="instruments-B.html"><b>B</b> Détecteurs physico-chimiques</a><ol><li><a href="instruments-B.html#chambre-a-brouillard"><b>1</b> Chambre à brouillard</a></li><li><a href="instruments-B.html#chambre-a-bulles"><b>2</b> Chambre à bulles</a></li></ol></li><li><a href="instruments-C.html"><b>C</b> ATLAS, un grand détecteur moderne</a></li><li><a href="instruments-D.html"><b>D</b> Les rayons cosmiques</a></li><li><a href="instruments-E.html"><b>E</b> Accélérateurs électrostatiques</a><ol><li><a href="instruments-E.html#generateur-van-de-graaff"><b>1</b> Générateur Van de Graaff</a></li><li><a href="instruments-E.html#generateur-cockcroftwalton"><b>2</b> Générateur Cockcroft-Walton</a></li></ol></li><li><a aria-current="page" href="instruments-F.html"><b>F</b> Cyclotrons et synchrotrons</a><ol><li><a href="instruments-F.html#le-cyclotron"><b>1</b> Le cyclotron</a></li><li><a href="instruments-F.html#laccelerateur-lineaire"><b>2</b> L’accélérateur linéaire</a></li><li><a href="instruments-F.html#le-synchrotron"><b>3</b> Le synchrotron</a></li><li><a href="instruments-F.html#les-collisionneurs"><b>4</b> Les collisionneurs</a></li><li><a href="instruments-F.html#le-complexe-du-cern"><b>5</b> Le complexe du CERN</a></li></ol></li><li><a href="instruments-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="instruments-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="instruments.html">13. Accélérateurs et détecteurs</a></p>
+
+<h2 id="cyclotrons-et-synchrotrons"><span class="num">F</span>   <a id="x83-219000F"></a>Cyclotrons et synchrotrons</h2>
+
+<details class="sous-section" open><summary><h4 id="le-cyclotron"><span class="num">1</span>   <a id="x83-2200001"></a>Le cyclotron</h4></summary>
+<p>En 1931, Ernest <span class="nom">Lawrence </span>(1901/1958) mit au point le <em>cyclotron</em>, un accélérateur de particules basé sur le principe
+suivant (fig. <a href="#fig-13.6">13.6</a>) : Une différence de potentiel alternative d’amplitude <span class="m">\(V\)</span> est établie entre deux électrodes (1 et 2 sur
+le schéma). Les deux électrodes ont la forme d’un hémi-disque et sont plongées dans un champ magnétique <span class="m">\(\Bv \)</span>
+perpendiculaire et constant. Ce champ confère aux particules chargées une trajectoire circulaire, dont le
+rayon augmente avec la vitesse des particules. Cette vitesse augmente à chaque fois que les particules
+franchissent la différence de potentiel, et la polarité est toujours dans le sens d’une accélération si on
+choisit la fréquence de la source de tension comme étant identique à la fréquence de révolution des
+particules dans un champ magnétique. Cette fréquence, appelée <em>fréquence cyclotron</em>, est donnée par
+</p><div class="equation"><a id="x83-220001r1"></a>\begin{equation} \om _c = \frac {qB}{m}~~, \tag{13.1}\end{equation}</div>
+<p><span class="m">\(m\)</span> étant la masse de la particule, <span class="m">\(q\)</span> sa charge, et <span class="m">\(B\)</span> la grandeur du champ magnétique. Cette formule se démontre
+facilement : Comme la vitesse de la particule est perpendiculaire au champ magnétique, la grandeur de la force
+magnétique <span class="m">\(q\vv \times \Bv \)</span> est simplement <span class="m">\(qvB\)</span>. Ceci doit coïncider avec la force centripète nécessaire pour établir la trajectoire
+circulaire, soit <span class="m">\(mv^2/R\)</span>, <span class="m">\(R\)</span> étant le rayon de l’orbite circulaire. La fréquence de révolution étant telle que <span class="m">\(v=\om R\)</span>, on trouve
+</p><div class="equation"><a id="x83-220002r2"></a>\begin{equation} qvB = mv^2/R \implies q\om RB = m\frac {\om ^2 R^2}R \implies qB = m\om ~~, \tag{13.2}\end{equation}</div>
+<p>d’où l’expression de la fréquence cyclotron. Le point essentiel est que cette fréquence est indépendante du rayon <span class="m">\(R\)</span>
+ou de la vitesse <span class="m">\(v\)</span>, et ne dépend que des caractéristiques de la particule et du champ magnétique. Ainsi, au fur
+et à mesure que la particule accélère, son mouvement circulaire reste synchrone avec la source de
+tension alternative et la particule reçoit une poussée dans le bon sens à chaque passage entre les deux
+électrodes.
+</p><p><span class="marge">Échec du principe pour les particules relativistes</span>Le problème avec ce principe est qu’il n’est plus valable quand les
+particules deviennent relativistes. Dans ce cas, comme démontré en page <span class="renvoi-page"><a href="dynamique_relativiste-B.html#x29-63006x1">5.B</a></span>, la fréquence cyclotron devient <span class="m">\(qB/m\g \)</span>, où <span class="m">\(\g \)</span>
+est le facteur de Lorentz. Le cyclotron est donc utile seulement pour les particules «lourdes» comme le proton
+et les porte à des énergies non relativistes. En pratique, le facteur <span class="m">\(\g \)</span> ne doit pas excéder 1,02, ce qui
+correspond à une énergie cinétique d’environ <span class="m">\({18\,\mathrm{MeV}}\)</span> pour des protons. On peut modifier l’appareil pour
+                                                                                         
+                                                                                         
+tenir compte du défaut de synchronicité en changeant la forme des électrodes, spécifiquement en les
+séparant en plusieurs électrodes ayant la forme de boomerangs. On obtient alors ce qu’on appelle un
+<em>synchrocyclotron</em>, dont le plus grand est situé au centre TRIUMF à Vancouver (fig. <a href="#fig-13.6">13.6</a> à droite). L’énergie
+cinétique maximale atteinte par les protons à TRIUMF est de <span class="m">\({520\,\mathrm{MeV}}\)</span>, soit environ la moitié de leur énergie de
+masse.
+</p>
+<figure class="dessous" id="fig-13.6"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/cyclotron.svg" alt="Figure 13.6 – À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver)." loading="lazy" style="width:16.4em;aspect-ratio:150.365/123.936"><img src="figs/triumf.jpg" alt="Figure 13.6 – À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver)." loading="lazy" style="width:16.4em;aspect-ratio:1200/1202">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 13.6 – </span><span class="content">À gauche : schéma du fonctionnement d’un cyclotron dans sa version la plus simple. À droite, le plus grand cyclotron du
+ monde – en fait un synchro-cyclotron – à l’époque de son installation (seul l’aimant est visible), à TRIUMF (Vancouver).           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-13.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/linac.jpg" alt="Figure 13.7 – Vue interne d’un accélérateur linéaire. [source: wikimedia]" loading="lazy" style="width:15.0em;aspect-ratio:900/1200"><a id="x83-220004r7"></a>
+
+<figcaption><span class="fig-num"> Figure 13.7 – </span><span class="content">Vue interne d’un accélérateur linéaire.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:CERN_Linac1.jpg">wikimedia</a>]</span>                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="laccelerateur-lineaire"><span class="num">2</span>   <a id="x83-2210002"></a>L’accélérateur linéaire</h4></summary>
+<p>Une autre manière d’accélérer des particules chargées à l’aide d’une tension alternative, cette fois sans leur
+imposer une trajectoire circulaire, est de les mettre à l’abri du champ électrique quand celui-ci est dans le mauvais
+sens. Ceci peut s’accomplir dans ce qu’on appelle des <em>cavités électromagnétiques</em>, soit des enceintes conductrices
+dans lesquelles se propagent des ondes électromagnétiques dans le spectre des micro-ondes. Voir à cet effet la
+fig. <a href="#fig-13.7">13.7</a>. Un champ électrique oscillant est établi dans une cavité longitudinale au sein de laquelle existent de
+multiples écrans cylindriques (visibles sur la figure) qui servent à écranter les particules du champ
+électrique de la cavité quand il est dans le mauvais sens. Ce dispositif a été inventé par Luis Alvarez
+(mentionné plus haut en relation avec le perfectionnement de la chambre à bulle). Une version plus
+simple de ce dispositif, adéquate pour les électrons, fut inventée à peu près au même moment (vers
+1947) par William W. <span class="nom">Hansen </span>(1909/1949). L’accélérateur linéaire d’électrons le plus puissant jamais
+construit était situé près de Stanford (Californie), au laboratoire SLAC (Stanford Linear Accelerator
+Laboratory) et pouvait produire des électrons de <span class="m">\({50\,\mathrm{GeV}}\)</span>, soit 100 000 fois leur énergie de masse. Les accélérateurs
+linéaires ne sont généralement pas une fin en soi, mais font partie de complexes plus vastes, fournissant
+souvent une accélération intermédiaire entre un accélérateur électrostatique et un synchrotron (voir
+ci-dessous).
+</p>
+<figure class="cote" id="fig-13.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/synchrotron_small.svg" alt="Figure 13.8 – Schéma élémentaire d’un synchrotron. [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:792/612"><a id="x83-221001r8"></a>
+
+<figcaption><span class="fig-num"> Figure 13.8 – </span><span class="content">Schéma élémentaire d’un synchrotron.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Synchrotron.jpg">wikimedia</a>]</span>                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-synchrotron"><span class="num">3</span>   <a id="x83-2220003"></a>Le synchrotron</h4></summary>
+<p>La plupart des accélérateurs modernes pouvant atteindre de très hautes énergies sont des <em>synchrotrons</em>, soit des
+dispositifs composites comportant plusieurs composantes organisées autour d’une cavité quasi-circulaire très
+longue dans laquelle les particules (électrons ou protons) sont accélérées et maintenues dans une orbite
+stable (voir le schéma simplifié de la figure <a href="#fig-13.8">13.8</a>). Les trois principales composantes d’un synchrotron
+sont :
+     </p><ol><li>Des aimants dipolaires, dont le rôle est de dévier les particules. Au sein de l’aimant, les particules
+     suivent un arc de cercle.
+     </li><li>Des  cavités  accélératrices.  Ce  sont  des  accélérateurs  linéaires,  qui  augmentent  l’énergie  des
+     électrons,  ou  du  moins  qui  permettent  de  compenser  les  pertes  dues  au  rayonnement  d’ondes
+     électromagnétiques par ces particules.
+     </li><li>Des aimants quadripolaires, dont le rôle est de focaliser les particules afin que le faisceau de particules
+     ait un diamètre suffisamment petit (typiquement une fraction de millimètre, ou même quelques
+     microns).</li></ol>
+<p>Le synchrotron le plus puissant du monde est le LHC (Large Hadron Collider) en opération au CERN, près
+de Genève. Il peut accélérer des protons à une énergie de <span class="m">\({7\,\mathrm{TeV}}\)</span>, soit environ 7 000 fois leur énergie de
+masse.
+</p><p>Le plus puissant synchrotron à électrons jamais construit fut le LEP (<em>Large Electron-Positron Collider</em>), qui entra en
+service en 1989 et fut démantelé en 2001 pour faire place au LHC dans le même tunnel. Il pouvait accélérer des
+électrons à <span class="m">\({50\,\mathrm{GeV}}\)</span>, tout comme l’accélérateur linéaire de SLAC. L’une des caractéristiques de l’accélération des électrons
+dans un synchrotron est le rayonnement important d’ondes électromagnétiques, ce qui ne se produit pas lors
+d’une accélération linéaire. En fait, plusieurs synchrotrons à électrons sont en opération dans le monde dans le
+but précis de produire un rayonnement électromagnétique intense de haute énergie (des rayons X)
+utilisé dans des expériences situées physiquement en périphérie du synchrotron et qui nécessitent un
+tel rayonnement. Ces synchrotrons dédiés sont habituellement appelés <em>sources de lumière </em>(c’est un
+euphémisme).<span class="footnote-mark"><a href="#fn5x18" id="fn5x18-bk"><sup class="textsuperscript">5</sup></a></span><a id="x83-222004f5"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="les-collisionneurs"><span class="num">4</span>   <a id="x83-2230004"></a>Les collisionneurs</h4></summary>
+<p><span class="marge">Expériences à cible fixe</span>Jusque dans les années 1970 et 1980, les expériences de physique des particules étaient
+effectuées dans le <em>référentiel du laboratoire</em>, c’est-à-dire que des projectiles accélérés entraient en collision
+avec des cibles fixes. L’avantage de cette disposition est que le faisceau n’a pas besoin d’être très
+concentré et que la densité de cibles est très grande. Son immense désavantage est que l’énergie
+                                                                                         
+                                                                                         
+disponible pour créer de nouvelles particules, soit l’énergie totale des réactifs dans le référentiel du
+centre de masse, croit comme la racine carrée de l’énergie du faisceau. Voir à cet effet l’exemple
+<a href="#x83-223002x1">13.1</a>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x83-223001r1"></a>
+<a id="x83-223002x1"></a>
+<p><span class="boite-num">Calcul 13.1</span> Énergie disponible dans le référentiel du centre de masse
+</p>
+</div>
+<p>Supposons un projectile de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E\)</span> (comprenant son énergie de masse), et une cible identique (masse
+<span class="m">\(m\)</span>). Les quadri-impulsions des deux particules sont respectivement <span class="m">\(\pq _1 = (E/c,p,0,0)\)</span> et <span class="m">\(\pq _2 = (mc,0,0,0)\)</span>. La masse invariante de ce système est
+l’invariant </p><div class="equation"><a id="x83-223003r3"></a>\begin{equation} (\pq _1+\pq _2)^2 = \frac 1{c^2}(E+mc^2)^2 - p^2 = \frac {E^2}{c^2} + 2mE + m^2c^2 - p^2 = 2m(E + mc^2) \tag{13.3}\end{equation}</div>
+
+<p>Plaçons-nous maintenant dans le repère du centre de masse (ou du centre d’impulsion). Dans ce repère, la
+quantité de mouvement totale des deux particules est nulle. Par conservation de la quantité de mouvement, après
+la collision, la quantité de mouvement totale de toutes les particules (produites ou non) est aussi nulle. Dans la
+situation de <em>seuil</em>, c’est-à-dire quand cette énergie est tout juste bonne à créer des particules nouvelles, toutes les
+particules ont une énergie cinétique nulle après la collision. La quadri-impulsion totale est alors <span class="m">\((Mc,0,0,0)\)</span>, <span class="m">\(M\)</span>
+étant la masse totale de toutes les particules après la collision. Donc, dans ce référentiel, <span class="m">\(\pq '_1+\pq '_2=(Mc,0,0,0)\)</span>, le prime
+signifiant qu’on devrait considérer les composantes dans le référentiel du centre de masse. Or, comme <span class="m">\((\pq _1+\pq _2)^2\)</span>
+est un invariant, on peut le calculer dans n’importe quel référentiel et obtenir le même résultat,
+donc en particulier dans le référentiel initial (le laboratoire). Le calcul de l’invariant donne donc
+</p><div class="equation"><a id="x83-223004r4"></a>\begin{equation} M^2c^2 = (\pq '_1+\pq '_2)^2 = (\pq _1+\pq _2)^2 = 2m(E + mc^2) \tag{13.4}\end{equation}</div>
+
+<p>Donc <span class="m">\(M\)</span> croit bien comme la racine carrée de <span class="m">\(E\)</span>, comme annoncé. Cette propriété n’est manifeste que quand
+<span class="m">\(E\gg mc^2\)</span>.
+</p><p>Par contre, si <span class="m">\(E'\)</span> désigne l’énergie du projectile dans le référentiel du centre de masse, alors la cible (identique par
+hypothèse) a exactement la même énergie et la quadri-impulsion totale est simplement <span class="m">\((2E'/c,0,0,0)\)</span>, ce qui mène directement
+à la relation <span class="m">\(2E' = Mc^2\)</span>. Dans ce référentiel, la masse des produits augmente linéairement avec l’énergie <span class="m">\(E'\)</span> du
+faisceau.
+</p>
+</div>
+<p><span class="marge">Collisionneurs</span>Pour pallier ce problème, on s’efforça de construire des <em>collisionneurs</em>, soit des instruments qui
+accélèrent deux faisceaux en sens opposés, qui entrent en collision en un point donné autour duquel on aménage
+un détecteur. Le laboratoire et le détecteur sont alors dans le référentiel du centre de masse des deux faisceaux. La
+difficulté technique consiste à contrôler les faisceaux assez bien pour les concentrer en une région très petite au
+point de collision, afin d’avoir un flux de particules suffisant pour produire une quantité appréciable de collisions
+par seconde. Il faut aussi que les faisceaux se croisent effectivement. Dans un collisionneur comme
+le LHC (voir ci-dessous), la largeur de chaque faisceau au point de collision n’est que de quelques
+microns, une prouesse technique remarquable, surtout si on tient compte du fait que les particules
+de chaque faisceau se déplacent pratiquement à la vitesse de la lumière sur une circonférence de
+<span class="m">\({27\,\mathrm{km}}\)</span>.
+                                                                                         
+                                                                                         
+</p><p><span class="marge">Course à l’énergie</span>La figure <a href="#fig-13.9">13.9</a> résume l’évolution de l’énergie maximale atteinte par les accélérateurs depuis
+1930. Chaque type d’appareil finit par plafonner, mais il est relayé par une nouvelle technologie, de sorte que
+l’énergie a été multipliée par environ dix tous les huit ans pendant un demi-siècle. Depuis les années 1990, la
+croissance ralentit considérablement : le cout et la taille des installations (le LHC a une circonférence de <span class="m">\({27\,\mathrm{km}}\)</span>) en sont
+les principaux facteurs limitants.
+</p>
+<figure class="dessous" id="fig-13.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/accelerateurs_annees.svg" alt="Figure 13.9 – Énergie maximale atteinte par différents accélérateurs de particules en fonction de l’année de leur mise en service (ou de l’atteinte de l’énergie indiquée). Pour les accélérateurs à cible fixe, l’énergie indiquée est l’énergie cinétique du faisceau; pour les collisionneurs, c’est l’énergie totale \(\sqrt {s}\) dans le référentiel du centre d’impulsion. La droite pointillée correspond à une augmentation d’un facteur 10 tous les 8 ans." loading="lazy" style="width:32.7em;aspect-ratio:396.85/255.118"><a id="x83-223005r9"></a>
+
+<figcaption><span class="fig-num"> Figure 13.9 – </span><span class="content">Énergie maximale atteinte par différents accélérateurs de particules en fonction de l’année de leur mise en service (ou
+ de l’atteinte de l’énergie indiquée). Pour les accélérateurs à cible fixe, l’énergie indiquée est l’énergie cinétique du faisceau; pour les
+ collisionneurs, c’est l’énergie totale <span class="m">\(\sqrt {s}\) </span>dans le référentiel du centre d’impulsion. La droite pointillée correspond à une augmentation d’un
+ facteur 10 tous les 8 ans.                                                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-13.10"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Cern-accelerator-complex.png" alt="Figure 13.10 – Schéma du complexe d’accélérateurs de particules du CERN. [source: CERN]." loading="lazy" style="width:100%;aspect-ratio:2560/1344"><a id="x83-223006r10"></a>
+
+<figcaption><span class="fig-num"> Figure 13.10 – </span><span class="content">Schéma du complexe d’accélérateurs de particules du CERN. <span class="source">[source: <a href="https://cds.cern.ch/images/CERN-GRAPHICS-2022-001-1">CERN</a>]</span>.                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-complexe-du-cern"><span class="num">5</span>   <a id="x83-2240005"></a>Le complexe du CERN</h4></summary>
+<p>Le CERN (Conseil européen pour la recherche nucléaire) est une organisation internationale visant à
+fournir à de grandes équipes de recherche des installations (accélérateurs et détecteurs) pour la
+recherche de pointe en physique des particules. L’appareil central de l’organisation est le LHC, un
+collisionneur de protons (proton contre proton) en opération depuis 2010, construit dans un tunnel
+circulaire de <span class="m">\({27\,\mathrm{km}}\)</span> de circonférence. Le LHC accélère des protons jusqu’à <span class="m">\({7\,\mathrm{TeV}}\)</span> d’énergie, mais ne peut pas le
+faire à partir de zéro : il y a une chaine d’accélérations produites par des instruments différents,
+chacun recevant les protons d’un instrument inférieur en énergie et les injectant dans l’instrument
+suivant :
+     </p><ol><li>Le Linac4 accélère des ions hydrogène négatifs (H<span class="m">\(^-\)</span>) à <span class="m">\({160\,\mathrm{MeV}}\)</span>, qui sont ensuite dépouillés de leurs électrons
+     pour être injectés dans le PSB.
+     </li><li>Le PSB (proton synchrotron booster) reçoit les protons du Linac4 et les accélère jusqu’à <span class="m">\({2\,\mathrm{GeV}}\)</span> pour les
+     injecter dans le PS.
+     </li><li>Le PS (proton synchrotron), inauguré en 1959, accélère des protons jusqu’à <span class="m">\({28\,\mathrm{GeV}}\)</span>. Autrefois autonome, il
+     alimente maintenant le SPS.
+     </li><li>Le  SPS  (super  proton  synchrotron)  accélère  des  protons  jusqu’à  <span class="m">\({450\,\mathrm{GeV}}\)</span>.  Autrefois  autonome,  il  sert
+     maintenant d’injecteur au LHC.
+     </li><li>Le LHC reçoit des protons du SPS et les accélère jusqu’à <span class="m">\({7\,\mathrm{TeV}}\)</span>.</li></ol>
+<p>Le LHC comporte 4 expériences, ou détecteurs : ATLAS, LHCb, ALICE et CMS. Le CERN comporte
+aussi d’autres instruments qui ne sont pas directement utiles au LHC, par exemple pour étudier les
+neutrinos.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les détecteurs électroniques reposent tous sur l’ionisation produite par le passage d’une particule
+     chargée dans un milieu. Le compteur Geiger-Müller exploite l’avalanche et se contente de compter;
+     la chambre d’ionisation, à plus bas voltage, fournit un signal proportionnel à l’énergie perdue; le
+     compteur proportionnel combine les deux principes.
+     </li><li>La chambre à fils de Charpak (1968), et son analogue solide à semiconducteur, ajoutent la résolution
+     spatiale et permettent de reconstruire électroniquement les trajectoires.
+     </li><li>Les détecteurs physico-chimiques – chambre à brouillard de Wilson et chambre à bulles de Glaser
+     – rendent la trajectoire elle-même visible, par condensation ou par ébullition le long de la trace. Ce
+     sont les premiers trajectographes, mais ils sont lents et exigent une analyse photographique.
+     </li><li>Un grand détecteur moderne comme ATLAS combine ces principes en couches concentriques autour
+     du faisceau : trajectographes internes, calorimètres, puis détecteur de muons à l’extérieur, le tout
+     plongé dans un champ magnétique qui courbe les trajectoires et permet de mesurer les quantités de
+     mouvement.
+     </li><li>Les <em>rayons cosmiques  </em>constituent une source naturelle de particules dont les énergies dépassent
+     de  loin  celles  des  accélérateurs,  mais  avec  un  flux  qui  décroit  très  rapidement  avec  l’énergie
+     (tableau <a href="instruments-D.html#fig-13.1">13.1</a>).
+     </li><li>Les  accélérateurs  électrostatiques  (Van  de  Graaff,  Cockcroft-Walton)  sont  limités  par  la  tension
+     maximale qu’on peut maintenir; ils servent aujourd’hui de premiers étages.
+     </li><li>Le <em>cyclotron </em>contourne cette limite en accélérant les particules à répétition, la fréquence cyclotron
+     <span class="m">\(qB/m\)</span>  étant  indépendante  du  rayon  de  l’orbite.  Ce  principe  échoue  dès  que  les  particules  deviennent
+     relativistes, car cette fréquence devient <span class="m">\(qB/m\g \)</span> : d’où le synchrocyclotron, l’accélérateur linéaire et surtout
+     le <em>synchrotron</em>, dans lequel le champ magnétique croit avec l’énergie.
+     </li><li>Les <em>collisionneurs </em>ont supplanté les expériences à cible fixe, pour lesquelles l’énergie disponible dans
+     le référentiel du centre d’impulsion ne croit que comme la racine carrée de l’énergie du faisceau. Le
+     complexe du CERN, qui culmine avec le LHC, illustre la chaine d’accélérateurs successifs nécessaire
+     pour atteindre les plus hautes énergies.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x83-222005x3"></a><span class="note-num"><a href="#fn5x18-bk" id="fn5x18">5.</a></span>Voir la liste des principales installations <a href="https://en.wikipedia.org/wiki/List_of_synchrotron_radiation_facilities">ici</a>.</p></aside> 
+                                                          </div> 
+<a id="tailtse67.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="instruments-E.html">← Accélérateurs électrostatiques</a><a class="apres" href="instruments-G.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

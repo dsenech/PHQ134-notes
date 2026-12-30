@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. La physique classique – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a><ol><li><a href="#le-paradigme-newtonien"><b>A</b> Le paradigme newtonien</a><ol><li><a href="#lespace-et-le-temps-absolu"><b>1</b> L’espace et le temps absolu</a></li></ol></li><li><a href="#ondes-et-particules"><b>B</b> Ondes et particules</a></li><li><a href="#lelectromagnetisme"><b>C</b> L’électromagnétisme</a></li><li><a href="#la-thermodynamique-et-la-mecanique-statistique"><b>D</b> La thermodynamique et la mécanique statistique</a></li><li><a href="#problemes"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="classique.html">Une page par section</a></p></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="la-physique-classique"></a><a id="x4-30001"></a><span class="num">1</span> La physique classique</h1>
+
+
+
+<p><span class="marge">Deux nuages, selon Kelvin</span>À la fin du XIXe siècle, la physique pouvait avec fierté contempler les progrès accomplis
+depuis l’époque de Newton et surtout au cours du siècle qui s’achevait. Nous détaillerons rapidement ces succès
+dans ce premier chapitre, qui sert de prologue au cours. Toutefois, certaines ombres restaient au tableau. Le 27
+avril 1900, William <span class="nom">Thomson </span>(1824/1907), alias Lord <span class="nom">Kelvin</span>, prononce un discours célèbre à la <em>Royal Institution</em>
+de Londres, intitulé <em>Nineteenth Century Clouds over the Dynamical Theory of Heat and Light </em>(Deux nuages du
+XIXe siècle sur la théorie dynamique de la chaleur et de la lumière). Dans ce discours, il met en lumière les deux
+mystères principaux de la physique de l’époque, à son avis : (1) l’incapacité de l’expérience de Michelson &amp;
+Morley à détecter l’éther et (2) l’incapacité de la physique théorique à comprendre la distribution
+d’énergie lumineuse d’un corps chauffé, autrement dit le problème du <em>rayonnement du corps noir</em>. Ces
+deux problèmes sont à l’origine des deux grandes révolutions de la physique du XXe siècle, soit
+la théorie de la relativité et la physique quantique. L’objectif de ce cours est d’introduire ces deux
+révolutions, parfois dans un contexte historique, tout en respectant un niveau technique ou mathématique
+élémentaire.
+</p><p><span class="marge"><span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span></span>De manière plus caricaturale, on pourrait affirmer que l’objectif de ce cours est d’introduire deux constantes
+importantes de la physique : <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span>, soit la vitesse de la lumière dans le vide et la constante réduite de Planck :
+</p><div class="equation">\begin{equation*} c = {299\,792\,458\,\mathrm{m/s}}\Quad \hbar = {1{,}054\,571\,817\times 10^{-34}\,\mathrm{J\,s}} \end{equation*}</div>
+<p>La physique newtonienne se retrouve dans les limites <span class="m">\(c\to \infty \)</span> et <span class="m">\(\hbar \to 0\)</span>. On peut prendre ces limites séparément; on parle alors
+de <em>physique classique </em>(<span class="m">\(\hbar \to 0\)</span>) et de <em>physique non-relativiste </em>(<span class="m">\(c\to \infty \)</span>).
+
+</p>
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch1.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="le-paradigme-newtonien"><span class="num">A</span>   <a id="x5-4000A"></a>Le paradigme newtonien</h2></summary>
+
+                                                                                         
+                                                                                         
+
+<p>L’Univers décrit en 1687 par Isaac <span class="nom">Newton </span>(1643/1727) dans son ouvrage principal, les <em>Principes
+mathématiques de la philosophie naturelle </em>(en latin <em>Philosophiæ Naturalis Principia Mathematica</em>) a en
+quelque sorte défini la physique du siècle qui a suivi. Cet univers se situe dans un décor, soit l’espace
+absolu et le temps absolu. Dans ce décor se déplacent des objets qui agissent les uns sur les autres
+par des forces, notamment la force de gravitation, dite <em>universelle </em>car elle affecte tous les corps de
+l’univers selon une loi mathématique précise. Le mouvement de ces corps est simplement réglé par la
+somme des forces qui agissent sur chacun d’entre eux. Le tout forme une théorie cohérente, qu’on peut
+appeler la <em>mécanique newtonienne </em>et qui constitue généralement le premier élément d’un cursus de
+physique.
+</p><p><span class="marge">Succès de la théorie de Newton</span>La formulation qu’a donnée Newton à cette théorie est en fait très difficile à saisir,
+car Newton, tout en ayant co-inventé le calcul différentiel et intégral, s’exprimait dans un langage géométrique,
+celui que ses contemporains maitrisaient, qui est très obscur pour nous. La méthode analytique en
+mathématique, qui consiste à représenter des quantités par des symboles qui sont ensuite manipulés par
+l’algèbre littérale, avait été mise de l’avant par René <span class="nom">Descartes </span>(1596/1650) et demeurait peu utilisée
+au temps de Newton, même si elle finit par dominer par la suite. Il faut attendre un siècle après
+Newton pour que paraisse, en 1788, la <em>Mécanique analytique </em>de Joseph Louis <span class="nom">Lagrange </span>(1736/1813),
+qui formule la mécanique newtonienne de manière purement algébrique. Ceci dit, la mécanique
+newtonienne a connu de nombreux succès au cours du XVIIIe siècle, essentiellement dans le domaine
+astronomique. Citons notamment les travaux d’Alexis-Claude <span class="nom">Clairaut </span>(1713/1765) sur le mouvement de la
+Lune et sur la forme du globe terrestre. Clairaut réussit à expliquer le déplacement des apsides de la
+Lune<span class="footnote-mark"><a href="#fn1x4" id="fn1x4-bk"><sup class="textsuperscript">1</sup></a></span><a id="x5-4001f1"></a> à
+l’aide d’une solution approximative du problème à trois corps. Ce problème en avait découragé plusieurs
+(notamment Euler et d’Alembert) qui croyaient qu’il ne pouvait être résolu qu’en modifiant la loi de la gravitation
+universelle. Clairaut démontra que les lois de Newton en soi pouvaient expliquer le mouvement de la Lune et que
+la seule difficulté était d’ordre mathématique, calculatoire. Un autre succès de Clairaut, aidé de Jérôme
+<span class="nom">Lalande </span>et de Nicole-Reine <span class="nom">Lepaute</span>, a été le calcul de la date de retour de la comète de Halley en
+1759.
+</p><p><span class="marge">Le démon de Laplace</span>Cette capacité à prédire les évènements astronomiques futurs semblait pouvoir être étendue
+en principe à toutes les particules de l’Univers, incluant celles qui composent les êtres vivants. Il s’ensuivit
+une attitude philosophique qu’on appelle le <em>déterminisme classique</em>, qui stipule que l’avenir est une
+conséquence stricte du passé. Ce point de vue a clairement été exprimé par Pierre-Simon de <span class="nom">Laplace</span>
+(1749/1827) :
+     </p><blockquote class="quote">
+     <p>Nous devons donc envisager l’état présent de l’Univers comme l’effet de son état antérieur et
+     comme la cause de celui qui va suivre. Une intelligence qui, pour un instant donné, connaitrait
+     toutes les forces dont la nature est animée, et la situation respective des êtres qui la composent,
+     si d’ailleurs elle était assez vaste pour soumettre ces données à l’Analyse, embrasserait dans
+     la même formule les mouvements des plus grands corps de l’univers et ceux du plus léger
+     atome  :  rien  ne  serait  incertain  pour  elle  et  l’avenir,  comme  le  passé  serait  présent  à  ses
+     yeux.<span class="footnote-mark"><a href="#fn2x4" id="fn2x4-bk"><sup class="textsuperscript">2</sup></a></span><a id="x5-4003f2"></a></p></blockquote>
+<p>Cette <em>intelligence </em>qu’envisage Laplace est aujourd’hui mieux connue sous le vocable <em>démon de Laplace</em>.
+</p><p><span class="marge">Découverte de Neptune</span>Le triomphe ultime du déterminisme classique en astronomie fut la <a href="https://fr.wikipedia.org/wiki/Découverte_de_Neptune">découverte de la
+planète Neptune</a> en 1846, suite aux calculs d’Urbain <span class="nom">Le Verrier </span>(1811/1877) qui réussit, suite à des calculs
+                                                                                         
+                                                                                         
+monumentaux, à prédire la position d’une nouvelle planète en se basant sur les perturbations observées de
+l’orbite d’Uranus. Cette découverte est souvent citée comme le plus grand triomphe de la mécanique
+newtonienne.
+</p><p>La mécanique classique, si puissante en astronomie, n’avait malheureusement pas le même succès dans la
+physique terrestre, car les propriétés des corps terrestres semblaient lui échapper. Citons cependant la préface des
+Principia de Newton :
+     </p><blockquote class="quote">
+     <p>Il serait à désirer que les autres phénomènes que nous présente la nature puissent se dériver
+     aussi heureusement des principes mécaniques : car plusieurs raisons me portent à soupçonner
+     qu’ils dépendent tous de quelques forces dont les causes sont inconnues, &amp; par lesquelles
+     les  particules  des  corps  sont  poussées  les  unes  vers  les  autres,  &amp; s’unissent  en  figures
+     régulières, ou sont repoussées &amp; se fuient mutuellement; &amp; c’est l’ignorance où l’on a été
+     jusqu’ici de ces forces, qui a empêché les Philosophes de tenter l’explication de la nature avec
+     succès.<span class="footnote-mark"><a href="#fn3x4" id="fn3x4-bk"><sup class="textsuperscript">3</sup></a></span><a id="x5-4005f3"></a></p></blockquote>
+<p>Bref, selon Newton, ces difficultés seraient non pas causées par un défaut de sa mécanique, mais
+plutôt par notre ignorance des lois de forces précises qui régissent les particules qui forment les
+corps.
+
+</p>
+<details class="sous-section" open><summary><h4 id="lespace-et-le-temps-absolu"><span class="num">1</span>   <a id="x5-50001"></a>L’espace et le temps absolu</h4></summary>
+<p><span class="marge">Temps et espace</span>Newton pense non seulement que l’espace et le temps sont des décors indépendants, mais
+qu’ils existent de manière indépendante de l’observateur, ou d’un quelconque système de référence.
+Cette conception de l’espace et du temps entraine celle de <em>mouvement absolu</em>. Par exemple, Newton
+avance qu’on peut distinguer la situation d’une sphère en rotation sur elle-même dans un univers
+stationnaire de celle où cette sphère est stationnaire mais son environnement (le reste de l’Univers)
+est en rotation en sens inverse. Dans le premier cas, selon Newton, la sphère se déformera par un
+renflement à l’équateur en raison de la force centrifuge. La parabole du <em>seau de Newton </em>est du même type :
+un seau rempli d’eau en rotation autour de son axe verra la surface de l’eau affecter la forme d’un
+paraboloïde, alors que rien de tel ne se produirait si le reste de l’Univers tournait autour du seau. De même,
+selon Newton, on peut percevoir le temps via les mouvements des corps (par exemple, le mouvement
+d’une aiguille sur le cadran d’une horloge) mais le véritable temps, le temps absolu, ne peut être
+apprécié que mathématiquement; seul le mouvement qui se déroule dans ce décor absolu peut être
+perçu et, par la suite, utilisé pour définir l’écoulement du temps de manière <em>opérationnelle </em>et non
+<em>fondamentale</em>.
+</p><p>Nous verrons plus bas (sect. <a href="principe_relativite-A.html#relativite-galileenne">2.A</a>) comment la notion d’espace absolu n’est pas vraiment nécessaire
+à la mécanique newtonienne et que la notion de <em>référentiel d’inertie </em>ou <em>référentiel galiléen </em>lui est
+préférable.
+</p><p><span class="marge">Paradigme newtonien</span>Nous pouvons donc résumer le paradigme newtonien ainsi :
+     </p><ol><li>L’espace  et  le  temps  sont  des  décors  indépendants  des  observateurs  et  des  évènements  qui  s’y
+                                                                                         
+                                                                                         
+     déroulent
+     </li><li>Tous les corps de l’univers peuvent être décomposés en petites parties (particules) qui suivent les lois
+     du mouvement de Newton en présence de forces qui ne sont pas connues dans le détail, à l’exception
+     de la force de gravité.
+     </li><li>En principe, les lois du mouvement font que le futur de toute partie de l’Univers est déterminé par
+     son état présent (déterminisme classique).</li></ol>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4002xA"></a><span class="note-num"><a href="#fn1x4-bk" id="fn1x4">1.</a></span>Les apsides d’une orbite sont les points le plus éloigné et le plus rapproché du centre d’attraction, comme le périgée et l’apogée, pour la
+Lune.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4004xA"></a><span class="note-num"><a href="#fn2x4-bk" id="fn2x4">2.</a></span>Pierre-Simon Laplace, Essai philosophique sur les probabilités, 1825.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4006xA"></a><span class="note-num"><a href="#fn3x4-bk" id="fn3x4">3.</a></span>Traduction française de la marquise de Chastellet, Paris, 1756.</p></aside> 
+                                             </div> 
+<a id="tailtse1.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="ondes-et-particules"><span class="num">B</span>   <a id="x6-6000B"></a>Ondes et particules</h2></summary>
+
+
+<p><span class="marge">La lumière est une onde</span>La pierre d’achoppement de la mécanique newtonienne était la lumière. Newton a
+proposé et défendu avec acharnement une théorie corpusculaire de la lumière (<em>Opticks</em>, 1704), en dépit des
+explications saugrenues qu’elle apportait aux phénomènes d’interférence. La théorie rivale était celle de
+Christiaan <span class="nom">Huygens </span>(1629/1695), basée sur la notion d’onde et de propagation de fronts d’ondes. La théorie
+ondulatoire de la lumière n’était pas favorisée au XVIIIe siècle, en raison de l’influence dominante de Newton,
+mais elle fut définitivement acceptée au début du XIXe siècle grâce notamment aux travaux de Thomas <span class="nom">Young</span>
+(1773/1829) et, surtout, d’Augustin <span class="nom">Fresnel </span>(1788/1827).
+</p><p><span class="marge">L’éther luminifère</span>La théorie ondulatoire de la lumière repose sur le concept d’<em>onde</em>, a priori fondamentalement
+différent de celui de <em>particule</em>. Une particule est un objet localisé dans l’espace dont le mouvement peut être
+représenté par une <em>trajectoire </em>dans l’espace, ou mieux encore par une position <span class="m">\(\rv (t)\)</span> qui dépend du temps. Une onde est
+un objet étendu, qui ne possède pas de position précise. C’est un mouvement d’ensemble de «quelque chose»,
+qu’on appelle le <em>milieu de propagation</em>. Évidemment, l’expression même d’<em>onde </em>tire son origine des vagues
+observées à la surface de l’eau. On peut alors concevoir que l’eau est composée de molécules et que ce mouvement
+d’ensemble est un <em>phénomène émergent</em>, qui ne remet pas en question l’existence des particules dont
+l’eau est formée. La même idée s’applique aux ondes sonores. Mais lorsqu’on applique cette idée à la
+lumière, on doit supposer l’existence d’un milieu de propagation, qui n’est pas autrement observable. Ce
+milieu de propagation hypothétique de la lumière a reçu le nom d’<em>éther</em>, ou plus précisément, d’<em>éther
+luminifère</em>.<span class="footnote-mark"><a href="#fn4x4" id="fn4x4-bk"><sup class="textsuperscript">4</sup></a></span><a id="x6-6001f4"></a>
+</p><p><span class="marge">Difficultés du concept d’éther</span>L’observation justifiant la théorie corpusculaire de la lumière était principalement la
+propagation rectiligne des rayons lumineux, qui semblait s’accorder parfaitement au principe d’inertie. La théorie
+ondulatoire de la lumière a réussi non seulement à expliquer cette propagation rectiligne, mais aussi les déviations
+par rapport à cette propagation, principalement les phénomènes de diffraction. André-Marie <span class="nom">Ampère</span>
+(1775/1836) a en outre réussi à expliquer les phénomènes de polarisation de la lumière en supposant que
+celle-ci était composée d’ondes transversales, c’est-à-dire pour lesquelles la déformation du milieu est
+perpendiculaire à la direction de propagation. Or l’hypothèse de l’éther luminifère faisait face aux difficultés
+suivantes :
+     </p><ol><li>La vitesse de la lumière est extrêmement grande. On sait dès la fin du XVIIe siècle qu’elle est de
+                                                                                         
+                                                                                         
+     l’ordre de <span class="m">\({1\times 10^{8}\,\mathrm{m/s}}\)</span>. Cela signifie que l’éther est un milieu extrêmement rigide.
+     </li><li>Les ondes transversales ne sont possibles que dans un milieu solide, et non fluide. Il faut donc que
+     l’éther ait les propriétés d’un solide très rigide, même si ce milieu est imperceptible autrement.
+     </li><li>L’éther est un milieu qui doit donc, par définition, définir un référentiel absolu. L’hypothèse d’un
+     référentiel absolu n’est pas naturelle dans la mécanique newtonienne.</li></ol>
+<p>Ces difficultés culmineront avec l’expérience de Michelson &amp; Morley, dont le but est de détecter le mouvement de
+notre planète par rapport à l’éther (voir section <a href="principe_relativite-C.html#experience-de-michelson-et-morley">2.C</a>) .
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x6-6002xB"></a><span class="note-num"><a href="#fn4x4-bk" id="fn4x4">4.</a></span>Les Grecs anciens vénéraient une divinité primordiale nommée A j r (Aither), représentant les couches supérieures du
+ciel.</p></aside> 
+                                                                                       </div> 
+<a id="tailtse2.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="lelectromagnetisme"><span class="num">C</span>   <a id="x7-7000C"></a>L’électromagnétisme</h2></summary>
+
+
+<p>L’un des plus grands succès de la science du XIXe siècle est le développement de l’électromagnétisme en une
+théorie unifiée. Les grands acteurs dans ce domaine sont André-Marie Ampère, Michael <span class="nom">Faraday </span>(1791/1867) et
+James Clerk <span class="nom">Maxwell </span>(1831/1879).
+</p><p><span class="marge">Champs</span>Initialement, la description des phénomènes électriques s’est insérée dans la physique newtonienne, via
+une description des forces électriques par Charles-Augustin <span class="nom">Coulomb </span>(1736/1806) et, plus tard, des forces
+magnétiques par Ampère. Il s’agissait essentiellement de l’ouverture d’un domaine nouveau de la physique
+newtonienne où des forces nouvelles s’ajoutaient à la force gravitationnelle bien connue. Cependant, la
+description intuitive des phénomènes électromagnétiques par Faraday était basée sur le continuum, sur la notion
+de champ et non sur la notion de particule. En ce sens elle se rapprochait des intuitions de Descartes plus que des
+concepts véhiculés par Newton. C’est Maxwell qui formalisera mathématiquement les idées de Faraday en
+fonction de ce qui sera plus tard appelé le champ électrique et le champ magnétique. Il s’agit d’un écart important
+d’avec le paradigme newtonien : les champs sont des objets fondamentaux de la physique, en plus des particules.
+Notons que pour Maxwell et Faraday, ces champs étaient interprétés comme des déformations d’un milieu, l’éther
+(encore lui).
+</p><p><span class="marge">La lumière est une onde électromagnétique</span>Plus important, Maxwell découvrit que les lois de l’électromagnétisme
+qu’il proposait entrainaient l’existence d’ondes se propageant à une vitesse qui, selon les valeurs des constantes
+électriques connues à l’époque, était étrangement proche de celle de la lumière. La conclusion logique était que la
+lumière était un phénomène d’origine électromagnétique et que son milieu de propagation était
+le milieu même abritant les champs électrique et magnétique. Cette unification de l’optique et des
+phénomènes électromagnétiques est sans conteste l’une des plus grandes réussites scientifiques du
+XIXe siècle.
+</p><p><span class="marge">Champs, forces et retard</span>À la différence du paradigme newtonien, au moins en ce qui concerne les forces
+électromagnétiques, les forces ne s’exercent pas directement entre particules (comme la force de gravité
+décrite par Newton) mais par l’intermédiaire des champs. Ainsi, une particule chargée en mouvement
+affecte le champ électromagnétique, le déforme en quelque sorte. Cette déformation se propage à
+la vitesse de la lumière et finit par atteindre d’autres particules chargées qui sont alors affectées,
+indirectement, par le mouvement de la première particule. Bref, les particules interagissent les unes avec les
+autres par l’intermédiaire des champs et de manière retardée en raison de la vitesse de propagation
+finie des déformations de ceux-ci. Cela entraine que les lois de conservation (énergie, quantité de
+mouvement, moment cinétique) ne peuvent plus s’appliquer en tenant compte seulement des particules en
+jeu, mais que les champs contribuent aussi à ces quantités conservées. Bref, les champs ne sont pas
+                                                                                         
+                                                                                         
+seulement un «truc mathématique» pour représenter des forces instantanées, mais des objets physiques
+réels.
+</p><p>Le paradigme newtonien était donc augmenté des éléments suivants :
+     </p><ol><li>En plus des particules, on doit aussi considérer des objets appelés <em>champs</em>, qui sont conçus comme
+     des déformations d’un milieu subtil appelé <em>éther</em>.
+     </li><li>L’éther définit un référentiel absolu dans l’espace.
+     </li><li>La lumière est un phénomène électromagnétique.
+     </li><li>Les particules interagissent entre elles par l’intermédiaire des champs, au moins en ce qui concerne
+     les forces électromagnétiques.</li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse3.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-thermodynamique-et-la-mecanique-statistique"><span class="num">D</span>   <a id="x8-8000D"></a>La thermodynamique et la mécanique statistique</h2></summary>
+
+
+<p><span class="marge">La thermodynamique</span>L’autre grand chantier de la physique du XIXe siècle est la théorie de la chaleur et des
+échanges de chaleur, aussi appelée <em>thermodynamique</em>. Les travaux de Sadi <span class="nom">Carnot </span>(1796/1832) et de James
+Prescott <span class="nom">Joule </span>(1818/1889) démontrèrent que la chaleur n’est pas une substance, mais plutôt un autre phénomène
+émergent résultant du mouvement désordonné des particules constituant la matière. Il est vrai que la
+thermodynamique évolua au début sans avoir recours à la théorie atomique et que ses principales lois semblent a
+priori indépendantes de cette théorie.
+</p><p><span class="marge">La mécanique statistique</span>Cependant, dans un souci d’unification des lois naturelles, on chercha à réduire la
+thermodynamique à la mécanique, en ayant recours à deux hypothèses : (1) la matière est constituée de parties
+microscopiques : les atomes et les molécules (l’<em>hypothèse atomique</em>) et (2) les lois de la thermodynamique sont la
+conséquence de l’application de la théorie des probabilités au mouvement microscopique des atomes et molécules.
+Les pionniers de cette approche <em>statistique </em>à la thermodynamique sont Maxwell, Ludwig <span class="nom">Boltzmann </span>(1844/1906)
+et Josiah Willard <span class="nom">Gibbs </span>(1839/1903).
+</p><p><span class="marge">Distribution des vitesses de Maxwell</span>L’application la plus simple et en même temps la plus remarquable des idées
+statistiques en thermodynamique est la loi de distribution des probabilités des vitesses dans un gaz, formulée par
+Maxwell en 1860 et plus tard par Boltzmann en 1872 : </p><div class="equation" id="eq-eq-maxwell-distribution"><a id="x8-8001r1"></a>\begin{equation} P(\vv ) = \pfrac {m}{2\pi k_BT}^{3/2} \exp -\frac {m(v_x^2+v_y^2+v_z^2)}{2k_BT} \tag{1.1}\end{equation}</div>
+<p>où <span class="m">\(P(\vv )\)</span> est la densité de probabilité qu’une molécule de masse <span class="m">\(m\)</span> ait une vitesse <span class="m">\(\vv =(v_x,v_y,v_z)\)</span> dans le gaz; <span class="m">\(k_B\)</span> est la constante dite de
+Boltzmann et <span class="m">\(T\)</span> la température absolue. Notons que la probabilité qu’une molécule ait une vitesse <span class="m">\(v = |\vv |\)</span> sans égard à sa
+direction est plutôt </p><div class="equation"><a id="x8-8002r2"></a>\begin{equation} P(v) = 4\pi v^2\pfrac {m}{2\pi k_BT}^{3/2} \exp -\frac {m(v^2)}{2k_BT}~~. \tag{1.2}\end{equation}</div>
+<p>La mécanique statistique pouvait en principe s’appliquer à l’émission et l’absorption des ondes électromagnétiques.
+Les tentatives en ce sens seront décrites brièvement à la section <a href="quanta-A.html#le-rayonnement-du-corps-noir">6.A</a> et se sont soldées par des contradictions,
+jusqu’à ce que Max <span class="nom">Planck </span>(1858/1947) propose un embryon de théorie qui constitua un écart important d’avec le
+paradigme newtonien.
+</p><p><span class="marge">Impossibilité de définir l’entropie de manière absolue</span>Enfin, une difficulté de la mécanique statistique que Lord
+Kelvin aurait pu ajouter aux deux nuages qu’il a décrits lors de sa célèbre allocution est l’impossibilité de définir
+la notion d’entropie de manière absolue, c’est-à-dire sans l’ajout d’une constante arbitraire. Il s’agit d’une
+difficulté en apparence théorique, formelle, mais qui n’est pas sans conséquence et qui figure au cœur de la
+<em>troisième loi </em>de la thermodynamique. Cette difficulté fut, comme celle de la description du rayonnement du corps
+noir, résolue par la physique quantique.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+                                                                                         
+                                                                                         
+</p>
+</div>
+<ol><li>Le  cours  porte  sur  les  deux  révolutions  de  la  physique  du  XXe siècle,  annoncées  par  les  «deux
+     nuages» de Kelvin (1900) : l’échec de l’expérience de Michelson et Morley et le rayonnement du
+     corps noir. Elles s’organisent autour de deux constantes, <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span>; la physique newtonienne correspond
+     aux limites <span class="m">\(c\to \infty \)</span> et <span class="m">\(\hbar \to 0\)</span>.
+     </li><li>Le <em>paradigme newtonien </em>repose sur trois piliers : un espace et un temps absolus, indépendants de
+     l’observateur; la décomposition de tous les corps en particules soumises aux lois du mouvement; le
+     déterminisme classique, illustré par le démon de Laplace et par la découverte de Neptune.
+     </li><li>La théorie ondulatoire de la lumière s’impose au début du XIXe siècle, mais exige un milieu de
+     propagation, l’<em>éther luminifère</em>, dont les propriétés requises (rigidité extrême, ondes transversales,
+     référentiel absolu) sont difficiles à concilier avec la mécanique newtonienne.
+     </li><li>L’électromagnétisme de Faraday et Maxwell ajoute au paradigme newtonien un objet fondamental
+     nouveau, le <em>champ </em>: la lumière est une onde électromagnétique, les interactions entre particules sont
+     retardées et les quantités conservées appartiennent aussi aux champs.
+     </li><li>La  thermodynamique  est  ramenée  à  la  mécanique  par  les  méthodes  statistiques  de  Maxwell,
+     Boltzmann et Gibbs, dont la distribution des vitesses (<a href="#eq-eq-maxwell-distribution">1.1</a>) est l’exemple le plus simple. Appliquée
+     au rayonnement, cette approche mènera à une contradiction, et l’entropie y reste définie à une
+     constante arbitraire près : deux difficultés que la physique quantique résoudra.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse4.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes"><span class="num">E</span>   <a id="x9-9000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x9-9001r1"></a>
+<a id="x9-9002x1"></a>
+<p><span class="boite-num">Problème 1.1</span> Constantes fondamentales et longueurs caractéristiques
+</p>
+</div>
+<p><span class="partie">A</span> Construisez une combinaison des constantes <span class="m">\(c\)</span>, <span class="m">\(\hbar \)</span> et <span class="m">\(e\)</span> (la charge élémentaire) qui n’a pas d’unités, c’est-à-dire un
+nombre pur. Selon les unités électromagnétiques utilisées, des constantes liées aux unités (<span class="m">\(\eps _0\)</span>, <span class="m">\(\mu _0\)</span>) pourraient aussi
+apparaitre.
+</p><p><span class="partie">B</span> À partir de la masse <span class="m">\(m\)</span> d’une particule, construisez une expression qui a les unités d’une longueur en utilisant les
+constantes <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span>.
+</p><p><span class="partie">C</span> Modifiez le résultat précédent pour obtenir une longueur non relativiste (où <span class="m">\(c\)</span> n’apparait pas) et une longueur
+classique (où <span class="m">\(\hbar \)</span> n’apparait pas). Cherchez dans la littérature (sur internet) une interprétation de ces longueurs
+caractéristiques.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La force de Coulomb entre deux charges élémentaires est <span class="m">\(e^2/(4\pi \eps _0r^2)\)</span>; la combinaison <span class="m">\(e^2/4\pi \eps _0\)</span> a donc les unités d’une énergie
+multipliée par une longueur (\(\mathrm {J}\,\mathrm {m}\)). Or <span class="m">\(\hbar c\)</span> a exactement les mêmes unités (\(\mathrm {J}\,\mathrm {s}\) multiplié par \(\mathrm {m}/\mathrm {s}\)). Le rapport des deux est donc
+un nombre pur : </p><div class="equation">\begin{equation*} \alpha = \frac {e^2}{4\pi \eps _0\hbar c} \approx \frac 1{137,036} \end{equation*}</div>
+<p>C’est la <em>constante de structure fine</em>, qui caractérise l’intensité de l’interaction électromagnétique. Dans le système
+gaussien, où la loi de Coulomb s’écrit sans le facteur <span class="m">\(4\pi \eps _0\)</span>, elle s’écrit simplement <span class="m">\(\alpha = e^2/\hbar c\)</span>. Toute puissance de <span class="m">\(\alpha \)</span> est aussi sans
+unités, mais <span class="m">\(\alpha \)</span> est la combinaison la plus simple.
+</p><p><span class="partie">B</span> La quantité <span class="m">\(mc\)</span> a les unités d’une quantité de mouvement, et <span class="m">\(\hbar \)</span> celles d’une quantité de mouvement multipliée par
+une longueur. Donc </p><div class="equation">\begin{equation*} \la _C = \frac {\hbar }{mc} \end{equation*}</div>
+<p>est une longueur. C’est la <em>longueur d’onde de Compton </em>(réduite) de la particule; pour l’électron, <span class="m">\(\la _C = {3{,}86\times 10^{-13}\,\mathrm{m}}\)</span> (la longueur
+d’onde de Compton proprement dite est <span class="m">\(h/mc = 2\pi \la _C = {2{,}43\times 10^{-12}\,\mathrm{m}}\)</span>). Interprétation : c’est l’échelle de longueur à laquelle les effets
+quantiques et relativistes se manifestent simultanément. Localiser une particule dans une région plus petite que <span class="m">\(\la _C\)</span>
+demande, selon le principe d’incertitude, une quantité de mouvement de l’ordre de <span class="m">\(mc\)</span>, donc une énergie suffisante
+pour créer des paires particule-antiparticule : la notion de particule individuelle localisée perd son sens. Cette
+longueur apparait aussi dans la diffusion Compton, où le déplacement en longueur d’onde du photon diffusé est de
+                                                                                         
+                                                                                         
+l’ordre de <span class="m">\(h/m_ec\)</span>.
+</p><p><span class="partie">C</span> On peut multiplier ou diviser <span class="m">\(\la _C\)</span> par la constante sans dimension <span class="m">\(\alpha \)</span> sans changer ses unités. </p>
+     <ul class="itemize1">
+     <li class="itemize">
+     <p>En divisant par <span class="m">\(\alpha \)</span>, on élimine <span class="m">\(c\)</span> : </p><div class="equation">\begin{equation*} \frac {\la _C}{\alpha } = \frac {\hbar }{mc}\,\frac {4\pi \eps _0\hbar c}{e^2} = \frac {4\pi \eps _0\hbar ^2}{me^2} = a_0 \end{equation*}</div>
+     <p>Pour l’électron, c’est le <em>rayon de Bohr </em><span class="m">\(a_0 = {0{,}529\,\mathrm{Å}}\)</span> : le rayon de l’orbite la plus basse de l’atome de Bohr, et l’échelle de
+     taille des atomes. Cette longueur est quantique (<span class="m">\(\hbar \)</span> y figure), mais non relativiste.
+     </p></li>
+     <li class="itemize">
+     <p>En multipliant par <span class="m">\(\alpha \)</span>, on élimine <span class="m">\(\hbar \)</span> : </p><div class="equation">\begin{equation*} \alpha \la _C = \frac {e^2}{4\pi \eps _0\hbar c}\,\frac {\hbar }{mc} = \frac {e^2}{4\pi \eps _0mc^2} = r_e \end{equation*}</div>
+     <p>Pour l’électron, c’est le <em>rayon classique de l’électron</em>, <span class="m">\(r_e = {2{,}82\times 10^{-15}\,\mathrm{m}}\)</span>. C’est le rayon qu’aurait une sphère de charge <span class="m">\(e\)</span> dont
+     l’énergie électrostatique serait de l’ordre de l’énergie de masse <span class="m">\(mc^2\)</span>. Il fixe aussi l’ordre de grandeur
+     de la section efficace de diffusion de la lumière par un électron libre (diffusion de Thomson,
+     <span class="m">\(\sigma _T = \frac {8\pi }3r_e^2\)</span>).</p></li></ul>
+<p>Les trois longueurs forment une hiérarchie : <span class="m">\(r_e = \alpha \la _C = \alpha ^2a_0\)</span>, chacune étant environ 137 fois plus petite que la suivante.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse5.html"></a>  
+ 
+</details>
+<nav class="pages"><span></span><a class="apres" href="principe_relativite-complet.html">2. Le principe de relativité →</a></nav>
+</main>
+</div>
+</body>
+</html>

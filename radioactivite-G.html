@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.G Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a><ol><li><a href="radioactivite-A.html"><b>A</b> Processus de désintégration</a><ol><li><a href="radioactivite-A.html#loi-exponentielle-de-desintegration"><b>1</b> Loi exponentielle de désintégration</a></li><li><a href="radioactivite-A.html#equilibre-seculaire"><b>2</b> Équilibre séculaire</a></li></ol></li><li><a href="radioactivite-B.html"><b>B</b> Émission gamma</a></li><li><a href="radioactivite-C.html"><b>C</b> Émission bêta</a><ol><li><a href="radioactivite-C.html#le-neutrino"><b>1</b> Le neutrino</a></li><li><a href="radioactivite-C.html#processus-croises"><b>2</b> Processus croisés</a></li><li><a href="radioactivite-C.html#bilan-energetique-de-lemission-beta"><b>3</b> Bilan énergétique de l’émission bêta</a></li><li><a href="radioactivite-C.html#stabilite-des-nucleides-par-emission-beta"><b>4</b> Stabilité des nucléides par émission bêta</a></li></ol></li><li><a href="radioactivite-D.html"><b>D</b> Émission alpha</a><ol><li><a href="radioactivite-D.html#sequences-demission-alpha-et-beta"><b>1</b> Séquences d’émission alpha et bêta</a></li><li><a href="radioactivite-D.html#mecanisme-de-lemission-alpha"><b>2</b> Mécanisme de l’émission alpha</a></li></ol></li><li><a href="radioactivite-E.html"><b>E</b> Sources radioactives communes</a><ol><li><a href="radioactivite-E.html#cobalt-60"><b>1</b> Cobalt 60</a></li><li><a href="radioactivite-E.html#cesium-137"><b>2</b> Césium 137</a></li><li><a href="radioactivite-E.html#iode-131"><b>3</b> Iode 131</a></li><li><a href="radioactivite-E.html#polonium-210"><b>4</b> Polonium 210</a></li><li><a href="radioactivite-E.html#carbone-14"><b>5</b> Carbone 14</a></li></ol></li><li><a href="radioactivite-F.html"><b>F</b> Éléments de radioprotection</a></li><li><a aria-current="page" href="radioactivite-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="radioactivite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="radioactivite.html">11. La radioactivité</a></p>
+
+<h2 id="problemes9"><span class="num">G</span>   <a id="x69-179000G"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179001r1"></a>
+<a id="x69-179002x1"></a>
+<p><span class="boite-num">Problème 11.1</span> Activité d’une barre de combustible
+</p>
+</div>
+<p>Calculez l’activité d’une barre de combustible nucléaire de \(2\) \(\mathrm {kg}\) d’uranium naturel (0,7% de \(\ce
+{^{235}_{92}U}\)).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’activité d’une espèce radioactive comportant <span class="m">\(N\)</span> noyaux est <span class="m">\(I=\Gamma N = N\ln 2/t_{1/2}\)</span>. Données : masse molaire de l’uranium naturel <span class="m">\(M={238\,\mathrm{g/mol}}\)</span>;
+demi-vies <span class="m">\(t_{1/2}={4{,}47\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{238}_{92}U}\) et <span class="m">\({7{,}04\times 10^{8}\,\mathrm{ans}}\)</span> pour \(\ce {^{235}_{92}U}\); <span class="m">\({1\,\mathrm{an}}={3{,}156\times 10^{7}\,\mathrm{s}}\)</span>.
+</p><p>Le nombre total de noyaux d’uranium est </p><div class="equation">\begin{equation*} N = \frac {{2000\,\mathrm{g}}}{{238\,\mathrm{g/mol}}}\times {6{,}022\times 10^{23}\,\mathrm{mol^{-1}}} = 5,06\ala {24} \end{equation*}</div>
+<p>dont <span class="m">\(N_{238} = 0,993N = 5,02\ala {24}\)</span> et <span class="m">\(N_{235}=0,007N = 3,54\ala {22}\)</span>. Les taux de désintégration sont </p><div class="equation">\begin{equation*} \Gamma _{238} = \frac {\ln 2}{{4{,}47\times 10^{9}\,\mathrm{ans}}} = {4{,}92\times 10^{-18}\,\mathrm{s^{-1}}} \Quad \Gamma _{235} = \frac {\ln 2}{{7{,}04\times 10^{8}\,\mathrm{ans}}} = {3{,}12\times 10^{-17}\,\mathrm{s^{-1}}} \end{equation*}</div>
+<p>d’où les activités </p><div class="equation">\begin{equation*} I_{238} = \Gamma _{238}N_{238} = {2{,}47\times 10^{7}\,\mathrm{Bq}} \Quad I_{235} = \Gamma _{235}N_{235} = {1{,}1\times 10^{6}\,\mathrm{Bq}} \end{equation*}</div>
+<p>et une activité totale <span class="m">\(I\approx {2{,}6\times 10^{7}\,\mathrm{Bq}}\)</span> (environ \(0\mathord {,}7\) \(\mathrm {mCi}\)), dominée par l’uranium 238.
+</p><p><em>Remarques. </em>(i) Si on oublie le facteur <span class="m">\(\ln 2\)</span> (c’est-à-dire si on confond la demi-vie avec la vie moyenne <span class="m">\(\tau = t_{1/2}/\ln 2\)</span>), on obtient <span class="m">\({3{,}7\times 10^{7}\,\mathrm{Bq}}\)</span>; la
+bonne relation est <span class="m">\(I = N/\tau = N\ln 2/t_{1/2}\)</span>. (ii) L’uranium naturel contient aussi une trace d’\(\ce {^{234}_{92}U}\) (environ 0,005%),
+en équilibre séculaire avec l’uranium 238 dont il est un descendant : son activité est égale à celle de l’uranium 238,
+ce qui porterait l’activité totale à environ <span class="m">\({5\times 10^{7}\,\mathrm{Bq}}\)</span>. On a ignoré ici les autres descendants, qui sont éliminés lors de la
+purification chimique de l’uranium.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179003r2"></a>
+<a id="x69-179004x2"></a>
+<p><span class="boite-num">Problème 11.2</span> Activité du potassium 40 dans le corps humain
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Le \(\ce {^{40}_{}K}\) compte pour 0,012% du potassium naturel, et le potassium compte pour 0,3%
+de la masse corporelle. Quelle est l’activité due au \(\ce {^{40}_{}K}\) dans une personne de
+\(80\) \(\mathrm {kg}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Données : demi-vie du \(\ce {^{40}_{}K}\), <span class="m">\(t_{1/2}={1{,}25\times 10^{9}\,\mathrm{ans}}\)</span>; masse molaire <span class="m">\({40\,\mathrm{g/mol}}\)</span>; <span class="m">\({1\,\mathrm{an}}={3{,}156\times 10^{7}\,\mathrm{s}}\)</span>.
+</p><p>La masse de potassium dans le corps est <span class="m">\({80\,\mathrm{kg}}\times 0,003 = {240\,\mathrm{g}}\)</span>, et la masse de \(\ce {^{40}_{}K}\) est <span class="m">\({240\,\mathrm{g}}\times 1,2\ala {-4} = {0{,}0288\,\mathrm{g}}\)</span>. Le nombre de noyaux de
+\(\ce {^{40}_{}K}\) est donc </p><div class="equation">\begin{equation*} N = \frac {{0{,}0288\,\mathrm{g}}}{{40\,\mathrm{g/mol}}}\times {6{,}022\times 10^{23}\,\mathrm{mol^{-1}}} = 4,34\ala {20} \end{equation*}</div>
+<p>Le taux de désintégration est <span class="m">\(\Gamma = \ln 2/t_{1/2} = {1{,}76\times 10^{-17}\,\mathrm{s^{-1}}}\)</span>, d’où l’activité </p><div class="equation">\begin{equation*} I = \Gamma N \approx {7{,}6\times 10^{3}\,\mathrm{Bq}} \end{equation*}</div>
+<p>Environ 7600 désintégrations par seconde se produisent donc en permanence dans le corps humain, du seul fait du
+potassium 40. (La proportion de 0,012% est en principe une abondance en nombre d’atomes; en l’interprétant
+ainsi avec la masse molaire moyenne du potassium, <span class="m">\({39{,}1\,\mathrm{g/mol}}\)</span>, on trouve <span class="m">\({7{,}8\times 10^{3}\,\mathrm{Bq}}\)</span>, ce qui ne change pas l’ordre de
+grandeur.)
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179005r3"></a>
+<a id="x69-179006x3"></a>
+<p><span class="boite-num">Problème 11.3</span> Abondance de l’uranium 235 dans le passé
+</p>
+</div>
+<p>Aujourd’hui l’abondance relative de <span class="m">\(\iso {235}{}U\)</span> à <span class="m">\(\iso {238}{}U\)</span> est de 0,0072. Quelle était-elle il y a deux milliards d’années, considérant
+que les demi-vies sont de <span class="m">\({4{,}5\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{238}_{}U}\) et <span class="m">\({0{,}7\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{235}_{}U}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Selon la loi exponentielle, la population de chaque isotope à un temps <span class="m">\(t\)</span> (positif dans le passé) est reliée à sa
+population actuelle par </p><div class="equation">\begin{equation*} N(-t) = N(0)\,2^{t/t_{1/2}} \end{equation*}</div>
+<p>puisque la population est divisée par deux à chaque demi-vie qui s’écoule. Le rapport des abondances il y a <span class="m">\(t={2\times 10^{9}\,\mathrm{ans}}\)</span> était
+donc </p><div class="equation">\begin{equation*} \frac {N_{235}}{N_{238}}(-t) = 0,0072\times \frac {2^{2/0,7}}{2^{2/4,5}} = 0,0072\times 2^{2/0,7-2/4,5} = 0,0072\times \frac {7,24}{1,36} \approx 0,038 \end{equation*}</div>
+<p>L’abondance relative de l’uranium 235 était donc d’environ 3,7% (en proportion de l’uranium total), soit une valeur
+comparable à celle de l’uranium enrichi utilisé aujourd’hui dans les réacteurs nucléaires. C’est ce qui a permis le
+fonctionnement spontané de réacteurs nucléaires naturels, comme celui découvert à Oklo (Gabon), actif il y a
+environ deux milliards d’années.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179007r4"></a>
+<a id="x69-179008x4"></a>
+<p><span class="boite-num">Problème 11.4</span> Barrière de Coulomb d’une réaction alpha
+</p>
+</div>
+<p>Dans la réaction <span class="m">\(\alpha + \iso {12}{}{C}\to \iso {15}{}{N} + p\)</span>, quelle est la hauteur approximative de la barrière de Coulomb qui doit être franchie par la
+particule <span class="m">\(\alpha \)</span>, en \(\mathrm {MeV}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La barrière de Coulomb est l’énergie potentielle électrique de la particule <span class="m">\(\alpha \)</span> (charge <span class="m">\(2e\)</span>) au moment où elle entre en
+contact avec le noyau de \(\ce {^{12}_{}C}\) (charge <span class="m">\(Ze\)</span>, avec <span class="m">\(Z=6\)</span>). Estimons la distance de contact
+par le rayon du noyau de carbone, <span class="m">\(a\approx 1,18A^{1/3}\,{\mathrm{fm}} = 1,18\times 12^{1/3}\,{\mathrm{fm}} = {2{,}70\,\mathrm{fm}}\)</span>. En utilisant <span class="m">\(e^2/4\pi \eps _0 = \alpha _{\rm em}\hbar c\)</span>, avec <span class="m">\(\hbar c = {197\,\mathrm{MeV\,fm}}\)</span> et <span class="m">\(\alpha _{\rm em}=1/137\)</span> (constante de structure fine), on trouve
+</p><div class="equation">\begin{equation*} U = \frac {2Ze^2}{4\pi \eps _0 a} = \frac {2Z\hbar c}{137\,a} = \frac {2\times 6\times {197\,\mathrm{MeV\,fm}}}{137\times {2{,}70\,\mathrm{fm}}} \approx {6{,}4\,\mathrm{MeV}} \end{equation*}</div>
+<p>Il s’agit d’une estimation grossière. Si on tient compte de la taille de la particule <span class="m">\(\alpha \)</span> elle-même, la distance de contact
+est plutôt la somme des deux rayons, <span class="m">\(1,18\,(12^{1/3}+4^{1/3})\,{\mathrm{fm}}\approx {4{,}6\,\mathrm{fm}}\)</span>, ce qui donne une barrière d’environ \(3\mathord {,}8\) \(\mathrm {MeV}\). Dans tous les cas, la barrière est de
+quelques \(\mathrm {MeV}\) : une particule <span class="m">\(\alpha \)</span> d’énergie inférieure ne peut provoquer la réaction que par effet tunnel, avec une
+probabilité d’autant plus faible que son énergie est basse.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179009r5"></a>
+<a id="x69-179010x5"></a>
+<p><span class="boite-num">Problème 11.5</span> Moyenne et variance de la distribution de Poisson
+</p>
+</div>
+<p>Démontrez que la moyenne de la distribution de Poisson (<a href="radioactivite-A.html#eq-eq-Poisson">11.3</a>) est bien <span class="m">\(\la \)</span> et que sa variance est aussi égale à <span class="m">\(\la \)</span>.
+Indice : dériver par rapport à <span class="m">\(\la \)</span> peut être utile.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Considérons la fonction génératrice <span class="m">\(S(\la ) = \sum _{k=0}^\infty \la ^k/k! = \er ^{\la }\)</span>, de sorte que <span class="m">\(P_k = \er ^{-\la }\la ^k/k!\)</span> et <span class="m">\(\sum _kP_k = \er ^{-\la }S(\la ) = 1\)</span>. L’astuce consiste à remarquer que l’opérateur <span class="m">\(\la \,\dr /\dr \la \)</span> multiplie le
+terme <span class="m">\(\la ^k\)</span> par <span class="m">\(k\)</span> : </p><div class="equation">\begin{equation*} \la \del {}{\la }\la ^k = k\la ^k \end{equation*}</div>
+
+<p><span class="paragraphHead" id="moyenne"> <a id="x69-180000"></a><strong>Moyenne.</strong></span>
+</p>
+                                                                                         
+                                                                                         
+<div class="equation">\begin{equation*} \L k\R = \sum _{k=0}^\infty kP_k = \er ^{-\la }\sum _{k=0}^\infty k\frac {\la ^k}{k!} = \er ^{-\la }\,\la \del {}{\la }\sum _{k=0}^\infty \frac {\la ^k}{k!} = \er ^{-\la }\,\la \del {\er ^{\la }}{\la } = \er ^{-\la }\la \er ^{\la } = \la \end{equation*}</div>
+
+<p><span class="paragraphHead" id="variance"> <a id="x69-181000"></a><strong>Variance.</strong></span>
+De même, en appliquant deux fois l’opérateur <span class="m">\(\la \,\dr /\dr \la \)</span>, </p><div class="equation">\begin{equation*} \L k^2\R = \er ^{-\la }\sum _{k=0}^\infty k^2\frac {\la ^k}{k!} = \er ^{-\la }\left (\la \del {}{\la }\right )^2\er ^{\la } = \er ^{-\la }\,\la \del {}{\la }\left (\la \er ^{\la }\right ) = \er ^{-\la }\la \left (\er ^{\la }+\la \er ^{\la }\right ) = \la +\la ^2 \end{equation*}</div>
+<p>La variance est donc </p><div class="equation">\begin{equation*} \sigma ^2 = \L k^2\R - \L k\R ^2 = \la + \la ^2 - \la ^2 = \la \end{equation*}</div>
+<p>et l’écart-type est <span class="m">\(\sigma =\sqrt \la \)</span>. L’écart-type relatif, <span class="m">\(\sigma /\L k\R = 1/\sqrt \la \)</span>, diminue quand le nombre moyen d’évènements augmente.
+</p><p>(On peut aussi procéder directement : <span class="m">\(\L k\R = \er ^{-\la }\sum _{k\ge 1}\la ^k/(k-1)! = \la \er ^{-\la }\sum _{j\ge 0}\la ^j/j! = \la \)</span> et, de même, <span class="m">\(\L k(k-1)\R = \la ^2\)</span>, d’où <span class="m">\(\L k^2\R = \la ^2+\la \)</span>.)
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181001r6"></a>
+<a id="x69-181002x6"></a>
+<p><span class="boite-num">Problème 11.6</span> Vie moyenne d’un noyau instable
+</p>
+</div>
+<p>Démontrez que la vie moyenne <span class="m">\(\tau =\Gamma ^{-1}\)</span> est véritablement la moyenne de la durée d’existence d’un noyau (ou d’une
+particule) instable, sachant que la probabilité qu’il survive un temps <span class="m">\(t\)</span> est <span class="m">\(\er ^{-\Gamma t}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La moyenne se calcule selon les règles habituelles, avec la distribution exponentielle de probabilité <span class="m">\(P(t) = A\er ^{-\Gamma t}\)</span>. La constante <span class="m">\(A\)</span>
+est fixée par la condition de normalisation. Or </p><div class="equation">\begin{equation*} \int _0^\infty \dr t \; \er ^{-\Gamma t} = \frac 1\Gamma \end{equation*}</div>
+<p>Donc <span class="m">\(A=\Gamma \)</span>. D’autre part, </p><div class="equation">\begin{equation*} \L t\R = A\int _0^\infty \dr t\; t\er ^{-\Gamma t} = -A \pdel {}\Gamma \int _0^\infty \dr t\;\er ^{-\Gamma t} = -A \pdel {}\Gamma \frac 1\Gamma = \frac {A}{\Gamma ^2} = \frac 1\Gamma = \tau \end{equation*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181003r7"></a>
+<a id="x69-181004x7"></a>
+<p><span class="boite-num">Problème 11.7</span> Radium et radon
+</p>
+</div>
+<p>Le radium 226 (<span class="m">\(t_{1/2} = {1600\,\mathrm{ans}}\)</span>) se désintègre par émission <span class="m">\(\alpha \)</span> en radon 222, un gaz radioactif (<span class="m">\(t_{1/2} = {3{,}8\,\mathrm{jours}}\)</span>). Pour les estimations numériques,
+vous pouvez utiliser <span class="m">\(\ln 2\approx 0,7\)</span>, <span class="m">\(\ln 10\approx 2,3\)</span> et <span class="m">\({1\,\mathrm{an}}\approx \pi \times {10^{7}\,\mathrm{s}}\)</span>.
+</p><p><span class="partie">A</span> Exprimez l’activité d’un gramme de radium 226 en fonction de sa demi-vie et du nombre d’Avogadro, puis
+estimez-en l’ordre de grandeur. Comparez au curie.
+</p><p><span class="partie">B</span> Un gramme de radium pur est scellé dans une ampoule au temps <span class="m">\(t=0\)</span>. Écrivez l’équation différentielle qui gouverne
+                                                                                         
+                                                                                         
+le nombre <span class="m">\(N_2(t)\)</span> d’atomes de radon dans l’ampoule et résolvez-la, en considérant que la population <span class="m">\(N_1\)</span> de radium est
+constante sur l’échelle de temps considérée.
+</p><p><span class="partie">C</span> Au bout de combien de temps la quantité de radon atteint-elle 90% de sa valeur d’équilibre? Exprimez la
+réponse en multiple de la demi-vie du radon, puis en jours.
+</p><p><span class="partie">D</span> Exprimez la masse de radon à l’équilibre en fonction des demi-vies et des masses molaires, puis estimez-la. Quel
+volume ce gaz occuperait-il dans les conditions normales de température et de pression (une mole de gaz parfait y
+occupe <span class="m">\({22{,}4\,\mathrm{L}}\)</span>)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le nombre de noyaux dans une masse <span class="m">\(m\)</span> de radium de masse molaire <span class="m">\(M_1\)</span> est <span class="m">\(N_1 = mN_0/M_1\)</span>, et le taux de désintégration est <span class="m">\(\Gamma _1 = \ln 2/t_{1/2}\)</span>.
+L’activité est donc </p><div class="equation">\[ \boxed {I = \Gamma _1N_1 = \frac {\ln 2}{t_{1/2}}\,\frac {mN_0}{M_1}} \]</div>
+<p>Numériquement : </p><div class="equation">\[ N_1 = \frac {{6\times 10^{23}\,\mathrm{}}}{226} \approx {2{,}7\times 10^{21}\,\mathrm{}} \qquad t_{1/2} \approx 1600\times {3{,}1\times 10^{7}\,\mathrm{s}} \approx {5\times 10^{10}\,\mathrm{s}} \qquad \Gamma _1 \approx \frac {0,7}{{5\times 10^{10}\,\mathrm{s}}} = {1{,}4\times 10^{-11}\,\mathrm{s^{-1}}} \]</div>
+<div class="equation">\[ I \approx {2{,}7\times 10^{21}\,\mathrm{}}\times {1{,}4\times 10^{-11}\,\mathrm{s^{-1}}} \approx \boxed {{4\times 10^{10}\,\mathrm{Bq}} \approx {1\,\mathrm{Ci}}} \]</div>
+<p>Ce n’est pas une coïncidence : le curie a été défini à l’origine comme l’activité d’un gramme de radium (valeur
+précise : <span class="m">\({3{,}66\times 10^{10}\,\mathrm{Bq}}\)</span>).
+</p><p><span class="partie">B</span> Le radon est produit au taux <span class="m">\(\Gamma _1N_1\)</span> (chaque désintégration du radium produit un noyau de radon) et disparait au taux
+<span class="m">\(\Gamma _2N_2\)</span> : </p><div class="equation">\[ \boxed {\del {N_2}t = \Gamma _1N_1 - \Gamma _2N_2} \qquad N_2(0) = 0 \]</div>
+<p>Comme <span class="m">\(N_1\)</span> est constant (la demi-vie du radium est environ <span class="m">\(10^5\)</span> fois plus longue que celle du radon), c’est une équation
+linéaire à coefficients constants. Sa solution est la somme d’une solution particulière constante, <span class="m">\(N_2 = \Gamma _1N_1/\Gamma _2\)</span>, et de la solution
+générale de l’équation homogène, <span class="m">\(K\er ^{-\Gamma _2t}\)</span>. La condition initiale <span class="m">\(N_2(0)=0\)</span> impose <span class="m">\(K=-\Gamma _1N_1/\Gamma _2\)</span> : </p><div class="equation">\[ \boxed {N_2(t) = \frac {\Gamma _1}{\Gamma _2}N_1\left (1-\er ^{-\Gamma _2t}\right )} \]</div>
+<p>À l’équilibre (<span class="m">\(t\to \infty \)</span>), <span class="m">\(\Gamma _2N_2 = \Gamma _1N_1\)</span> : les deux activités sont égales (équilibre séculaire).
+</p><p><span class="partie">C</span> On cherche <span class="m">\(t\)</span> tel que <span class="m">\(1-\er ^{-\Gamma _2t} = 0,9\)</span>, soit <span class="m">\(\er ^{-\Gamma _2t}=0,1\)</span> : </p><div class="equation">\[ t = \frac {\ln 10}{\Gamma _2} = \frac {\ln 10}{\ln 2}\,t_{1/2}^{\rm Rn} \approx \frac {2,3}{0,7}\,t_{1/2}^{\rm Rn} \approx \boxed {3,3\,t_{1/2}^{\rm Rn} \approx {13\,\mathrm{jours}}} \]</div>
+<p><span class="partie">D</span> À l’équilibre, <span class="m">\(N_2 = (\Gamma _1/\Gamma _2)N_1 = (t_{1/2}^{\rm Rn}/t_{1/2}^{\rm Ra})N_1\)</span>. Les masses étant proportionnelles au nombre de noyaux multiplié par la masse molaire,
+</p><div class="equation">\[ \boxed {m_{\rm Rn} = m_{\rm Ra}\,\frac {M_{\rm Rn}}{M_{\rm Ra}}\,\frac {t_{1/2}^{\rm Rn}}{t_{1/2}^{\rm Ra}}} \approx {1\,\mathrm{g}}\times \frac {222}{226}\times \frac {{3{,}8\,\mathrm{j}}}{1600\times {365\,\mathrm{j}}} \approx \frac {{3{,}8\,\mathrm{g}}}{{6\times 10^{5}\,\mathrm{}}} \approx \boxed {{6\,\mathrm{\mu  g}}} \]</div>
+<p>Cela représente <span class="m">\({6\times 10^{-6}\,\mathrm{g}}/{222\,\mathrm{g/mol}}\approx {3\times 10^{-8}\,\mathrm{mol}}\)</span>, qui occupent dans les conditions normales </p><div class="equation">\[ V \approx {3\times 10^{-8}\,\mathrm{mol}}\times {22{,}4\,\mathrm{L/mol}} \approx {7\times 10^{-7}\,\mathrm{L}} \approx \boxed {{0{,}7\,\mathrm{mm^3}}} \]</div>
+<p>(car <span class="m">\({1\,\mathrm{L}} = {10^{6}\,\mathrm{mm^3}}\)</span>). Une quantité minuscule de radon, mais dont l’activité est égale à celle d’un gramme de radium, soit environ
+un curie.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181005r8"></a>
+<a id="x69-181006x8"></a>
+<p><span class="boite-num">Problème 11.8</span> Désintégrations couplées
+</p>
+</div>
+<p>L’isotope \(\ce {^{210}_{~83}Bi}\) se désintègre par émission <span class="m">\(\beta \)</span> en \(\ce {^{210}_{~84}Po}\) avec une
+                                                                                         
+                                                                                         
+vie moyenne de <span class="m">\({7{,}2\,\mathrm{jours}}\)</span>. À son tour, le \(\ce {^{210}_{~84}Po}\) se désintègre en \(\ce {^{206}_{~82}Pb}\) par
+émission <span class="m">\(\alpha \)</span> avec une vie moyenne de <span class="m">\({200\,\mathrm{jours}}\)</span>. Si la source ne contient que du \(\ce {^{210}_{~83}Bi}\)
+initialement, après combien de jours le taux de production de particules <span class="m">\(\alpha \)</span> est-il maximum? (rép. :
+<span class="m">\({24{,}8\,\mathrm{jours}}\)</span>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(N_1\)</span> la population de \(\ce {^{210}_{~83}Bi}\), et <span class="m">\(N_2\)</span> la population de \(\ce {^{210}_{~84}Po}\). Elles
+obéissent aux équations suivantes : </p><div class="equation">\[\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 - \del {N_1}t \end{aligned}\]</div>
+<p>Trouver le maximum d’émission <span class="m">\(\alpha \)</span> revient à maximiser <span class="m">\(\Gamma _2 N_2\)</span>, donc à maximiser <span class="m">\(N_2\)</span>. Il faut donc trouver la dépendance en
+temps <span class="m">\(N_2(t)\)</span> pour résoudre le problème. Il nous faut pour cela résoudre le système linéaire ci-haut, qu’on représente
+comme suit sous forme matricielle : </p><div class="equation"><a id="x69-181007r23"></a>\begin{equation} \del {}t\matrixp {N_1\cr N_2\cr } = \matrixp {-\Gamma _1 &amp; 0 \cr \Gamma _1 &amp; -\Gamma _2\cr }\matrixp {N_1\cr N_2\cr } \tag{S.25}\end{equation}</div>
+
+<p>La technique habituelle de résolution de tels systèmes consiste à trouver les valeurs et vecteurs propres de la
+matrice. Si <span class="m">\(M\)</span> dénote cette matrice, <span class="m">\(X\)</span> un vecteur propre et <span class="m">\(\la \)</span> la valeur propre associée, alors <span class="m">\(MX = \la X\)</span> et le vecteur <span class="m">\(CX\er ^{\la t}\)</span> est une
+solution au système linéaire ci-haut (<span class="m">\(C\)</span> est une constante numérique). La solution générale est une combinaison
+linéaire des solutions associées aux différents vecteurs propres. Comme la matrice <span class="m">\(M\)</span> est triangulaire, ses valeurs
+propres sont égales à ses éléments diagonaux, soit <span class="m">\(-\Gamma _1\)</span> et <span class="m">\(-\Gamma _2\)</span>. On calcule facilement que les vecteurs propres
+(non normalisés) correspondants sont <span class="m">\((\Gamma _2-\Gamma _1,\Gamma _1)\)</span> et <span class="m">\((0,1)\)</span>, de sorte que la solution générale du système linéaire est
+</p><div class="equation"><a id="x69-181008r24"></a>\begin{equation} \matrixp {N_1\cr N_2\cr } = A\er ^{-\Gamma _1 t}\matrixp {\Gamma _2-\Gamma _1\cr \Gamma _1\cr }+ B\er ^{-\Gamma _2 t} \matrixp {0\cr 1\cr } \tag{S.26}\end{equation}</div>
+
+<p>où <span class="m">\(A\)</span> et <span class="m">\(B\)</span> sont des constantes à déterminer. Elles sont déterminées en posant que <span class="m">\(N_2(0)=0\)</span> et <span class="m">\(N_1(0)=N_o\)</span>, et on trouve finalement
+</p><div class="equation">\[\begin{aligned} N_1(t) &amp;= N_o \er ^{-\Gamma _1 t}\\ N_2(t) &amp;= {N_o \Gamma _1\over (\Gamma _1-\Gamma _2)}(\er ^{-\Gamma _2 t}-\er ^{-\Gamma _1 t}) \end{aligned}\]</div>
+<p>Le maximum de <span class="m">\(N_2\)</span> se trouve en demandant l’annulation de sa dérivée : </p><div class="equation"><a id="x69-181009r25"></a>\begin{equation} 0 = \del {N_2}t = -{N_o \Gamma _1\over (\Gamma _1-\Gamma _2)} \left \{ \Gamma _2\er ^{-\Gamma _2 t}-\Gamma _1\er ^{-\Gamma _1 t} \right \} \tag{S.27}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x69-181010r26"></a>\begin{equation} \Gamma _2\er ^{-\Gamma _2 t} = \Gamma _1\er ^{-\Gamma _1 t}\implies t = {1\over \Gamma _1-\Gamma _2}\ln {\Gamma _1\over \Gamma _2} \tag{S.28}\end{equation}</div>
+
+<p>Sachant que <span class="m">\(\Gamma _1^{-1}=7,2\)</span>j et <span class="m">\(\Gamma _2^{-1}=200\)</span>j, on trouve numériquement </p><div class="equation"><a id="x69-181011r27"></a>\begin{equation} t = 24,8 {\rm ~jours} \tag{S.29}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181012r9"></a>
+<a id="x69-181013x9"></a>
+<p><span class="boite-num">Problème 11.9</span> Vie moyenne à partir de l’activité
+</p>
+</div>
+<p>Le potassium naturel a un poids atomique de 39,089 et contient une proportion égale à <span class="m">\(1,18\ala {-4}\)</span> de l’isotope \(\ce
+{^{40}_{19}K}\). Cet isotope est instable et comporte deux modes de désintégration : </p><div class="equation"><a id="x69-181014r27"></a>\begin{equation} \iso {40}{19}{K} \to \iso {40}{20}{Ca} + \er ^- + \bar \nu _e \mtext {et} \iso {40}{19}{K} + \er ^- \to \iso {40}{18}{Ar} + \g + \nu _e \tag{11.27}\end{equation}</div>
+
+<p>Le premier est une désintégration <span class="m">\(\b ^-\)</span> (émission d’un électron), le deuxième une capture d’électron atomique.
+                                                                                         
+                                                                                         
+L’intensité de la désintégration <span class="m">\(\b ^-\)</span> est de <span class="m">\(\rm 2,7\ala 4\,kg^{-1}s^{-1}\)</span> (par kilogramme de potassium naturel). De plus, en moyenne, 12 rayons <span class="m">\(\g \)</span>
+sont émis pour chaque centaine de rayons <span class="m">\(\b \)</span>. À partir de ces données, calculez la vie moyenne du \(\ce
+{^{40}_{19}K}\).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le taux de désintégration total du \(\ce {^{40}_{19}K}\) est la somme de deux contributions : <span class="m">\(\Gamma = \Gamma _1 + \Gamma _2\)</span>, correspondant
+respectivement à la désintégration <span class="m">\(\b \)</span> et à la capture d’électrons. Le rapport des deux est <span class="m">\(\Gamma _2/\Gamma _1 = 12/100\)</span>. Le taux <span class="m">\(\Gamma _1\)</span> est connu en
+fonction d’une masse de potassium naturel, soit <span class="m">\({2{,}7\times 10^{4}\,\mathrm{kg^{-1}\,s^{-1}}}\)</span>. On désire l’exprimer plutôt en <span class="m">\({\mathrm{s^{-1}}}\)</span> par atome, et donc on doit
+connaitre la masse d’un atome de \(\ce {^{40}_{19}K}\). Une mole de potassium naturel comprend <span class="m">\(6,023\ala {23}\)</span> atomes et
+représente une masse de <span class="m">\({39{,}089\,\mathrm{g}}\)</span>. Donc <span class="m">\({1000\,\mathrm{g}}\)</span> de potassium naturel comporte <span class="m">\(1,541\ala {25}\)</span> atomes. De ce nombre, <span class="m">\(1,18\ala {-4}\times 1,541\ala {25}=1,82\ala {21}\)</span> sont des atomes de
+\(\ce {^{40}_{19}K}\). Donc le nombre de désintégrations par atome par seconde est <span class="m">\(\Gamma _1 = {2{,}7\times 10^{4}\,\mathrm{kg^{-1}\,s^{-1}}}\div {1{,}82\times 10^{21}\,\mathrm{kg^{-1}}}={1{,}48\times 10^{-17}\,\mathrm{s^{-1}}}\)</span>. Ensuite, <span class="m">\(\Gamma = (112/100)\Gamma _1 = {1{,}66\times 10^{-17}\,\mathrm{s^{-1}}}\)</span> et la vie
+moyenne est <span class="m">\(\tau = \Gamma ^{-1} = {6{,}02\times 10^{16}\,\mathrm{s}}\)</span>, soit <span class="m">\({1{,}9\times 10^{9}\,\mathrm{\text {années}}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181015r10"></a>
+<a id="x69-181016x10"></a>
+<p><span class="boite-num">Problème 11.10</span> Calcul de l’âge d’une météorite
+</p>
+</div>
+<p>Une météorite, soumise à l’analyse chimique, se révèle contenir <span class="m">\({1\,\mathrm{g}}\)</span> de potassium et <span class="m">\({1\times 10^{-5}\,\mathrm{g}}\)</span> d’argon. En supposant que tout
+cet argon provient de la désintégration du \(\ce {^{40}_{19}K}\), qu’aucune partie de l’argon ne s’est
+échappée, et que le potassium n’est pas renouvelé par la désintégration d’autres éléments, calculez l’âge de cette
+météorite (c’est-à-dire le temps écoulé depuis que les hypothèses ci-dessus sont valables). Servez-vous des
+données du problème précédent.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit : </p>
+     <ul class="itemize1">
+     <li class="itemize"><span class="m">\(N_0\)</span> le nombre initial d’atomes de \(\ce {^{40}_{19}K}\) dans la météorite.
+     </li>
+     <li class="itemize"><span class="m">\(t\)</span> le temps écoulé depuis la formation de la météorite.
+     </li>
+     <li class="itemize"><span class="m">\(\tau \)</span> la vie moyenne de l’isotope.
+     </li>
+                                                                                         
+                                                                                         
+     <li class="itemize"><span class="m">\(N\)</span> le nombre d’atomes de \(\ce {^{40}_{19}K}\) dans la météorite après un temps <span class="m">\(t\)</span>.</li></ul>
+<p>Alors <span class="m">\(N=N_0\er ^{-t/\tau }\)</span> et <span class="m">\(N_0-N\)</span> est le nombre de produits de désintégration, dont <span class="m">\(12/112\)</span> sont des atomes d’argon. Par ailleurs, <span class="m">\(N\)</span> correspond à <span class="m">\({1\,\mathrm{g}}\)</span>
+de potassium naturel, c’est-à-dire à <span class="m">\({1{,}18\times 10^{-4}\,\mathrm{g}}\)</span> de \(\ce {^{40}_{19}K}\), si on néglige la différence de masse entre les
+différents isotopes. Comme la masse est aussi celle de l’argon, le rapport des masses est ici le rapport d’abondance
+et </p><div class="equation"><a id="x69-181017r28"></a>\begin{equation} {{1\times 10^{-5}\,\mathrm{g}}\over {1{,}18\times 10^{-4}\,\mathrm{g}}} = {12\over 112}(N_0-N) \div N \tag{S.30}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x69-181018r29"></a>\begin{equation} 0,085 = {12\over 112}(\er ^{t/\tau }-1) \implies t = \tau \,\ln \left ( 1+ {112\over 12}\cdot 0,085\right ) = {1{,}1\times 10^{9}\,\mathrm{ans}} \tag{S.31}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181019r11"></a>
+<a id="x69-181020x11"></a>
+<p><span class="boite-num">Problème 11.11</span> Minerai d’uranium
+</p>
+</div>
+<p>On vise à extraire du radium à partir du minerai brut d’uranium. Une tonne de ce minerai comporte 0,1% de \(\ce
+{^{238}_{~92}U}\) par poids.
+</p><p><span class="partie">A</span> Quelle est la quantité de radium contenue dans cette tonne de minerai (en mg)?
+</p><p><span class="partie">B</span> Quelle masse d’hélium est produite en un an dans cette tonne de minerai?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La tonne de minerai comporte <span class="m">\({1\,\mathrm{kg}}\)</span> d’uranium. La proportion numérique des noyaux d’uranium et de radium dans
+l’échantillon est le rapport de leurs vies moyennes, car les espèces sont en équilibre séculaire. Le rapport des
+masses des deux nucléides est de <span class="m">\(226/238\)</span>. Donc la masse de radium est </p><div class="equation"><a id="x69-181021r30"></a>\begin{equation} {1\,\mathrm{kg}} \cdot \frac {2,31\ala 3}{6,45\ala 9}\cdot \frac {226}{238} = {3{,}4\times 10^{-7}\,\mathrm{kg}} = {0{,}34\,\mathrm{mg}} \tag{S.32}\end{equation}</div>
+
+<p><span class="partie">B</span> En moyenne, chaque désintégration d’un noyau de \(\ce {^{238}_{~92}U}\) dans l’échantillon entraine la
+désintégration d’un noyau correspondant des autres maillons de la chaine de désintégration, puisque les différents
+maillons sont en équilibre séculaire : l’activité est la même pour chaque maillon. La chaine de désintégration du
+\(\ce {^{238}_{~92}U}\) comporte 8 émissions <span class="m">\(\alpha \)</span>. En un an, un noyau de \(\ce {^{238}_{~92}U}\) a une
+chance sur <span class="m">\(6,45\ala 9\)</span> de se désintégrer, car la portion restante de noyaux après un temps <span class="m">\(t\)</span> est <span class="m">\(\er ^{-t/\tau }\approx 1-t/\tau \)</span> si <span class="m">\(t\ll \tau \)</span>. La masse d’hélium
+produite en un an est donc </p><div class="equation"><a id="x69-181022r31"></a>\begin{equation} {1\,\mathrm{kg}} \cdot 8\cdot \frac 1{6,45\ala 9}\cdot \frac {m_\alpha }{m_U} = {1\,\mathrm{kg}} \cdot 8\cdot \frac 1{6,45\ala 9}\cdot \frac {4}{238} = {2{,}08\times 10^{-11}\,\mathrm{kg}} \tag{S.33}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181023r12"></a>
+<a id="x69-181024x12"></a>
+<p><span class="boite-num">Problème 11.12</span> Activité d’un minerai d’uranium purifié
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>Un bloc de minerai brut contenant de l’uranium a une certaine activité <span class="m">\(I\)</span>. Supposons qu’on réussisse
+instantanément à isoler chimiquement l’uranium du minerai. Quelle serait l’activité <span class="m">\(I'\)</span> de cet échantillon d’uranium
+chimiquement pur? Supposez qu’on peut ignorer la présence de l’isotope \(\ce {^{235}_{}U}\) dans le
+minerai, ainsi que la possibilité de chemins multiples dans la chaine de désintégration. Supposez que le minerai
+est dans un état d’équilibre séculaire.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\Gamma _i N_i = I_i\)</span> l’activité de chaque maillon de la chaine. En équilibre séculaire, toutes les activités <span class="m">\(I_i\)</span> sont identiques. Il y a 14
+désintégrations dans cette chaine, dont deux impliquant l’uranium (\(\ce {^{238}_{}U}\) et
+\(\ce {^{234}_{}U}\)). Donc l’uranium vaut pour 2/14 = 1/7 de l’activité. La réponse est donc
+<span class="m">\(I'=I/7\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181025r13"></a>
+<a id="x69-181026x13"></a>
+<p><span class="boite-num">Problème 11.13</span> Les trois modes bêta du cuivre 64
+</p>
+</div>
+<p>Le cuivre 64 se désintègre (demi-vie de <span class="m">\({12{,}7\,\mathrm{h}}\)</span>) soit vers le zinc 64, soit vers le nickel 64. Les masses <em>atomiques </em>sont :
+</p><div class="equation">\[ \Mcal (\iso {64}{28}{Ni}) = {63{,}927\,966\,\mathrm{u}} \Quad \Mcal (\iso {64}{29}{Cu}) = {63{,}929\,764\,\mathrm{u}} \Quad \Mcal (\iso {64}{30}{Zn}) = {63{,}929\,142\,\mathrm{u}} \]</div>
+<p>On rappelle que la masse atomique est <span class="m">\(\Mcal (A,Z)=M(A,Z)+Zm_e\)</span> (on néglige l’énergie de liaison des électrons).
+</p><p><span class="partie">A</span> Écrivez les réactions correspondant aux émissions <span class="m">\(\b ^-\)</span> et <span class="m">\(\b ^+\)</span> et à la capture électronique du \(\ce {^{64}_{29}Cu}\).
+Exprimez la valeur de <span class="m">\(Q\)</span> de chacun de ces processus en fonction des masses <em>atomiques</em>, estimez-la (on peut prendre <span class="m">\({1\,\mathrm{u}}\approx {930\,\mathrm{MeV/c^2}}\)</span>)
+et dites quels processus sont possibles.
+</p><p><span class="partie">B</span> À l’aide de la formule de Bethe-Weizsäcker, déterminez la valeur <span class="m">\(Z_0\)</span> (non entière) de <span class="m">\(Z\)</span> qui maximise l’énergie de
+liaison pour <span class="m">\(A\)</span> donné. Estimez <span class="m">\(Z_0\)</span> pour <span class="m">\(A=64\)</span> (notez que <span class="m">\(64^{2/3}=16\)</span>).
+</p><p><span class="partie">C</span> Expliquez pourquoi le \(\ce {^{64}_{29}Cu}\), dont le <span class="m">\(Z\)</span> est le plus près de <span class="m">\(Z_0\)</span>, est néanmoins instable, alors que
+\(\ce {^{64}_{28}Ni}\) et \(\ce {^{64}_{30}Zn}\) sont tous deux stables.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ \b ^-:\ \iso {64}{29}{Cu}\to \iso {64}{30}{Zn}+e^-+\bar \nu _e \qquad \b ^+:\ \iso {64}{29}{Cu}\to \iso {64}{28}{Ni}+e^++\nu _e \qquad \text {CE}:\ \iso {64}{29}{Cu}+e^-\to \iso {64}{28}{Ni}+\nu _e \]</div>
+<p>En remplaçant les masses nucléaires par les masses atomiques dans <span class="m">\(Q_{\b ^-} = [M(A,Z)-M(A,Z+1)-m_e]c^2\)</span>, les masses des électrons se compensent;
+dans <span class="m">\(Q_{\b ^+}\)</span>, il reste <span class="m">\(-2m_e\)</span>; et dans la capture électronique, l’électron capturé compense : </p><div class="equation">\[ \boxed {\begin{aligned} Q_{\b ^-} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Zn}]c^2 = {0{,}000\,622\,\mathrm{u}}\,c^2\approx {0{,}58\,\mathrm{MeV}}\\ Q_{\rm CE} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Ni}]c^2 = {0{,}001\,798\,\mathrm{u}}\,c^2\approx {1{,}67\,\mathrm{MeV}}\\ Q_{\b ^+} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Ni}-2m_e]c^2 = Q_{\rm CE}-2m_ec^2\approx 1,67-1,02 = {0{,}65\,\mathrm{MeV}} \end{aligned}} \]</div>
+                                                                                         
+                                                                                         
+<p>Les trois valeurs sont positives : les trois processus sont possibles (et sont effectivement observés).
+</p><p><span class="partie">B</span> Seuls les termes de Coulomb et d’asymétrie dépendent de <span class="m">\(Z\)</span> à <span class="m">\(A\)</span> fixe (on ignore le terme d’appariement) :
+</p><div class="equation">\[ \pdel BZ = -\frac {2a_cZ}{A^{1/3}} + \frac {4a_a(A-2Z)}A = 0 \qquad \Rightarrow \qquad \boxed {Z_0 = \frac {A}{2+\dfrac {a_c}{2a_a}A^{2/3}}} \]</div>
+<p>Pour <span class="m">\(A=64\)</span> : <span class="m">\(\frac {a_c}{2a_a}\approx \frac {0,7}{46,6}\approx 0,015\)</span>, donc <span class="m">\(\frac {a_c}{2a_a}A^{2/3}\approx 0,015\times 16 = 0,24\)</span> et </p><div class="equation">\[ Z_0\approx \frac {64}{2,24}\approx \boxed {28,6} \]</div>
+<p>La répulsion coulombienne déplace <span class="m">\(Z_0\)</span> sous <span class="m">\(A/2=32\)</span>.
+</p><p><span class="partie">C</span> Le \(\ce {^{64}_{29}Cu}\) est impair-impair (<span class="m">\(Z=29\)</span>, <span class="m">\(N=35\)</span>), alors que ses deux voisins \(\ce {^{64}_{28}Ni}\) (<span class="m">\(Z=28\)</span>, <span class="m">\(N=36\)</span>)
+et \(\ce {^{64}_{30}Zn}\) (<span class="m">\(Z=30\)</span>, <span class="m">\(N=34\)</span>) sont pair-pair. Le terme d’appariement augmente l’énergie de liaison des
+noyaux pair-pair de <span class="m">\(a_p/\sqrt A = {12\,\mathrm{MeV}}/8 = {1{,}5\,\mathrm{MeV}}\)</span> et diminue d’autant celle des noyaux impair-impair : à <span class="m">\(A\)</span> pair, les masses se répartissent sur
+deux paraboles décalées de <span class="m">\({3\,\mathrm{MeV}}\)</span>. Le Cu, sur la parabole supérieure, est plus massif que ses deux voisins même s’il est
+plus près du minimum, et peut se désintégrer vers l’un ou l’autre. Le Ni et le Zn, sur la parabole inférieure, ne
+peuvent se désintégrer l’un vers l’autre qu’en changeant <span class="m">\(Z\)</span> de 2 unités, ce qui est impossible par une seule émission
+bêta : ils sont tous deux stables.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse55.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="radioactivite-F.html">← Éléments de radioprotection</a><a class="apres" href="fission_fusion.html">12. Fission et fusion →</a></nav>
+</main>
+</div>
+</body>
+</html>

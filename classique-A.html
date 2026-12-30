@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.A Le paradigme newtonien – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a><ol><li><a aria-current="page" href="classique-A.html"><b>A</b> Le paradigme newtonien</a><ol><li><a href="classique-A.html#lespace-et-le-temps-absolu"><b>1</b> L’espace et le temps absolu</a></li></ol></li><li><a href="classique-B.html"><b>B</b> Ondes et particules</a></li><li><a href="classique-C.html"><b>C</b> L’électromagnétisme</a></li><li><a href="classique-D.html"><b>D</b> La thermodynamique et la mécanique statistique</a></li><li><a href="classique-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="classique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="classique.html">1. La physique classique</a></p>
+
+                                                                                         
+                                                                                         
+<h2 id="le-paradigme-newtonien"><span class="num">A</span>   <a id="x5-4000A"></a>Le paradigme newtonien</h2>
+<p>L’Univers décrit en 1687 par Isaac <span class="nom">Newton </span>(1643/1727) dans son ouvrage principal, les <em>Principes
+mathématiques de la philosophie naturelle </em>(en latin <em>Philosophiæ Naturalis Principia Mathematica</em>) a en
+quelque sorte défini la physique du siècle qui a suivi. Cet univers se situe dans un décor, soit l’espace
+absolu et le temps absolu. Dans ce décor se déplacent des objets qui agissent les uns sur les autres
+par des forces, notamment la force de gravitation, dite <em>universelle </em>car elle affecte tous les corps de
+l’univers selon une loi mathématique précise. Le mouvement de ces corps est simplement réglé par la
+somme des forces qui agissent sur chacun d’entre eux. Le tout forme une théorie cohérente, qu’on peut
+appeler la <em>mécanique newtonienne </em>et qui constitue généralement le premier élément d’un cursus de
+physique.
+</p><p><span class="marge">Succès de la théorie de Newton</span>La formulation qu’a donnée Newton à cette théorie est en fait très difficile à saisir,
+car Newton, tout en ayant co-inventé le calcul différentiel et intégral, s’exprimait dans un langage géométrique,
+celui que ses contemporains maitrisaient, qui est très obscur pour nous. La méthode analytique en
+mathématique, qui consiste à représenter des quantités par des symboles qui sont ensuite manipulés par
+l’algèbre littérale, avait été mise de l’avant par René <span class="nom">Descartes </span>(1596/1650) et demeurait peu utilisée
+au temps de Newton, même si elle finit par dominer par la suite. Il faut attendre un siècle après
+Newton pour que paraisse, en 1788, la <em>Mécanique analytique </em>de Joseph Louis <span class="nom">Lagrange </span>(1736/1813),
+qui formule la mécanique newtonienne de manière purement algébrique. Ceci dit, la mécanique
+newtonienne a connu de nombreux succès au cours du XVIIIe siècle, essentiellement dans le domaine
+astronomique. Citons notamment les travaux d’Alexis-Claude <span class="nom">Clairaut </span>(1713/1765) sur le mouvement de la
+Lune et sur la forme du globe terrestre. Clairaut réussit à expliquer le déplacement des apsides de la
+Lune<span class="footnote-mark"><a href="#fn1x4" id="fn1x4-bk"><sup class="textsuperscript">1</sup></a></span><a id="x5-4001f1"></a> à
+l’aide d’une solution approximative du problème à trois corps. Ce problème en avait découragé plusieurs
+(notamment Euler et d’Alembert) qui croyaient qu’il ne pouvait être résolu qu’en modifiant la loi de la gravitation
+universelle. Clairaut démontra que les lois de Newton en soi pouvaient expliquer le mouvement de la Lune et que
+la seule difficulté était d’ordre mathématique, calculatoire. Un autre succès de Clairaut, aidé de Jérôme
+<span class="nom">Lalande </span>et de Nicole-Reine <span class="nom">Lepaute</span>, a été le calcul de la date de retour de la comète de Halley en
+1759.
+</p><p><span class="marge">Le démon de Laplace</span>Cette capacité à prédire les évènements astronomiques futurs semblait pouvoir être étendue
+en principe à toutes les particules de l’Univers, incluant celles qui composent les êtres vivants. Il s’ensuivit
+une attitude philosophique qu’on appelle le <em>déterminisme classique</em>, qui stipule que l’avenir est une
+conséquence stricte du passé. Ce point de vue a clairement été exprimé par Pierre-Simon de <span class="nom">Laplace</span>
+(1749/1827) :
+     </p><blockquote class="quote">
+     <p>Nous devons donc envisager l’état présent de l’Univers comme l’effet de son état antérieur et
+     comme la cause de celui qui va suivre. Une intelligence qui, pour un instant donné, connaitrait
+     toutes les forces dont la nature est animée, et la situation respective des êtres qui la composent,
+     si d’ailleurs elle était assez vaste pour soumettre ces données à l’Analyse, embrasserait dans
+     la même formule les mouvements des plus grands corps de l’univers et ceux du plus léger
+     atome  :  rien  ne  serait  incertain  pour  elle  et  l’avenir,  comme  le  passé  serait  présent  à  ses
+     yeux.<span class="footnote-mark"><a href="#fn2x4" id="fn2x4-bk"><sup class="textsuperscript">2</sup></a></span><a id="x5-4003f2"></a></p></blockquote>
+<p>Cette <em>intelligence </em>qu’envisage Laplace est aujourd’hui mieux connue sous le vocable <em>démon de Laplace</em>.
+</p><p><span class="marge">Découverte de Neptune</span>Le triomphe ultime du déterminisme classique en astronomie fut la <a href="https://fr.wikipedia.org/wiki/Découverte_de_Neptune">découverte de la
+planète Neptune</a> en 1846, suite aux calculs d’Urbain <span class="nom">Le Verrier </span>(1811/1877) qui réussit, suite à des calculs
+                                                                                         
+                                                                                         
+monumentaux, à prédire la position d’une nouvelle planète en se basant sur les perturbations observées de
+l’orbite d’Uranus. Cette découverte est souvent citée comme le plus grand triomphe de la mécanique
+newtonienne.
+</p><p>La mécanique classique, si puissante en astronomie, n’avait malheureusement pas le même succès dans la
+physique terrestre, car les propriétés des corps terrestres semblaient lui échapper. Citons cependant la préface des
+Principia de Newton :
+     </p><blockquote class="quote">
+     <p>Il serait à désirer que les autres phénomènes que nous présente la nature puissent se dériver
+     aussi heureusement des principes mécaniques : car plusieurs raisons me portent à soupçonner
+     qu’ils dépendent tous de quelques forces dont les causes sont inconnues, &amp; par lesquelles
+     les  particules  des  corps  sont  poussées  les  unes  vers  les  autres,  &amp; s’unissent  en  figures
+     régulières, ou sont repoussées &amp; se fuient mutuellement; &amp; c’est l’ignorance où l’on a été
+     jusqu’ici de ces forces, qui a empêché les Philosophes de tenter l’explication de la nature avec
+     succès.<span class="footnote-mark"><a href="#fn3x4" id="fn3x4-bk"><sup class="textsuperscript">3</sup></a></span><a id="x5-4005f3"></a></p></blockquote>
+<p>Bref, selon Newton, ces difficultés seraient non pas causées par un défaut de sa mécanique, mais
+plutôt par notre ignorance des lois de forces précises qui régissent les particules qui forment les
+corps.
+
+</p>
+<details class="sous-section" open><summary><h4 id="lespace-et-le-temps-absolu"><span class="num">1</span>   <a id="x5-50001"></a>L’espace et le temps absolu</h4></summary>
+<p><span class="marge">Temps et espace</span>Newton pense non seulement que l’espace et le temps sont des décors indépendants, mais
+qu’ils existent de manière indépendante de l’observateur, ou d’un quelconque système de référence.
+Cette conception de l’espace et du temps entraine celle de <em>mouvement absolu</em>. Par exemple, Newton
+avance qu’on peut distinguer la situation d’une sphère en rotation sur elle-même dans un univers
+stationnaire de celle où cette sphère est stationnaire mais son environnement (le reste de l’Univers)
+est en rotation en sens inverse. Dans le premier cas, selon Newton, la sphère se déformera par un
+renflement à l’équateur en raison de la force centrifuge. La parabole du <em>seau de Newton </em>est du même type :
+un seau rempli d’eau en rotation autour de son axe verra la surface de l’eau affecter la forme d’un
+paraboloïde, alors que rien de tel ne se produirait si le reste de l’Univers tournait autour du seau. De même,
+selon Newton, on peut percevoir le temps via les mouvements des corps (par exemple, le mouvement
+d’une aiguille sur le cadran d’une horloge) mais le véritable temps, le temps absolu, ne peut être
+apprécié que mathématiquement; seul le mouvement qui se déroule dans ce décor absolu peut être
+perçu et, par la suite, utilisé pour définir l’écoulement du temps de manière <em>opérationnelle </em>et non
+<em>fondamentale</em>.
+</p><p>Nous verrons plus bas (sect. <a href="principe_relativite-A.html#relativite-galileenne">2.A</a>) comment la notion d’espace absolu n’est pas vraiment nécessaire
+à la mécanique newtonienne et que la notion de <em>référentiel d’inertie </em>ou <em>référentiel galiléen </em>lui est
+préférable.
+</p><p><span class="marge">Paradigme newtonien</span>Nous pouvons donc résumer le paradigme newtonien ainsi :
+     </p><ol><li>L’espace  et  le  temps  sont  des  décors  indépendants  des  observateurs  et  des  évènements  qui  s’y
+                                                                                         
+                                                                                         
+     déroulent
+     </li><li>Tous les corps de l’univers peuvent être décomposés en petites parties (particules) qui suivent les lois
+     du mouvement de Newton en présence de forces qui ne sont pas connues dans le détail, à l’exception
+     de la force de gravité.
+     </li><li>En principe, les lois du mouvement font que le futur de toute partie de l’Univers est déterminé par
+     son état présent (déterminisme classique).</li></ol>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4002xA"></a><span class="note-num"><a href="#fn1x4-bk" id="fn1x4">1.</a></span>Les apsides d’une orbite sont les points le plus éloigné et le plus rapproché du centre d’attraction, comme le périgée et l’apogée, pour la
+Lune.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4004xA"></a><span class="note-num"><a href="#fn2x4-bk" id="fn2x4">2.</a></span>Pierre-Simon Laplace, Essai philosophique sur les probabilités, 1825.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x5-4006xA"></a><span class="note-num"><a href="#fn3x4-bk" id="fn3x4">3.</a></span>Traduction française de la marquise de Chastellet, Paris, 1756.</p></aside> 
+                                             </div> 
+<a id="tailtse1.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="classique.html">← 1. La physique classique</a><a class="apres" href="classique-B.html">Ondes et particules →</a></nav>
+</main>
+</div>
+</body>
+</html>

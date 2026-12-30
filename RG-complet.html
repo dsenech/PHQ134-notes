@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15. La relativité générale – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a><ol><li><a href="#le-principe-dequivalence"><b>A</b> Le principe d’équivalence</a><ol><li><a href="#referentiels-acceleres-en-mecanique-newtonienne"><b>1</b> Référentiels accélérés en mécanique newtonienne</a></li><li><a href="#principe-dequivalence"><b>2</b> Principe d’équivalence</a></li><li><a href="#effet-doppler-gravitationnel"><b>3</b> Effet Doppler gravitationnel</a></li></ol></li><li><a href="#la-relativite-generale-et-les-trous-noirs"><b>B</b> La relativité générale et les trous noirs</a><ol><li><a href="#decalage-gravitationnel-dans-la-metrique-de-schwarzschild"><b>1</b> Décalage gravitationnel dans la métrique de Schwarzschild</a></li><li><a href="#trous-noirs"><b>2</b> Trous noirs</a></li><li><a href="#preuves-experimentales-de-la-relativite-generale"><b>3</b> Preuves expérimentales de la relativité générale</a></li></ol></li><li><a href="#problemes13"><b>C</b> Problèmes</a></li></ol><p class="vue"><a href="RG.html">Une page par section</a></p></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="la-relativite-generale"></a><a id="x91-23900015"></a><span class="num">15</span> La relativité générale</h1>
+
+
+
+<p>Nous avons commencé ce cours par une discussion de la relativité restreinte, pour ensuite entamer une discussion
+assez vaste sur la physique quantique et le monde subatomique. En guise d’épilogue, retournons à la relativité,
+cette fois dans sa version généralisée par Einstein en 1915 aux observateurs en mouvement accéléré arbitraire.
+Cette théorie de la <em>relativité générale </em>s’est avérée être la théorie moderne de la gravitation. Son impact est majeur
+dans notre compréhension de l’Univers dans son ensemble (la cosmologie) et des objets extrêmes, comme les trous
+noirs. Le développement de la relativité générale au XXe siècle s’est fait en marge de la physique quantique et a
+été largement éclipsé par cette dernière. Signalons cependant que la période 1960-1975 est couramment
+surnommée <em>l’âge d’or de la relativité générale </em>en raison des nombreux développements qui s’y sont
+produits. À ce jour, les deux sujets sont encore disjoints, c’est-à-dire qu’il n’existe pas de théorie
+vérifiée (ni de phénomènes observés) qui permette de relier ces deux grandes théories de la physique
+moderne.
+
+</p>
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch15.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="le-principe-dequivalence"><span class="num">A</span>   <a id="x92-240000A"></a>Le principe d’équivalence</h2></summary>
+
+
+
+                                                                                         
+                                                                                         
+<details class="sous-section" open><summary><h4 id="referentiels-acceleres-en-mecanique-newtonienne"><span class="num">1</span>   <a id="x92-2410001"></a>Référentiels accélérés en mécanique newtonienne</h4></summary>
+<p>En mécanique newtonienne, un référentiel est dit <em>accéléré </em>s’il n’est pas inertiel, c’est-à-dire si son origine ou ses
+axes sont en mouvement accéléré par rapport à un référentiel inertiel. Considérons le cas d’un référentiel
+accéléré <span class="m">\(S_a\)</span> dont les axes ont la même orientation que les axes d’un référentiel inertiel <span class="m">\(S_i\)</span>. L’origine du référentiel <span class="m">\(S_a\)</span> par
+rapport à <span class="m">\(S_i\)</span> est le vecteur <span class="m">\(\rv _0(t)\)</span> et peut dépendre du temps d’une manière quelconque. Un objet en mouvement
+est caractérisé par une position <span class="m">\(\rv _i\)</span> dans le référentiel <span class="m">\(S_i\)</span> et une position <span class="m">\(\rv _a\)</span> dans le référentiel <span class="m">\(S_a\)</span>. Bien sûr,
+</p><div class="equation"><a id="x92-241001r1"></a>\begin{equation} \rv _a = \rv _i - \rv _0(t) \tag{15.1}\end{equation}</div>
+<p>En prenant la dérivée par rapport au temps de cette relation, on trouve </p><div class="equation"><a id="x92-241002r2"></a>\begin{equation} \vv _a = \vv _i - \vv _0(t)~, \tag{15.2}\end{equation}</div>
+<p>où <span class="m">\(\vv _0\)</span> est la vitesse instantanée du référentiel <span class="m">\(S_a\)</span> par rapport à <span class="m">\(S_i\)</span>. Si <span class="m">\(\vv _0\)</span> est constant, c’est que <span class="m">\(S_a\)</span> n’est pas accéléré, mais
+constitue un autre référentiel inertiel. Dans le cas contraire, on peut dériver de nouveau par rapport au temps
+pour trouver l’accélération : </p><div class="equation"><a id="x92-241003r3"></a>\begin{equation} \av _a = \av _i - \av _0(t)~, \tag{15.3}\end{equation}</div>
+<p>où <span class="m">\(\av _0\)</span> est l’accélération de l’origine de <span class="m">\(S_a\)</span> par rapport à <span class="m">\(S_i\)</span>. Par exemple, si un objet est au repos dans <span class="m">\(S_a\)</span> (<span class="m">\(\vv _a=0\)</span>, <span class="m">\(\av _a=0\)</span>), alors son
+accélération par rapport à <span class="m">\(S_i\)</span> est <span class="m">\(\av _i=\av _0\)</span>. Si, au contraire, il est au repos par rapport à <span class="m">\(S_i\)</span> (<span class="m">\(\vv _i=0\)</span>, <span class="m">\(\av _i=0\)</span>), alors son accélération telle que
+mesurée dans <span class="m">\(S_a\)</span> est <span class="m">\(\av _a=-\av _0\)</span>.
+</p><p><span class="marge">Forces d’inertie</span>La première loi de Newton n’est valable que dans un référentiel inertiel. La deuxième aussi
+d’ailleurs, car les lois de forces ne dépendent que des positions et vitesses relatives des particules, ce qui fait que la
+force agissant sur une particule et causée par un autre objet est la même, quel que soit le référentiel utilisé. On
+doit donc écrire </p><div class="equation"><a id="x92-241004r4"></a>\begin{equation} \Fv = m\av _i = m(\av _a+\av _0) \tag{15.4}\end{equation}</div>
+<p>Cependant, dans le but de conserver à la loi de Newton sa validité apparente dans le référentiel <span class="m">\(S_a\)</span>, on définit une
+<em>force d’inertie </em>(ou <em>force fictive</em>, ou <em>pseudo-force</em>) </p><div class="equation"><a id="x92-241005r5"></a>\begin{equation} \Fv _0 = -m\av _0 \tag{15.5}\end{equation}</div>
+<p>et on écrit la deuxième loi sous la forme </p><div class="equation"><a id="x92-241006r6"></a>\begin{equation} \Fv _{\rm r\acute eel} + \Fv _0 = \Fv _{\rm app.} = m\av _a \tag{15.6}\end{equation}</div>
+<p>Nous avons affublé la force <span class="m">\(\Fv \)</span> de l’indice ‘réel’ pour insister sur le fait qu’il s’agit de la force associée aux
+interactions avec d’autres objets, celle qui apparait dans un référentiel inertiel. La force apparente <span class="m">\(\Fv _{\rm app.}\)</span> est la force
+réelle, plus la force d’inertie, telle que ressentie dans un référentiel accéléré. La force d’inertie s’ajoute donc aux
+autres forces dans la loi de Newton. Notons cependant que cette force n’est pas associée à la proximité des autres
+objets (elle ne résulte pas d’une interaction) mais est simplement un artifice du référentiel accéléré
+choisi.
+</p><p>Notons que si les deux référentiels ont les mêmes axes cartésiens, indépendamment de la position ou du temps,
+alors la force d’inertie est la même partout, car <span class="m">\(\av _0\)</span> ne dépend pas de la position, mais uniquement du temps, à la
+rigueur.
+</p>
+<figure class="cote" id="fig-15.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fusee.svg" alt="Figure 15.1 – Un observateur dans une fusée en accélération \(\av _0\) vers le haut ne peut faire la différence entre cette situation et la présence d’un champ gravitationnel \(\gv =-\av _0\) dirigé vers le bas, s’il s’en tient à des expériences ou observations locales." loading="lazy" style="width:10.9em;aspect-ratio:135.144/202.551"><a id="x92-241007r1"></a>
+
+<figcaption><span class="fig-num"> Figure 15.1 – </span><span class="content">Un observateur dans une fusée en accélération <span class="m">\(\av _0\) </span>vers le haut ne peut faire la différence entre cette situation et la présence
+ d’un champ gravitationnel <span class="m">\(\gv =-\av _0\) </span>dirigé vers le bas, s’il s’en tient à des expériences ou observations locales.                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="principe-dequivalence"><span class="num">2</span>   <a id="x92-2420002"></a>Principe d’équivalence</h4></summary>
+<p>Considérons une particule sous l’influence d’un champ gravitationnel <span class="m">\(\gv \)</span>, observée à partir d’un référentiel accéléré.
+La force apparente s’exerçant sur cette particule est </p><div class="equation" id="eq-equiv1"><a id="x92-242001r7"></a>\begin{equation} \Fv _{\rm app.} = m\av _a = m(\gv - \av _0)  \tag{15.7}\end{equation}</div>
+<p>Ceci signifie que l’accélération du référentiel produit le même effet qu’un champ gravitationnel. Un observateur
+qui ne ressent que <span class="m">\(\Fv _{\rm app.}\)</span> ne pourrait affirmer si cette force est causée par un vrai champ gravitationnel ou par le fait
+d’être dans un référentiel accéléré, à moins de savoir a priori qu’il y a une masse importante à proximité! Cette
+impossibilité de distinguer l’effet d’un champ de gravitation d’une force d’inertie a été élevée au rang de principe
+par A. Einstein. C’est le <em>principe d’équivalence </em>:
+</p>
+<div class="boite exergue"><div class="boite-titre">
+</div>
+<p>On ne peut distinguer localement une force d’inertie d’une force gravitationnelle.
+</p>
+</div>
+<p><span class="marge">Masses inertielle vs gravitationnelle</span>L’origine physique de ce principe est que la masse gravitationnelle <span class="m">\(m_g\)</span> – celle qui
+figure dans la formule de gravitation de Newton <span class="m">\(GMm_g/r^2\)</span> – est la même que la masse inertielle <span class="m">\(m_i\)</span>, qui figure dans <span class="m">\(\Fv =m_i\av \)</span>. Plus
+précisément, la constante de Cavendish <span class="m">\(G\)</span> étant universelle, le rapport <span class="m">\(m_i/m_g\)</span> de la masse inertielle à la masse
+gravitationnelle est le même pour tous les objets, en fait pour toutes les particules massives, des particules
+élémentaires aux objets plus complexes. C’est en vertu de cette égalité des deux types de masses que le temps de
+chute des corps est le même, indépendamment de leurs masses ou de leur composition, si on fait abstraction de la
+résistance de l’air.
+</p><p><span class="marge">Expériences sur la chute des corps</span>Plusieurs expériences ont tenté de détecter une différence entre les deux
+masses. Déjà en 1610, Galilée n’a pas détecté de différence observable entre le temps pris par deux boules de
+masses différentes pour descendre un plan incliné sous l’effet de la gravité. Newton, vers 1680, fit une
+expérience similaire, cette fois en mesurant les périodes de pendules de masses et de compositions
+différentes. Il faut souligner ici l’importance de varier la composition des objets étudiés et non pas
+seulement leur masse : il est concevable à priori que la force gravitationnelle dépende aussi de la
+composition chimique, ou nucléaire, des objets. L’expérience la plus célèbre à cet effet est celle menée
+par le physicien hongrois Loránd <span class="nom">Eötvös </span>(1848/1919) en 1908 à l’aide d’une balance à torsion. Il
+arriva à la conclusion que la différence des deux masses est inférieure à une partie sur <span class="m">\(10^9\)</span>. Des reprises
+plus sophistiquées de cette expérience en 1971 et en 1987 ont repoussé cette limite à une partie sur
+<span class="m">\(10^{12}\)</span>.<span class="footnote-mark"><a href="#fn1x20" id="fn1x20-bk"><sup class="textsuperscript">1</sup></a></span><a id="x92-242002f1"></a>
+</p><p><span class="marge">L’expérience MICROSCOPE</span>Enfin, signalons l’expérience <a href="https://fr.wikipedia.org/wiki/MICROSCOPE_(satellite)">MICROSCOPE</a>, effectuée dans un satellite artificiel en orbite
+héliosynchrone.<span class="footnote-mark"><a href="#fn2x20" id="fn2x20-bk"><sup class="textsuperscript">2</sup></a></span><a id="x92-242004f2"></a>
+Dans cette expérience, deux accéléromètres sont utilisés, tous deux composés de deux masses cylindriques
+concentriques. L’un des deux accéléromètres comporte deux masses en platine et sert de référence, alors que
+                                                                                         
+                                                                                         
+l’autre comporte une masse en platine et une en titane. Si le rapport <span class="m">\(m_i/m_g\)</span> dépendait de la composition, alors un
+mouvement relatif des deux masses serait observé à la longue dans l’accéléromètre platine-titane, ce qui n’est pas
+le cas. Cette expérience, conclue en 2018, repousse la limite de <span class="m">\((m_i-m_g)/m_g\)</span> à une partie sur <span class="m">\(2,7\ala {15}\)</span>.
+</p><p><span class="marge">Énoncé du principe d’équivalence</span>Précisons le sens du principe d’équivalence : un observateur disposant d’une
+batterie d’instruments scientifiques dans un espace restreint, isolé du monde extérieur, ne pourrait, par une
+expérience, déterminer s’il est dans un champ gravitationnel ou dans un référentiel accéléré. Le mot ‘localement’
+dans le principe d’équivalence est important, car il existe une différence entre un vrai champ de
+gravitation et une force d’inertie : le champ de gravitation a besoin de sources pour exister. L’observateur
+pourrait faire la différence entre les deux en mesurant comment la force apparente varie finement d’un
+point à un autre et c’est pour cela qu’on le restreint à un espace petit. Par exemple, le champ <span class="m">\(\gv \)</span> autour
+de la Terre pointe vers le centre de la Terre. Aucun référentiel accéléré ne peut produire cet effet
+partout. La force d’inertie ne peut annuler une force gravitationnelle que dans un voisinage assez
+restreint à l’échelle de la planète, par exemple à l’intérieur d’une capsule spatiale en orbite autour de la
+Terre.
+</p><p><span class="marge">Apesanteur</span>On se trouve en état d’<em>apesanteur </em>lorsque l’accélération du référentiel compense exactement le champ
+gravitationnel (<span class="m">\(\av _0=\gv \)</span>). Cette définition peut paraitre arbitraire, mais le fait est qu’une personne en chute libre ne ressent
+pas les effets de la gravité, par exemple les astronautes en orbite autour de la Terre. Par contre, une
+personne sur le «plancher des vaches» ressent une force sur ses pieds (ou sur toute autre partie de
+son corps en contact avec le sol) qui compense exactement la force gravitationnelle. La sensation
+de pesanteur est étroitement liée à cette force normale (on la ressent moins lorsqu’on nage sous
+l’eau).<span class="footnote-mark"><a href="#fn3x20" id="fn3x20-bk"><sup class="textsuperscript">3</sup></a></span><a id="x92-242006f3"></a>
+En somme, la sensation de pesanteur est causée par à peu près toutes les forces <em>sauf </em>la force de gravité,
+affirmation qui peut sembler paradoxale, mais qui demeure néanmoins exacte!
+</p><p>L’entrainement des astronautes en apesanteur se fait souvent à l’intérieur d’avions qui, pendant une fraction de
+minute, suivent une trajectoire parabolique comme celle d’un projectile. Autrement dit, le long de cette trajectoire
+parabolique, les moteurs de l’avion ne font que compenser exactement la force de résistance de l’air agissant sur
+l’avion et le tout suit une trajectoire identique à celle que suivrait l’avion en l’absence d’atmosphère, tous moteurs
+coupés. L’avion constitue alors un référentiel en «chute libre», dont l’accélération est <span class="m">\(\av _0=\gv \)</span> et ses occupants sont en
+état d’apesanteur.
+</p>
+<figure class="cote" id="fig-15.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/dopplergrav.svg" alt="Figure 15.2 – Schéma de l’effet Doppler gravitationnel." loading="lazy" style="width:8.2em;aspect-ratio:78.247/152.669"><a id="x92-242008r2"></a>
+
+<figcaption><span class="fig-num"> Figure 15.2 – </span><span class="content">Schéma de l’effet Doppler gravitationnel.                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="effet-doppler-gravitationnel"><span class="num">3</span>   <a id="x92-2430003"></a>Effet Doppler gravitationnel</h4></summary>
+<p>L’effet Doppler et le principe d’équivalence peuvent nous aider à comprendre comment un champ
+gravitationnel peut affecter l’écoulement du temps. Considérons la figure <a href="#fig-15.2">15.2</a>, qui représente une source
+S qui émet un signal lumineux de fréquence <span class="m">\(f_0\)</span> vers un détecteur D situé à une distance <span class="m">\(L\)</span> plus bas.
+On peut considérer que la source et le détecteur sont en repos relatif, dans le champ gravitationnel
+terrestre <span class="m">\(\gv \)</span>. Selon le principe d’équivalence, cette situation est équivalente à celle d’un laboratoire
+situé dans un référentiel en accélération <span class="m">\(a=g\)</span> vers le haut. Considérons donc cette dernière situation.
+Supposons que le signal lumineux est émis au temps <span class="m">\(t=0\)</span>. Soit <span class="m">\(R\)</span> le référentiel (inertiel) du montage à ce
+moment-là. Comme le montage est accéléré, il n’est plus au repos par rapport à <span class="m">\(R\)</span> l’instant d’après.
+Cependant, la vitesse du montage étant initialement zéro par rapport à <span class="m">\(R\)</span>, elle n’a pas le temps de
+changer beaucoup pendant que le signal lumineux franchit la distance <span class="m">\(L\)</span>, de sorte que le temps nécessaire
+pour franchir cette distance est approximativement <span class="m">\(t = L/c\)</span> et la vitesse du montage (vers le haut) quand le
+détecteur reçoit le signal est <span class="m">\(v=at=aL/c\)</span>. À ce moment-là, le signal lumineux est perçu à une fréquence différente
+(plus grande) en raison de l’effet Doppler habituel. Au premier ordre en <span class="m">\(v/c\)</span>, la fréquence détectée est
+</p><div class="equation"><a id="x92-243001r8"></a>\begin{equation} f = f_0 \left ( 1+\Frac vc \right ) = f_0 \left ( 1+\Frac {aL}{c^2} \right ) \tag{15.8}\end{equation}</div>
+<p>Sur la Terre (<span class="m">\(a=g\)</span>), on devrait donc observer une variation relative de fréquence </p><div class="equation" id="eq-Dopplergrav1"><a id="x92-243002r9"></a>\begin{equation} \left |\frac {\Delta f}f\right | = \frac {gL}{c^2} \tag{15.9}\end{equation}</div>
+<p>Cette variation est positive (<span class="m">\(\Delta f&gt;0\)</span>) si la source est située au-dessus du détecteur (<span class="m">\(L&gt;0\)</span>) et négative dans le cas contraire
+(<span class="m">\(L&lt;0\)</span>).
+</p><p><span class="marge">Expérience de Pound et Rebka</span>Cette variation a été observée expérimentalement par Pound et Rebka (1959) et
+Pound et Snider (1965), en plaçant une source au sous-sol d’une tour de l’Université Harvard et en plaçant le
+détecteur au sommet de la tour (<span class="m">\({22{,}5\,\mathrm{m}}\)</span> plus haut). La variation attendue alors est de </p><div class="equation"><a id="x92-243003r10"></a>\begin{equation} \frac {\Delta f}f = -\frac {{9{,}8\,\mathrm{m/s^2}}\cdot {22{,}5\,\mathrm{m}}}{({3\times 10^{8}\,\mathrm{m/s}})^2} = -2,5\ala {-15} \tag{15.10}\end{equation}</div>
+<p><span class="marge">Prob. <a href="#x94-248004x2">15.2</a></span> Cette différence est minuscule, mais peut être détectée par effet Mössbauer (un effet de résonance de
+rayons gamma émis par des noyaux). Cette différence a été confirmée à 1% près, ce qui constitue
+une preuve convaincante de la validité du principe d’équivalence et, indirectement, de la théorie
+de la relativité générale d’Einstein. Plus généralement, l’effet démontre que le temps s’écoule plus
+lentement dans une région de plus petit potentiel gravitationnel : le photon perd de l’énergie – donc sa
+fréquence diminue – lorsqu’il se dirige vers une zone d’énergie potentielle gravitationnelle plus
+élevée.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242003x2"></a><span class="note-num"><a href="#fn1x20-bk" id="fn1x20">1.</a></span>Voir à cet effet la <a href="https://fr.wikipedia.org/wiki/Principe_d%27équivalence">page wikipédia</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242005x2"></a><span class="note-num"><a href="#fn2x20-bk" id="fn2x20">2.</a></span>Une orbite est héliosynchrone si l’angle entre le plan orbital et la direction du Soleil est constant. Une telle orbite est très proche d’une
+orbite polaire.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x92-242007x2"></a><span class="note-num"><a href="#fn3x20-bk" id="fn3x20">3.</a></span>D’autres facteurs physiologiques sont aussi impliqués, en particulier les mouvements des particules en suspension dans le colimaçon de
+l’oreille interne, responsable de la sensation d’équilibre.</p></aside> 
+                                                   </div> 
+<a id="tailtse74.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-relativite-generale-et-les-trous-noirs"><span class="num">B</span>   <a id="x93-244000B"></a>La relativité générale et les trous noirs</h2></summary>
+
+
+<p>Le principe d’équivalence a été pour Einstein le point de départ d’un raisonnement qui a mené à une
+nouvelle théorie de la gravitation, la <em>relativité générale</em>, qu’il a finalement formulée en 1915. Selon cette
+théorie, les phénomènes gravitationnels sont attribuables à la géométrie de l’espace-temps, qui est
+différente à proximité des objets massifs. Autrement dit, l’espace-temps est déformé, au sens qu’il
+acquiert une courbure, à proximité des objets massifs. Les particules se déplaçant dans un espace-temps
+courbe suivent des lignes d’univers qui <em>maximisent </em>le temps propre : ce sont des <em>géodésiques </em>dans
+l’espace-temps.<span class="footnote-mark"><a href="#fn4x20" id="fn4x20-bk"><sup class="textsuperscript">4</sup></a></span><a id="x93-244001f4"></a>
+Comme la trajectoire des objets est une propriété de l’espace-temps et non de l’objet, ceci explique naturellement
+que tous les objets subissent la même accélération gravitationnelle, indépendamment de leur masse ou de leur
+composition.
+</p><p>Il est impossible dans le cadre de ce cours d’énoncer précisément les principes mathématiques de la
+relativité générale. Par contre, nous pouvons procéder par analogie entre l’espace-temps et l’espace
+ordinaire à deux dimensions. L’espace-temps tel que décrit par Minkowski est un espace <em>plat</em>. Il est
+l’analogue du plan infini en deux dimensions. La ligne d’univers d’un objet libre de toute influence
+extérieure dans cet espace-temps est une droite, représentant une particule qui se déplace à vitesse
+constante.
+</p><p><span class="marge">La sphère comme exemple d’espace courbe</span>Un espace-temps courbe serait comparable, par cette analogie, à une
+surface courbe, par exemple la surface d’une sphère. L’équivalent des lignes droites sur une sphère sont des
+<em>géodésiques</em>, soit des courbes qui minimisent la distance entre deux points donnés. Sur la surface
+d’une sphère, les géodésiques sont des <em>grands cercles</em>, c’est-à-dire des cercles centrés sur le centre de
+la sphère, comme par exemple l’équateur de la sphère ou un méridien quelconque. La différence
+essentielle entre un espace courbe et un espace plat est que les géodésiques sur un espace courbe ne
+respectent pas les règles de la géométrie d’Euclide. En particulier, elles peuvent se croiser en plus d’un
+point. Élaborons là-dessus : sur le plan cartésien, les géodésiques sont des droites; deux droites qui
+se croisent en un point ne sont pas parallèles et ne peuvent pas se croiser en plus d’un point. Par
+                                                                                         
+                                                                                         
+contre, sur la surface de la sphère, deux grands cercles se croiseront en deux points diamétralement
+opposés.
+</p>
+<figure class="cote" id="fig-15.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/triangle_spherique.png" alt="Figure 15.3 – Octant sur une sphère. C’est un triangle dont les côtés sont des géodésiques : l’équateur, ainsi que deux méridiens séparés de \(90^\circ \). La somme des angles intérieurs est de \(270^\circ \). [source: wikimedia]" loading="lazy" style="width:10.9em;aspect-ratio:350/351"><a id="x93-244003r3"></a>
+
+<figcaption><span class="fig-num"> Figure 15.3 – </span><span class="content">Octant sur une sphère. C’est un triangle dont les côtés sont des géodésiques : l’équateur, ainsi que deux méridiens séparés
+ de <span class="m">\(90^\circ \)</span>. La somme des angles intérieurs est de <span class="m">\(270^\circ \)</span>. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Triangle_trirectangle.png">wikimedia</a>]</span>                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Géométrie non euclidienne</span>Une autre caractéristique de la géométrie curieuse de la sphère est que la somme des
+angles intérieurs d’un triangle n’est plus de <span class="m">\(180^\circ \)</span>, comme sur le plan. Voir à cet effet la fig. <a href="#fig-15.3">15.3</a>. Ainsi, deux
+géodésiques (les méridiens) initialement parallèles peuvent éventuellement se croiser. L’un des axiomes de la
+géométrie d’Euclide est que deux droites parallèles ne se croisent jamais. Si on laisse tomber cet axiome, on ouvre
+la porte à une géométrie <em>non euclidienne</em>, dans laquelle deux parallèles peuvent se croiser éventuellement. Des
+géométries non euclidiennes ont été proposées au XIXe siècle par des mathématiciens comme János <span class="nom">Bolyai</span>
+(1802/1860) et Nikolaï <span class="nom">Lobatchevski </span>(1792/1856), sans référence à la notion de courbure. Ce sont les travaux de
+Bernhard <span class="nom">Riemann </span>(1826/1866) qui ont permis d’édifier la géométrie des espaces courbes de dimension supérieure
+à deux.
+</p><p><span class="marge">Force de marée</span>L’analogue du croisement des géodésiques dans un espace-temps courbe est que deux particules
+qui se déplacent initialement parallèlement l’une à l’autre pourraient, par le seul effet de la courbure, se
+rapprocher ou s’éloigner. Comme exemple concret, considérons deux objets en apesanteur et au repos l’un par
+rapport à l’autre dans une vaste station spatiale, elle-même en orbite autour d’une planète ou d’une étoile. Si
+l’espace-temps était parfaitement plat, ces deux objets conserveraient dans le temps leur distance relative. Leurs
+lignes d’univers seraient des droites dans l’espace-temps, légèrement décalées l’une par rapport à l’autre, mais
+parallèles. Dans un espace-temps courbe, cette distance mutuelle pourrait changer en fonction du temps.
+Physiquement, c’est la <em>force de marée </em>qui est la cause de ce phénomène : l’un des deux objets est légèrement plus
+rapproché de la planète que l’autre et son accélération gravitationnelle <span class="m">\(\gv \)</span> est légèrement différente; par
+conséquent son référentiel en chute libre n’est pas exactement le même que celui de l’autre objet. Les
+deux objets verraient donc leur position relative changer au cours du temps. On peut donc faire la
+différence entre les deux situations suivantes : (i) deux objets au repos l’un par rapport à l’autre en
+l’absence de gravité et (ii) les deux mêmes objets en chute libre dans un champ gravitationnel : dans le
+dernier cas il y a une force de marée, mais pas dans le premier cas. Cela ne contredit pas le principe
+d’équivalence, car ce dernier est un principe <em>local</em>; dès qu’on considère deux objets qui ne sont pas au même
+endroit, il ne s’applique plus de manière stricte. De cet exemple on tire l’intuition que les phénomènes
+gravitationnels sont liés à la géométrie de l’espace-temps, plus spécifiquement à ce qu’on appelle la
+<em>courbure</em>.
+</p><p><span class="marge">Métrique sur la sphère</span>En pratique, on doit toujours utiliser un système de coordonnées pour se repérer sur un
+espace, tout courbe qu’il soit. Par exemple, sur la surface d’une sphère (donc un espace bidimensionnel) on
+peut utiliser les coordonnées sphériques <span class="m">\(\t \)</span> et <span class="m">\(\p \)</span> (on suppose que la coordonnée radiale <span class="m">\(r\)</span> est constante,
+égale au rayon <span class="m">\(a\)</span> de la sphère). Depuis les travaux de Carl Friedrich <span class="nom">Gauss </span>(1777/1855), on sait que les
+propriétés géométriques (incluant la courbure) d’une surface sont déterminées par la forme que
+prend la distance entre deux points très rapprochés sur la surface. Cette distance, dans un système de
+coordonnées, est définie par ce qu’on appelle la <em>métrique</em>. Sur la sphère, la métrique a la forme suivante :
+</p><div class="equation">\begin{equation*} \dr s^2 = a^2\dr \t ^2 + a^2\sin ^2\t \dr \p ^2 \end{equation*}</div>
+<p>Plus précisément, l’expression ci-dessus définit la distance physique entre deux points repérés par les
+coordonnées <span class="m">\((\t ,\p )\)</span> et <span class="m">\((\t +\dr \t , \p +\dr \p )\)</span>. La présence du facteur <span class="m">\(\sin ^2\t \)</span> est cruciale ici : elle signifie que plus la valeur de <span class="m">\(\t \)</span> est petite, plus la
+distance entre deux points situés sur un même parallèle (<span class="m">\(\t \)</span> fixe) mais séparés par <span class="m">\(\dr \p \)</span> est petite. C’est ce qui donne à
+l’espace repéré par <span class="m">\((\t ,\p )\)</span> son caractère «sphérique». En l’absence de ce facteur <span class="m">\(\sin ^2\t \)</span>, la métrique serait simplement <span class="m">\(\dr s^2 = \dr \t ^2 + \dr \p ^2\)</span>, ce qui
+décrirait plutôt le plan infini, même si le choix des symboles <span class="m">\(\t \)</span> et <span class="m">\(\p \)</span> serait alors discutable (<span class="m">\(x\)</span> et <span class="m">\(y\)</span> seraient
+préférables).
+</p><p><span class="marge">Métrique de Schwarzschild</span>Les équations de la relativité générale permettent en principe de déterminer la
+métrique de l’espace-temps à partir de la distribution de masse. Elles ne peuvent que rarement être
+résolues de manière analytique. La solution la plus célèbre, trouvée en 1916 par l’astronome allemand
+                                                                                         
+                                                                                         
+Karl <span class="nom">Schwarzschild </span>(1873/1916), décrit la métrique autour d’une masse ponctuelle de grandeur <span class="m">\(M\)</span> :
+</p><div class="equation" id="eq-eq-schwarz"><a id="x93-244004r11"></a>\begin{equation} \boxEq {\dr s^2 = c^2\dr \tau ^2 = \left (1 - \frac {r_g}r\right ) c^2\dr t^2 - \left (1 - \frac {r_g}r\right )^{-1}\dr r^2 - r^2\dr \t ^2 - r^2\sin ^2\t \dr \p ^2} \qquad r_g = \frac {2GM}{c^2} \tag{15.11}\end{equation}</div>
+<p>Le rayon <span class="m">\(r_g\)</span> est appelé <em>rayon gravitationnel </em>ou <em>rayon de Schwarzschild</em>. Il s’agit d’une combinaison de la masse du
+corps central, de la constante gravitationnelle <span class="m">\(G\)</span> et de la vitesse de la lumière qui a les unités d’une longueur. Le
+rayon de Schwarzschild du Soleil est de <span class="m">\({3\,\mathrm{km}}\)</span>; celui de la Terre est de <span class="m">\({9\,\mathrm{mm}}\)</span>. Notons que la métrique (<a href="#eq-eq-schwarz">15.11</a>) n’est valable que
+dans le vide; elle ne s’applique pas en présence de matière, comme par exemple à l’intérieur du corps
+central considéré, comme le Soleil ou la Terre. Généralement, le rayon physique de l’objet central est
+plus grand que le rayon gravitationnel. Dans le cas contraire, on a affaire à un <em>trou noir </em>(voir plus
+bas).
+
+</p>
+<details class="sous-section" open><summary><h4 id="decalage-gravitationnel-dans-la-metrique-de-schwarzschild"><span class="num">1</span>   <a id="x93-2450001"></a>Décalage gravitationnel dans la métrique de Schwarzschild</h4></summary>
+<p>La métrique de Schwarzschild nous permet de comprendre le décalage gravitationnel différemment. Si on se
+place à une valeur fixe de <span class="m">\(r\)</span> et que seule la coordonnée temporelle <span class="m">\(t\)</span> change entre deux évènements
+très proches (comme deux tics successifs d’une horloge), on trouve une différence de temps propre
+</p><div class="equation">\begin{equation*} \dr \tau = \sqrt {1 - \frac {r_g}r}\dr t~~, \end{equation*}</div>
+<p>ce qui signifie que le temps propre s’écoule plus lentement que le temps-coordonnée <span class="m">\(t\)</span> quand <span class="m">\(r\)</span> est plus petit. Dans la
+limite <span class="m">\(r\to \infty \)</span> (loin du centre d’attraction) les deux temps sont identiques (<span class="m">\(\dr \tau =\dr t\)</span>). Si <span class="m">\(r_g\ll r\)</span>, on peut écrire l’expression approchée
+</p><div class="equation"><a id="x93-245001r12"></a>\begin{equation} \dr \tau \approx \left (1- \frac {r_g}{2r}\right )\dr t = \left (1- \frac {GM}{c^2r}\right )\dr t = \left (1- \frac {gr}{c^2}\right )\dr t \tag{15.12}\end{equation}</div>
+<p>où <span class="m">\(g = GM/r^2\)</span> est le champ gravitationnel à la coordonnée radiale <span class="m">\(r\)</span>. Le rapport <span class="m">\(\dr \tau /\dr t\)</span> est un facteur de ralentissement entre une
+horloge située à la coordonnée radiale <span class="m">\(r\)</span> et une autre horloge située à l’infini, où il n’y a pas de différence entre <span class="m">\(\dr \tau \)</span> et <span class="m">\(\dr t\)</span>.
+C’est l’équivalent du facteur <span class="m">\(\g \)</span>, version gravitationnelle : </p><div class="equation"><a id="x93-245002r13"></a>\begin{equation} \g _g(r) = 1- \frac {gr}{c^2} \tag{15.13}\end{equation}</div>
+<p>Le rapport de dilatation du temps entre deux rayons <span class="m">\(r_A\)</span> et <span class="m">\(r_B\)</span> sera donc </p><div class="equation"><a id="x93-245003r14"></a>\begin{equation} \frac {\g _g(r_A)}{\g _g(r_B)} = \Frac {1- \Frac {gr_A}{c^2}}{1- \Frac {gr_B}{c^2}} \approx 1 - \frac {g(r_A-r_B)}{c^2} \tag{15.14}\end{equation}</div>
+<p>On peut comparer à la formule (<a href="#eq-Dopplergrav1">15.9</a>) en remplaçant <span class="m">\(r_A-r_B\)</span> par <span class="m">\(L\)</span>. Le décalage entre deux horloges situées à <span class="m">\(r_A\)</span> et <span class="m">\(r_B\)</span> serait
+alors </p><div class="equation"><a id="x93-245004r15"></a>\begin{equation} \mtext {décalage} = ~~\frac {gL}{c^2} \tag{15.15}\end{equation}</div>
+<p>ce qui confirme la formule (<a href="#eq-Dopplergrav1">15.9</a>) obtenue en utilisant le principe d’équivalence.
+</p><p><span class="marge">Décalage gravitationnel : formule exacte</span>Dans un cadre un peu plus avancé, on peut montrer que lorsqu’un
+photon se déplace dans l’espace-temps de Schwarzschild, alors la combinaison suivante est constante :
+</p><div class="equation" id="eq-Dopplergrav2"><a id="x93-245005r16"></a>\begin{equation} \frac \lambda {\sqrt {1-\Frac {r_g}r}} = \cst  \tag{15.16}\end{equation}</div>
+<p>où <span class="m">\(\lambda \)</span> est la longueur d’onde du photon. Cette formule est plus exacte que la relation (<a href="#eq-Dopplergrav1">15.9</a>), et peut être utilisée lors
+de déplacements importants, par exemple lorsqu’on veut comparer la longueur d’onde d’un photon émis à la
+surface de la Terre à celle du même photon lorsqu’il est infiniment éloigné de la Terre. Remarquons qu’on
+retrouve le résultat (<a href="#eq-Dopplergrav1">15.9</a>) comme un cas limite des petits déplacements. En effet, en prenant la différentielle de la
+                                                                                         
+                                                                                         
+formule (<a href="#eq-Dopplergrav2">15.16</a>), on trouve </p><div class="equation"><a id="x93-245006r17"></a>\begin{equation} \frac {\dr \lambda }{\sqrt {1-\Frac {r_g}r}} - \frac {\lambda \dr r}{\left (1-\Frac {r_g}r\right )^{3/2}} \frac {r_g}{2r^2} = 0 \tag{15.17}\end{equation}</div>
+<p>Après cette différentiation, on peut ensuite négliger le rapport <span class="m">\(r_g/r\)</span> devant 1 et écrire </p><div class="equation"><a id="x93-245007r18"></a>\begin{equation} \dr \lambda - \lambda \dr r \frac {r_g}{2r^2} = 0\implies \frac {\dr \lambda }{\lambda } = \dr r\frac {r_g}{2r^2} = \dr r\frac {GM}{c^2 r^2} \tag{15.18}\end{equation}</div>
+<p>Si on se trouve à la surface de la Terre et qu’on considère un court trajet vertical de hauteur <span class="m">\(L\)</span>, comme dans
+l’expérience de Pound et Rebka, alors on peut poser <span class="m">\(GM/r^2 = g\)</span>, <span class="m">\(\dr r=L\)</span> et on obtient </p><div class="equation"><a id="x93-245008r19"></a>\begin{equation} \frac {\dr \lambda }\lambda \approx \frac {gL}{c^2} \tag{15.19}\end{equation}</div>
+<p>Comme <span class="m">\(\dr \lambda /\lambda = -\dr f/f\)</span>, on retrouve bien le résultat (<a href="#eq-Dopplergrav1">15.9</a>).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="trous-noirs"><span class="num">2</span>   <a id="x93-2460002"></a>Trous noirs</h4></summary>
+<p>On notera, dans la formule (<a href="#eq-Dopplergrav2">15.16</a>) que la longueur d’onde du photon doit devenir infinie quand <span class="m">\(r\to r_g\)</span>. Cette situation ne
+s’applique bien sûr que si le corps central a un rayon physique inférieur à <span class="m">\(r_g\)</span>. En même temps, le ralentissement
+d’une horloge qui s’approche de <span class="m">\(r=r_g\)</span> tend vers l’infini. Ce phénomène est la signature d’un <em>horizon </em>de
+l’espace-temps situé au rayon <span class="m">\(r=r_g\)</span>, qui constitue la caractéristique la plus marquante de la métrique de
+Schwarzschild. La surface <span class="m">\(r=r_g\)</span> est qualifiée d’<em>horizon </em>car elle représente véritablement une limite qu’un objet en
+chute libre ne peut dépasser lorsqu’observé de l’extérieur. On peut montrer en effet qu’un objet
+massif ou qu’un photon qui «tombe» vers le centre ne peut jamais atteindre l’horizon du point de vue
+d’un observateur externe. Le temps <span class="m">\(t\)</span> requis pour atteindre <span class="m">\(r=r_g\)</span> est infini. Par contre, du point de vue de
+l’objet en chute libre, ce temps est fini et un observateur en chute libre vers le centre <span class="m">\(r=0\)</span> pourrait, de son
+point de vue, franchir l’horizon en un temps fini. Non seulement cela, mais il ne ressentirait rien de
+particulier au passage de l’horizon, sauf bien sûr que la force de marée agissant sur lui serait de plus en
+plus forte et finirait par le malmener, un processus communément surnommé <em>spaghettification</em>. Par
+contre, une fois l’horizon franchi, il lui serait impossible de revenir en arrière et de franchir l’horizon
+dans l’autre sens, ni même d’envoyer un signal lumineux au-delà de l’horizon. En somme, l’horizon
+définit ce qu’on appelle un <em>trou noir</em>. L’expression <em>trou noir </em>(angl. <em>black hole</em>) a été, sinon proposée,
+toutefois popularisée par John Archibald <span class="nom">Wheeler </span>(1911/2008), l’un des plus éminents théoriciens de la
+relativité.
+</p><p><span class="marge">Trous noirs physiques</span>Il est maintenant admis que les trous noirs existent, notamment au cœur des galaxies. Les
+trous noirs physiques ne sont pas exactement décrits par la métrique de Schwarzschild, car cette dernière décrit la
+géométrie déformée par un objet qui n’est pas en rotation. Or les trous noirs réels sont le fruit de l’effondrement
+d’étoiles supermassives en rotation. De plus, après l’apparition de l’horizon, le trou noir continue
+à absorber de la matière, donc à grossir, et ce d’une manière qui ne fait qu’accentuer sa rotation.
+La géométrie de l’espace-temps au voisinage d’un trou noir en rotation n’est plus donnée par la
+formule (<a href="#eq-eq-schwarz">15.11</a>), mais par une formule plus compliquée décrivant ce qu’on appelle la <em>géométrie de Kerr</em>,
+d’après le mathématicien néo-zélandais Roy <span class="nom">Kerr </span>(1934/-) qui la proposa en 1963. Paradoxalement, du
+fait de leur environnement, les trous noirs sont parmi les objets les plus lumineux de l’Univers : la
+matière qui chute derrière l’horizon est accélérée à des vitesses proches de la vitesse de la lumière
+peu avant de franchir l’horizon et cette accélération cause l’émission d’ondes électromagnétiques
+intenses.
+</p><p>Les trous noirs peuvent aussi former des objets binaires (soit à deux, soit avec une étoile à neutrons).
+                                                                                         
+                                                                                         
+Ces objets peuvent éventuellement se fusionner lors d’évènements catastrophiques qui peuvent
+en quelques secondes dégager une puissance supérieure à celle du reste de l’Univers. Lors de tels
+évènements, on croit que de nombreux éléments lourds sont créés, en fait peut-être la majeure partie des
+éléments qui sont trop lourds pour être produits lors des réactions nucléaires habituelles au sein des
+étoiles.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="preuves-experimentales-de-la-relativite-generale"><span class="num">3</span>   <a id="x93-2470003"></a>Preuves expérimentales de la relativité générale</h4></summary>
+<p>Depuis sa genèse en 1915, la théorie de la relativité générale a reçu de nombreuses confirmations à partir
+d’observations ou d’expériences. Expliquons brièvement les principales.
+</p><p><span class="marge">L’avance du périhélie de Mercure</span>En première approximation, la planète Mercure suit autour du Soleil une orbite
+elliptique, comportant un périhélie (point le plus rapproché du Soleil) et un aphélie (point le plus éloigné). Dans
+un cadre strictement newtonien, si le champ gravitationnel était exactement en <span class="m">\(1/r^2\)</span>, l’orbite elliptique de Mercure
+serait fixe dans l’espace. Par contre, en raison de l’influence des autres planètes, surtout Jupiter, cette orbite subit
+une précession, c’est-à-dire que son périhélie effectue un lent mouvement de révolution autour du Soleil. La
+précession observée est de <span class="m">\(574''\)</span> (secondes d’arc) par siècle (c’est très peu). Le problème est que l’influence
+des autres planètes ne peut en expliquer que <span class="m">\(532''\)</span>. Le reste, <span class="m">\(43''\)</span> de précession, ne peut pas être expliqué
+ainsi.<span class="footnote-mark"><a href="#fn5x20" id="fn5x20-bk"><sup class="textsuperscript">5</sup></a></span><a id="x93-247001f5"></a>
+Par contre, cette avance résiduelle du périhélie de Mercure peut être expliquée par les corrections
+apportées par la relativité générale à la loi de la gravitation de Newton. On montre en effet que la
+métrique de Schwarzschild induit une petite déviation à la loi de Newton qui se comporte comme <span class="m">\(1/r^4\)</span> et qui
+dépend du moment cinétique de l’objet en orbite. Cette déviation explique parfaitement les <span class="m">\(43''\)</span> d’avance
+résiduelle du périhélie de Mercure. C’est la première confirmation historique de la relativité générale
+(1915).
+</p>
+<figure class="cote" id="fig-15.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Einstein_theory_triumphs.png" alt="Figure 15.4 – Titre du New York Times suite à l’observation de la déviation des rayons lumineux par l’expédition d’Eddington, 1919. [source: wikimedia]" loading="lazy" style="width:11.8em;aspect-ratio:307/578"><a id="x93-247003r4"></a>
+
+<figcaption><span class="fig-num"> Figure 15.4 – </span><span class="content">Titre du New York Times suite à l’observation de la déviation des rayons lumineux par l’expédition d’Eddington, 1919.
+ <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Einstein_theory_triumphs.png">wikimedia</a>]</span>                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">La déviation des rayons lumineux</span>En relativité générale, tous les objets ayant la même vitesse initiale suivent la
+même trajectoire quand ils sont en chute libre. Ces trajectoires sont des géodésiques dans l’espace-temps. En
+particulier, les photons aussi sont déviés par un champ gravitationnel, comme toute particule. Cette
+déviation des rayons lumineux est maximale quand ces derniers rasent la surface d’une étoile et vaut
+</p><div class="equation"><a id="x93-247004r20"></a>\begin{equation} \Delta \p = \frac {2r_g}{R} = \frac {4GM}{c^2R} \tag{15.20}\end{equation}</div>
+<p>où <span class="m">\(R\)</span> est la distance de plus petite approche au centre de l’étoile. Cette déviation a été observée pour la première
+fois lors de l’éclipse totale de Soleil du 29 mai 1919, par deux expéditions britanniques : l’une à Sobral, au Brésil,
+l’autre sur l’île de Príncipe, dans le golfe de Guinée, où se rendit Arthur <span class="nom">Eddington </span>lui-même. La déviation
+observée dans la position angulaire des étoiles situées près du disque solaire était <span class="m">\(\Delta \p =1,98''\pm 0,16''\)</span> à Sobral et <span class="m">\(\Delta \p =1,61''\pm 0,4''\)</span> à Príncipe. La
+prédiction d’Einstein était de <span class="m">\(\Delta \p =1,75''\)</span>. Il s’agit de la deuxième confirmation historique de la théorie de la relativité
+générale. Elle fit sensation en 1919 et est à l’origine de la célébrité d’Einstein dans le grand public (voir
+fig. <a href="#fig-15.4">15.4</a>).
+</p><p><span class="marge">Le décalage gravitationnel</span>Nous avons décrit plus haut l’expérience de Pound et Rebka, qui confirme
+l’existence d’un décalage Doppler causé par le champ gravitationnel. La précision de cette expérience a
+été augmentée avec le lancement de la sonde <em>Gravity Probe A </em>en 1976, qui a confirmé l’effet avec
+une précision de 0,01%. De nos jours, le fonctionnement correct du système GPS (angl. <em>global
+positioning system</em>) est une confirmation continuelle du décalage gravitationnel, car si les corrections
+relativistes n’étaient pas incluses dans le logiciel de traitement, la position dériverait de <span class="m">\(c\times 46\;\mu \mathrm {s} = {13{,}8\,\mathrm{km}}\)</span> par
+jour.<span class="footnote-mark"><a href="#fn6x20" id="fn6x20-bk"><sup class="textsuperscript">6</sup></a></span><a id="x93-247005f6"></a>
+</p>
+<figure class="dessous" id="fig-15.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/polarisation1.svg" alt="Figure 15.5 – Effet du passage d’une onde gravitationnelle dans le plan perpendiculaire à la direction de propagation. On illustre ici les déformations subies par un objet situé sur le passage de l’onde, à chaque quart de période." loading="lazy" style="width:32.7em;aspect-ratio:354/122"><a id="x93-247007r5"></a>
+
+<figcaption><span class="fig-num"> Figure 15.5 – </span><span class="content">Effet du passage d’une onde gravitationnelle dans le plan perpendiculaire à la direction de propagation. On illustre ici
+ les déformations subies par un objet situé sur le passage de l’onde, à chaque quart de période.                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Les ondes gravitationnelles</span>La relativité générale prédit l’existence d’<em>ondes gravitationnelles</em>,
+soit la propagation de petites déformations de l’espace-temps, essentiellement à la vitesse de la
+lumière. Ce sont l’analogue des ondes électromagnétiques pour la gravitation. La possibilité
+théorique de ces ondes a longtemps été controversée; Einstein l’a lui-même remise en
+question.<span class="footnote-mark"><a href="#fn7x20" id="fn7x20-bk"><sup class="textsuperscript">7</sup></a></span><a id="x93-247008f7"></a>
+La possibilité théorique des ondes gravitationnelles a finalement été démontrée à la fin des années 1950,
+principalement par Felix <span class="nom">Pirani </span>(1928/2015) et Hermann <span class="nom">Bondi </span>(1919/2005). Signalons qu’une onde
+gravitationnelle se manifeste par une oscillation de la métrique, qui cause une variation périodique des longueurs
+des objets qu’elle frappe. Cette variation est anisotrope : si l’onde se propage dans la direction <span class="m">\(z\)</span>, elle peut
+provoquer une contraction en <span class="m">\(x\)</span>, en même temps qu’une dilatation en <span class="m">\(y\)</span>, et le contraire une demi-période plus tard.
+Voir à cet effet la fig. <a href="#fig-15.5">15.5</a>.
+</p><p><span class="marge">Le pulsar binaire de Hulse-Taylor</span>L’existence physique des ondes gravitationnelles a été indirectement démontrée
+par l’accélération de la fréquence de révolution d’un pulsar binaire, dit de Hulse-Taylor, découvert en 1974. Un
+pulsar est une étoile à neutrons portant un très fort champ magnétique. Un pulsar binaire est composé
+de deux étoiles à neutrons, dont l’une est un pulsar proprement dit. La révolution des deux étoiles
+autour de leur centre de masse peut se manifester par une variation de l’intensité des ondes radio
+émises par le pulsar (par exemple en raison de l’écrantage causé par son partenaire). Dans le cas du
+pulsar de Hulse-Taylor, la période de révolution est de <span class="m">\({7{,}75\,\mathrm{heures}}\)</span> et diminue progressivement en raison de
+la perte d’énergie que le système binaire subit en émettant des ondes gravitationnelles. Le pulsar
+binaire se comporte donc comme une horloge très précise, mais imparfaite, qui prend de l’avance
+avec le temps. L’avance accumulée en raison de la diminution de la période est mesurée depuis la
+découverte du pulsar et est en accord parfait avec le taux d’émission d’énergie sous la forme d’ondes
+gravitationnelles prédit par la relativité générale. La puissance émise en ondes gravitationnelles est de <span class="m">\({7{,}35\times 10^{24}\,\mathrm{W}}\)</span>.
+Cette découverte a valu un prix Nobel à Russell A. <span class="nom">Hulse </span>(1950/) et Joseph H. <span class="nom">Taylor </span>(1941/) en
+1993.
+</p><p><span class="marge">LIGO</span>Plus remarquable encore, les ondes gravitationnelles ont finalement été détectées directement pour la
+première fois en 2015 à l’aide du détecteur multi-sites <a href="https://fr.wikipedia.org/wiki/Laser_Interferometer_Gravitational-Wave_Observatory">LIGO</a> (angl. <em>Laser Interferometer Gravitational-Wave
+Observatory</em>). Ce détecteur très ambitieux constitue l’une des prouesses technologiques les plus remarquables de
+l’histoire. Il est constitué de deux interféromètres de type Michelson, dont les bras font <span class="m">\({4\,\mathrm{km}}\)</span>, situés l’un en Louisiane
+et l’autre dans l’état de Washington. Chaque interféromètre est capable de détecter une déformation relative de <span class="m">\({1\times 10^{-23}\,\mathrm{Hz^{-1/2}}}\)</span>,
+ce qui signifie qu’une onde gravitationnelle de fréquence <span class="m">\({100\,\mathrm{Hz}}\)</span> provoquant une contraction relative de <span class="m">\(10^{-22}\)</span> d’un des bras de
+l’interféromètre peut être détectée. La sensibilité maximale est en fait atteinte autour de <span class="m">\({100\,\mathrm{Hz}}\)</span> et varie comme <span class="m">\(\sqrt \nu \)</span> pour des
+fréquences supérieures à cette valeur. La <a href="https://fr.wikipedia.org/wiki/GW150914">première détection d’une onde gravitationnelle</a> s’est produite le 14
+septembre 2015. Des simulations ont démontré la possibilité que cette onde soit issue d’un évènement
+catastrophique : la fusion de deux trous noirs, à une distance de <span class="m">\(1,4\pm {0{,}6\times 10^{9}\,\mathrm{\text {a\,l\,}}}\)</span> ayant libéré une énergie équivalente à 3
+masses solaires. On estime que dans les 20 dernières millisecondes de la fusion, la puissance libérée
+sous forme d’ondes gravitationnelles était 50 fois supérieure à la puissance émise par l’ensemble
+de l’univers. Les concepteurs du détecteur LIGO se virent décerner le prix Nobel de physique en
+2017.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+                                                                                         
+                                                                                         
+</div>
+     <ol><li>Dans un référentiel accéléré apparaissent des forces d’inertie proportionnelles à la masse (<a href="#eq-equiv1">15.7</a>).
+     Comme  la  force  de  gravité  l’est  aussi,  aucune  expérience  locale  ne  permet  de  distinguer  une
+     accélération uniforme d’un champ gravitationnel : c’est le <em>principe d’équivalence</em>, qui repose sur
+     l’égalité de la masse inerte et de la masse grave.
+     </li><li>Ce  principe  entraine  à  lui  seul  la  déviation  des  rayons  lumineux  par  un  champ  gravitationnel
+     et le <em>décalage gravitationnel  </em>des fréquences (<a href="#eq-Dopplergrav1">15.9</a>) : une horloge placée plus bas dans un champ
+     gravitationnel retarde. L’expérience de Pound et Rebka, fondée sur l’effet Mössbauer, et les horloges
+     du système GPS le confirment.
+     </li><li>La relativité générale identifie la gravitation à la <em>courbure de l’espace-temps </em>: la matière détermine
+     la géométrie, et les corps en chute libre suivent les géodésiques de cette géométrie, quelle que soit
+     leur nature.
+     </li><li>La  métrique  de  Schwarzschild (<a href="#eq-eq-schwarz">15.11</a>)  décrit  l’espace-temps  autour  d’une  masse  sphérique.  Elle
+     redonne le décalage gravitationnel sous une forme exacte (<a href="#eq-Dopplergrav2">15.16</a>), valable même pour de grands
+     déplacements.
+     </li><li>Le rayon de Schwarzschild <span class="m">\(r_g=2GM/c^2\)</span> définit l’horizon d’un <em>trou noir </em>: une surface d’où rien ne peut s’échapper
+     et où le décalage vers le rouge devient infini pour un observateur lointain.
+     </li><li>Les confirmations expérimentales sont nombreuses : l’avance résiduelle du périhélie de Mercure
+     (<span class="m">\(43''\)</span>  par  siècle),  la  déviation  des  rayons  lumineux  mesurée  par  Eddington  en  1919,  le  décalage
+     gravitationnel, la décroissance de l’orbite des pulsars binaires et enfin la détection directe des ondes
+     gravitationnelles par LIGO.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x93-244002xB"></a><span class="note-num"><a href="#fn4x20-bk" id="fn4x20">4.</a></span>Le temps propre est bien maximal, et non minimal, en raison du signe relatif entre la partie temporelle et la partie spatiale de
+l’intervalle (<a href="Lorentz-B.html#eq-eq-intervalle">3.26</a>). C’est le même phénomène qui fait qu’au chapitre <a href="Lorentz.html#la-transformation-de-lorentz">3</a> le jumeau resté sur Terre, dont la ligne d’univers est droite, vieillit
+<em>plus </em>que le voyageur. Sur une surface ordinaire, au contraire, les géodésiques minimisent la distance, comme nous le verrons ci-dessous sur
+la sphère.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x93-247002x3"></a><span class="note-num"><a href="#fn5x20-bk" id="fn5x20">5.</a></span>L’astronome Urbain Le Verrier tenta de l’expliquer par la présence d’une planète nouvelle, qu’il nomma <em>Vulcain</em>, suivant une orbite
+inférieure à celle de Mercure. Malheureusement pour les émules de M. Spock, cette planète n’existe pas.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x93-247006x3"></a><span class="note-num"><a href="#fn6x20-bk" id="fn6x20">6.</a></span>Voir à cet effet <a href="https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System">cet article</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x93-247009x3"></a><span class="note-num"><a href="#fn7x20-bk" id="fn7x20">7.</a></span>En 1936, Einstein et Nathan <span class="nom">Rosen </span>soumirent un manuscrit à <em>Physical Review </em>dans lequel ils affirmaient que les ondes gravitationnelles
+n’existent pas. La revue envoya l’article à un arbitre qui détecta une erreur fatale dans le raisonnement des auteurs et, suite à la réception
+du rapport, la revue demanda poliment à Einstein de corriger le manuscrit, ce qu’Einstein, outré qu’on puisse remettre en question son
+expertise, refusa. Il ne soumit jamais plus d’article à Physical Review. Cette anecdote est souvent citée en exemple pour souligner
+l’importance de la révision par les pairs, même dans le cas où l’un des auteurs du manuscrit est extrêmement célèbre et respecté. Voir <a href="https://pubs.aip.org/physicstoday/article/58/9/43/399405/Einstein-Versus-the-Physical-Review-A-great">cet
+article</a>.</p></aside> 
+                                                                                     </div> 
+<a id="tailtse75.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes13"><span class="num">C</span>   <a id="x94-248000C"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x94-248001r1"></a>
+<a id="x94-248002x1"></a>
+<p><span class="boite-num">Problème 15.1</span> Horloge de la station spatiale
+</p>
+</div>
+<p>La station spatiale est en orbite circulaire de rayon <span class="m">\(r=R_\oplus +h\)</span> (<span class="m">\(R_\oplus \)</span> est le rayon de la Terre et <span class="m">\(h\)</span> l’altitude de l’orbite). L’altitude de
+l’orbite est petite en comparaison de <span class="m">\(R_\oplus \)</span> (quelques pour cent).
+</p><p><span class="partie">A</span> En fonction de <span class="m">\(r\)</span>, <span class="m">\(M_\oplus \)</span>, <span class="m">\(G\)</span> et <span class="m">\(c^2\)</span>, exprimez le retard relatif d’une horloge extrêmement précise portée par la station sur une
+horloge identique restée sur Terre. Négligez la rotation de la Terre sur elle-même. Faites les approximations
+mathématiques nécessaires, étant donné que la vitesse de la station est petite en comparaison de <span class="m">\(c\)</span> (p. ex.
+développement du binôme). Note : le retard relatif est défini comme le changement de période divisé par la
+période (<span class="m">\(\Delta T/T\)</span>).
+</p><p><span class="partie">B</span> L’effet Doppler gravitationnel fait qu’un photon qui s’élève voit sa fréquence diminuer. Le changement
+relatif de fréquence est <span class="m">\(\Delta f/f =gh/c^2\)</span>. Cet effet va dans le sens inverse de celui calculé en (a); selon vous, est-il
+plus important, moins important ou d’égale importance? Autrement dit, laquelle des deux horloges
+aura effectivement pris du retard quand on les ramènera côte à côte pour comparaison? Justifiez
+votre opinion quantitativement (vous pouvez négliger la variation de <span class="m">\(g\)</span> entre le sol et l’altitude de la
+station).
+                                                                                         
+                                                                                         
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le retard relatif de l’horloge en orbite est donné par le facteur de dilatation du temps : </p><div class="equation">\[ {T\over T_0} = {1\over \sqrt {1-v^2/c^2}} \approx 1 + {v^2\over 2c^2} \]</div>
+<p>ou encore </p><div class="equation">\[ {\Delta T\over T} \approx {v^2\over 2c^2} \]</div>
+<p>Mais la vitesse de la station est donnée par </p><div class="equation">\[ {v^2\over r} = {GM\over r^2}\implies {v^2\over c^2} = {GM\over rc^2} \]</div>
+<p>et donc </p><div class="equation">\[ {\Delta T\over T} = {GM\over 2rc^2} \]</div>
+<p><span class="partie">B</span> Une horloge basée sur des photons indiquerait un temps s’écoulant plus lentement sur le sol qu’en orbite. Par
+exemple, si la seconde est basée sur la fréquence d’une oscillation, alors la seconde définie au sol parait s’écouler
+plus lentement pour un observateur en orbite, car la lumière lui apportant le signal de l’horloge au sol a vu sa
+fréquence diminuer. Le retard relatif de l’horloge au sol serait le même que le changement relatif de fréquence :
+</p><div class="equation">\[ {\Delta T\over T} = {gh\over c^2} = {GMh\over r^2 c^2} = {GM\over rc^2} {h\over r} \]</div>
+<p>On constate que ce changement relatif est plus faible que celui causé par la vitesse de la station sur son orbite, et
+ce par un facteur <span class="m">\(2h\over r\)</span>. On conclut que l’effet discuté en (a) est plus important et que c’est vraiment l’horloge en
+orbite qui prendra du retard. Ceci n’est vrai cependant que parce que l’altitude de la station n’est pas
+très grande. La réalité est tout autre pour les satellites du <em>Global Positioning System </em>(GPS), à plus
+haute altitude (<span class="m">\(h\sim 20~000\)</span>km), pour lesquels les corrections apportées par la relativité générale (l’effet Doppler
+gravitationnel) sont absolument essentielles et incorporées au système informatique qui gère les
+satellites.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x94-248003r2"></a>
+<a id="x94-248004x2"></a>
+<p><span class="boite-num">Problème 15.2</span> Effet Mössbauer
+</p>
+</div>
+<p>Deux systèmes identiques de masse <span class="m">\(M\)</span> (deux atomes, ou deux blocs d’un même matériau) peuvent émettre un
+photon quand ils passent d’un niveau d’énergie <span class="m">\(E_1\)</span> à un niveau fondamental <span class="m">\(E_0\)</span>, ou inversement absorber un photon
+en passant de l’état fondamental vers l’état excité. Posons <span class="m">\(\Delta E = E_1-E_0\)</span> et supposons dans tout ce qui suit que
+<span class="m">\(\Delta E\ll Mc^2\)</span>.
+</p><p><span class="partie">A</span> Le premier système, initialement au repos, est dans l’état excité et émet un photon. Comme il recule, l’énergie <span class="m">\(E_\g \)</span>
+du photon émis n’est pas exactement <span class="m">\(\Delta E\)</span>. Montrez qu’au premier ordre en <span class="m">\(\Delta E/Mc^2\)</span>, </p><div class="equation">\begin{equation*} E_\g = \Delta E - R \Quad R = \frac {\Delta E^2}{2Mc^2} \end{equation*}</div>
+<p>où <span class="m">\(R\)</span> est appelée <em>énergie de recul</em>. Indice : le recul étant très lent, l’énergie cinétique du système massif peut être
+calculée de manière non relativiste; la quantité de mouvement du photon, elle, est <span class="m">\(E_\g /c\)</span>.
+</p><p><span class="partie">B</span> Le deuxième système, initialement au repos dans son état fondamental, doit maintenant absorber ce photon
+pour passer à l’état excité. Montrez qu’il faudrait pour cela que l’énergie du photon soit plutôt <span class="m">\(E_\g = \Delta E + R\)</span>. Le photon émis
+par le premier système manque donc d’une énergie <span class="m">\(2R\)</span> pour être absorbé par le second : c’est le problème de
+l’<em>absorption résonnante</em>.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">C</span> Un niveau excité de vie moyenne <span class="m">\(\tau \)</span> ne possède pas une énergie parfaitement définie, mais une <em>largeur </em><span class="m">\(\Gamma = \hbar /\tau \)</span>,
+conséquence de la relation d’incertitude temps-énergie (<a href="subatomique-A.html#eq-eq-deltaEdeltaT">14.1</a>). L’absorption résonnante n’est possible que si le
+déficit <span class="m">\(2R\)</span> est petit devant cette largeur. Le niveau excité du \(\ce {^{57}_{26}Fe}\) utilisé par Pound et Rebka a
+une énergie <span class="m">\(\Delta E = {14{,}4\,\mathrm{keV}}\)</span> et une vie moyenne <span class="m">\(\tau = {141\,\mathrm{ns}}\)</span>. Calculez <span class="m">\(R\)</span>, puis <span class="m">\(\Gamma \)</span>, puis le rapport <span class="m">\(2R/\Gamma \)</span>, pour un atome de fer libre (on prendra <span class="m">\(Mc^2 = 57\,uc^2\)</span>).
+L’absorption résonnante est-elle possible?
+</p><p><span class="partie">D </span><em>L’effet Mössbauer</em>, découvert en 1958 par Rudolf <span class="nom">Mössbauer </span>(1929/2011), est le suivant : si le noyau émetteur est
+lié dans un cristal, il arrive que le recul soit encaissé non pas par l’atome seul, mais par le cristal tout entier.
+Reprenez le calcul de <span class="m">\(R\)</span> en remplaçant la masse de l’atome par celle d’un cristal de \(1\) \(\mathrm {mg}\), et comparez de nouveau à <span class="m">\(\Gamma \)</span>. Que
+peut-on conclure?
+</p><p><span class="partie">E</span> C’est cette raie extrêmement fine qui a rendu possible l’expérience de Pound et Rebka. Comparez la largeur
+relative <span class="m">\(\Gamma /\Delta E\)</span> de la raie au décalage gravitationnel relatif (<a href="#eq-Dopplergrav1">15.9</a>) attendu sur une hauteur <span class="m">\(L={22{,}5\,\mathrm{m}}\)</span>. Quelle exigence cela
+impose-t-il à l’expérience?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Soit <span class="m">\(M\)</span> la masse du système dans son état fondamental. Initialement au repos dans l’état excité, il possède une
+énergie <span class="m">\(Mc^2+\Delta E\)</span> et une quantité de mouvement nulle. Après l’émission, le photon emporte une énergie <span class="m">\(E_\g \)</span> et une quantité de
+mouvement <span class="m">\(E_\g /c\)</span>; le système recule donc avec une quantité de mouvement de même grandeur, en sens opposé.
+Comme <span class="m">\(\Delta E\ll Mc^2\)</span>, ce recul est très lent et son énergie cinétique peut être calculée de manière non relativiste :
+</p><div class="equation"><a id="x94-248005r39"></a>\begin{equation} T = \frac {p^2}{2M} = \frac {E_\g ^2}{2Mc^2}~~. \tag{S.41}\end{equation}</div>
+
+<p>La conservation de l’énergie s’écrit alors </p><div class="equation"><a id="x94-248006r40"></a>\begin{equation} \Delta E = E_\g + T = E_\g + \frac {E_\g ^2}{2Mc^2}~~. \tag{S.42}\end{equation}</div>
+
+<p>Le deuxième terme étant déjà petit, on peut y remplacer <span class="m">\(E_\g \)</span> par <span class="m">\(\Delta E\)</span> sans changer le résultat au premier ordre, et on
+trouve </p><div class="equation"><a id="x94-248007r41"></a>\begin{equation} \boxEq {E_\g = \Delta E - \frac {\Delta E^2}{2Mc^2} = \Delta E - R} \tag{S.43}\end{equation}</div>
+
+<p>Le photon émis a donc une énergie <em>inférieure </em>à l’écart entre les deux niveaux : la différence a été emportée par le
+recul.
+</p><p>Notons qu’un traitement relativiste exact est possible. Si <span class="m">\(M^*c^2 = Mc^2+\Delta E\)</span> est l’énergie de masse du système excité, la conservation
+de l’énergie-impulsion donne <span class="m">\(M^*c^2 = E_\g + \sqrt {M^2c^4+E_\g ^2}\)</span>, d’où on tire </p><div class="equation"><a id="x94-248008r42"></a>\begin{equation} E_\g = \frac {(M^{*2}-M^2)c^4}{2M^*c^2} = \Delta E\,\frac {1+\Delta E/2Mc^2}{1+\Delta E/Mc^2}~~, \tag{S.44}\end{equation}</div>
+
+<p>expression qui redonne bien <span class="m">\(E_\g \approx \Delta E - R\)</span> au premier ordre en <span class="m">\(\Delta E/Mc^2\)</span>.
+</p><p><span class="partie">B</span> Cette fois le système est initialement au repos dans son état fondamental et absorbe un photon
+d’énergie <span class="m">\(E_\g \)</span>. Après l’absorption il se trouve dans l’état excité, mais il emporte aussi la quantité de
+mouvement <span class="m">\(p=E_\g /c\)</span> du photon absorbé, donc une énergie cinétique <span class="m">\(p^2/2M\)</span>. L’énergie du photon doit fournir les deux :
+</p><div class="equation"><a id="x94-248009r43"></a>\begin{equation} E_\g = \Delta E + \frac {E_\g ^2}{2Mc^2} \approx \Delta E + R~~. \tag{S.45}\end{equation}</div>
+
+<p>Or le photon disponible, émis en <span class="partie">A</span>, ne possède que <span class="m">\(\Delta E - R\)</span>. Il lui manque donc </p><div class="equation"><a id="x94-248010r44"></a>\begin{equation} 2R = \frac {\Delta E^2}{Mc^2} \tag{S.46}\end{equation}</div>
+
+<p>pour être absorbé de manière résonnante. Le recul intervient deux fois, et toujours défavorablement : à l’émission,
+où il vole de l’énergie au photon, et à l’absorption, où il en exige davantage.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">C</span> L’énergie de masse d’un atome de \(\ce {^{57}_{26}Fe}\) est </p><div class="equation"><a id="x94-248011r45"></a>\begin{equation} Mc^2 \approx 57\times {931{,}5\,\mathrm{MeV}} = {5{,}31\times 10^{4}\,\mathrm{MeV}}~~, \tag{S.47}\end{equation}</div>
+
+<p>d’où l’énergie de recul </p><div class="equation"><a id="x94-248012r46"></a>\begin{equation} R = \frac {\Delta E^2}{2Mc^2} = \frac {({14{,}4\,\mathrm{keV}})^2}{2\times {5{,}31\times 10^{4}\,\mathrm{MeV}}} = {1{,}95\times 10^{-3}\,\mathrm{eV}}~~, \tag{S.48}\end{equation}</div>
+
+<p>soit environ \(2\) \(\mathrm {meV}\). La largeur du niveau excité est, quant à elle, </p><div class="equation"><a id="x94-248013r47"></a>\begin{equation} \Gamma = \frac \hbar \tau = \frac {{6{,}58\times 10^{-16}\,\mathrm{eV\,s}}}{{1{,}41\times 10^{-7}\,\mathrm{s}}} = {4{,}7\times 10^{-9}\,\mathrm{eV}}~~. \tag{S.49}\end{equation}</div>
+
+<p>Le rapport recherché est donc </p><div class="equation"><a id="x94-248014r48"></a>\begin{equation} \frac {2R}\Gamma = \frac {{3{,}9\times 10^{-3}\,\mathrm{eV}}}{{4{,}7\times 10^{-9}\,\mathrm{eV}}} \approx 8\ala 5~~. \tag{S.50}\end{equation}</div>
+
+<p>Le déficit d’énergie est presque un million de fois plus grand que la largeur de la raie : les deux raies – celle qui est
+émise et celle qui pourrait être absorbée – ne se recouvrent absolument pas. Un atome libre ne peut donc pas
+absorber de manière résonnante le photon émis par un atome identique.
+</p><p><span class="partie">D</span> L’énergie de recul est inversement proportionnelle à la masse; il suffit donc de comparer les masses. Un atome
+de fer a une masse <span class="m">\(57\times {1{,}66\times 10^{-27}\,\mathrm{kg}} = {9{,}5\times 10^{-26}\,\mathrm{kg}}\)</span>, de sorte qu’un cristal de \(1\) \(\mathrm {mg}\) est plus massif d’un facteur </p><div class="equation"><a id="x94-248015r49"></a>\begin{equation} \frac {{1\times 10^{-6}\,\mathrm{kg}}}{{9{,}5\times 10^{-26}\,\mathrm{kg}}} \approx 1,1\ala {19}~~. \tag{S.51}\end{equation}</div>
+
+<p>L’énergie de recul devient alors </p><div class="equation"><a id="x94-248016r50"></a>\begin{equation} R \approx \frac {{1{,}95\times 10^{-3}\,\mathrm{eV}}}{1,1\ala {19}} \approx {1{,}9\times 10^{-22}\,\mathrm{eV}}~~, \tag{S.52}\end{equation}</div>
+
+<p>soit environ <span class="m">\(10^{-14}\)</span> fois la largeur naturelle <span class="m">\(\Gamma \)</span>. Le recul est désormais totalement négligeable : le photon est émis, et peut
+être absorbé, à l’énergie <span class="m">\(\Delta E\)</span>, à la largeur naturelle près. C’est l’effet Mössbauer.
+</p><p>Insistons sur le fait qu’il s’agit d’un effet <em>quantique</em>, et non d’une simple rigidité mécanique du cristal. Les
+vibrations du réseau cristallin sont elles aussi quantifiées et le cristal ne peut donc encaisser de l’énergie que par
+quanta. Comme l’énergie de recul d’un atome libre (<span class="m">\(\sim {2\,\mathrm{meV}}\)</span>) est comparable ou inférieure à l’énergie de ces quanta de
+vibration, il existe une probabilité non nulle – la <em>fraction sans recul </em>– qu’aucun quantum de vibration ne soit excité
+du tout. Dans ce cas, et dans ce cas seulement, c’est le cristal entier qui encaisse la quantité de mouvement, d’où la
+masse <span class="m">\(M\)</span> gigantesque utilisée ci-dessus.
+</p><p><span class="partie">E</span> La largeur relative de la raie est </p><div class="equation"><a id="x94-248017r51"></a>\begin{equation} \frac \Gamma {\Delta E} = \frac {{4{,}7\times 10^{-9}\,\mathrm{eV}}}{{14{,}4\,\mathrm{keV}}} = 3,2\ala {-13}~~, \tag{S.53}\end{equation}</div>
+
+<p>alors que le décalage gravitationnel relatif attendu sur une hauteur <span class="m">\(L={22{,}5\,\mathrm{m}}\)</span> est, d’après (<a href="#eq-Dopplergrav1">15.9</a>), </p><div class="equation"><a id="x94-248018r52"></a>\begin{equation} \frac {gL}{c^2} = \frac {{9{,}8\,\mathrm{m/s^2}}\times {22{,}5\,\mathrm{m}}}{({3\times 10^{8}\,\mathrm{m/s}})^2} = 2,5\ala {-15}~~. \tag{S.54}\end{equation}</div>
+
+<p>Le décalage à mesurer ne représente donc qu’environ <span class="m">\(0,8\%\)</span> de la largeur de la raie. L’expérience ne consiste donc pas à
+observer une raie se déplacer à côté d’elle-même, mais à localiser le centre d’une raie très fine avec une précision
+de l’ordre du centième de sa largeur.
+</p><p>En pratique, Pound et Rebka déplaçaient lentement la source afin de superposer au décalage gravitationnel un
+effet Doppler ordinaire, puis cherchaient la vitesse qui rétablit exactement la résonance. La largeur de la raie
+correspond à une vitesse <span class="m">\(c\,\Gamma /\Delta E \approx {1\times 10^{-4}\,\mathrm{m/s}}\)</span>, soit un dixième de millimètre par seconde, et la vitesse qui compense le décalage
+gravitationnel est </p><div class="equation"><a id="x94-248019r53"></a>\begin{equation} v = c\,\frac {gL}{c^2} = \frac {gL}c \approx {7{,}4\times 10^{-7}\,\mathrm{m/s}}~~, \tag{S.55}\end{equation}</div>
+
+<p>soit moins d’un micromètre par seconde. C’est cette vitesse minuscule, et non une énergie, qui constitue la
+quantité réellement mesurée dans l’expérience.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse76.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="subatomique-complet.html">← 14. Les particules subatomiques</a><a class="apres" href="annexes-complet.html">16. Annexes →</a></nav>
+</main>
+</div>
+</body>
+</html>

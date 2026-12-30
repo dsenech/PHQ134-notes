@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.C Émission bêta – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a><ol><li><a href="radioactivite-A.html"><b>A</b> Processus de désintégration</a><ol><li><a href="radioactivite-A.html#loi-exponentielle-de-desintegration"><b>1</b> Loi exponentielle de désintégration</a></li><li><a href="radioactivite-A.html#equilibre-seculaire"><b>2</b> Équilibre séculaire</a></li></ol></li><li><a href="radioactivite-B.html"><b>B</b> Émission gamma</a></li><li><a aria-current="page" href="radioactivite-C.html"><b>C</b> Émission bêta</a><ol><li><a href="radioactivite-C.html#le-neutrino"><b>1</b> Le neutrino</a></li><li><a href="radioactivite-C.html#processus-croises"><b>2</b> Processus croisés</a></li><li><a href="radioactivite-C.html#bilan-energetique-de-lemission-beta"><b>3</b> Bilan énergétique de l’émission bêta</a></li><li><a href="radioactivite-C.html#stabilite-des-nucleides-par-emission-beta"><b>4</b> Stabilité des nucléides par émission bêta</a></li></ol></li><li><a href="radioactivite-D.html"><b>D</b> Émission alpha</a><ol><li><a href="radioactivite-D.html#sequences-demission-alpha-et-beta"><b>1</b> Séquences d’émission alpha et bêta</a></li><li><a href="radioactivite-D.html#mecanisme-de-lemission-alpha"><b>2</b> Mécanisme de l’émission alpha</a></li></ol></li><li><a href="radioactivite-E.html"><b>E</b> Sources radioactives communes</a><ol><li><a href="radioactivite-E.html#cobalt-60"><b>1</b> Cobalt 60</a></li><li><a href="radioactivite-E.html#cesium-137"><b>2</b> Césium 137</a></li><li><a href="radioactivite-E.html#iode-131"><b>3</b> Iode 131</a></li><li><a href="radioactivite-E.html#polonium-210"><b>4</b> Polonium 210</a></li><li><a href="radioactivite-E.html#carbone-14"><b>5</b> Carbone 14</a></li></ol></li><li><a href="radioactivite-F.html"><b>F</b> Éléments de radioprotection</a></li><li><a href="radioactivite-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="radioactivite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="radioactivite.html">11. La radioactivité</a></p>
+
+<h2 id="emission-beta"><span class="num">C</span>   <a id="x65-164000C"></a>Émission bêta</h2>
+<p>L’émission bêta a longtemps été un mystère, du fait que, contrairement à l’émission alpha ou gamma, l’énergie du
+rayon bêta n’est pas constante, mais suit plutôt un spectre continu (voir fig. <a href="#fig-11.3">11.3</a>). Ce comportement est
+incompréhensible si on suppose que la désintégration n’implique que deux produits : l’électron et le noyau final.
+En effet, la conservation de l’énergie et de la quantité de mouvement entraine forcément que, dans une
+désintégration à deux corps, les deux produits ont des énergies bien définies dans le référentiel du
+noyau initial. Un paradoxe tout aussi important est la non-conservation du moment cinétique : En
+effet, les noyaux initial et final ont tous les deux un spin entier ou tous les deux un spin demi-entier,
+alors que l’électron a un spin <span class="m">\(\frac 12\)</span>, ce qui est incompatible avec la conservation du moment cinétique
+total.
+</p>
+<figure class="cote" id="fig-11.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/beta_spectrum_Ellis.svg" alt="Figure 11.3 – Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the Royal Society of London. Series A 117 (1927) 109–123." loading="lazy" style="width:27.3em;aspect-ratio:311.635/223.076"><a id="x65-164001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 11.3 – </span><span class="content">Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the
+ Royal Society of London. Series A <strong>117 </strong>(1927) 109–123.                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="le-neutrino"><span class="num">1</span>   <a id="x65-1650001"></a>Le neutrino</h4></summary>
+<p>La solution à ce paradoxe fut proposée par Pauli en 1930 : la désintégration bêta est en réalité un processus à trois
+corps, dont l’un est une particule électriquement neutre de spin <span class="m">\(\frac 12\)</span> et de très faible masse que Fermi appela
+<em>neutrino</em>. La répartition de l’énergie entre l’électron et le neutrino dépend de l’angle entre les deux
+particules, qui est variable. Ceci explique le spectre d’énergie continu de l’électron. Le neutrino est
+normalement non détecté, car il n’interagit que très faiblement avec les nucléons et les électrons. Les
+vies moyennes relativement longues associées à l’émission bêta (par rapport à l’émission gamma)
+s’expliquent justement par la faiblesse de l’interaction responsable du processus. Cette interaction, qui
+n’a rien à voir avec la force nucléaire forte, est justement connue sous le nom d’<em>interaction faible</em>.
+Il faudra attendre les années 1950 avant que des signes plus tangibles du neutrino en confirment
+l’existence.
+</p><p>Les neutrinos, comme les électrons et les autres particules de spin <span class="m">\(\hff \)</span>, sont décrits par l’équation de Dirac. Il existe
+donc des antineutrinos, comme il existe des positrons, des antiprotons et des antineutrons. La notation usuelle
+utilisée pour les antiparticules est d’utiliser le même symbole que pour la particule, mais surmonté d’une barre.
+Ainsi, <span class="m">\(\bar e\)</span> représente un positron, <span class="m">\(\bar \nu \)</span> un antineutrino, <span class="m">\(\bar p\)</span> un antiproton, etc.
+</p><p>De plus, on s’aperçut qu’il n’y avait pas qu’un seul type de neutrino (voir section <a href="subatomique-D.html#le-modele-standard-des-interactions-fondamentales">14.D</a>). Le neutrino qui nous
+occupe ici est le <em>neutrino électronique</em>, noté <span class="m">\(\nu _e\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="processus-croises"><span class="num">2</span>   <a id="x65-1660002"></a>Processus croisés</h4></summary>
+<p>La forme la plus simple de l’émission bêta est la désintégration du neutron libre : </p><div class="equation"><a id="x65-166001r12"></a>\begin{equation} n \to p + e^- + \bar \nu _e \Quad (\tau ={878\,\mathrm{s}}) \tag{11.12}\end{equation}</div>
+<p>Ce processus implique 4 particules : le neutron, le proton, l’électron et un antineutrino électronique. Un processus
+semblable peut se produire lors d’une réaction, par exemple </p><div class="equation"><a id="x65-166002r13"></a>\begin{equation} p + e \leftrightarrow n + \nu _e \tag{11.13}\end{equation}</div>
+<p>Une règle fondamentale de la théorie des particules élémentaires stipule que lorsqu’une particule participe à un
+processus dans un état initial, un autre processus est possible dans lequel l’antiparticule existe dans l’état final, ou
+vice-versa. Ainsi, la réaction <span class="m">\(n + \nu _e \to p + e\)</span> est en correspondance avec la désintégration <span class="m">\(n \to p + e + \bar \nu _e\)</span>, où le neutrino initial est
+devenu un antineutrino dans l’état final. On dit que ce dernier processus s’obtient du premier par
+<em>croisement</em>.<span class="footnote-mark"><a href="#fn1x16" id="fn1x16-bk"><sup class="textsuperscript">1</sup></a></span><a id="x65-166003f1"></a>
+De même, ce pourrait être l’électron qui change de rôle et on pourrait en principe observer la désintégration du
+proton </p><div class="equation"><a id="x65-166005r14"></a>\begin{equation} p \to n + \bar e + \nu _e \tag{11.14}\end{equation}</div>
+<p>sauf, évidemment, que la masse du neutron est plus élevée que celle du proton et donc ce processus est impossible
+                                                                                         
+                                                                                         
+par conservation de l’énergie.
+</p><p>Ceci dit, le bilan énergétique des différents processus peut être différent dans un noyau. L’émission bêta peut
+alors prendre trois formes :
+     </p><ol><li>L’émission par le noyau d’un électron et d’un antineutrino, accompagnée de la conversion d’un neutron en
+     proton : <div class="equation"><a id="x65-166007r15"></a>\begin{equation} (A,Z) \to (A,Z+1) + e + \bar \nu _e \qquad \mtext {émission $\beta ^-$} \tag{11.15}\end{equation}</div>
+
+     </li><li>L’émission par le noyau d’un positron et d’un neutrino, accompagnée de la conversion d’un proton en
+     neutron : <div class="equation"><a id="x65-166009r16"></a>\begin{equation} (A,Z) \to (A,Z-1) + \bar e + \nu _e \qquad \mtext {émission $\beta ^+$} \tag{11.16}\end{equation}</div>
+
+     </li><li>La capture, par un proton du noyau, d’un électron atomique dans un état <span class="m">\(s\)</span>, suivie de leur conversion en
+     neutron et neutrino : <div class="equation"><a id="x65-166011r17"></a>\begin{equation} (A,Z) + e \to (A,Z-1) + \nu _e \qquad \mtext {capture d'électron (EC)} \tag{11.17}\end{equation}</div>
+
+     </li></ol>
+
+</details><details class="sous-section" open><summary><h4 id="bilan-energetique-de-lemission-beta"><span class="num">3</span>   <a id="x65-1670003"></a>Bilan énergétique de l’émission bêta</h4></summary>
+<p>On désigne par la lettre <span class="m">\(Q\)</span> l’énergie cinétique disponible dans l’état final, soit la différence entre les masses des
+constituants initiaux et les constituants finaux. Il faut bien sûr que <span class="m">\(Q&gt;0\)</span> pour que le processus se réalise. En clair,
+</p><div class="equation"><a id="x65-167001r18"></a>\begin{equation}\begin{aligned} \frac 1{c^2}Q_{\b ^-} &amp;= M(A,Z) - M(A,Z+1) - m_e \\ \frac 1{c^2}Q_{\b ^+} &amp;= M(A,Z) - M(A,Z-1) - m_e \\ \frac 1{c^2}Q_{\rm EC} &amp;= M(A,Z) - M(A,Z-1) + m_e \end{aligned}\tag{11.18}\end{equation}</div>
+<p>Il peut être utile d’exprimer ces conditions non pas en fonction des masses nucléaires <span class="m">\(M(A,Z)\)</span>, mais des masses atomiques
+</p><div class="equation"><a id="x65-167002r19"></a>\begin{equation} \Mcal (A,Z) = M(A,Z) + Z m_e \tag{11.19}\end{equation}</div>
+<p>où nous avons ajouté les masses des <span class="m">\(Z\)</span> électrons de l’atome. Nous avons négligé ici l’énergie de liaison des atomes,
+de l’ordre de quelques eV, très petite en comparaison de l’énergie de liaison nucléaire. En fonction des masses
+atomiques, les valeurs de <span class="m">\(Q\)</span> deviennent </p><div class="equation" id="eq-Qbeta"><a id="x65-167003r20"></a>\begin{equation}\begin{aligned} \frac 1{c^2}Q_{\b ^-} &amp;= \Mcal (A,Z) - \Mcal (A,Z+1) \\ \frac 1{c^2}Q_{\b ^+} &amp;= \Mcal (A,Z) - \Mcal (A,Z-1) - 2m_e \\ \frac 1{c^2}Q_{\rm EC} &amp;= \Mcal (A,Z) - \Mcal (A,Z-1)  \end{aligned}\tag{11.20}\end{equation}</div>
+<p>L’émission bêta, lorsqu’elle est énergétiquement possible, va se produire inévitablement. Ce processus
+change <span class="m">\(Z\)</span> sans affecter <span class="m">\(A\)</span>, et permet typiquement à des nucléides éloignés de la courbe de stabilité de s’en
+rapprocher.
+</p><p>L’émission bêta est généralement suivie d’une émission gamma. Les noyaux produits par l’émission bêta ne sont
+pas dans leur état fondamental, et émettent un ou plusieurs photons avant d’y accéder. Les deux processus (bêta
+et gamma) sont donc étroitement liés en pratique.
+</p>
+<figure class="dessous" id="fig-11.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/isobares.svg" alt="Figure 11.4 – À gauche : Diagramme de masse atomique des nucléides associé à \(A=101\). À droite : la même chose, pour les nucléides associés à \(A=100\)." loading="lazy" style="width:38.2em;aspect-ratio:396.72/183.6"><a id="x65-167004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 11.4 – </span><span class="content">À gauche : Diagramme de masse atomique des nucléides associé à <span class="m">\(A=101\)</span>. À droite : la même chose, pour les nucléides associés
+ à <span class="m">\(A=100\)</span>.                                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="stabilite-des-nucleides-par-emission-beta"><span class="num">4</span>   <a id="x65-1680004"></a>Stabilité des nucléides par émission bêta</h4></summary>
+<p>Considérons la partie gauche de la figure <a href="#fig-11.4">11.4</a>. Elle indique les masses atomiques des isobares à <span class="m">\(A=101\)</span>. Les cercles noirs
+sont obtenus de la formule de Bethe-Weizsäcker (BW), alors que les cercles vides sont les valeurs réelles. En raison
+de la dépendance quadratique en <span class="m">\(Z\)</span> de l’énergie de liaison dans la formule de Bethe-Weizsäcker, les cercles noirs
+tombent sur une parabole. Le nucléide ayant la plus petite masse atomique est le \(\ce {^{101}_{~44}Ru}\).
+Tous les nucléides situés à sa gauche peuvent se convertir en \(\ce {^{101}_{~44}Ru}\) par émissions <span class="m">\(\beta ^-\)</span>
+successives, et tous les nucléides situés à droite peuvent subir le même sort par captures électroniques
+successives, car les conditions <span class="m">\(Q&gt;0\)</span> sont toujours satisfaites d’après l’éq. (<a href="#eq-Qbeta">11.20</a>), à la fois pour les valeurs
+prédites par la formule de Bethe-Weizsäcker et pour les valeurs réelles des masses atomiques. De
+plus, tous les nucléides situés à droite (<span class="m">\(Z&gt;44\)</span>) peuvent se convertir par émissions <span class="m">\(\beta ^+\)</span> successives, d’après les
+valeurs données par la formule semi-empirique. En réalité, l’émission <span class="m">\(\beta ^+\)</span> n’est pas énergétiquement
+possible entre <span class="m">\(Z=45\)</span> et <span class="m">\(Z=44\)</span>, mais la capture électronique l’est. Conclusion : le seul nucléide stable est le \(\ce
+{^{101}_{~44}Ru}\). En général, la même conclusion s’applique à tous les isobares à <span class="m">\(A\)</span> impair, en raison de
+l’absence du terme d’appariement : <em>Il n’y a au plus qu’un seul isobare stable pour les valeurs impaires de
+</em><span class="m">\(A\)</span><em>.</em>
+</p><p>Cette règle est vérifiée par l’observation. Le « au plus » est ajouté pour laisser la porte ouverte à d’autres formes
+d’instabilité, par émission alpha par exemple.
+</p><p>Considérons maintenant la partie droite de la figure <a href="#fig-11.4">11.4</a>. Elle indique maintenant les masses atomiques des
+isobares à <span class="m">\(A=100\)</span>. Les masses atomiques tirées de la formule de Bethe-Weizsäcker sont situées sur deux paraboles, en
+alternance, en raison du terme d’appariement qui distingue les nucléides pair-pair des nucléides impair-impair.
+Cette alternance fait que la chaine de désintégrations bêta peut être interrompue par une condition énergétique
+défavorable, et donc que plus d’un isobare stable peut coexister. En fait, la formule de Bethe-Weizsäcker nous
+pousse à émettre les hypothèses suivantes :
+     </p><ol><li>Il n’y a pas de nucléide impair-impair stable.
+     </li><li>Les nucléides pair-pair peuvent avoir plus d’un isobare stable.</li></ol>
+<p>La deuxième hypothèse est vraie. La première est presque vraie : les exceptions sont rares. Parmi les nucléides
+légers, quatre nucléides impair-impair stables existent : \(\ce {^{2}_{1}H}\), \(\ce {^{6}_{3}Li}\), \(\ce
+{^{10}_{5}B}\) et \(\ce {^{14}_{7}N}\). Seulement deux autres nucléides impair-impair sont
+stables : \(\ce {^{50}_{23}V}\) et \(\ce {^{180}_{~73}Ta}\); en fait, la désintégration est
+énergétiquement possible dans ces deux cas, mais les taux de transitions sont trop petits pour être
+observés.
+</p>
+<figure class="dessous" id="fig-11.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/sequence.svg" alt="Figure 11.5 – Les trois séquences d’émissions alpha et bêta. Les demi-vies sont indiquées, et les énergies \(Q_\alpha \) de la première séquence. Les émissions \(\alpha \) sont en rouge et les émissions \(\beta \) en bleu." loading="lazy" style="width:100%;aspect-ratio:649.209/712.203"><a id="x65-168003r5"></a>
+
+<figcaption><span class="fig-num"> Figure 11.5 – </span><span class="content">Les trois séquences d’émissions alpha et bêta. Les demi-vies sont indiquées, et les énergies <span class="m">\(Q_\alpha \) </span>de la première séquence.
+ Les émissions <span class="m">\(\alpha \) </span>sont en rouge et les émissions <span class="m">\(\beta \) </span>en bleu.                                                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x65-166004x2"></a><span class="note-num"><a href="#fn1x16-bk" id="fn1x16">1.</a></span>Cette terminologie est tirée de la méthode des diagrammes de Feynman (voir p. <a href="subatomique-A.html#x86-229003x2">14.A.2</a>), où cet échange d’une particule dans l’état initial
+avec son antiparticule dans l’état final revient à changer l’orientation de l’une des pattes du diagramme.</p></aside> 
+                 </div> 
+<a id="tailtse51.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="radioactivite-B.html">← Émission gamma</a><a class="apres" href="radioactivite-D.html">Émission alpha →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.B La vitesse de la lumière – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a><ol><li><a href="principe_relativite-A.html"><b>A</b> Relativité galiléenne</a><ol><li><a href="principe_relativite-A.html#espace-et-temps-newtoniens"><b>1</b> Espace et temps newtoniens</a></li><li><a href="principe_relativite-A.html#referentiels-inertiels"><b>2</b> Référentiels inertiels</a></li><li><a href="principe_relativite-A.html#transformation-de-galilee"><b>3</b> Transformation de Galilée</a></li></ol></li><li><a aria-current="page" href="principe_relativite-B.html"><b>B</b> La vitesse de la lumière</a><ol><li><a href="principe_relativite-B.html#invariance-de-la-vitesse-de-la-lumiere"><b>1</b> Invariance de la vitesse de la lumière</a></li><li><a href="principe_relativite-B.html#rømer"><b>2</b> Rømer</a></li><li><a href="principe_relativite-B.html#aberration-des-etoiles"><b>3</b> Aberration des étoiles</a></li><li><a href="principe_relativite-B.html#mesures-terrestres-de-la-vitesse-de-la-lumiere"><b>4</b> Mesures terrestres de la vitesse de la lumière</a></li></ol></li><li><a href="principe_relativite-C.html"><b>C</b> Expérience de Michelson et Morley</a></li><li><a href="principe_relativite-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="principe_relativite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="principe_relativite.html">2. Le principe de relativité</a></p>
+
+<h2 id="la-vitesse-de-la-lumiere"><span class="num">B</span>   <a id="x12-15000B"></a>La vitesse de la lumière</h2>
+
+<details class="sous-section" open><summary><h4 id="invariance-de-la-vitesse-de-la-lumiere"><span class="num">1</span>   <a id="x12-160001"></a>Invariance de la vitesse de la lumière</h4></summary>
+<p>Le fait capital qui rend invalide la relativité galiléenne est que <em>la vitesse de la lumière est la même dans tous les
+référentiels inertiels</em>. C’est un fait expérimental, démontré en premier par l’expérience de Michelson et Morley et
+ses rééditions, ainsi que par les nombreuses applications quotidiennes de la théorie de la relativité
+restreinte, en particulier dans les accélérateurs de particules. C’est aussi une nécessité théorique si on
+accepte le principe de relativité et les lois de l’électromagnétisme de Maxwell. C’est d’ailleurs cette
+nécessité théorique qui motiva les travaux d’Einstein, bien plus que l’expérience de Michelson et
+Morley.
+</p><p>Comme mentionné au chapitre <a href="classique.html#la-physique-classique">1</a>, les lois de l’électromagnétisme formulées par Maxwell mènent à l’existence
+d’ondes électromagnétiques dont la vitesse est dictée par les constantes qui figurent dans ces lois, soit
+</p><div class="equation"><a id="x12-16001r4"></a>\begin{equation} c = \frac 1{\sqrt {\epsilon _0\mu _0}} \Quad \mtext {(système SI)} \tag{2.4}\end{equation}</div>
+<p>Pour que les lois de Maxwell soient les mêmes dans tous les référentiels inertiels, il faut donc que la vitesse de la
+lumière aussi soit la même.
+</p><p>Logiquement, on doit soit (1) supposer que le principe de relativité est incorrect et qu’il y a donc un référentiel
+absolu (celui de l’éther, milieu hypothétique dans lequel se propage la lumière), soit (2) admettre que la
+transformation de Galilée (<a href="principe_relativite-A.html#eq-eq-galilee">2.1</a>) est incorrecte, en particulier en ce qui concerne le temps. C’est ce dernier choix
+qu’a fait Einstein et que l’expérience a démontré être le bon.
+</p><p>Avant de tirer les conséquences de l’invariance de la vitesse de la lumière, expliquons les différentes méthodes qui
+ont permis de la mesurer et de constater son invariance.
+</p><p>La première tentative connue de mesurer la vitesse de la lumière est attribuée à Galilée, qui basa son estimation
+sur la vitesse de transmission d’un signal lumineux entre les sommets de deux collines, telle que perçue par le
+temps de réaction d’un humain. Il va sans dire qu’il en conclut que la vitesse de la lumière était très grande, sinon
+infinie.
+
+                                                                                         
+                                                                                         
+</p>
+</details><details class="sous-section" open><summary><h4 id="rømer"><span class="num">2</span>   <a id="x12-170002"></a>Rømer</h4></summary>
+<p>On doit la première estimation réelle de la vitesse de la lumière à l’astronome Ole <span class="nom">Rømer </span>(1644/1710) en 1676. Il
+observa que la période de révolution d’Io (l’un des quatre principaux satellites de Jupiter) n’est pas
+constante en apparence : elle augmente quand la Terre s’éloigne de Jupiter et diminue quand la Terre
+s’en rapproche. La variation de cette période par rapport à la période moyenne, accumulée sur six
+mois, fut mesurée par Rømer, qui obtint <span class="m">\(\Delta T={22\,\mathrm{min}}\)</span>. Si <span class="m">\(D\)</span> est le diamètre de l’orbite terrestre, il conclut que la
+vitesse de la lumière est <span class="m">\(c=D/\Delta T\)</span>. À son époque, <span class="m">\(D\)</span> n’était pas connu avec grande précision et il obtint la valeur
+</p><div class="equation"><a id="x12-17001r5"></a>\begin{equation} c = {214\,300\,\mathrm{km/s}} \Quad \text {(Rømer, 1676)} \tag{2.5}\end{equation}</div>
+<p>Notons que la même mesure du retard par les méthodes actuelles donne <span class="m">\(\Delta T={17\,\mathrm{min}}\)</span>.
+</p>
+<figure class="dessous" id="fig-2.2"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/aberration2.svg" alt="Figure 2.2 – À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente d’une étoile au cours d’une année. [source: wikimedia (modifié).]" loading="lazy" style="width:4.9em;aspect-ratio:57.38/161.237"><img src="figs/aberration.svg" alt="Figure 2.2 – À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente d’une étoile au cours d’une année. [source: wikimedia (modifié).]" loading="lazy" style="width:13.6em;aspect-ratio:216.75/336.75">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 2.2 – </span><span class="content">À gauche : composition des vitesses de la lumière et de la Terre dans le calcul de l’aberration. À droite : Aberration apparente
+ des étoiles selon la latitude de l’astre par rapport à l’écliptique. Chaque courbe représente le changement dans la position apparente
+ d’une étoile au cours d’une année.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Aberration3.svg">wikimedia</a> (modifié).]</span>                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="aberration-des-etoiles"><span class="num">3</span>   <a id="x12-180003"></a>Aberration des étoiles</h4></summary>
+<p>La vitesse finie de la lumière donne lieu à un autre phénomène astronomique : l’aberration des étoiles, découverte
+par l’astronome James <span class="nom">Bradley </span>(1692/1762) en 1725. Il s’agit d’un mouvement apparent des étoiles, qui décrivent
+des orbites circulaires (ou elliptiques) d’un diamètre apparent de <span class="m">\(41''\)</span> et d’une période d’un an (fig. <a href="#fig-2.2">2.2</a>). Comme ce
+mouvement apparent est commun à toutes les étoiles, il doit évidemment être attribué à la rotation de la Terre
+autour du Soleil et non à un mouvement propre des étoiles. Supposons, pour simplifier, que l’étoile est au pôle
+Nord de l’écliptique, de sorte que la lumière qui nous en parvient suit un rayon perpendiculaire au
+mouvement de la Terre autour du Soleil. Les grains de lumière qui nous parviennent du zénith de
+l’écliptique, dans le référentiel du Soleil, font un angle <span class="m">\(\alpha \)</span> avec le zénith quand on les observe à partir du
+référentiel terrestre, où <span class="m">\(\alpha \)</span> est déterminé par le rapport de la vitesse <span class="m">\(v\)</span> de la Terre à celle de la lumière :
+</p><div class="equation"><a id="x12-18001r6"></a>\begin{equation} \tan \alpha = \frac vc \tag{2.6}\end{equation}</div>
+<p>Connaissant <span class="m">\(v\)</span>, on trouve effectivement une aberration de <span class="m">\(41''\)</span>, avec la valeur moderne de <span class="m">\(c\)</span>. Bien sûr, si on mesure
+l’aberration, comme l’a fait Bradley, on peut en déduire une valeur de <span class="m">\(c\)</span> si on connait suffisamment bien la vitesse
+de la Terre par rapport au Soleil.
+</p>
+<figure class="dessous" id="fig-2.3"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Fizeau_appareil.svg" alt="Figure 2.3 – À gauche : schéma de l’expérience de Fizeau pour mesurer \(c\). [source: wikimedia] À droite : configuration d’une onde stationnaire du champ électrique dans une cavité électromagnétique de longueur \(L\)." loading="lazy" style="width:16.4em;aspect-ratio:691/572"><img src="figs/cavite.svg" alt="Figure 2.3 – À gauche : schéma de l’expérience de Fizeau pour mesurer \(c\). [source: wikimedia] À droite : configuration d’une onde stationnaire du champ électrique dans une cavité électromagnétique de longueur \(L\)." loading="lazy" style="width:13.6em;aspect-ratio:202/124.262">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 2.3 – </span><span class="content">À gauche : schéma de l’expérience de Fizeau pour mesurer <span class="m">\(c\)</span>.   <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Fizeau-int.svg">wikimedia</a>]</span> À droite : configuration d’une onde
+ stationnaire du champ électrique dans une cavité électromagnétique de longueur <span class="m">\(L\)</span>.                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="mesures-terrestres-de-la-vitesse-de-la-lumiere"><span class="num">4</span>   <a id="x12-190004"></a>Mesures terrestres de la vitesse de la lumière</h4></summary>
+<p>En 1849, Hippolyte <span class="nom">Fizeau </span>(1819/1896) effectua une mesure directe de la vitesse de la lumière à l’aide d’une roue
+dentée hachant un faisceau lumineux parcourant un trajet de <span class="m">\(2\times {8633\,\mathrm{m}}\)</span> (comprenant une réflexion sur un miroir). Par la
+suite, Léon <span class="nom">Foucault </span>(1819/1868) et Albert <span class="nom">Michelson </span>(1852/1931) améliorèrent la méthode en utilisant un
+miroir tournant et des réflexions multiples afin d’augmenter le chemin parcouru par la lumière (voir fig. <a href="#fig-2.3">2.3</a>). La
+page wikipédia <a href="https://fr.wikipedia.org/wiki/Vitesse_de_la_lumière"><em>vitesse de la lumière</em></a> contient plus de détails.
+</p><p>Les valeurs de quelques mesures modernes de <span class="m">\(c\)</span> sont données au tableau <a href="#tab-2.1">2.1</a>. En particulier, la méthode de la cavité
+résonante consiste à mesurer la fréquence de résonance <span class="m">\(\nu \)</span> d’une cavité électromagnétique (donc une mesure de
+temps, reliée à la définition de la seconde). Dans une cavité résonante, une onde électromagnétique
+stationnaire est établie dans un espace délimité par des parois conductrices sur lesquelles l’amplitude du
+champ électrique doit s’annuler (voir fig. <a href="#fig-2.3">2.3</a>). Si on connait la longueur <span class="m">\(L\)</span> de cette cavité (donc une
+mesure de distance, reliée à la définition du mètre), alors la longueur d’onde <span class="m">\(\lambda \)</span> de l’onde stationnaire
+fondamentale supportée par la cavité est <span class="m">\(\lambda =2L\)</span>. On peut alors en déduire la vitesse de la lumière via la relation
+<span class="m">\(c=\la \nu \)</span>.<span class="footnote-mark"><a href="#fn1x5" id="fn1x5-bk"><sup class="textsuperscript">1</sup></a></span><a id="x12-19001f1"></a> En
+réalité, c’est un peu plus compliqué que cela car le champ électrique pénètre un peu dans la paroi en raison de la
+conductivité finie de cette dernière et donc <span class="m">\(\lambda \)</span> n’est pas exactement <span class="m">\(2L\)</span> : on doit appliquer certaines corrections. Mais le
+principe reste le même.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-2.1"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 2.1 – </span><span class="content">Histoire des mesures de <span class="m">\(c\)</span>. <span class="source">[source: wikimedia]</span>                                                   </span></figcaption>
+<div class="tabular"> <table><tr><td> Année</td><td> <p>Auteur                                    </p></td><td> <p>Méthode                                 </p></td><td> valeur (km/s)        </td><td> erreur         </td>
+</tr><tr><td> 1638      </td><td> <p>Galilée                                    </p></td><td> <p>lanternes masquées                </p></td><td> non concluant       </td><td> NA             </td>
+</tr><tr><td> 1667      </td><td> <p>Accademia del Cimento         </p></td><td> <p>lanternes masquées                </p></td><td> non concluant       </td><td> NA             </td>
+</tr><tr><td> 1675      </td><td> <p>Rømer et Huygens                 </p></td><td> <p>lune Io de Jupiter                    </p></td><td> 220 000                 </td><td> 27%             </td>
+</tr><tr><td> 1729      </td><td> <p>Bradley                                   </p></td><td> <p>aberration de la lumière         </p></td><td> 301 000                 </td><td> 0,40%          </td>
+</tr><tr><td> 1849      </td><td> <p>Hippolyte Fizeau                    </p></td><td> <p>roue dentelée en rotation       </p></td><td> 315 000                 </td><td> 5,1%            </td>
+</tr><tr><td> 1862      </td><td> <p>Léon Foucault                         </p></td><td> <p>miroirs rotatifs                       </p></td><td> 298 000(500)         </td><td> 0,60%          </td>
+</tr><tr><td> 1907      </td><td> <p>Rosa et Dorsey                       </p></td><td> <p>constantes
+  électromagnétiques                </p></td><td> 299 710(30)           </td><td> 280 ppm     </td>
+</tr><tr><td> 1926      </td><td> <p>Albert Michelson                    </p></td><td> <p>miroir rotatif                          </p></td><td> 299 796(4)             </td><td> 12 ppm       </td>
+</tr><tr><td> 1950      </td><td> <p>Essen et Gordon-Smith          </p></td><td> <p>cavité résonante                     </p></td><td> 299 792,5(3,0)       </td><td> 0,14 ppm    </td>
+</tr><tr><td> 1958      </td><td> <p>K. D. Froome                           </p></td><td> <p>interférométrie radio             </p></td><td> 299 792,50(10)      </td><td> 0,14 ppm    </td>
+</tr><tr><td> 1972      </td><td> <p>Evenson <em>et al.</em>                         </p></td><td> <p>interférométrie laser              </p></td><td> 299 792,4562(11)  </td><td> 0,006 ppm  </td>
+</tr><tr><td> 1983      </td><td> <p>Conférence    générale    des
+  poids et mesures                     </p></td><td> <p>définition du mètre                </p></td><td> 299 792,458          </td><td> exact           </td>
+</tr></table>                                                                                  </div>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+<p>Depuis 1983, la vitesse de la lumière est une quantité <em>définie</em>, c’est-à-dire que la définition du mètre se fait par
+rapport à celle de la seconde, moyennant un facteur de conversion qui n’est autre que <span class="m">\(c\)</span>. Cet état de fait provient de
+ce que les méthodes de mesure de <span class="m">\(c\)</span> sont devenues plus précises que les méthodes de mesure directe des
+distances.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x12-19002x4"></a><span class="note-num"><a href="#fn1x5-bk" id="fn1x5">1.</a></span>Voir <a href="https://royalsocietypublishing.org/doi/10.1098/rspa.1948.0085">l’article d’Essen &amp; Gordon-Smith (1948)</a>.</p></aside> 
+                                                         </div> 
+<a id="tailtse7.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="principe_relativite-A.html">← Relativité galiléenne</a><a class="apres" href="principe_relativite-C.html">Expérience de Michelson et Morley →</a></nav>
+</main>
+</div>
+</body>
+</html>

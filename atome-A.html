@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.A Introduction – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a aria-current="page" href="atome-A.html"><b>A</b> Introduction</a><ol><li><a href="atome-A.html#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="atome-A.html#lelectron"><b>2</b> L’électron</a></li><li><a href="atome-A.html#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a href="atome-B.html"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="atome-B.html#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="atome-B.html#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="atome-B.html#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="atome-B.html#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a href="atome-C.html"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="atome-C.html#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="atome-C.html#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="atome-C.html#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="atome-C.html#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a href="atome-D.html"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a href="atome-E.html"><b>E</b> Le spin de l’électron</a><ol><li><a href="atome-E.html#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="atome-E.html#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="atome-E.html#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="atome-E.html#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="atome-E.html#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="atome-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="atome.html">7. La structure de l’atome</a></p>
+
+<h2 id="introduction"><span class="num">A</span>   <a id="x39-79000A"></a>Introduction</h2>
+<p>Vers la fin du XIXe siècle, la théorie atomique de la matière – initialement proposée par John <span class="nom">Dalton </span>(1766/1844)
+vers 1803 – était acceptée par une majorité de physiciens et de chimistes. Cette théorie parvenait à expliquer le
+comportement des gaz, les proportions définies dans les réactions chimiques et donnait une base physique au
+concept chimique de valence.
+</p><p>Néanmoins, vers la fin du XIXe siècle et même au début du XXe siècle, une école de pensée semblable à une
+forme extrême de positivisme et représentée principalement par Ernst <span class="nom">Mach </span>(1838/1916) et Wilhelm <span class="nom">Ostwald</span>
+(1853/1932), préconisait qu’on ne devrait pas faire appel à des concepts inobservables en physique. En particulier,
+cette école s’opposait à l’hypothèse atomique et par conséquent à la physique statistique, en faveur plutôt d’une
+thermodynamique pure considérée alors comme la science ultime des phénomènes observables. Ce courant fut
+assez mis à mal par la suite, car il est couramment accepté d’avoir recours à des concepts qui ne sont pas
+directement observables si ces mêmes concepts permettent de faire des prédictions vérifiables ou d’expliquer des
+phénomènes déjà observés.
+</p><p>Ainsi l’observation détaillée et patiente du mouvement brownien par Jean <span class="nom">Perrin </span>(1870/1942) permit de
+révéler la réalité des molécules par leur effet statistique sur le mouvement des grains de pollen en
+suspension. Jean Perrin publia un célèbre livre de vulgarisation, <em>Les atomes </em>(1913) qui contribua
+sensiblement à la diffusion de la théorie atomique dans le public de nombreux pays. Une autre preuve
+expérimentale de la réalité des atomes fut la capacité des cristaux à diffracter les rayons X, comme le
+font les réseaux de diffraction pour la lumière visible, mise en évidence principalement par Max
+<span class="nom">von Laue </span>(1879/1960). Bref, le début du XXe siècle vit la consolidation de la théorie atomique, et
+la structure de l’atome fut le théâtre principal du développement de la physique moderne par la
+suite.
+</p><p>C’est à cette époque que des signes que l’atome était à son tour constitué d’objets plus fondamentaux firent leur
+apparition dans les laboratoires.
+
+</p>
+<details class="sous-section" open><summary><h4 id="les-rayons-x"><span class="num">1</span>   <a id="x39-800001"></a>Les rayons X</h4></summary>
+<p>On dit parfois que la physique moderne est née avec la découverte des rayons X par Wilhelm <span class="nom">Röntgen</span>
+(1845/1923) en 1895. Cette découverte était fortuite, mais eut des applications nombreuses, essentiellement en
+médecine, dès l’année suivante. Röntgen fut le premier récipiendaire du prix Nobel de physique, en 1901. En fait,
+les rayons X avaient été observés bien avant, dès 1785 même, sans qu’on en tire une interprétation
+claire.<span class="footnote-mark"><a href="#fn1x12" id="fn1x12-bk"><sup class="textsuperscript">1</sup></a></span><a id="x39-80001f1"></a>
+</p>
+<figure class="cote" id="fig-7.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Laue.svg" alt="Figure 7.1 – Patron de diffraction de rayons X sur du sulfate de cuivre obtenu par Max von Laue en 1912. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:612/792"><a id="x39-80003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 7.1 – </span><span class="content">Patron de diffraction de rayons X sur du sulfate de cuivre obtenu par Max von Laue en 1912.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Interferenz-Erscheinungen_bei_Röntgenstrahlen_Tafel_II_Fig._5.jpg">wikimedia</a>]</span>      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Du point de vue de la physique fondamentale, les rayons X eurent principalement les effets suivants :
+     </p><ol><li>En 1911-1912, Max <span class="nom">von Laue </span>(1879/1960) et ses collaborateurs observèrent qu’un faisceau de rayons
+     X incident sur un cristal produisait un patron de diffraction, comme de la lumière visible incidente
+     sur un réseau de diffraction (voir par exemple la fig. <a href="#fig-7.1">7.1</a>). Cette découverte majeure valut le prix
+     Nobel de physique à von Laue en 1914 et fonda tout un champ d’étude : la <em>cristallographie aux
+     rayons X</em>. Cette découverte démontrait deux choses en même temps : (1) les rayons X sont des ondes,
+     en fait des ondes électromagnétiques de très petites longueurs d’ondes, inférieures ou égales à la
+     distance inter-atomique dans un solide; (2) les atomes sont une réalité physique et les cristaux sont
+     des arrangements réguliers d’atomes qui se comportent comme un réseau de diffraction. Voir à cet
+     effet la fig. <a href="#fig-7.2">7.2</a>.
+     </li><li>Les rayons X peuvent ioniser les atomes, et sont produits par les atomes, suite à une excitation de
+     ces derniers par un faisceau d’électrons, par exemple. Différents éléments sont caractérisés par un
+     <em>spectre de rayons X</em>, comme ils sont caractérisés par un spectre visible ou ultraviolet. William Henry
+     <span class="nom">Bragg </span>(1862/1942) et William Lawrence <span class="nom">Bragg </span>(1890/1971) (le père et le fils) sont généralement
+     crédités pour avoir développé cette discipline de <em>spectroscopie X </em>et avoir développé des appareils
+     (spectromètres X) basés sur la diffraction des rayons X par des cristaux. L’étude des spectres X des
+     atomes permettra à Henry <span class="nom">Moseley </span>(1887/1915) de préciser la notion de numéro atomique <span class="m">\(Z\)</span>, ce qui
+     contribuera à élucider la structure de l’atome.</li></ol>
+<p>L’impact de la découverte des rayons X en physique fondamentale fut donc extrêmement important dans les <span class="m">\({20\,\mathrm{ans}}\)</span> qui
+suivirent leur découverte.
+</p>
+<figure class="cote" id="fig-7.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diffraction.svg" alt="Figure 7.2 – Schéma simple du processus de diffraction par un réseau cristallin. L’onde diffractée à un angle \(\t \) par rapport au rayon incident est en interférence constructive si la condition \(2d\sin \t = n\lambda \) est respectée, où \(n\) est un entier, \(\lambda \) la longueur d’onde et \(d\) la distance entre les plans atomiques. [source: cleanenergywiki]" loading="lazy" style="width:16.4em;aspect-ratio:480/309"><a id="x39-80006r2"></a>
+
+<figcaption><span class="fig-num"> Figure 7.2 – </span><span class="content">Schéma simple du processus de diffraction par un réseau cristallin. L’onde diffractée à un angle <span class="m">\(\t \) </span>par rapport au rayon
+ incident est en interférence constructive si la condition <span class="m">\(2d\sin \t = n\lambda \) </span>est respectée, où <span class="m">\(n\) </span>est un entier, <span class="m">\(\lambda \) </span>la longueur d’onde et <span class="m">\(d\) </span>la distance entre les plans
+ atomiques. <span class="source">[source: <a href="https://cleanenergywiki.org/index.php?title=File:Bragg_diffraction.png">cleanenergywiki</a>]</span>                                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="lelectron"><span class="num">2</span>   <a id="x39-810002"></a>L’électron</h4></summary>
+<p>La particule connue aujourd’hui sous le nom d’<em>électron </em>est le premier constituant atomique à avoir été identifié.
+On fabrique, à partir des années 1860, des tubes de verre évacués dans lesquels sont installées des électrodes. Ces
+<em>tubes à décharge </em>sont mis au point par Heinrich <span class="nom">Geissler</span>; le tube à décharge est ensuite amélioré par William
+<span class="nom">Crookes </span>(1832/1919). On observe dans ces tubes d’étranges rayons, originaires de la cathode. Ceux-ci sont
+observés successivement par les savants allemands Julius <span class="nom">Plücker </span>(1801/1868), Johann Wilhelm <span class="nom">Hittorf</span>
+(1824/1914) et Eugen <span class="nom">Goldstein </span>(1850/1930). C’est ce dernier qui les appelle <em>rayons cathodiques </em>en
+1876.
+</p><p>Deux interprétations ont cours : soit ces rayons sont des particules, soit ce sont des ondes se
+propageant dans l’éther. Heinrich <span class="nom">Hertz </span>(1857/1894) et son étudiant Philipp <span class="nom">Lenard </span>(1862/1947)
+croient en cette dernière hypothèse, mais Jean Perrin soutient la première et démontre en 1895 que
+les rayons cathodiques portent une charge électrique négative : ils sont déviés par un champ
+magnétique. En 1897, Joseph John <span class="nom">Thomson </span>(1856/1940) confirme les résultats de Perrin, mesure
+même le rapport charge/masse de ces particules et réussit à les dévier à l’aide d’un champ électrique
+transverse.<span class="footnote-mark"><a href="#fn2x12" id="fn2x12-bk"><sup class="textsuperscript">2</sup></a></span><a id="x39-81001f2"></a>
+Plus tard, Thomson parvient à mesurer la charge de ces particules et en conclut que leur masse est environ 1 000
+fois inférieure à celle de l’hydrogène. Cette mesure sera raffinée par l’Américain Robert <span class="nom">Millikan </span>(1868/1953) et
+son étudiant Harvey <span class="nom">Fletcher </span>(1884/1981) en 1909, pour donner un rapport de masse plus proche de
+2 000.<span class="footnote-mark"><a href="#fn3x12" id="fn3x12-bk"><sup class="textsuperscript">3</sup></a></span><a id="x39-81003f3"></a>
+Thomson montre aussi que tous les rayons cathodiques sont les mêmes, qu’importe la source, et donc que ces
+particules sont universelles. Becquerel montre en 1900 que la forme de radioactivité appelée <em>bêta </em>(<span class="m">\(\beta \)</span>) est composée
+des mêmes particules. Bien avant ces gens, en 1890, Arthur <span class="nom">Schuster </span>(1851/1934) avait déjà mesuré le rapport <span class="m">\(e/m\)</span> de
+l’électron et pourrait à juste titre être considéré comme le véritable découvreur de cette particule, mais ses
+travaux ont mal été reçus essentiellement parce que le rapport trouvé, quoiqu’essentiellement correct, était trop
+grand d’un facteur 1 000 en comparaison des attentes! Trouver la bonne réponse trop tôt est parfois
+inutile.
+</p><p>Le terme <em>électron </em>avait auparavant été suggéré par le physicien irlandais George Johnstone <span class="nom">Stoney </span>(1826/1911),
+qui avait émis l’hypothèse d’un « atome » d’électricité, en relation avec une théorie électromagnétique
+de l’éther. Ce terme sera rapidement adopté pour désigner les particules cathodiques de Perrin et
+Thomson, quoique ce dernier se soit longtemps refusé à l’adopter, par aversion pour la théorie de
+Stoney.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="la-radioactivite"><span class="num">3</span>   <a id="x39-820003"></a>La radioactivité</h4></summary>
+<p>La découverte de la radioactivité par Henri <span class="nom">Becquerel </span>(1852/1908) en 1896 et son étude plus poussée par Pierre
+<span class="nom">Curie </span>(1859/1906) et Marie <span class="nom">Curie </span>(1867/1934) à Paris et par Ernest <span class="nom">Rutherford </span>(1871/1937) et Frederic
+                                                                                         
+                                                                                         
+<span class="nom">Soddy </span>(1877/1956) à McGill constituent le véritable point d’entrée dans l’étude de la structure de
+l’atome. Rappelons que Becquerel, stimulé par son hypothèse que les rayons X découverts en 1895
+par Wilhelm <span class="nom">Röntgen </span>(1845/1923) étaient une manifestation de la phosphorescence (hypothèse
+fausse par ailleurs) découvrit de manière fortuite que des sels d’uranium émettent des rayons qui
+peuvent laisser une impression sur une plaque photographique. Pierre et Marie Curie découvrirent par
+la suite que le minerai d’uranium contient en fait des éléments nouveaux (dont le polonium et le
+radium) qui émettent des rayons beaucoup plus intenses par unité de masse. En 1899, Rutherford
+distingua deux types de rayons émis par les noyaux : une forme très peu pénétrante, formée de
+particules massives, qu’il appela <em>alpha </em>(<span class="m">\(\alpha \)</span>), et une forme cent fois plus pénétrante qu’il appela <em>bêta </em>(<span class="m">\(\beta \)</span>). Il
+montra que ces derniers rayons ne sont pas différents des rayons cathodiques : ce sont des électrons.
+En 1900, Paul <span class="nom">Villard </span>(1860/1934) découvrit un troisième type de rayons, qu’il appela <em>gamma </em>(<span class="m">\(\g \)</span>),
+qui sont de même nature que les rayons X : ce sont des ondes électromagnétiques de très petite
+longueur d’onde. Rutherford et Soddy démontrent que les substances radioactives qui émettent du
+rayonnement <span class="m">\(\alpha \)</span> et <span class="m">\(\b \)</span> voient leur concentration diminuer avec le temps et que de nouvelles substances
+apparaissent, ce qui semble confirmer que les atomes émetteurs sont transformés en atomes d’éléments
+différents. Cette découverte majeure domine la recherche sur la radioactivité pendant la décennie
+1900-1910.
+</p>
+<div class="boite encadre"><div class="boite-titre">
+<p>Unités propres à la physique atomique
+</p>
+</div>
+<p>Quoique le système international d’unités (SI) soit la norme en science, il ne constitue pas nécessairement le
+système d’unités le plus pratique dans certains domaines. En particulier, en physique atomique et subatomique,
+l’unité d’énergie la plus courante est l’électronvolt (eV) et ses multiples. Rappelons qu’un électronvolt est
+l’énergie acquise par un électron qui est accéléré sur une différence de potentiel de 1 volt. Le facteur de
+conversion vient de la charge élémentaire <span class="m">\(e=1,602 176 634 \ala {-19}\)</span>C, donc </p><div class="equation">\[ {1\,\mathrm{eV}} = 1,602 176 {634\times 10^{-19}\,\mathrm{J}} \]</div>
+<p>Les masses des particules sont couramment exprimées en eV, une fois multipliées par <span class="m">\(c^2\)</span>. Autrement dit, on stipule
+l’énergie de masse d’une particule <span class="m">\(mc^2\)</span> en électronvolts et non sa masse en kilogrammes. Par exemple, l’énergie de
+masse de l’électron est </p><div class="equation"><a id="x39-82001r1"></a>\begin{align} m_ec^2 &amp;= {9{,}109\,383\,701\,5(28)\times 10^{-31}\,\mathrm{kg}} \times ({299\,792\,458\,\mathrm{m/s}})^2 \notag \\ &amp;= {8{,}187\,105\,776\times 10^{-14}\,\mathrm{J}} \notag \\ &amp;= {510\,998{,}950\,\mathrm{eV}} = {0{,}510\,998\,950\,\mathrm{MeV}} \tag{7.1}\end{align}</div>
+
+<p>En outre, on a souvent recours à la forme suivante de la constante de Coulomb, exprimée en fonction d’une
+énergie multipliée par une distance : </p><div class="equation">\[ \eeqp = {1{,}439\,964\,421\,\mathrm{MeV\,fm}} \]</div>
+<p>où le femtomètre (fm) est souvent appelé «fermi» en l’honneur d’Enrico Fermi. La combinaison particulière <span class="m">\(\hbar c = hc/2\pi \)</span> est,
+quant à elle, </p><div class="equation">\[ \hbar c = {197{,}326\,963\,1(49)\,\mathrm{MeV\,fm}} \]</div>
+</div>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-80002x1"></a><span class="note-num"><a href="#fn1x12-bk" id="fn1x12">1.</a></span>W. Morgan, <em>Electrical Experiments Made in Order to Ascertain the Non-Conducting Power of a Perfect Vacuum, etc</em>, Philosophical
+Transactions of the Royal Society, <strong>75</strong>. Royal Society of London : 272–278. <a href="https://royalsocietypublishing.org/doi/10.1098/rstl.1785.0014">doi:10.1098/rstl.1785.0014</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-81002x2"></a><span class="note-num"><a href="#fn2x12-bk" id="fn2x12">2.</a></span>Ceci n’avait pu être fait auparavant parce que le vide à l’intérieur des tubes n’était pas assez grand : l’air résiduel s’ionisait et annulait le
+champ électrique appliqué.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-81004x2"></a><span class="note-num"><a href="#fn3x12-bk" id="fn3x12">3.</a></span>Voir cette <a href="https://www.youtube.com/watch?v=B-uWaEvXqbA">vidéo</a>. Un détail navrant est que Millikan a délibérément omis le nom de Fletcher de la publication originale, quoique ce
+dernier ait mis au point l’expérience et écrit la plus grande partie de l’article.</p></aside> 
+                                    </div> 
+<a id="tailtse29.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="atome.html">← 7. La structure de l’atome</a><a class="apres" href="atome-B.html">Le modèle nucléaire de l’atome →</a></nav>
+</main>
+</div>
+</body>
+</html>

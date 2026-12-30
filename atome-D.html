@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.D Théorie de Bohr-Sommerfeld – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a href="atome-A.html"><b>A</b> Introduction</a><ol><li><a href="atome-A.html#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="atome-A.html#lelectron"><b>2</b> L’électron</a></li><li><a href="atome-A.html#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a href="atome-B.html"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="atome-B.html#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="atome-B.html#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="atome-B.html#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="atome-B.html#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a href="atome-C.html"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="atome-C.html#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="atome-C.html#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="atome-C.html#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="atome-C.html#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a aria-current="page" href="atome-D.html"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a href="atome-E.html"><b>E</b> Le spin de l’électron</a><ol><li><a href="atome-E.html#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="atome-E.html#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="atome-E.html#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="atome-E.html#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="atome-E.html#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="atome-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="atome.html">7. La structure de l’atome</a></p>
+
+<h2 id="theorie-de-bohrsommerfeld"><span class="num">D</span>   <a id="x42-93000D"></a>Théorie de Bohr-Sommerfeld</h2>
+<p>Bohr supposa que les orbites stables des électrons autour du noyau étaient circulaires. En outre, il ne tint pas
+compte des effets de la relativité restreinte. Arnold <span class="nom">Sommerfeld </span>(1868/1951) remédia à cette situation et
+construisit un modèle plus complet de l’atome d’hydrogène, en plus d’expliquer une partie de la structure fine du
+spectre de l’hydrogène. En fait, à chaque mouvement périodique de l’atome on peut associer une règle de
+quantification similaire à celle de Bohr. Une orbite elliptique possède deux mouvements périodiques : l’angle
+polaire <span class="m">\(\p \)</span> est une fonction périodique du temps, ainsi que la coordonnée radiale <span class="m">\(r\)</span>, qui n’est pas constante
+dans une orbite elliptique, mais qui est néanmoins une fonction périodique du temps (voir fig. <a href="#fig-7.10">7.10</a>).
+Sommerfeld appliqua alors la règle suivante à la composante radiale de la quantité de mouvement :
+</p><div class="equation"><a id="x42-93001r39"></a>\begin{equation} \oint p_r \dr r = k\hbar \Quad k=1,2,3,\dots \tag{7.39}\end{equation}</div>
+<p>et obtint une série d’orbites elliptiques possibles pour une même énergie totale.
+</p>
+<figure class="dessous" id="fig-7.10"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ellipse_periodique.pdf.png" alt="Figure 7.10 – Angle polaire \(\p \) (à gauche) et coordonnée radiale \(r\) (à droite) en fonction du temps dans une orbite elliptique. On illustre le mouvement sur 3 périodes." loading="lazy" style="width:100%;aspect-ratio:487.3/145.3"><a id="x42-93002r10"></a>
+
+<figcaption><span class="fig-num"> Figure 7.10 – </span><span class="content">Angle polaire <span class="m">\(\p \) </span>(à gauche) et coordonnée radiale <span class="m">\(r\) </span>(à droite) en fonction du temps dans une orbite elliptique. On illustre le
+ mouvement sur 3 périodes.                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Détaillons un peu, sans tenir compte des effets relativistes. L’énergie totale d’un électron en orbite quelconque
+autour du noyau d’hydrogène peut s’exprimer comme suit en fonction de la composante radiale <span class="m">\(p_r\)</span> de la quantité de
+mouvement et du moment cinétique <span class="m">\(L\)</span> : </p><div class="equation"><a id="x42-93003r40"></a>\begin{equation} E = \frac {p_r^2}{2m_e} + \frac {L^2}{2m_er^2} - \eeqp \frac 1r \tag{7.40}\end{equation}</div>
+<p>La partie angulaire de l’énergie cinétique est comprise dans le deuxième terme. Le moment cinétique <span class="m">\(L\)</span> est
+lui-même quantifié selon la règle <span class="m">\(L=\ell \hbar \)</span>, où <span class="m">\(\ell \)</span> est un entier <span class="m">\(\geq 0\)</span>, noté <span class="m">\(n\)</span> dans l’éq. (<a href="atome-C.html#eq-quantif-Bohr2">7.27</a>). La condition de quantification devient
+alors </p><div class="equation"><a id="x42-93004r41"></a>\begin{equation} \oint p_r \dr r = \oint \dr r\;\sqrt {2m_eE - \frac {L^2}{r^2} + \eeqp \frac {2m_e}r} = k\hbar \tag{7.41}\end{equation}</div>
+<p>Cette intégrale peut être calculée (par la méthode dite des <em>résidus</em>) et nous permet d’isoler <span class="m">\(E\)</span> en fonction des entiers <span class="m">\(k\)</span>
+et <span class="m">\(\ell \)</span> : </p><div class="equation"><a id="x42-93005r42"></a>\begin{equation} E = -\left (\eeqp \right )^2 \frac m{2n^2 \hbar ^2} \qquad n:= k+\ell \tag{7.42}\end{equation}</div>
+<figure class="cote" id="fig-7.11"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/orbites_elliptiques.svg" alt="Figure 7.11 – Orbites elliptiques quantifiées considérées par Sommerfeld. Elles ont des moments cinétiques différents \(L=\ell \hbar \), mais le même nombre quantique principal \(n\) (ici \(n=5\)). Notez que le cas \(\ell =0\) est représenté par un segment de droite (une ellipse d’excentricité 1). Toutes les ellipses ont le même demi-grand axe, donc correspondent à la même énergie." loading="lazy" style="width:24.6em;aspect-ratio:257/130"><a id="x42-93006r11"></a>
+
+<figcaption><span class="fig-num"> Figure 7.11 – </span><span class="content">Orbites elliptiques quantifiées considérées par Sommerfeld. Elles ont des moments cinétiques différents <span class="m">\(L=\ell \hbar \)</span>, mais le même
+ nombre quantique principal <span class="m">\(n\) </span>(ici <span class="m">\(n=5\)</span>). Notez que le cas <span class="m">\(\ell =0\) </span>est représenté par un segment de droite (une ellipse d’excentricité 1). Toutes les
+ ellipses ont le même demi-grand axe, donc correspondent à la même énergie.                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Nombres quantiques principal et orbital</span>On introduit alors le <em>nombre quantique principal </em><span class="m">\(n\)</span>, qui est un entier positif,
+qu’on distingue du <em>nombre quantique orbital </em><span class="m">\(\ell \)</span>, qui est un entier positif ou nul, mais strictement inférieur à <span class="m">\(n\)</span> (car
+l’entier <span class="m">\(k\)</span> ci-dessus doit être <span class="m">\(\geq 1\)</span>). Il ressort de cette analyse qu’un niveau d’énergie caractérisé par l’entier <span class="m">\(n\)</span>
+contient plus d’un état : plusieurs valeurs possibles de <span class="m">\(\ell \)</span> (de 0 à <span class="m">\(n-1\)</span>) correspondent à une même valeur de
+<span class="m">\(n\)</span>.
+</p>
+<figure class="cote" id="fig-7.12"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/atome.svg" alt="Figure 7.12 – Représentation traditionnelle de l’atome de Bohr-Sommerfeld, dans laquelle trois orbites dans des plans différents (donc associées à des valeurs différentes du nombre quantique magnétique) sont représentées." loading="lazy" style="width:9.5em;aspect-ratio:140.5/124.84"><a id="x42-93007r12"></a>
+
+<figcaption><span class="fig-num"> Figure 7.12 – </span><span class="content">Représentation traditionnelle de l’atome de Bohr-Sommerfeld, dans laquelle trois orbites dans des plans différents (donc
+ associées à des valeurs différentes du nombre quantique magnétique) sont représentées.                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Quantification spatiale</span>En plus de cela, Sommerfeld considère que l’orbite elliptique de l’électron n’est pas
+nécessairement toujours dans le même plan. En fonction des coordonnées sphériques <span class="m">\((r,\t ,\p )\)</span>, cela se traduit par une
+valeur de <span class="m">\(\t \)</span> qui n’est pas fixée à <span class="m">\(\pi /2\)</span> (l’équateur), mais qui peut aussi varier de manière périodique dans le temps. Il est
+alors amené à introduire une condition de quantification additionnelle, pour la composante en <span class="m">\(z\)</span> du moment
+cinétique, qui ne représente pas le moment cinétique total si le plan de l’orbite n’est pas perpendiculaire à l’axe
+des <span class="m">\(z\)</span> : </p><div class="equation"><a id="x42-93008r43"></a>\begin{equation} L_z = m\hbar \tag{7.43}\end{equation}</div>
+<p>L’entier <span class="m">\(m\)</span> est appelé <em>nombre quantique magnétique</em>, pour une raison qui deviendra claire après notre
+discussion de l’effet Zeeman un peu plus bas. Dans le cas où l’orbite est précisément dans le plan <span class="m">\(xy\)</span>, alors <span class="m">\(m\)</span>
+coïncide avec <span class="m">\(\ell \)</span>, ou encore <span class="m">\(-\ell \)</span> si l’électron orbite en sens inverse. Sinon, l’entier <span class="m">\(m\)</span> s’échelonne entre <span class="m">\(-\ell \)</span> et <span class="m">\(\ell \)</span>.
+Nous avons alors affaire à une <em>quantification spatiale</em>, soit une orientation quantifiée de l’orbite dans
+l’espace.
+</p><p>Résumons le domaine de variation des trois nombres quantiques <span class="m">\(n\)</span>, <span class="m">\(\ell \)</span> et <span class="m">\(m\)</span> : </p><div class="equation"><a id="x42-93009r44"></a>\begin{equation} n = 1,~2,~3,~4,\dots \Quad \ell = 0,~1,~2,\dots , n-1 \Quad m = -l,~-l+1, \dots ,~l-1,~l \tag{7.44}\end{equation}</div>
+<p>Chaque valeur de <span class="m">\(\ell \)</span> est associée à <span class="m">\(2\ell +1\)</span> valeurs de <span class="m">\(m\)</span>, et le nombre total d’états possibles pour une valeur donnée de <span class="m">\(n\)</span> est
+</p><div class="equation"><a id="x42-93010r45"></a>\begin{equation} \sum _{\ell = 0}^{n-1} (2\ell +1) = 2\hff n(n-1) + n = n^2 \tag{7.45}\end{equation}</div>
+<p><span class="marge">Nature de la théorie de Bohr-Sommerfeld</span>La théorie atomique de Bohr-Sommerfeld mérite à peine le
+nom de <em>théorie</em>. Elle ne constitue pas un ensemble de règles universelles que les électrons doivent
+respecter en toutes circonstances. Elle ne décrit que l’atome d’hydrogène (ou plus généralement
+les ions ne contenant qu’un seul électron) et ses règles semblent tirées de nulle part, vaguement
+inspirées des idées de Planck. Elle constitue cependant l’inspiration de la vraie mécanique quantique,
+qui verra le jour une dizaine d’années plus tard. Le processus inductif qui a mené les physiciens de
+la théorie de Bohr à la mécanique quantique est certes intéressant d’un point de vue historique,
+mais ne constitue en aucun cas une <em>dérivation </em>ou une <em>preuve </em>de la mécanique quantique. Il faut le
+considérer d’un point de vue <em>créatif</em>, comme une suite de tâtonnements menant à une théorie plus
+universelle.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse32.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="atome-C.html">← Le modèle atomique de Bohr</a><a class="apres" href="atome-E.html">Le spin de l’électron →</a></nav>
+</main>
+</div>
+</body>
+</html>

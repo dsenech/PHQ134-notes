@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.C Les surgénérateurs – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a><ol><li><a href="fission_fusion-A.html"><b>A</b> Fission induite</a><ol><li><a href="fission_fusion-A.html#fission-spontanee"><b>1</b> Fission spontanée</a></li><li><a href="fission_fusion-A.html#fission-induite1"><b>2</b> Fission induite</a></li><li><a href="fission_fusion-A.html#reaction-en-chaine"><b>3</b> Réaction en chaine</a></li></ol></li><li><a href="fission_fusion-B.html"><b>B</b> Les réacteurs nucléaires</a><ol><li><a href="fission_fusion-B.html#stabilite-du-reacteur"><b>1</b> Stabilité du réacteur</a></li><li><a href="fission_fusion-B.html#reacteurs-naturels"><b>2</b> Réacteurs naturels</a></li></ol></li><li><a aria-current="page" href="fission_fusion-C.html"><b>C</b> Les surgénérateurs</a><ol><li><a href="fission_fusion-C.html#les-surgenerateurs-au-thorium"><b>1</b> Les surgénérateurs au thorium</a></li></ol></li><li><a href="fission_fusion-D.html"><b>D</b> La nucléosynthèse</a><ol><li><a href="fission_fusion-D.html#nucleosynthese-primordiale"><b>1</b> Nucléosynthèse primordiale</a></li><li><a href="fission_fusion-D.html#le-cycle-du-proton"><b>2</b> Le cycle du proton</a></li><li><a href="fission_fusion-D.html#les-reactions-catalytiques"><b>3</b> Les réactions catalytiques</a></li><li><a href="fission_fusion-D.html#combustion-de-lhelium"><b>4</b> Combustion de l’hélium</a></li><li><a href="fission_fusion-D.html#combustion-du-carbone-et-de-loxygene"><b>5</b> Combustion du carbone et de l’oxygène</a></li><li><a href="fission_fusion-D.html#combustion-du-silicium-et-audela"><b>6</b> Combustion du silicium et au-delà</a></li></ol></li><li><a href="fission_fusion-E.html"><b>E</b> La fusion nucléaire sur Terre</a></li><li><a href="fission_fusion-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="fission_fusion-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="fission_fusion.html">12. Fission et fusion</a></p>
+
+<h2 id="les-surgenerateurs"><span class="num">C</span>   <a id="x73-190000C"></a>Les surgénérateurs</h2>
+<p>Un surgénérateur (angl. <em>breeder reactor</em>) est un réacteur qui produit plus de matière fissile qu’il n’en consomme.
+Dans un tel réacteur, une partie des neutrons produits sert à entretenir la réaction en chaine, alors qu’une autre
+partie sert à transmuter un élément dit <em>fertile </em>en matière fissile. Tous les réacteurs nucléaires ont en partie cette
+fonction, car les neutrons produits dans un réacteur classique sont en partie absorbés par le \(\ce
+{^{238}_{92}U}\) présent dans le combustible, ce qui produit du \(\ce {^{239}_{94}Pu}\), qui
+est fissile. Dans un réacteur REP, environ un tiers de l’énergie provient de la fission du plutonium
+produit dans le réacteur lui-même, et les deux tiers de la fission du \(\ce {^{235}_{92}U}\).
+Un véritable surgénérateur, cependant, vise à produire plus de combustible récupérable qu’il n’en
+consomme.
+</p><p>Les <em>surgénérateurs à neutrons rapides </em>(angl. <em>fast breeder reactors, FBR</em>) se dispensent de modérateur, car la réaction
+(<a href="fission_fusion-A.html#eq-eq-UtoPu">12.1</a>) a une plus grande section efficace à haute énergie que pour les neutrons thermiques. Les réacteurs de ce
+type utilisent (ou utilisaient) du métal liquide comme caloporteur (sodium ou plomb, principalement) ou de
+l’hélium : l’eau est à éviter en raison de son effet modérateur sur les neutrons. La technologie est ou a été mise à
+l’essai par plusieurs pays (USA, Russie, France, Inde, Japon, Corée) mais n’est pas économiquement viable
+actuellement. Le plus puissant surgénérateur de ce type construit est Superphénix (Creys-Malville, France), mis
+hors service en 1997.
+
+</p>
+<details class="sous-section" open><summary><h4 id="les-surgenerateurs-au-thorium"><span class="num">1</span>   <a id="x73-1910001"></a>Les surgénérateurs au thorium</h4></summary>
+<p>Depuis quelques années on discute de plus en plus des avantages des surgénérateurs à neutrons thermiques basés
+sur le thorium (\(\ce {^{232}_{90}Th}\)). L’idée est cependant ancienne, car la première centrale
+américaine (Shippingport) était précisément de ce type. Expliquons sommairement de quoi il s’agit. Le
+thorium est le goulot d’étranglement de l’une des trois chaines de désintégration alpha, avec une vie
+moyenne de 20 milliards d’années. C’est donc un matériau peu radioactif, qui plus est de 3 à 4 fois
+plus abondant que l’uranium dans la croute terrestre. Cependant, ce n’est pas un matériau fissile
+et donc a priori ne peut pas complètement remplacer le \(\ce {^{235}_{92}U}\) ou le \(\ce
+{^{239}_{94}Pu}\). Par contre, le thorium est un matériau fertile, qui produit l’isotope fissile artificiel
+\(\ce {^{233}_{92}U}\) (dont la vie moyenne est 229 Ka) lorsque bombardé par des neutrons :
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x73-191001r2"></a>\begin{align} \iso {232}{90}{Th} + n &amp;\goesto {} \iso {233}{90}{Th} + \g \notag \\ \iso {233}{90}{Th} &amp;\goesto {32m}\iso {233}{91}{Pa} + {\rm e}^- + \bar \nu _e \notag \\ \iso {233}{91}{Pa} &amp;\goesto {39j}\iso {233}{92}{U} + {\rm e}^- + \bar \nu _e \tag{12.2}\end{align}</div>
+<p>Le \(\ce {^{233}_{92}U}\) est alors le combustible direct de la filière.
+</p><p>Les avantages de cette filière sont les suivants :
+     </p><ol><li>La filière repose sur le thorium naturel et il n’est donc pas nécessaire de recourir à la séparation
+     isotopique; le thorium est environ 3 à 4 fois plus abondant que l’uranium, à peu près à égalité avec
+     le plomb.
+     </li><li>La section d’absorption des neutrons thermiques par le thorium est plus de trois fois supérieure à
+     celle de l’uranium naturel, ce qui rend la production de \(\ce {^{233}_{92}U}\) très efficace,
+     même dans un réacteur aux dimensions réduites. De plus, même si la section efficace de fission
+     de \(\ce {^{233}_{92}U}\) est comparable à celle de \(\ce {^{235}_{92}U}\) et de \(\ce
+     {^{239}_{94}P}\)u,  la  section  de  capture  radiative  est  considérablement  plus  petite,  ce  qui
+     améliore l’économie des neutrons et permet aussi de diminuer les dimensions du réacteur.
+     </li><li>La   production   de   neutrons   secondaires   est   plus   élevée   via   le   \(\ce {^{233}_{92}U}\)
+     (2,49/fission)  que  via  le  \(\ce {^{235}_{92}U}\) (2,43/fission).  Par  conséquent  la  combustion
+     nucléaire est plus efficace et moins de déchets sont produits.
+     </li><li>Les produits de la fission de \(\ce {^{233}_{92}U}\) contiennent moins de nucléides radioactifs
+     à longue demi-vie que pour \(\ce {^{235}_{92}U}\); ceci facilite la gestion à long terme des
+     déchets.
+     </li><li>La filière au thorium se prête mal à la prolifération nucléaire (c’est-à-dire à la fabrication d’armes
+     nucléaires).  Ceci  parce  que  le  \(\ce {^{233}_{92}U}\) produit  par  la  réaction,  qui  pourrait
+     alimenter  une  arme  nucléaire,  est  accompagné  d’une  proportion  de  \(\ce {^{232}_{92}U}\)
+     (demi-vie de <span class="m">\({69\,\mathrm{ans}}\)</span>) dont la chaine de désintégration produit des rayons gamma de haute énergie; ceux-ci
+     rendent le mélange d’isotopes d’uranium produit très difficile à manipuler et à séparer, et en rendent
+     la détection et le traçage d’autant plus facile.
+     </li><li>Dans un concept basé sur un combustible solide, les propriétés chimiques et physiques du \(\ce
+     {ThO2}\) sont  supérieures  à  celles  du  \(\ce {UO2}\) :  plus  petit  coefficient  de  dilatation
+     thermique,  meilleure  conductivité  thermique,  point  de  fusion  plus  élevé.  D’autre  part,  le  \(\ce
+     {ThO2}\) n’est  pas  sujet  à  une  oxydation  additionnelle,  contrairement  au  \(\ce {UO2}\).  Ces
+     avantages diminuent les risques d’accidents nucléaires.</li></ol>
+<p>Le concept le plus prometteur basé sur le thorium repose non pas sur un combustible solide refroidi à l’eau, mais
+sur un combustible liquide : un sel de thorium (\(\ce {ThF4}\)) ou d’uranium (\(\ce {UF4}\)). L’utilisation
+d’un sel en fusion permet d’opérer un transfert de chaleur à plus haute température et plus basse pression, ce qui
+réduit les risques d’accidents mécaniques. De plus, le combustible liquide voit sa section d’absorption de neutrons
+diminuer quand la température augmente, ce qui ajoute une sécurité passive importante à l’opération du réacteur.
+En plus, l’utilisation du combustible liquide permet d’isoler temporairement le \(\ce {^{233}_{91}Pa}\) du
+flux de neutrons, ce qui prévient la formation de \(\ce {^{232}_{92}U}\) et réduit encore la production de
+déchets radioactifs.
+</p><p>La filière au thorium ne peut pas éliminer complètement les autres, car le démarrage du réacteur doit se faire à
+                                                                                         
+                                                                                         
+l’aide d’un combustible fissile, comme le plutonium ou l’uranium enrichi, afin d’initier la réaction. Après un mois
+ou deux, suffisamment de \(\ce {^{233}_{92}U}\) a été produit pour entretenir les réactions. Les premières
+rations de combustible d’un réacteur au thorium doivent donc contenir un matériau fissile comme
+initiateur.
+</p><p>Bien qu’expérimentée dans les années 1950 et 1960, la technologie basée sur le thorium n’a pas été complètement
+développée, malgré ses promesses. Cela est en partie attribuable à l’inertie – beaucoup d’efforts ayant été
+déployés pour mettre au point la technologie basée sur le combustible solide à l’uranium – et aussi au fait que les
+principaux pays impliqués désiraient produire du plutonium aux fins d’armement nucléaire. Un effort
+supplémentaire important sera requis pour raffiner l’ingénierie de cette filière, mais des réacteurs de recherche
+sont en opération, notamment en Inde. La Chine a également annoncé en 2011 qu’elle se lançait dans cette
+direction. La filière au thorium représente pour plusieurs l’avenir de l’énergie nucléaire, voire de l’énergie tout
+court.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse58.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="fission_fusion-B.html">← Les réacteurs nucléaires</a><a class="apres" href="fission_fusion-D.html">La nucléosynthèse →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.E Le spin de l’électron – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a href="atome-A.html"><b>A</b> Introduction</a><ol><li><a href="atome-A.html#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="atome-A.html#lelectron"><b>2</b> L’électron</a></li><li><a href="atome-A.html#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a href="atome-B.html"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="atome-B.html#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="atome-B.html#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="atome-B.html#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="atome-B.html#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a href="atome-C.html"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="atome-C.html#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="atome-C.html#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="atome-C.html#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="atome-C.html#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a href="atome-D.html"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a aria-current="page" href="atome-E.html"><b>E</b> Le spin de l’électron</a><ol><li><a href="atome-E.html#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="atome-E.html#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="atome-E.html#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="atome-E.html#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="atome-E.html#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="atome-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="atome.html">7. La structure de l’atome</a></p>
+
+<h2 id="le-spin-de-lelectron"><span class="num">E</span>   <a id="x43-94000E"></a>Le spin de l’électron</h2>
+
+<details class="sous-section" open><summary><h4 id="notion-de-moment-magnetique"><span class="num">1</span>   <a id="x43-950001"></a>Notion de moment magnétique</h4></summary>
+<p>Le modèle de Bohr repose sur la quantification du moment cinétique orbital de l’électron, selon la règle <span class="m">\(L=n\hbar \)</span>. Or, une
+manière de révéler expérimentalement le moment cinétique d’une particule chargée est de la placer dans un
+champ magnétique. Classiquement, on sait que le champ magnétique ne peut pas modifier l’énergie d’une
+particule chargée, car il ne peut accomplir aucun travail, la force qu’il exerce sur cette particule étant toujours
+perpendiculaire à sa vitesse : <span class="m">\(\Fv = q\vv \pvec \Bv \)</span>. Par contre, il est d’expérience évident qu’un aimant peut exercer une force, et qu’un
+champ magnétique peut exercer une force sur un aimant. D’où vient cette apparente contradiction? Ampère
+croyait que les aimants sont en fait constitués de boucles de courant microscopiques, qu’on pourrait assimiler,
+dans une vision plus moderne, à des électrons en orbite autour du noyau. Ce mouvement orbital des
+électrons représente un courant électrique en boucle et donc crée un champ magnétique. L’électron en
+orbite se comporte donc comme un aimant microscopique et possède ce qu’on appelle un <em>moment
+magnétique</em>.
+</p><p><span class="marge">Moment magnétique</span>En électromagnétisme classique, le moment magnétique d’une boucle de courant <span class="m">\(I\)</span> entourant
+une aire <span class="m">\(A\)</span> est défini comme un vecteur dont la direction <span class="m">\(\nh \)</span> est perpendiculaire à la boucle (en suivant la
+règle de la main droite) et dont la grandeur est égale au produit de l’aire de la boucle et du courant :
+</p><div class="equation" id="eq-eq-momentmag"><a id="x43-95001r46"></a>\begin{equation} \mv = I A \nh \tag{7.46}\end{equation}</div>
+<p>Les unités du moment magnétique sont donc des <span class="m">\({\mathrm{A\,m^2}}\)</span>. Le moment magnétique représente la «force» ou l’«intensité»
+d’un aimant. Le fait capital est qu’un moment magnétique placé dans un champ magnétique uniforme <span class="m">\(\Bv \)</span> possède
+une énergie magnétique </p><div class="equation" id="eq-eq-energie_mB"><a id="x43-95002r47"></a>\begin{equation} E_M = -\mv \cdot \Bv \tag{7.47}\end{equation}</div>
+<p>qui dépend de son orientation par rapport au champ magnétique. Cette énergie est minimale quand le moment
+magnétique est orienté parallèlement au champ <span class="m">\(\Bv \)</span>. <span class="marge">Couple sur un moment magnétique</span>D’après les
+principes de la mécanique newtonienne, ceci cause un couple sur le moment magnétique, donné par
+</p><div class="equation"><a id="x43-95003r48"></a>\begin{equation} \Nv = \mv \pvec \Bv \tag{7.48}\end{equation}</div>
+<p><span class="marge">Force sur un aimant</span>De plus, le champ magnétique peut exercer une force sur un aimant s’il est variable dans
+l’espace, car l’expression <span class="m">\(-\mv \cdot \Bv \)</span> dépend alors de la position et se comporte comme une énergie potentielle, qui produit
+alors une force <span class="m">\(\Fv = \D (\mv \cdot \Bv )\)</span>.
+                                                                                         
+                                                                                         
+</p><p><span class="marge">Moment magnétique associé à un ensemble de particules</span>La définition plus fondamentale du moment magnétique
+s’exprime en fonction d’un ensemble de <span class="m">\(N\)</span> particules chargées en mouvement : </p><div class="equation" id="eq-eq-moment_mag2"><a id="x43-95004r49"></a>\begin{equation} \mv = \hff \sum _i q_i\rv _i\pvec \vv _i \tag{7.49}\end{equation}</div>
+<p>où <span class="m">\(q_i\)</span> est la charge de la particule n<span class="m">\(^{\rm \underline o}\)</span>  <span class="m">\(i\)</span>, <span class="m">\(\rv _i\)</span> sa position et <span class="m">\(\vv _i\)</span> sa vitesse.
+</p><p>Comment peut-on relier cette définition à celle donnée ci-dessus en fonction d’une boucle de courant?
+Considérons à cet effet une distribution de particules chargées, formant une espèce de collier, de <span class="m">\(N\)</span> particules de
+charge <span class="m">\(q\)</span> suivant une orbite de rayon <span class="m">\(r\)</span> et de période <span class="m">\(T\)</span>. Le courant associé est <span class="m">\(Nq/T\)</span> (la quantité de charge
+qui passe par un point donné du collier par unité de temps). L’aire de la boucle est <span class="m">\(\pi r^2\)</span> et la vitesse <span class="m">\(v\)</span>
+des charges est <span class="m">\(2\pi r/T\)</span>. La grandeur du moment magnétique associé est donc, selon la définition (<a href="#eq-eq-momentmag">7.46</a>),
+</p><div class="equation"><a id="x43-95005r50"></a>\begin{equation} |\mv | = \frac {Nq}{T}\pi r^2 = \hf Nq vr \tag{7.50}\end{equation}</div>
+<p>D’un autre côté, la définition (<a href="#eq-eq-moment_mag2">7.49</a>) donne le même résultat, considérant que la vitesse <span class="m">\(\vv _i\)</span> est perpendiculaire à <span class="m">\(\rv _i\)</span> et
+que la direction de <span class="m">\(\mv \)</span> est perpendiculaire au plan de l’orbite.
+</p><p>On peut comparer l’expression (<a href="#eq-eq-moment_mag2">7.49</a>) à celle du moment cinétique total du même ensemble de particules :
+</p><div class="equation"><a id="x43-95006r51"></a>\begin{equation} \Lv = \sum _i m_i\rv _i\pvec \vv _i~~, \tag{7.51}\end{equation}</div>
+<p>où on a remplacé la charge <span class="m">\(q_i\)</span> par la masse <span class="m">\(m_i\)</span> et omis le facteur <span class="m">\(\hff \)</span>. En somme, si toutes les particules du
+système sont identiques (ou à tout le moins ont le même rapport charge sur masse <span class="m">\(q/M\)</span>), on peut écrire
+</p><div class="equation"><a id="x43-95007r52"></a>\begin{equation} \mv = \frac {q}{2M}\Lv = \gamma \Lv \tag{7.52}\end{equation}</div>
+<p>où on a introduit le <em>facteur gyromagnétique </em><span class="m">\(\gamma \)</span>, propre à chaque particule.
+</p><p><span class="marge">Quantification du moment magnétique</span>Dans le modèle de Bohr-Sommerfeld, le moment magnétique d’un électron
+en orbite est donc quantifié comme suit : </p><div class="equation"><a id="x43-95008r53"></a>\begin{equation} |\mv | = \ell \mu _B \Quad \mu _B := \frac {e\hbar }{2m_e} \tag{7.53}\end{equation}</div>
+<p>où <span class="m">\(\mu _B\)</span> est appelé le <em>magnéton de Bohr </em>et <span class="m">\(\ell \)</span> est le nombre quantique orbital. En somme, le magnéton de Bohr <span class="m">\(\mu _B\)</span>
+est un «atome de moment magnétique», soit le plus petit moment magnétique possible d’origine
+électronique. Notons que si on avait affaire à une particule chargée plus massive, comme le proton, le
+moment magnétique élémentaire serait alors beaucoup plus petit, dans le même rapport que celui des
+masses.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="leffet-zeeman"><span class="num">2</span>   <a id="x43-960002"></a>L’effet Zeeman</h4></summary>
+<p>Faraday a longtemps tenté de détecter un quelconque effet du champ magnétique sur les propriétés de la matière,
+sans grand succès. En 1896, Pieter <span class="nom">Zeeman </span>(1865/1943) découvre un tel effet sur les raies spectrales : une raie
+spectrale donnée peut se séparer en sous-raies sous l’effet d’un champ magnétique, de manière proportionnelle au
+champ. Zeeman se voit attribuer le prix Nobel de physique en 1902 pour cette découverte. Dans le contexte du
+modèle de Bohr, cela signifie que l’énergie quantifiée de l’électron est affectée par le champ magnétique, ce qui est
+certainement en rapport avec la formule (<a href="#eq-eq-energie_mB">7.47</a>). L’interprétation dans le contexte du modèle de Bohr-Sommerfeld
+est la suivante : Si un champ magnétique <span class="m">\(B\zh \)</span> est appliqué dans la direction <span class="m">\(z\)</span>, alors on devra ajouter à l’énergie de
+                                                                                         
+                                                                                         
+l’électron une contribution proportionnelle à <span class="m">\(\Lv \cdot \Bv \)</span>, donc à <span class="m">\(L_z\)</span>, qui fera alors intervenir le nombre quantique magnétique <span class="m">\(m\)</span> :
+</p><div class="equation" id="eq-eq-Zeeman_normal"><a id="x43-96001r54"></a>\begin{equation} \Delta E_n = m\mu _B B \tag{7.54}\end{equation}</div>
+<p>(le signe <span class="m">\(-\)</span> de la formule (<a href="#eq-eq-energie_mB">7.47</a>) est compensé par le signe de la charge de l’électron (<span class="m">\(-e\)</span>)). Ainsi la séparation des
+niveaux d’énergie en sous-niveaux entraine une séparation des raies observées. On comprend maintenant
+pourquoi <span class="m">\(m\)</span> est appelé <em>nombre quantique magnétique</em>.
+</p>
+<figure class="cote" id="fig-7.13"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Zeeman.svg" alt="Figure 7.13 – Représentation schématique de la division des niveaux d’énergie dans l’effet Zeeman pour l’hydrogène. Les lignes pointillées indiquent l’évolution des niveaux d’énergie en fonction du champ magnétique. [source: wikimedia (adapté)]" loading="lazy" style="width:16.4em;aspect-ratio:792/612"><a id="x43-96002r13"></a>
+
+<figcaption><span class="fig-num"> Figure 7.13  –  </span><span class="content">Représentation  schématique  de  la  division  des  niveaux  d’énergie  dans  l’effet  Zeeman  pour  l’hydrogène.  Les  lignes
+ pointillées indiquent l’évolution des niveaux d’énergie en fonction du champ magnétique.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Zeeman_p_s_doublet.svg">wikimedia</a> (adapté)]</span>           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-spin-de-lelectron1"><span class="num">3</span>   <a id="x43-970003"></a>Le spin de l’électron</h4></summary>
+<p>Tout cela semble simple en principe. La réalité est plus complexe, car on distingue un effet Zeeman <em>normal</em>, pour
+lequel la formule simple (<a href="#eq-eq-Zeeman_normal">7.54</a>) fonctionne, d’un effet Zeeman <em>anormal</em>, qu’on ne comprend pas à l’époque. Comme
+<span class="m">\(2\ell +1\)</span> est nécessairement impair, un niveau donné devrait se séparer en un nombre impair de sous-niveaux. Mais dans
+plusieurs cas il se sépare en deux sous-niveaux (ou plus généralement, un nombre pair de sous-niveaux), comme si
+la possibilité <span class="m">\(m=0\)</span> n’existait pas. La solution à ce dilemme, quoique peu satisfaisante à l’époque de son introduction, fut
+proposée en 1924 par Wolfgang <span class="nom">Pauli </span>(1900/1958), alors professeur à Hambourg. Pauli proposa que l’électron
+possède un nombre quantique additionnel, qui peut prendre deux valeurs, et qui se comporte comme un
+moment cinétique dans l’effet Zeeman. Une idée semblable fut proposée par George <span class="nom">Uhlenbeck</span>
+(1900/1988) et Samuel <span class="nom">Goudsmit </span>(1902/1978) à l’Université de Leyde, en attribuant à l’électron un moment
+cinétique intrinsèque (ou <em>spin</em>). Ce moment cinétique intrinsèque devait aussi être quantifié, mais
+différemment : sa valeur devait être <span class="m">\(s=\hff \hbar \)</span> (un demi quantum) et donc ses deux projections le long de
+l’axe <span class="m">\(z\)</span> seraient <span class="m">\(s_z = \pm \hff \hbar \)</span>. En contrepartie, pour expliquer l’effet Zeeman anormal, le facteur gyromagnétique
+associé au spin devait être deux fois plus grand que pour le moment cinétique orbital de l’électron :
+</p><div class="equation" id="eq-eq-gfactor1"><a id="x43-97001r55"></a>\begin{equation} \mv = -\frac {e}{m_e}\Sv \mtext {ou encore} \gamma = \frac {2\mu _B}\hbar = g\frac {\mu _B}\hbar \tag{7.55}\end{equation}</div>
+<p>où on a introduit le facteur <span class="m">\(g\)</span>, ou <em>facteur de Landé</em>, qui vaut <span class="m">\(2\)</span> pour l’électron.
+</p><p>L’introduction du spin pouvait maintenant à peu près expliquer l’effet Zeeman, normal et anormal, mais
+demeurait mystérieuse :
+     </p><ol><li>Si l’électron possède un moment cinétique intrinsèque, c’est donc qu’il a une taille finie et qu’il
+     tourne sur lui-même. C’est du moins la vision classique que ce concept de spin impose. Mais alors
+     est-il composé d’éléments encore plus petits?
+     </li><li>Dans ce cas, et étant donné la très petite taille de l’électron, on est forcé de conclure que l’électron
+     tourne sur lui-même à une vitesse supérieure à celle de la lumière à sa surface.</li></ol>
+<p>On comprend maintenant que le spin est une propriété intrinsèque de l’électron, qui existe même si ce dernier est
+parfaitement ponctuel. C’est Paul <span class="nom">Dirac </span>qui en donnera une explication satisfaisante (voir section
+<a href="quantique-E.html#lequation-de-dirac">9.E</a>).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="atome-a-plusieurs-electrons"><span class="num">4</span>   <a id="x43-980004"></a>Atome à plusieurs électrons</h4></summary>
+<p>Bohr tenta aussi d’expliquer la structure des atomes au-delà de l’élément hydrogène. La théorie de
+Bohr-Sommerfeld est malheureusement en échec pour décrire correctement les niveaux d’énergie de ces atomes.
+En fait, l’interaction coulombienne entre les électrons complique considérablement la question et le problème est
+insoluble classiquement. Quoiqu’il soit plus facile à traiter dans la nouvelle mécanique quantique (post 1925), il
+                                                                                         
+                                                                                         
+demeure quand même très difficile.
+</p><p>Par contre, l’introduction du spin de l’électron permet de mieux comprendre la structure des atomes comportant
+plus d’un électron, à condition de lui adjoindre encore une autre règle, également proposée par Pauli, le <em>principe
+d’exclusion </em>:
+     </p><blockquote class="quote">
+     <p>Dans un atome à plusieurs électrons, au plus un électron peut occuper un état quantifié, tout
+     en tenant compte du fait que deux valeurs différentes du spin définissent deux états différents.</p></blockquote>
+<p>C’est pour ce principe que Pauli reçut le prix Nobel de physique en 1945.
+</p><p>Ainsi, même si on ne peut pas calculer précisément les niveaux d’énergie des atomes à plusieurs électrons, on
+suppose qu’ils suivent le même modèle général que l’atome d’hydrogène, à savoir que le moment cinétique est
+quantifié et que les nombres quantiques principal, orbital et magnétique (auquel on ajoute le spin) peuvent encore
+étiqueter les différents états. En particulier, en raison de l’existence du spin, le nombre d’états associé à
+une valeur <span class="m">\(n\)</span> du nombre quantique principal est <span class="m">\(2n^2\)</span> au lieu de <span class="m">\(n^2\)</span>. Dans ce contexte, la notion de <em>couche
+électronique </em>apparait. La première couche correspond au niveau <span class="m">\(n=1\)</span>, qui comporte maintenant <span class="m">\(2n^2 = 2\)</span> états. La
+deuxième couche correspond à <span class="m">\(n=2\)</span> et comporte <span class="m">\(2n^2 = 8\)</span> états. On parvient alors à expliquer partiellement la
+structure du tableau périodique. Nous n’insisterons pas sur ce point, quoiqu’il soit très important,
+parce que (i) ces notions sont abondamment décrites dans le cours de chimie générale du niveau
+collégial et (ii) la réalité est en fait plus complexe et ne peut pas être expliquée de manière satisfaisante
+dans le contexte de la théorie de Bohr-Sommerfeld. La nouvelle mécanique quantique (post 1925) est
+requise.
+</p><p>Notons cependant que le moment cinétique de l’atome est alors la somme des moments cinétiques des différents
+électrons. Comme les électrons d’une couche prennent toutes les valeurs possibles de <span class="m">\(m\)</span> et du spin, le moment
+cinétique net est nul. On peut donc avoir des atomes à plusieurs électrons ne possédant, par exemple,
+qu’un seul électron sur une couche supérieure (les éléments alcalins) et qui se comportent d’une
+manière assez voisine d’un atome d’hydrogène. La théorie de Bohr-Sommerfeld peut alors trouver
+un champ d’application un peu plus large que celui d’expliquer seulement la structure de l’atome
+d’hydrogène.
+</p>
+<figure class="cote" id="fig-7.14"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Stern-Gerlach.svg" alt="Figure 7.14 – Schéma de l’expérience de Stern et Gerlach." loading="lazy" style="width:24.6em;aspect-ratio:271/184"><a id="x43-98001r14"></a>
+
+<figcaption><span class="fig-num"> Figure 7.14 – </span><span class="content">Schéma de l’expérience de Stern et Gerlach.                                                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="lexperience-de-stern-et-gerlach"><span class="num">5</span>   <a id="x43-990005"></a>L’expérience de Stern et Gerlach</h4></summary>
+<p>Terminons cette section en décrivant une expérience capitale, conçue par Otto <span class="nom">Stern </span>(1888/1969) en 1921 et
+réalisée en 1922 par Walther <span class="nom">Gerlach </span>(1889/1979). Stern perfectionna la technique des faisceaux moléculaires,
+grâce à laquelle un faisceau mono-énergétique de molécules ou d’atomes peut être construit dans une enceinte
+sous vide. Ce faisceau peut être soumis à un gradient de champ magnétique dans cette enceinte
+(fig. <a href="#fig-7.14">7.14</a>).<span class="footnote-mark"><a href="#fn6x12" id="fn6x12-bk"><sup class="textsuperscript">6</sup></a></span><a id="x43-99001f6"></a>
+Si l’atome possède un moment cinétique, par exemple celui associé à un seul électron dans un niveau <span class="m">\(\ell =0\)</span>, alors ce
+moment cinétique se comporte comme un spin et mène à deux valeurs de la projection en <span class="m">\(z\)</span> du moment
+cinétique total. Il possède donc un moment magnétique qui lui aussi ne peut prendre que deux valeurs
+quantifiées.
+</p>
+<figure class="cote" id="fig-7.15"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Stern-Gerlach_photo.jpg" alt="Figure 7.15 – Photo (carte postale) du résultat original de l’expérience de Stern &amp; Gerlach. [source: Archive Niels Bohr, Copenhague.]" loading="lazy" style="width:21.8em;aspect-ratio:400/264"><a id="x43-99003r15"></a>
+
+<figcaption><span class="fig-num"> Figure 7.15 – </span><span class="content">Photo (carte postale) du résultat original de l’expérience de Stern &amp; Gerlach.  <span class="source">[source: Archive Niels Bohr, Copenhague.]</span> </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Or, en passant au travers de l’aimant, l’atome, quoique neutre, subira une force magnétique proportionnelle au
+gradient du champ magnétique. En effet, puisque l’énergie de l’atome dans ce champ est donnée par <span class="m">\(V(\rv ) = -\mv \cdot \Bv (\rv )\)</span> et que
+<span class="m">\(\Bv \)</span> dépend de la position, une force <span class="m">\(\Fv = -\grad V(\rv )\)</span> sera ressentie par l’atome. Essentiellement, l’atome sera attiré
+dans la direction qui diminue son énergie magnétique. Si son moment magnétique est quantifié
+dans la direction de <span class="m">\(\Bv \)</span>, cela entraine qu’il sera attiré vers la région de plus fort champ, alors que si son
+moment magnétique est quantifié dans la direction opposée, il sera attiré vers la région de plus faible
+champ.
+</p><p>En détectant l’impact des atomes sur une émulsion photographique, Gerlach a pu constater la quantification
+spatiale : la plaque montrait deux taches distinctes, correspondant à deux états quantifiés nettement séparés, alors
+que le résultat classique attendu serait une seule tache diffuse s’échelonnant entre les deux valeurs réellement
+mesurées (fig. <a href="#fig-7.15">7.15</a>). Cette expérience démontre donc l’existence de la quantification spatiale et du spin, par des
+moyens autres que spectroscopiques.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>Trois découvertes de la fin du XIXe siècle ouvrent la voie à l’étude de la structure atomique : les
+     rayons X, l’électron et la radioactivité.
+     </li><li>L’expérience de Geiger et Marsden – la diffusion de particules <span class="m">\(\alpha \)</span> à grand angle par une mince feuille
+     d’or – élimine le modèle du «plum pudding» au profit du <em>modèle nucléaire </em>: la charge positive et
+     presque toute la masse de l’atome sont concentrées dans un noyau minuscule.
+     </li><li>Les   expériences   de   diffusion   s’analysent   au   moyen   de   la   <em>section   efficace</em>,   dont   la   forme
+     différentielle (<a href="atome-B.html#eq-eq-section_differentielle">7.15</a>) relie l’angle de diffusion au paramètre d’impact. Pour une force coulombienne,
+     on obtient la formule de Rutherford (<a href="atome-B.html#eq-eq-Rutherford">7.11</a>).
+     </li><li>Le modèle nucléaire est classiquement instable : un électron en orbite rayonne et devrait s’écraser
+     sur le noyau. Bohr postule donc des orbites stationnaires, une condition de quantification (<a href="atome-C.html#eq-quantif-Bohr2">7.27</a>) et
+     l’émission d’un photon lors d’un saut entre niveaux; il obtient ainsi le spectre (<a href="atome-C.html#eq-eq-spectreBohr">7.30</a>) et retrouve la
+     constante de Rydberg. L’expérience de Franck et Hertz confirme directement l’existence de niveaux
+     discrets.
+     </li><li>La règle de quantification de Bohr-Sommerfeld (<a href="atome-C.html#eq-quantif-Bohr">7.26</a>) généralise cette condition, étend le modèle aux
+     orbites elliptiques et introduit les nombres quantiques principal et orbital, ainsi que la quantification
+     spatiale.
+     </li><li>Un électron en orbite porte un moment magnétique (<a href="#eq-eq-momentmag">7.46</a>) dont l’énergie dans un champ (<a href="#eq-eq-energie_mB">7.47</a>)
+     sépare  les  niveaux  :  c’est  l’effet  Zeeman  normal (<a href="#eq-eq-Zeeman_normal">7.54</a>).  Les  anomalies  observées,  l’expérience
+     de  Stern  et  Gerlach  et  la  structure  des  atomes  à  plusieurs  électrons  exigent  une  propriété
+     supplémentaire, le <em>spin</em>, dont le rapport gyromagnétique (<a href="#eq-eq-gfactor1">7.55</a>) est le double de celui du moment
+                                                                                         
+                                                                                         
+     orbital.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x43-99002x5"></a><span class="note-num"><a href="#fn6x12-bk" id="fn6x12">6.</a></span>Voir à cet effet cette <a href="https://www.youtube.com/watch?v=BDAzFIJu9_E">vidéo</a>.</p></aside> 
+                                                                      </div> 
+<a id="tailtse33.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="atome-D.html">← Théorie de Bohr-Sommerfeld</a><a class="apres" href="atome-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

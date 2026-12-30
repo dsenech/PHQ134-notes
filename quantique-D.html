@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.D États à plusieurs particules, bosons et fermions – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a aria-current="page" href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="etats-a-plusieurs-particules-bosons-et-fermions"><span class="num">D</span>   <a id="x54-132000D"></a>États à plusieurs particules, bosons et fermions</h2>
+<p>Revenons au principe de Pauli. Si ce principe paraissait arbitraire ou incompréhensible dans le cadre de
+la théorie de Bohr-Sommerfeld, il prend un sens beaucoup plus clair dans la nouvelle mécanique
+quantique. Il doit être placé dans le contexte plus général des <em>particules identiques</em>, ou <em>particules
+indiscernables</em>.
+
+</p>
+<details class="sous-section" open><summary><h4 id="lespace-des-configurations"><span class="num">1</span>   <a id="x54-1330001"></a>L’espace des configurations</h4></summary>
+<p>Une différence importante entre la conception initiale de de Broglie de l’onde de matière et celle de
+Schrödinger est que de Broglie concevait l’onde comme se propageant dans l’espace physique, de
+sorte que les ondes de deux particules différentes pourraient se combiner, se superposer. Par contre,
+Schrödinger conçoit – correctement – que l’onde se propage dans l’<em>espace de configuration</em>, c’est-à-dire un
+espace de plus grande dimension repéré par les coordonnées de toutes les particules du système. Par
+exemple, en considérant le mouvement de deux particules de positions <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span>, l’espace de configuration est
+repéré par 6 variables, soit les trois coordonnées cartésiennes de la première particule et les trois
+coordonnées cartésiennes de la seconde particule. La fonction d’onde du système composé de ces
+deux particules dépend donc de 6 coordonnées et non de trois : <span class="m">\(\psi (\rv _1, \rv _2)\)</span>. Ainsi, la variation de <span class="m">\(\psi \)</span> en fonction
+de <span class="m">\(\rv _1\)</span> ne peut pas interférer avec sa variation en fonction de <span class="m">\(\rv _2\)</span>. Le module carré <span class="m">\(|\psi (\rv _1,\rv _2)|^2\)</span> représente alors une
+densité de probabilité conjointe pour que les deux particules soient respectivement situées à <span class="m">\(\rv _1\)</span> et
+<span class="m">\(\rv _2\)</span>.
+</p><p>Par exemple, selon la conception initiale de de Broglie, la fonction d’onde de deux particules de vecteurs d’onde <span class="m">\(\kv _1\)</span> et
+<span class="m">\(\kv _2\)</span> serait </p><div class="equation"><a id="x54-133001r68"></a>\begin{equation} \psi (\rv ) = A\er ^{i\kv _1\cdot \rv } + B\er ^{i\kv _2\cdot \rv } ~~, \tag{9.68}\end{equation}</div>
+<p>où <span class="m">\(A,B\)</span> sont des constantes, alors que selon Schrödinger, cette fonction d’onde est plutôt </p><div class="equation"><a id="x54-133002r69"></a>\begin{equation} \psi (\rv _1,\rv _2) = A \er ^{i\kv _1\cdot \rv _1} \er ^{i\kv _2\cdot \rv _2} ~~. \tag{9.69}\end{equation}</div>
+<p>Plus généralement, la fonction d’onde décrivant un système de <span class="m">\(N\)</span> particules serait fonction de <span class="m">\(3N\)</span> variables. Cet objet
+devient donc de plus en plus complexe au fur et à mesure que le système physique considéré comporte plus de
+particules. Fort heureusement, on peut généralement supposer que la fonction d’onde de particules qui
+n’interagissent pas entre elles est simplement le produit des fonctions d’ondes séparées. Ainsi, si deux particules
+dont les positions sont notées <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span> ne sont pas en interaction, on peut supposer que la fonction d’onde de
+l’ensemble est un produit </p><div class="equation"><a id="x54-133003r70"></a>\begin{equation} \psi (\rv _1, \rv _2) = \psi _1(\rv _1)\psi _2(\rv _2)~~. \tag{9.70}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p><span class="marge">Séparation des variables</span>Nous allons maintenant démontrer que la fonction d’onde d’un système de deux
+particules qui n’interagissent pas entre elles peut être écrite comme le produit de deux fonctions d’ondes séparées,
+une pour chaque particule. Soit <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span> les vecteurs position des deux particules. La fonction d’onde de l’ensemble
+dépend de ces deux positions et du temps : <span class="m">\(\psi (\rv _1,\rv _2,t)\)</span>. En général, l’énergie potentielle ressentie par ces deux particules
+prend la forme suivante : </p><div class="equation"><a id="x54-133004r71"></a>\begin{equation} V(\rv _1,\rv _2) = V_1(\rv _1) + V_2(\rv _2) + U(\rv _1-\rv _2)~~, \tag{9.71}\end{equation}</div>
+<p>où <span class="m">\(V_1(\rv _1)\)</span> est l’énergie potentielle ressentie par la première particule et causée par des objets externes au système étudié
+(par exemple, un champ électrique provenant d’une source autre que la deuxième particule), <span class="m">\(V_2(\rv _2)\)</span> est l’équivalent
+pour la deuxième particule, et <span class="m">\(U(\rv _1-\rv _2)\)</span> est l’énergie potentielle d’interaction entre les deux particules. Par
+exemple, si les deux particules ont des charges électriques <span class="m">\(q_1\)</span> et <span class="m">\(q_2\)</span>, cette interaction serait tirée de la loi
+de Coulomb : <span class="m">\(U(\rv _1-\rv _2) = q_1q_2/(4\pi \eps _0|\rv _1-\rv _2|)\)</span>. L’équation de Schrödinger s’écrit donc ainsi pour ce système de deux particules :
+</p><div class="equation"><a id="x54-133005r72"></a>\begin{equation} -\frac {\hbar ^2}{2m_1}\laplace 1 \psi -\frac {\hbar ^2}{2m_2}\laplace 2 \psi + \left [V_1(\rv _1) + V_2(\rv _2) + U(\rv _1-\rv _2)\right ]\psi = i\hbar \pdel {\psi }t ~~, \tag{9.72}\end{equation}</div>
+<p>où <span class="m">\(\laplace 1\)</span> et <span class="m">\(\laplace 2\)</span> sont les laplaciens pour les coordonnées <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span>, respectivement : </p><div class="equation"><a id="x54-133006r73"></a>\begin{equation} \laplace 1 = \pdel {^2}{x_1^2}+\pdel {^2}{y_1^2}+\pdel {^2}{z_1^2} \Quad \laplace 2 = \pdel {^2}{x_2^2}+\pdel {^2}{y_2^2}+\pdel {^2}{z_2^2}~~. \tag{9.73}\end{equation}</div>
+<p>Supposons maintenant que <span class="m">\(U=0\)</span>, c’est-à-dire que les deux particules n’interagissent pas. Nous allons poser une
+solution de la forme </p><div class="equation" id="eq-eq-nonintrique"><a id="x54-133007r74"></a>\begin{equation} \psi (\rv _1,\rv _2,t)=\psi _1(\rv _1,t)\psi _2(\rv _2,t) \tag{9.74}\end{equation}</div>
+<p>où chacun des facteurs ne dépend que d’une position. Nous allons montrer que chacun des facteurs <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> obéit à son
+équation de Schrödinger particulière. En substituant ce produit dans l’équation de Schrödinger ci-dessus, on
+trouve </p><div class="equation"><a id="x54-133008r75"></a>\begin{equation} -\psi _2\left [\frac {\hbar ^2}{2m_1}\laplace 1 \psi _1\right ] - \psi _1\left [\frac {\hbar ^2}{2m_2}\laplace 2 \psi _2\right ] + \psi _1\psi _2\left [V_1(\rv _1) + V_2(\rv _2)\right ] = i\hbar \left [\psi _2\pdel {\psi _1}{t} + \psi _1\pdel {\psi _2}{t}\right ] ~~. \tag{9.75}\end{equation}</div>
+<p>Divisons cette équation par <span class="m">\(\psi _1\psi _2\)</span> : </p><div class="equation"><a id="x54-133009r76"></a>\begin{equation} {\color {red}\frac 1{\psi _1}\left [-\frac {\hbar ^2}{2m_1}\laplace 1 \psi _1\right ]} +{\color {blue}\frac 1{\psi _2}\left [-\frac {\hbar ^2}{2m_2}\laplace 2 \psi _2\right ]} + {\color {red}V_1(\rv _1)} + {\color {blue}V_2(\rv _2)} = {\color {red}\frac {i\hbar }{\psi _1} \pdel {\psi _1}{t}} + {\color {blue}\frac {i\hbar }{\psi _2} \pdel {\psi _2}{t}} ~~. \tag{9.76}\end{equation}</div>
+<p>Cette équation comporte des termes qui ne dépendent pas de <span class="m">\(\rv _2\)</span> (en rouge) et des termes qui ne dépendent pas de <span class="m">\(\rv _1\)</span>
+(en bleu). Pour que l’équation soit valable pour toutes les valeurs possibles de <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span> séparément, il faut donc que les
+deux équations suivantes soient respectées : </p><div class="equation"><a id="x54-133010r77"></a>\begin{equation} -\frac 1{\psi _1}\frac {\hbar ^2}{2m_1}\laplace 1 \psi _1 + V_1(\rv _1) = \frac {i\hbar }{\psi _1} \pdel {\psi _1}{t} \Quad -\frac 1{\psi _2}\frac {\hbar ^2}{2m_2}\laplace 2 \psi _2 + V_2(\rv _2) = \frac {i\hbar }{\psi _2} \pdel {\psi _2}{t} \tag{9.77}\end{equation}</div>
+<p>ou encore </p><div class="equation"><a id="x54-133011r78"></a>\begin{equation} -\frac {\hbar ^2}{2m_1}\laplace 1 \psi _1 + V_1(\rv _1)\psi _1 = i\hbar \pdel {\psi _1}{t} \Quad -\frac {\hbar ^2}{2m_2}\laplace 2 \psi _2 + V_2(\rv _2)\psi _2 = i\hbar \pdel {\psi _2}{t} ~~, \tag{9.78}\end{equation}</div>
+<p>soit deux équations de Schrödinger indépendantes, associées chacune à une seule particule. Cela démontre donc
+notre point, à savoir qu’une solution ayant la forme d’un produit (<a href="#eq-eq-nonintrique">9.74</a>) est une solution à l’équation de
+Schrödinger.
+</p><p><span class="marge">intrication quantique</span>Or l’équation de Schrödinger est linéaire. Une solution de la forme (<a href="#eq-eq-nonintrique">9.74</a>) n’est pas la solution
+la plus générale. On devrait aussi considérer des solutions qui sont des combinaisons linéaires de tels produits :
+</p><div class="equation"><a id="x54-133012r79"></a>\begin{equation} \psi (\rv _1,\rv _2,t)=\psi _1(\rv _1,t)\psi _2(\rv _2,t) + \psi '_1(\rv _1,t)\psi '_2(\rv _2,t) + \cdots \tag{9.79}\end{equation}</div>
+<p>Si l’état d’un système à deux particules nécessite d’être écrit comme une superposition de plus d’un produit
+de la forme (<a href="#eq-eq-nonintrique">9.74</a>), comme ci-dessus, alors on dit que les deux particules sont <em>intriquées </em>(ou encore
+<em>enchevêtrées</em>).
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="le-probleme-a-deux-corps-dans-latome-dhydrogene"><span class="num">2</span>   <a id="x54-1340002"></a>Le problème à deux corps dans l’atome d’hydrogène</h4></summary>
+<p>Un exemple important de ce qui précède est celui de deux particules en interaction mutuelle via une force
+centrale, comme le proton et l’électron dans l’atome d’hydrogène. Soit <span class="m">\(\rv _p\)</span> et <span class="m">\(\rv _e\)</span> les positions respectives du proton
+et de l’électron, alors on peut définir la position du centre de masse <span class="m">\(\Rv \)</span> et la position relative <span class="m">\(\rv \)</span> ainsi :
+</p><div class="equation"><a id="x54-134001r80"></a>\begin{equation} \Rv = \frac {m_p\rv _p + m_e\rv _e}{m_p + m_e} \Quad \rv = \rv _e-\rv _p \tag{9.80}\end{equation}</div>
+<p>où <span class="m">\(m_p\)</span> et <span class="m">\(m_e\)</span> sont les masses du proton et de l’électron. On définit de même la vitesse <span class="m">\(\Vv \)</span> du centre de masse et la vitesse
+relative <span class="m">\(\vv \)</span> des deux particules : </p><div class="equation"><a id="x54-134002r81"></a>\begin{equation} \Vv = \frac {m_p\vv _p + m_e\vv _e}{m_p + m_e} \Quad \vv = \vv _e-\vv _p~~. \tag{9.81}\end{equation}</div>
+<p>On montre alors sans peine que l’énergie cinétique se sépare ainsi : </p><div class="equation"><a id="x54-134003r82"></a>\begin{equation} T = \hff M \Vv ^2 + \hff \mu \vv ^2 \Quad M := m_p+m_e \quad ,\quad \frac 1\mu = \frac 1{m_e} + \frac 1{m_p} \tag{9.82}\end{equation}</div>
+<p>où nous avons introduit la masse totale <span class="m">\(M\)</span> des deux particules, ainsi que la <em>masse réduite </em><span class="m">\(\mu \)</span>.
+</p><p>Vérifions cette assertion : </p><div class="equation"><a id="x54-134004r83"></a>\begin{align} \hff M \Vv ^2 + \hff \mu \vv ^2 &amp;= \hff (m_e+m_p)\frac {(m_e\vv _e + m_p\vv _p)^2}{(m_e+m_p)^2} + \hff \frac {m_e m_p}{m_e+m_p}(\vv _e-\vv _p)^2 \notag \\ &amp;= \hff \frac 1{m_e+m_p}\left ( m_e^2\vv _e^2 + m_p^2\vv _p^2 + 2m_em_p\vv _e\cdot \vv _p \right ) + \hff \frac {m_em_p}{m_e+m_p}\left [ \vv _e^2 + \vv _p^2 -2\vv _e\cdot \vv _p \right ] \notag \\ &amp;= \hff \frac 1{m_e+m_p}\left ( m_e(m_e+m_p)\vv _e^2 + m_p(m_e+m_p)\vv _p^2 \right ) \notag \\ &amp;= \hff m_e\vv _e^2 + \hff m_p\vv _p^2 ~~. \tag{9.83}\end{align}</div>
+<p>De plus, l’énergie potentielle d’interaction entre les deux particules ne dépend que de la distance <span class="m">\(r=|\rv |\)</span> entre les deux,
+et non de la position du centre de masse. Dans ce système, l’énergie totale est donc la somme de deux termes
+distincts : </p><div class="equation"><a id="x54-134005r84"></a>\begin{equation} E = \hff M \Vv ^2 + \left ( \hff \mu \vv ^2 - \eeqp \frac 1r\right )~~. \tag{9.84}\end{equation}</div>
+<p>Le premier terme ne dépend que du mouvement du centre de masse, alors que le deuxième ne dépend que du
+mouvement relatif.
+</p><p>En fonction des coordonnées des deux particules, l’équation de Schrödinger est </p><div class="equation"><a id="x54-134006r85"></a>\begin{equation} -\frac {\hbar ^2}{2m_e}\laplace {\rv _e} \psi -\frac {\hbar ^2}{2m_p}\laplace {\rv _p} \psi -\eeqp \frac 1{|\rv _e-\rv _p|}\psi = E\psi \tag{9.85}\end{equation}</div>
+<p>Si on récrit cette équation en fonction de <span class="m">\(\Rv \)</span> et de <span class="m">\(\rv \)</span>, on trouve plutôt </p><div class="equation"><a id="x54-134007r86"></a>\begin{equation} -\frac {\hbar ^2}{2M}\laplace {\Rv } \psi -\frac {\hbar ^2}{2\mu }\laplace {\rv } \psi -\eeqp \frac 1{|\rv |}\psi = E\psi \tag{9.86}\end{equation}</div>
+<p>Il est alors naturel de supposer, dans ce contexte, une <em>séparation des variables</em>, c’est-à-dire que <span class="m">\(\psi (\rv ,\Rv )\)</span> est le produit de
+deux fonctions, dépendant respectivement de <span class="m">\(\rv \)</span> et de <span class="m">\(\Rv \)</span> : </p><div class="equation"><a id="x54-134008r87"></a>\begin{equation} \psi (\rv , \Rv ) = \Psi (\Rv )\psi (\rv )~~. \tag{9.87}\end{equation}</div>
+<p>En substituant ce produit dans l’équation qui précède, on trouve </p><div class="equation"><a id="x54-134009r88"></a>\begin{equation} \psi (\rv ) \left [-\frac {\hbar ^2}{2M}\laplace {\Rv } \Psi (\Rv )\right ] + \Psi (\Rv )\left [-\frac {\hbar ^2}{2\mu }\laplace {\rv } \psi -\eeqp \frac 1{|\rv |}\right ]\psi (\rv ) = E\psi (\rv )\Psi (\Rv ) \tag{9.88}\end{equation}</div>
+<p>En divisant par <span class="m">\(\psi (\rv )\Psi (\Rv )\)</span>, on obtient </p><div class="equation"><a id="x54-134010r89"></a>\begin{equation} \frac 1{\Psi (\Rv )} \left [-\frac {\hbar ^2}{2M}\laplace {\Rv } \Psi (\Rv )\right ] + \frac 1{\psi (\rv )}\left [-\frac {\hbar ^2}{2\mu }\laplace {\rv } \psi -\eeqp \frac 1{|\rv |}\right ]\psi (\rv ) = E \tag{9.89}\end{equation}</div>
+<p>Le premier terme de cette équation ne dépend pas de <span class="m">\(\rv \)</span>; le deuxième ne dépend pas de <span class="m">\(\Rv \)</span>. Pourtant la somme
+des deux est une constante. C’est donc que chacun des deux termes doit être constant séparément :
+</p><div class="equation"><a id="x54-134011r90"></a>\begin{equation} -\frac {\hbar ^2}{2M}\laplace {\Rv } \Psi (\Rv ) = E_1\Psi (\Rv ) \Quad -\frac {\hbar ^2}{2\mu }\laplace {\rv } \psi -\eeqp \frac 1{|\rv |}\psi = E_2\psi (\rv ) \tag{9.90}\end{equation}</div>
+<p>alors que l’énergie <span class="m">\(E\)</span> est la somme <span class="m">\(E_1+E_2\)</span>. Le problème est donc réduit à la solution de deux équations de Schrödinger
+séparées.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="particules-identiques"><span class="num">3</span>   <a id="x54-1350003"></a>Particules identiques</h4></summary>
+<p>Un concept central de la mécanique quantique, comme de la mécanique statistique, est celui de <em>particules
+indiscernables</em>. Deux particules sont indiscernables si elles ont les mêmes propriétés et qu’aucune expérience,
+aussi sophistiquée soit-elle, ne peut les distinguer. Par exemple, deux électrons, ou encore deux protons, ou même
+deux atomes d’hydrogène, s’ils sont dans le même état.
+</p><p>Supposons que deux particules de même type, par exemple deux particules alpha, entrent en collision l’une avec
+l’autre et considérons cette collision dans le référentiel du centre de masse des deux particules (voir fig. <a href="#fig-9.5">9.5</a>). Dans
+ce référentiel, les deux particules émergent de la collision à des angles <span class="m">\(\t \)</span> et <span class="m">\(\t -\pi \)</span>, mais on ne peut dire laquelle émerge
+en haut et laquelle émerge en bas, car on ne peut pas vraiment les suivre à la trace pendant le processus de
+collision, étant donné que la trajectoire n’est pas un concept bien défini en mécanique quantique.
+De toute manière, du point de vue de l’observateur, cela ne fait aucune différence, puisqu’il n’y a
+aucune manière de distinguer les deux situations. C’est donc qu’il n’y a qu’une seule situation : une
+paire de particules identiques entrent en collision, et une paire émerge de la collision à des angles <span class="m">\(\t \)</span> et
+<span class="m">\(\t -\pi \)</span>.
+</p>
+<figure class="cote" id="fig-9.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/indiscernables.svg" alt="Figure 9.5 – Deux particules de même type (A et B) entrent en collision. On ne peut dire si la particule A est déviée d’un angle \(\t \) ou d’un angle \(\t -\pi \)." loading="lazy" style="width:21.6em;aspect-ratio:250.64/135.41"><a id="x54-135001r5"></a>
+
+<figcaption><span class="fig-num"> Figure 9.5 – </span><span class="content">Deux particules de même type (A et B) entrent en collision. On ne peut dire si la particule A est déviée d’un angle <span class="m">\(\t \) </span>ou d’un
+ angle <span class="m">\(\t -\pi \)</span>.                                                                                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le même problème se pose si on considère deux particules indiscernables dans un puits de potentiel et qu’on
+étudie les états quantifiés. L’équation de Schrödinger dans ce cas est </p><div class="equation"><a id="x54-135002r91"></a>\begin{equation} -\frac {\hbar ^2}{2m}\left [ \laplace {\rv _1}\psi (\rv _1,\rv _2) + \laplace {\rv _2}\psi (\rv _1,\rv _2)\right ] + \left [V(\rv _1)+V(\rv _2)\right ]\psi (\rv _1,\rv _2) = E\psi (\rv _1,\rv _2) \tag{9.91}\end{equation}</div>
+<p>Cette équation serait exactement la même si on échangeait les deux arguments de <span class="m">\(\psi \)</span>. Autrement dit, si <span class="m">\(\psi (\rv _1,\rv _2)\)</span> est une
+solution à cette équation, alors <span class="m">\(\psi (\rv _2,\rv _1)\)</span> sera aussi une solution, échanger les deux positions dans les opérations
+différentielles qui précèdent ou dans le potentiel <span class="m">\(V\)</span> ne fait aucune différence.
+</p><p>Notons que ce résultat reste valable si on suppose en outre que les deux particules interagissent via une énergie
+potentielle <span class="m">\(U(|\rv _1-\rv _2|)\)</span> qui ne dépend que de la distance entre les deux particules, car cela ne ferait qu’ajouter un terme <span class="m">\(U(|\rv _1-\rv _2|)\psi (\rv _1,\rv _2)\)</span> à
+l’équation de Schrödinger et l’énergie d’interaction <span class="m">\(U\)</span> est la même si on échange les coordonnées des deux
+particules.
+</p><p><span class="marge">Fermions et bosons</span>Comme il est impossible de distinguer l’état défini par <span class="m">\(\psi (\rv _1, \rv _2)\)</span> de celui défini par <span class="m">\(\psi (\rv _2,\rv _1)\)</span>, ces deux états
+doivent mener à la même distribution de probabilité, soit <span class="m">\(|\psi (\rv _1, \rv _2)|^2 =|\psi (\rv _2, \rv _1)|^2\)</span>. Cela nous laisse deux possibilités : soit
+que <span class="m">\(\psi (\rv _2, \rv _1) = \psi (\rv _1, \rv _2)\)</span>, soit que <span class="m">\(\psi (\rv _2, \rv _1) = -\psi (\rv _1, \rv _2)\)</span>. Autrement dit, la fonction d’onde est soit paire (symétrique) quand on échange les
+coordonnées des deux particules, soit elle est impaire (antisymétrique). Seules ces deux possibilités
+existent car on devrait retrouver la fonction d’onde originale quand on procède à deux échanges
+successifs.<span class="footnote-mark"><a href="#fn6x14" id="fn6x14-bk"><sup class="textsuperscript">6</sup></a></span><a id="x54-135003f6"></a>
+Les particules qui possèdent une fonction d’onde paire lors de l’échange sont appelées <em>bosons</em>, alors que les
+particules qui ont une fonction impaire sont appelées <em>fermions</em>.
+</p><p><span class="marge">Cas de N particules</span>Si on a maintenant affaire à <span class="m">\(N\)</span> particules indiscernables au lieu de 2, alors on doit plutôt
+considérer des <em>permutations </em>générales des <span class="m">\(N\)</span> coordonnées. Il y a <span class="m">\(N!\)</span> permutations possibles. Mais on montre que toute
+permutation de <span class="m">\(N\)</span> éléments peut être vue comme une succession d’un certain nombre de <em>transpositions</em>, c’est-à-dire
+d’échanges par paires. Chaque permutation est représentée soit par un nombre pair de transpositions, soit par un
+nombre impair. Il y a donc des permutations paires et des permutations impaires. Si on note par <span class="m">\(p\)</span> une permutation
+et par <span class="m">\(p(i)\)</span> l’effet de la permutation sur un entier <span class="m">\(i\)</span> compris de 1 à <span class="m">\(N\)</span>, alors la règle ci-dessus se généralise à la relation
+suivante : </p><div class="equation"><a id="x54-135005r92"></a>\begin{align} \psi (\rv _{p(1)}, \rv _{p(2)}, \dots , \rv _{p(N)}) &amp;= \psi (\rv _1, \rv _2, \dots , \rv _N) \qquad \mtext {(bosons)} \notag \\ \psi (\rv _{p(1)}, \rv _{p(2)}, \dots , \rv _{p(N)}) &amp;= \eps _p \psi (\rv _1, \rv _2, \dots , \rv _N) \qquad \mtext {(fermions)} \tag{9.92}\end{align}</div>
+<p>où <span class="m">\(\eps _p=1\)</span> pour les permutations paires et <span class="m">\(\eps _p=-1\)</span> pour les permutations impaires.
+</p><p>Le fait qu’une particule soit un boson ou un fermion ne dépend pas du contexte ou du problème physique étudié.
+C’est une caractéristique fondamentale de la particule. <span class="marge">Théorème spin-statistique</span>C’est un fait d’expérience, aussi
+démontré théoriquement par Pauli en 1940, que toutes les particules qui ont un spin quantifié en multiples
+impairs de <span class="m">\(\hbar /2\)</span> (comme l’électron) sont des fermions, alors que toutes les particules qui ont un spin
+quantifié en multiples entiers de <span class="m">\(\hbar \)</span> (comme le photon) sont des bosons. Cette assertion porte le nom de
+<em>théorème spin-statistique</em>. La dichotomie fermion-boson est l’un des faits les plus fondamentaux de la
+physique.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><span class="num">4</span>   <a id="x54-1360004"></a>États à plusieurs fermions : explication du principe de Pauli</h4></summary>
+<p>On peut maintenant comprendre l’origine du principe d’exclusion de Pauli. Ce principe ne s’applique qu’aux
+fermions, par exemple aux électrons. Considérons par exemple deux fermions qui n’interagissent pas entre eux et
+                                                                                         
+                                                                                         
+qui sont situés dans un même puits de potentiel (ou dans le même atome). Nous avons vu que s’ils
+n’interagissent pas, alors la fonction d’onde combinée des deux particules peut toujours être considérée
+comme le produit de deux fonctions d’ondes, une pour chaque particule : <span class="m">\(\psi (\rv _1, \rv _2) = \psi _1(\rv _1)\psi _2(\rv _2)\)</span>. Or, pour que <span class="m">\(\psi (\rv _1, \rv _2)\)</span> soit impair
+lorsqu’on échange les coordonnées des deux particules, il faut que la fonction d’onde soit plus qu’un
+produit de deux facteurs : elle doit être une combinaison de deux produits, avec un signe relatif :
+</p><div class="equation" id="eq-eq-slater1"><a id="x54-136001r93"></a>\begin{equation} \psi (\rv _1, \rv _2) = \frac 1{\sqrt 2}\left [ \psi _1(\rv _1)\psi _2(\rv _2) - \psi _1(\rv _2)\psi _2(\rv _1) \right ] \tag{9.93}\end{equation}</div>
+<p>Le facteur de <span class="m">\(1/\sqrt 2\)</span> sert à s’assurer que la probabilité totale est toujours égale à 1; ce n’est qu’un facteur de
+normalisation. Pour que cette fonction d’onde ne soit pas nulle, il faut absolument que les deux états représentés
+par <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> soient différents : les deux particules ne peuvent pas occuper le même état, c’est-à-dire <span class="m">\(\psi _1\)</span> doit être différent
+de <span class="m">\(\psi _2\)</span>, sinon <span class="m">\(\psi (\rv _1,\rv _2)= 0\)</span>. C’est le principe d’exclusion de Pauli, qui trouve donc sa racine dans la notion d’indiscernabilité
+appliquée aux fermions.
+</p><p><span class="marge">Déterminant de Slater</span>La forme (<a href="#eq-eq-slater1">9.93</a>) se généralise facilement au cas de <span class="m">\(N\)</span> particules indiscernables.
+Si on distribue <span class="m">\(N\)</span> particules dans <span class="m">\(N\)</span> états différents représentés par <span class="m">\(N\)</span> fonctions d’onde différentes <span class="m">\(\psi _i(\rv )\)</span> (<span class="m">\(i=1,2,\ldots ,N\)</span>),
+alors la fonction d’onde globale des <span class="m">\(N\)</span> particules, en fonction des <span class="m">\(N\)</span> coordonnées <span class="m">\(\rv _j\)</span>, peut s’écrire ainsi :
+</p><div class="equation"><a id="x54-136002r94"></a>\begin{equation} \psi (\rv _1,\rv _2,\ldots ,\rv _N) = \frac 1{\sqrt {n}}\begin{vmatrix} \psi _1(\rv _1) &amp; \psi _1(\rv _2) &amp; \cdots &amp; \psi _1(\rv _N) \\ \psi _2(\rv _1) &amp; \psi _2(\rv _2) &amp; \cdots &amp; \psi _2(\rv _N) \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ \psi _N(\rv _1) &amp; \psi _N(\rv _2) &amp; \cdots &amp; \psi _N(\rv _N) \\ \end{vmatrix} \tag{9.94}\end{equation}</div>
+<p>où <span class="m">\(n\)</span> est le nombre de termes non nuls dans le développement du déterminant (généralement <span class="m">\(N!\)</span>). Il s’agit d’un
+déterminant, appelé <em>déterminant de Slater</em>, dont l’élément à la rangée n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(i\)</span> et la colonne n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(j\)</span> est <span class="m">\(\psi _i(\rv _j)\)</span>. Le
+principe de Pauli est une conséquence des propriétés des déterminants : <span class="m">\(\psi \)</span> est antisymétrique (il change
+de signe) lorsqu’on permute deux rangées, ou deux colonnes, et il s’annule si deux des fonctions
+d’ondes <span class="m">\(\psi _i\)</span> sont identiques. Le facteur <span class="m">\(1/\sqrt {n}\)</span> est nécessaire pour que l’état soit normalisé, c’est-à-dire que
+</p><div class="equation"><a id="x54-136003r95"></a>\begin{equation} \int \dr ^3r_1\cdots \dr ^3r_N\; |\psi (\rv _1,\rv _2,\ldots ,\rv _N)|^2 = 1 \tag{9.95}\end{equation}</div>
+<p><span class="marge">États de spin</span>Comme les fermions sont souvent des particules de spin <span class="m">\(\hf \)</span>, il faut préciser que les fonctions d’onde
+associées à des états de spin différents sont considérées comme définissant des états différents. On
+peut donc avoir, dans un état à plusieurs fermions, deux fonctions d’onde identiques si les états de
+spin correspondants sont différents. Pour indiquer l’état de spin, on peut ajouter une marque du
+spin à la coordonnée, donc écrire <span class="m">\(\psi (\rv \ups )\)</span> pour la fonction d’onde d’une particule de spin <em>up </em>et <span class="m">\(\psi (\rv \dn )\)</span> pour une
+particule de spin <em>down</em>. Plus généralement, on écrit <span class="m">\(\psi (\rv \s )\)</span>, où <span class="m">\(\s \)</span> est une variable discrète pouvant prendre deux
+valeurs : <span class="m">\(\ups \)</span> et <span class="m">\(\dn \)</span>. Dans cette veine, la fonction d’onde représentant deux particules serait notée <span class="m">\(\psi (\rv _1\s _1,\rv _2\s _2)\)</span> et ainsi de
+suite.
+</p><p>Une paire de fermions pourrait alors occuper la même orbitale, à savoir le même état <span class="m">\(\chi (\rv )\)</span>, mais avec des spins
+opposés, afin de constituer un état antisymétrique lors de l’échange des deux particules de la paire :
+</p><div class="equation"><a id="x54-136004r96"></a>\begin{align} \psi (\rv _1\s _1,\rv _2\s _2) &amp;= \frac 1{\sqrt 2}\left [ \chi (\rv _1)\delta _{\s _1,\ups }\chi (\rv _2)\delta _{\s _2,\dn } - \chi (\rv _1)\delta _{\s _1,\dn }\chi (\rv _2) \delta _{\s _2,\ups } \right ] \notag \\ &amp;= \chi (\rv _1)\chi (\rv _2) \left [ \delta _{\s _1,\ups }\delta _{\s _2,\dn } - \delta _{\s _1,\dn }\delta _{\s _2,\ups } \right ] \tag{9.96}\end{align}</div>
+<p>où <span class="m">\(\delta _{\s \ups }\)</span> est un delta de Kronecker, qui vaut 1 si <span class="m">\(\s =\ups \)</span> et 0 autrement, et pareillement pour <span class="m">\(\delta _{\s \dn }\)</span>. Cet état peut aussi s’écrire sous
+la forme d’un déterminant de Slater d’ordre 2 : </p><div class="equation" id="eq-eq-slater2"><a id="x54-136005r97"></a>\begin{equation} \psi (\rv _1\s _1,\rv _2\s _2) = \frac 1{\sqrt 2}\begin{vmatrix} \chi (\rv _1)\delta _{\s _1,\ups } &amp; \chi (\rv _2)\delta _{\s _2,\ups } \\ \chi (\rv _1)\delta _{\s _1,\dn } &amp; \chi (\rv _2)\delta _{\s _2,\dn } \end{vmatrix} \tag{9.97}\end{equation}</div>
+<p>Cet état est symétrique lorsqu’on transpose <span class="m">\(\rv _1\)</span> et <span class="m">\(\rv _2\)</span> mais antisymétrique quand on transpose <span class="m">\(\s _1\)</span> et <span class="m">\(\s _2\)</span>; donc au total il est
+antisymétrique quand on échange les deux particules. C’est ainsi que le principe de Pauli prend la forme qu’on lui
+connait habituellement des cours élémentaires de chimie : deux électrons peuvent occuper la même orbitale, en
+autant qu’ils aient des spins opposés. La forme du déterminant de Slater pour <span class="m">\(N\)</span> fermions serait alors
+</p><div class="equation"><a id="x54-136006r98"></a>\begin{equation} \psi (\rv _1\s _1,\rv _2\s _2,\ldots ,\rv _N\s _N) = \frac 1{\sqrt {n}}\begin{vmatrix} \psi _1(\rv _1)\delta _{\s _1,\ups } &amp; \psi _1(\rv _2)\delta _{\s _2,\ups } &amp; \cdots &amp; \psi _1(\rv _N)\delta _{\s _N,\ups } \\ \psi _1(\rv _1)\delta _{\s _1,\dn } &amp; \psi _1(\rv _2)\delta _{\s _2,\dn } &amp; \cdots &amp; \psi _1(\rv _N)\delta _{\s _N,\dn } \\ \psi _2(\rv _1)\delta _{\s _1,\ups } &amp; \psi _2(\rv _2)\delta _{\s _2,\ups } &amp; \cdots &amp; \psi _2(\rv _N)\delta _{\s _N,\ups } \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ \psi _{N/2}(\rv _1)\delta _{\s _1,\dn } &amp; \psi _{N/2}(\rv _2)\delta _{\s _2,\dn } &amp; \cdots &amp; \psi _{N/2}(\rv _N)\delta _{\s _N,\dn } \end{vmatrix} \tag{9.98}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où on a supposé, pour les besoins de la cause, que <span class="m">\(N\)</span> est pair.
+</p><p>Notons enfin que l’état (<a href="#eq-eq-slater2">9.97</a>) peut être écrit de manière explicite pour chacune des quatre combinaisons possibles
+de spins : </p><div class="equation"><a id="x54-136007r99"></a>\begin{equation} \psi (\rv _1\!\ups ,\rv _2\!\ups ) = \psi (\rv _1\!\dn ,\rv _2\!\dn ) = 0 \Quad \psi (\rv _1\!\ups ,\rv _2\!\dn ) = -\psi (\rv _1\!\dn ,\rv _2\!\ups ) = \chi (\rv _1)\chi (\rv _2) \tag{9.99}\end{equation}</div>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x54-135004x3"></a><span class="note-num"><a href="#fn6x14-bk" id="fn6x14">6.</a></span>En fait, on pourrait à première vue poser une phase quelconque si la dimension de l’espace était de 2 au lieu de 3. C’est une subtilité qui
+mène à ce qu’on appelle des particules de statistiques fractionnaires, ou <em>anyons</em>. Une clarification de ce concept requiert des notions de
+topologie que nous n’aborderons pas ici.</p></aside> 
+                                                             </div> 
+<a id="tailtse42.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantique-C.html">← Espace vectoriel des fonctions d’onde</a><a class="apres" href="quantique-E.html">L’équation de Dirac →</a></nav>
+</main>
+</div>
+</body>
+</html>

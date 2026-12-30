@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7. La structure de l’atome – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a href="#introduction"><b>A</b> Introduction</a><ol><li><a href="#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="#lelectron"><b>2</b> L’électron</a></li><li><a href="#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a href="#le-modele-nucleaire-de-latome"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a href="#le-modele-atomique-de-bohr"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a href="#theorie-de-bohrsommerfeld"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a href="#le-spin-de-lelectron"><b>E</b> Le spin de l’électron</a><ol><li><a href="#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="#problemes5"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome.html">Une page par section</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="la-structure-de-latome"></a><a id="x38-780007"></a><span class="num">7</span> La structure de l’atome</h1>
+
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch7.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="introduction"><span class="num">A</span>   <a id="x39-79000A"></a>Introduction</h2></summary>
+
+
+<p>Vers la fin du XIXe siècle, la théorie atomique de la matière – initialement proposée par John <span class="nom">Dalton </span>(1766/1844)
+vers 1803 – était acceptée par une majorité de physiciens et de chimistes. Cette théorie parvenait à expliquer le
+comportement des gaz, les proportions définies dans les réactions chimiques et donnait une base physique au
+concept chimique de valence.
+</p><p>Néanmoins, vers la fin du XIXe siècle et même au début du XXe siècle, une école de pensée semblable à une
+forme extrême de positivisme et représentée principalement par Ernst <span class="nom">Mach </span>(1838/1916) et Wilhelm <span class="nom">Ostwald</span>
+(1853/1932), préconisait qu’on ne devrait pas faire appel à des concepts inobservables en physique. En particulier,
+cette école s’opposait à l’hypothèse atomique et par conséquent à la physique statistique, en faveur plutôt d’une
+thermodynamique pure considérée alors comme la science ultime des phénomènes observables. Ce courant fut
+assez mis à mal par la suite, car il est couramment accepté d’avoir recours à des concepts qui ne sont pas
+directement observables si ces mêmes concepts permettent de faire des prédictions vérifiables ou d’expliquer des
+phénomènes déjà observés.
+</p><p>Ainsi l’observation détaillée et patiente du mouvement brownien par Jean <span class="nom">Perrin </span>(1870/1942) permit de
+révéler la réalité des molécules par leur effet statistique sur le mouvement des grains de pollen en
+suspension. Jean Perrin publia un célèbre livre de vulgarisation, <em>Les atomes </em>(1913) qui contribua
+sensiblement à la diffusion de la théorie atomique dans le public de nombreux pays. Une autre preuve
+expérimentale de la réalité des atomes fut la capacité des cristaux à diffracter les rayons X, comme le
+font les réseaux de diffraction pour la lumière visible, mise en évidence principalement par Max
+<span class="nom">von Laue </span>(1879/1960). Bref, le début du XXe siècle vit la consolidation de la théorie atomique, et
+la structure de l’atome fut le théâtre principal du développement de la physique moderne par la
+suite.
+</p><p>C’est à cette époque que des signes que l’atome était à son tour constitué d’objets plus fondamentaux firent leur
+apparition dans les laboratoires.
+
+</p>
+<details class="sous-section" open><summary><h4 id="les-rayons-x"><span class="num">1</span>   <a id="x39-800001"></a>Les rayons X</h4></summary>
+<p>On dit parfois que la physique moderne est née avec la découverte des rayons X par Wilhelm <span class="nom">Röntgen</span>
+(1845/1923) en 1895. Cette découverte était fortuite, mais eut des applications nombreuses, essentiellement en
+médecine, dès l’année suivante. Röntgen fut le premier récipiendaire du prix Nobel de physique, en 1901. En fait,
+les rayons X avaient été observés bien avant, dès 1785 même, sans qu’on en tire une interprétation
+claire.<span class="footnote-mark"><a href="#fn1x12" id="fn1x12-bk"><sup class="textsuperscript">1</sup></a></span><a id="x39-80001f1"></a>
+</p>
+<figure class="cote" id="fig-7.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Laue.svg" alt="Figure 7.1 – Patron de diffraction de rayons X sur du sulfate de cuivre obtenu par Max von Laue en 1912. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:612/792"><a id="x39-80003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 7.1 – </span><span class="content">Patron de diffraction de rayons X sur du sulfate de cuivre obtenu par Max von Laue en 1912.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Interferenz-Erscheinungen_bei_Röntgenstrahlen_Tafel_II_Fig._5.jpg">wikimedia</a>]</span>      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Du point de vue de la physique fondamentale, les rayons X eurent principalement les effets suivants :
+     </p><ol><li>En 1911-1912, Max <span class="nom">von Laue </span>(1879/1960) et ses collaborateurs observèrent qu’un faisceau de rayons
+     X incident sur un cristal produisait un patron de diffraction, comme de la lumière visible incidente
+     sur un réseau de diffraction (voir par exemple la fig. <a href="#fig-7.1">7.1</a>). Cette découverte majeure valut le prix
+     Nobel de physique à von Laue en 1914 et fonda tout un champ d’étude : la <em>cristallographie aux
+     rayons X</em>. Cette découverte démontrait deux choses en même temps : (1) les rayons X sont des ondes,
+     en fait des ondes électromagnétiques de très petites longueurs d’ondes, inférieures ou égales à la
+     distance inter-atomique dans un solide; (2) les atomes sont une réalité physique et les cristaux sont
+     des arrangements réguliers d’atomes qui se comportent comme un réseau de diffraction. Voir à cet
+     effet la fig. <a href="#fig-7.2">7.2</a>.
+     </li><li>Les rayons X peuvent ioniser les atomes, et sont produits par les atomes, suite à une excitation de
+     ces derniers par un faisceau d’électrons, par exemple. Différents éléments sont caractérisés par un
+     <em>spectre de rayons X</em>, comme ils sont caractérisés par un spectre visible ou ultraviolet. William Henry
+     <span class="nom">Bragg </span>(1862/1942) et William Lawrence <span class="nom">Bragg </span>(1890/1971) (le père et le fils) sont généralement
+     crédités pour avoir développé cette discipline de <em>spectroscopie X </em>et avoir développé des appareils
+     (spectromètres X) basés sur la diffraction des rayons X par des cristaux. L’étude des spectres X des
+     atomes permettra à Henry <span class="nom">Moseley </span>(1887/1915) de préciser la notion de numéro atomique <span class="m">\(Z\)</span>, ce qui
+     contribuera à élucider la structure de l’atome.</li></ol>
+<p>L’impact de la découverte des rayons X en physique fondamentale fut donc extrêmement important dans les <span class="m">\({20\,\mathrm{ans}}\)</span> qui
+suivirent leur découverte.
+</p>
+<figure class="cote" id="fig-7.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diffraction.svg" alt="Figure 7.2 – Schéma simple du processus de diffraction par un réseau cristallin. L’onde diffractée à un angle \(\t \) par rapport au rayon incident est en interférence constructive si la condition \(2d\sin \t = n\lambda \) est respectée, où \(n\) est un entier, \(\lambda \) la longueur d’onde et \(d\) la distance entre les plans atomiques. [source: cleanenergywiki]" loading="lazy" style="width:16.4em;aspect-ratio:480/309"><a id="x39-80006r2"></a>
+
+<figcaption><span class="fig-num"> Figure 7.2 – </span><span class="content">Schéma simple du processus de diffraction par un réseau cristallin. L’onde diffractée à un angle <span class="m">\(\t \) </span>par rapport au rayon
+ incident est en interférence constructive si la condition <span class="m">\(2d\sin \t = n\lambda \) </span>est respectée, où <span class="m">\(n\) </span>est un entier, <span class="m">\(\lambda \) </span>la longueur d’onde et <span class="m">\(d\) </span>la distance entre les plans
+ atomiques. <span class="source">[source: <a href="https://cleanenergywiki.org/index.php?title=File:Bragg_diffraction.png">cleanenergywiki</a>]</span>                                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="lelectron"><span class="num">2</span>   <a id="x39-810002"></a>L’électron</h4></summary>
+<p>La particule connue aujourd’hui sous le nom d’<em>électron </em>est le premier constituant atomique à avoir été identifié.
+On fabrique, à partir des années 1860, des tubes de verre évacués dans lesquels sont installées des électrodes. Ces
+<em>tubes à décharge </em>sont mis au point par Heinrich <span class="nom">Geissler</span>; le tube à décharge est ensuite amélioré par William
+<span class="nom">Crookes </span>(1832/1919). On observe dans ces tubes d’étranges rayons, originaires de la cathode. Ceux-ci sont
+observés successivement par les savants allemands Julius <span class="nom">Plücker </span>(1801/1868), Johann Wilhelm <span class="nom">Hittorf</span>
+(1824/1914) et Eugen <span class="nom">Goldstein </span>(1850/1930). C’est ce dernier qui les appelle <em>rayons cathodiques </em>en
+1876.
+</p><p>Deux interprétations ont cours : soit ces rayons sont des particules, soit ce sont des ondes se
+propageant dans l’éther. Heinrich <span class="nom">Hertz </span>(1857/1894) et son étudiant Philipp <span class="nom">Lenard </span>(1862/1947)
+croient en cette dernière hypothèse, mais Jean Perrin soutient la première et démontre en 1895 que
+les rayons cathodiques portent une charge électrique négative : ils sont déviés par un champ
+magnétique. En 1897, Joseph John <span class="nom">Thomson </span>(1856/1940) confirme les résultats de Perrin, mesure
+même le rapport charge/masse de ces particules et réussit à les dévier à l’aide d’un champ électrique
+transverse.<span class="footnote-mark"><a href="#fn2x12" id="fn2x12-bk"><sup class="textsuperscript">2</sup></a></span><a id="x39-81001f2"></a>
+Plus tard, Thomson parvient à mesurer la charge de ces particules et en conclut que leur masse est environ 1 000
+fois inférieure à celle de l’hydrogène. Cette mesure sera raffinée par l’Américain Robert <span class="nom">Millikan </span>(1868/1953) et
+son étudiant Harvey <span class="nom">Fletcher </span>(1884/1981) en 1909, pour donner un rapport de masse plus proche de
+2 000.<span class="footnote-mark"><a href="#fn3x12" id="fn3x12-bk"><sup class="textsuperscript">3</sup></a></span><a id="x39-81003f3"></a>
+Thomson montre aussi que tous les rayons cathodiques sont les mêmes, qu’importe la source, et donc que ces
+particules sont universelles. Becquerel montre en 1900 que la forme de radioactivité appelée <em>bêta </em>(<span class="m">\(\beta \)</span>) est composée
+des mêmes particules. Bien avant ces gens, en 1890, Arthur <span class="nom">Schuster </span>(1851/1934) avait déjà mesuré le rapport <span class="m">\(e/m\)</span> de
+l’électron et pourrait à juste titre être considéré comme le véritable découvreur de cette particule, mais ses
+travaux ont mal été reçus essentiellement parce que le rapport trouvé, quoiqu’essentiellement correct, était trop
+grand d’un facteur 1 000 en comparaison des attentes! Trouver la bonne réponse trop tôt est parfois
+inutile.
+</p><p>Le terme <em>électron </em>avait auparavant été suggéré par le physicien irlandais George Johnstone <span class="nom">Stoney </span>(1826/1911),
+qui avait émis l’hypothèse d’un « atome » d’électricité, en relation avec une théorie électromagnétique
+de l’éther. Ce terme sera rapidement adopté pour désigner les particules cathodiques de Perrin et
+Thomson, quoique ce dernier se soit longtemps refusé à l’adopter, par aversion pour la théorie de
+Stoney.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="la-radioactivite"><span class="num">3</span>   <a id="x39-820003"></a>La radioactivité</h4></summary>
+<p>La découverte de la radioactivité par Henri <span class="nom">Becquerel </span>(1852/1908) en 1896 et son étude plus poussée par Pierre
+<span class="nom">Curie </span>(1859/1906) et Marie <span class="nom">Curie </span>(1867/1934) à Paris et par Ernest <span class="nom">Rutherford </span>(1871/1937) et Frederic
+                                                                                         
+                                                                                         
+<span class="nom">Soddy </span>(1877/1956) à McGill constituent le véritable point d’entrée dans l’étude de la structure de
+l’atome. Rappelons que Becquerel, stimulé par son hypothèse que les rayons X découverts en 1895
+par Wilhelm <span class="nom">Röntgen </span>(1845/1923) étaient une manifestation de la phosphorescence (hypothèse
+fausse par ailleurs) découvrit de manière fortuite que des sels d’uranium émettent des rayons qui
+peuvent laisser une impression sur une plaque photographique. Pierre et Marie Curie découvrirent par
+la suite que le minerai d’uranium contient en fait des éléments nouveaux (dont le polonium et le
+radium) qui émettent des rayons beaucoup plus intenses par unité de masse. En 1899, Rutherford
+distingua deux types de rayons émis par les noyaux : une forme très peu pénétrante, formée de
+particules massives, qu’il appela <em>alpha </em>(<span class="m">\(\alpha \)</span>), et une forme cent fois plus pénétrante qu’il appela <em>bêta </em>(<span class="m">\(\beta \)</span>). Il
+montra que ces derniers rayons ne sont pas différents des rayons cathodiques : ce sont des électrons.
+En 1900, Paul <span class="nom">Villard </span>(1860/1934) découvrit un troisième type de rayons, qu’il appela <em>gamma </em>(<span class="m">\(\g \)</span>),
+qui sont de même nature que les rayons X : ce sont des ondes électromagnétiques de très petite
+longueur d’onde. Rutherford et Soddy démontrent que les substances radioactives qui émettent du
+rayonnement <span class="m">\(\alpha \)</span> et <span class="m">\(\b \)</span> voient leur concentration diminuer avec le temps et que de nouvelles substances
+apparaissent, ce qui semble confirmer que les atomes émetteurs sont transformés en atomes d’éléments
+différents. Cette découverte majeure domine la recherche sur la radioactivité pendant la décennie
+1900-1910.
+</p>
+<div class="boite encadre"><div class="boite-titre">
+<p>Unités propres à la physique atomique
+</p>
+</div>
+<p>Quoique le système international d’unités (SI) soit la norme en science, il ne constitue pas nécessairement le
+système d’unités le plus pratique dans certains domaines. En particulier, en physique atomique et subatomique,
+l’unité d’énergie la plus courante est l’électronvolt (eV) et ses multiples. Rappelons qu’un électronvolt est
+l’énergie acquise par un électron qui est accéléré sur une différence de potentiel de 1 volt. Le facteur de
+conversion vient de la charge élémentaire <span class="m">\(e=1,602 176 634 \ala {-19}\)</span>C, donc </p><div class="equation">\[ {1\,\mathrm{eV}} = 1,602 176 {634\times 10^{-19}\,\mathrm{J}} \]</div>
+<p>Les masses des particules sont couramment exprimées en eV, une fois multipliées par <span class="m">\(c^2\)</span>. Autrement dit, on stipule
+l’énergie de masse d’une particule <span class="m">\(mc^2\)</span> en électronvolts et non sa masse en kilogrammes. Par exemple, l’énergie de
+masse de l’électron est </p><div class="equation"><a id="x39-82001r1"></a>\begin{align} m_ec^2 &amp;= {9{,}109\,383\,701\,5(28)\times 10^{-31}\,\mathrm{kg}} \times ({299\,792\,458\,\mathrm{m/s}})^2 \notag \\ &amp;= {8{,}187\,105\,776\times 10^{-14}\,\mathrm{J}} \notag \\ &amp;= {510\,998{,}950\,\mathrm{eV}} = {0{,}510\,998\,950\,\mathrm{MeV}} \tag{7.1}\end{align}</div>
+
+<p>En outre, on a souvent recours à la forme suivante de la constante de Coulomb, exprimée en fonction d’une
+énergie multipliée par une distance : </p><div class="equation">\[ \eeqp = {1{,}439\,964\,421\,\mathrm{MeV\,fm}} \]</div>
+<p>où le femtomètre (fm) est souvent appelé «fermi» en l’honneur d’Enrico Fermi. La combinaison particulière <span class="m">\(\hbar c = hc/2\pi \)</span> est,
+quant à elle, </p><div class="equation">\[ \hbar c = {197{,}326\,963\,1(49)\,\mathrm{MeV\,fm}} \]</div>
+</div>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-80002x1"></a><span class="note-num"><a href="#fn1x12-bk" id="fn1x12">1.</a></span>W. Morgan, <em>Electrical Experiments Made in Order to Ascertain the Non-Conducting Power of a Perfect Vacuum, etc</em>, Philosophical
+Transactions of the Royal Society, <strong>75</strong>. Royal Society of London : 272–278. <a href="https://royalsocietypublishing.org/doi/10.1098/rstl.1785.0014">doi:10.1098/rstl.1785.0014</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-81002x2"></a><span class="note-num"><a href="#fn2x12-bk" id="fn2x12">2.</a></span>Ceci n’avait pu être fait auparavant parce que le vide à l’intérieur des tubes n’était pas assez grand : l’air résiduel s’ionisait et annulait le
+champ électrique appliqué.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-81004x2"></a><span class="note-num"><a href="#fn3x12-bk" id="fn3x12">3.</a></span>Voir cette <a href="https://www.youtube.com/watch?v=B-uWaEvXqbA">vidéo</a>. Un détail navrant est que Millikan a délibérément omis le nom de Fletcher de la publication originale, quoique ce
+dernier ait mis au point l’expérience et écrit la plus grande partie de l’article.</p></aside> 
+                                    </div> 
+<a id="tailtse29.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="le-modele-nucleaire-de-latome"><span class="num">B</span>   <a id="x40-83000B"></a>Le modèle nucléaire de l’atome</h2></summary>
+
+
+<p><span class="marge">Modèle du Plum pudding</span>Suite à ses travaux sur l’électron, J.J. Thomson fait l’hypothèse audacieuse que les
+atomes sont en fait constitués d’électrons, emprisonnés dans une sorte de « gelée » de charge positive. Ce modèle
+de l’atome est appelé modèle du <em>plum pudding</em>, car les électrons y figurent comme les raisins au sein du célèbre
+dessert anglais. L’un de ses défauts est qu’il n’explique pas pourquoi les électrons restent ainsi fichés dans la
+masse positive de l’atome : le modèle est purement structural et ne comporte aucun mécanisme
+explicatif.
+</p><p><span class="marge">Modèle saturnien</span>Il sera remédié à ce défaut en 1904 par le Japonais Hantaro <span class="nom">Nagaoka </span>(1865/1950), qui propose
+un modèle « saturnien » de l’atome, dans lequel les électrons négatifs sont en orbite autour d’un
+centre positif et dense, comme les anneaux de Saturne par rapport à leur planète. Nagaoka est donc
+l’instigateur du modèle nucléaire de l’atome, mais à ce stade il ne s’agit que d’une hypothèse non
+vérifiée.
+</p>
+<figure class="cote" id="fig-7.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Geiger-Marsden_diagram.svg" alt="Figure 7.3 – Schéma de l’appareil de Geiger-Marsden, tiré de H. Geiger et E. Marsden, The Laws of Deflexion of a Particles through Large Angles, Philosophical Magazine, Series 6, Vol. 25, Number 148 (1913). La légende est comme suit : A : plate-forme tournante, B : cylindre métallique, C : joint étanche, D : diaphragme destiné à sélectionner un faisceau mince de particules alpha; F : feuille d’or; M : microscope; P : plaque de verre; R : source de radium; S : sulfure de zinc (écran fluorescent); T : tube à vide." loading="lazy" style="width:16.4em;aspect-ratio:400.504/424.428"><a id="x40-83001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 7.3 – </span><span class="content">Schéma de l’appareil de Geiger-Marsden, tiré de H. Geiger et E. Marsden, The Laws of Deflexion of a Particles through
+ Large Angles, Philosophical Magazine, Series 6, Vol. 25, Number 148 (1913). La légende est comme suit : A : plate-forme tournante, B :
+ cylindre métallique, C : joint étanche, D : diaphragme destiné à sélectionner un faisceau mince de particules alpha; F : feuille d’or; M :
+ microscope; P : plaque de verre; R : source de radium; S : sulfure de zinc (écran fluorescent); T : tube à vide.                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="experience-de-geigermarsden"><span class="num">1</span>   <a id="x40-840001"></a>Expérience de Geiger-Marsden</h4></summary>
+<p>Entre 1908 et 1911, Rutherford et ses collaborateurs Hans <span class="nom">Geiger </span>(1882/1945) et Ernest <span class="nom">Marsden </span>(1882/1970)
+procèdent à une série d’expériences dans lesquelles un faisceau de particules alpha est lancé contre une mince
+feuille d’or. Le schéma original de l’appareil est illustré à la figure <a href="#fig-7.3">7.3</a>. Une source de radium émet des particules
+alpha qui passent au travers d’un diaphragme afin d’en obtenir un faisceau mince. Ces particules sont déviées par
+la partie positive des atomes situés dans la mince feuille d’or (l’or est choisi pour sa malléabilité). La feuille
+doit être suffisamment mince pour que la probabilité qu’une particule alpha subisse deux collisions
+successives soit négligeable. Notons que les particules alpha étant environ 8000 fois plus massives que les
+électrons, elles ne sont pas, en pratique, déviées par ceux-ci, et seules les collisions avec la portion
+positive des atomes sont importantes. Les particules déviées peuvent frapper un écran fluorescent,
+ce qui provoque une lueur passagère qui est observée précisément à l’aide d’un microscope, dont
+l’orientation est ajustable (donc monté sur un goniomètre). On obtient ainsi des statistiques sur l’angle de
+déviation.
+</p><p>Si le modèle de Thomson était correct, les particules alpha, beaucoup plus lourdes que les électrons, devraient être
+faiblement déviées par la masse positive de l’atome, car une charge électrique uniformément répartie dans une
+sphère de la taille de l’atome ne peut pas être la source d’un champ électrique suffisamment intense pour dévier
+les particules alpha de manière importante. Voir à cet effet l’exemple <a href="#x40-84002x1">7.1</a>. Or l’observation montre que les
+particules alpha subissent des déviations parfois très grandes. Une forte déviation des particules alpha n’est
+possible que si la masse positive de l’atome est concentrée en un objet de taille inférieure à <span class="m">\(10^{-14}\)</span>m, soit au moins
+10 000 fois plus petit que l’atome lui-même. Le <em>modèle nucléaire </em>de l’atome est donc confirmé par son équipe en
+1911.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x40-84001r1"></a>
+<a id="x40-84002x1"></a>
+<p><span class="boite-num">Calcul 7.1</span> Rayon maximal du noyau d’après l’énergie des particules alpha
+</p>
+</div>
+<p>Un atome d’or (<span class="m">\(Z=79\)</span>) construit d’après le modèle de Thomson est bombardé par des particules alpha dont l’énergie
+cinétique est <span class="m">\(T={4{,}8\,\mathrm{MeV}}\)</span>. Dans le modèle du plum pudding, on suppose que la partie positive de l’atome est une sphère
+uniformément chargée de rayon <span class="m">\(R\)</span> et de charge <span class="m">\(Ze\)</span>. Le champ électrique créé par un tel objet s’obtient facilement du
+théorème de Gauss en électrostatique : </p><div class="equation"><a id="x40-84003r2"></a>\begin{equation} E(r) = \begin{cases} \Frac {Ze}{4\pi \eps _0}\Frac 1{r^2} \qquad (r&gt;R) \\[10pt] \Frac {Ze}{4\pi \eps _0}\Frac r{R^3} \qquad (r&lt;R) \end{cases} \tag{7.2}\end{equation}</div>
+
+<p>Le champ électrique est donc maximal à la surface de l’atome. Le potentiel électrique correspondant
+s’obtient par intégration : Comme <span class="m">\(E(r) = -\dr \Phi /\dr r\)</span>, si on suppose que le potentiel s’annule à l’infini, on doit calculer
+</p><div class="equation"><a id="x40-84004r3"></a>\begin{equation} \Phi (r) = -\int _{\infty }^r \dr r'E(r') = \begin{cases} \Frac {Ze}{4\pi \eps _0}\Frac 1{r} \qquad (r&gt;R) \\[10pt] \Frac {Ze}{4\pi \eps _0}\Frac 1{R} - \Frac {Ze}{4\pi \eps _0}\Frac {(r^2-R^2)}{2R^3} \qquad (r&lt;R) \end{cases} \tag{7.3}\end{equation}</div>
+
+<p>Le potentiel au centre de l’atome (<span class="m">\(r=0\)</span>) sera donc <span class="m">\(\Phi _0 = 3Ze/8\pi \eps _0 R\)</span>. Une particule alpha d’énergie <span class="m">\(E\)</span> et de charge <span class="m">\(2e\)</span> qui se dirige en
+                                                                                         
+                                                                                         
+ligne droite vers le centre de l’atome pourra l’atteindre si son énergie est égale ou supérieure à <span class="m">\(2e\Phi _0\)</span>, soit
+</p><div class="equation"><a id="x40-84005r4"></a>\begin{equation} E = \eeqp \frac {3Z}R \tag{7.4}\end{equation}</div>
+
+<p>Le rayon minimum pour que la particule alpha puisse atteindre le centre, et donc ne pas être rétrodiffusée, est
+</p><div class="equation"><a id="x40-84006r5"></a>\begin{equation} R = \eeqp \frac {3Z}E = 3\cdot 79\cdot {1{,}439\,\mathrm{MeV\,fm}} \frac 1{{4{,}8\,\mathrm{MeV}}} \approx {71\,\mathrm{fm}} \tag{7.5}\end{equation}</div>
+
+<p>Dans l’expérience de Geiger-Marsden, on observe des particules alpha qui sont rétrodiffusées (ou presque). On
+doit conclure que la taille de la partie positive de l’atome est inférieure à <span class="m">\({7{,}1\times 10^{-14}\,\mathrm{m}}\)</span>, alors que la taille physique des atomes
+devrait être de l’ordre de <span class="m">\(10^{-10}\)</span>m. Le modèle du plum pudding est donc faux et doit être remplacé par un modèle
+nucléaire.
+</p>
+</div>
+<figure class="cote" id="fig-7.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/section.svg" alt="Figure 7.4 – Un faisceau de particules de flux \(\Phi \) et d’impulsion \(\pv _1\) est incident sur une cible. L’angle de diffusion \(\theta \) est défini par rapport à l’axe des \(z\) (la direction de \(\pv _1\))." loading="lazy" style="width:18.3em;aspect-ratio:347.143/190.05"><a id="x40-84007r4"></a>
+
+<figcaption><span class="fig-num"> Figure 7.4 – </span><span class="content">Un faisceau de particules de flux <span class="m">\(\Phi \) </span>et d’impulsion <span class="m">\(\pv _1\) </span>est incident sur une cible. L’angle de diffusion <span class="m">\(\theta \) </span>est défini par rapport à
+ l’axe des <span class="m">\(z\) </span>(la direction de <span class="m">\(\pv _1\)</span>).                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="notion-de-section-efficace"><span class="num">2</span>   <a id="x40-850002"></a>Notion de section efficace</h4></summary>
+<p>Comprendre plus en détail le résultat de l’expérience de Geiger-Marsden requiert la notion de <em>section efficace</em>.
+Considérons un faisceau de particules, ayant toutes la même vitesse et la même direction, se dirigeant vers une
+cible (fig. <a href="#fig-7.4">7.4</a>). Ce faisceau est caractérisé par un flux <span class="m">\(\Phi \)</span>, soit le nombre de particules par unité de temps
+et de surface traversant une surface perpendiculaire au faisceau. Chaque particule peut interagir
+avec un objet dans la cible, le <em>diffuseur</em>, et être déviée dans une direction particulière <span class="m">\((\t ,\p )\)</span> (adoptons un
+système de coordonnées sphériques, avec l’axe du faisceau comme axe des <span class="m">\(z\)</span>). On supposera, pour
+simplifier, que le diffuseur est infiniment massif en comparaison des particules du faisceau et qu’il
+n’est pas affecté par les collisions. En principe, l’angle de diffusion <span class="m">\(\t \)</span> est uniquement déterminé par la
+distance <span class="m">\(b\)</span> entre l’axe de la particule incidente (parallèle à l’axe <span class="m">\(z\)</span>) et le diffuseur, ce qu’on appelle le
+<em>paramètre d’impact</em>, ainsi que par la forme précise de l’interaction entre le projectile et le diffuseur (voir
+fig. <a href="#fig-7.5">7.5</a>).
+</p><p>La <em>section différentielle de diffusion </em>est alors définie comme le nombre de particules diffusées dans la direction <span class="m">\((\t ,\p )\)</span>, par
+unité de temps et d’angle solide, divisé par le flux incident <span class="m">\(\Phi \)</span> : </p><div class="equation"><a id="x40-85001r6"></a>\begin{equation} \del \s \Om = \Frac {\hbox {\# de particules diffusées vers $(\t ,\p )$ par sec.}}{\hbox {flux incident $\times $ angle solide $\dr \Om $}} \tag{7.6}\end{equation}</div>
+<p>La section différentielle est une fonction des angles <span class="m">\((\t ,\p )\)</span> et possède les unités d’une surface. La <em>section efficace </em><span class="m">\(\s \)</span> est
+alors le nombre de particules déviées par unité de temps, divisé par le flux incident, soit l’intégrale sur les angles
+de la section différentielle : </p><div class="equation"><a id="x40-85002r7"></a>\begin{equation} \s = \int \dr \Omega \, \del \s \Om \tag{7.7}\end{equation}</div>
+<p>Autrement dit, le nombre de particules déviées par unité de temps est <span class="m">\(\s \Phi \)</span>.
+</p><p>Dans le cas d’une interaction de contact entre les particules ponctuelles et le diffuseur, ces dernières ne
+sont diffusées que si elles entrent en contact direct avec l’objet. Le nombre de particules dans cette
+situation (par unité de temps) est précisément <span class="m">\(\Phi \)</span> multiplié par l’aire transversale <span class="m">\(A\)</span> de l’objet. Donc,
+dans ce cas, on trouve <span class="m">\(\s =A\)</span>, d’où le nom de <em>section efficace</em>. En somme, dans un problème plus général
+(sans interaction de contact), la section efficace nous indique la capacité d’un diffuseur à dévier les
+particules incidentes, en donnant la superficie équivalente d’un objet qui diffuserait uniquement par
+contact.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="longueur-dattenuation"><span class="num">3</span>   <a id="x40-860003"></a>Longueur d’atténuation</h4></summary>
+<p>Considérons un milieu comportant une densité <span class="m">\(\dens \)</span> de cibles (nombre par unité de volume), ainsi qu’un faisceau de
+projectiles incident sur ce milieu. Après avoir traversé une épaisseur <span class="m">\(\dr x\)</span> du milieu, la fraction de projectiles diffusés
+sera <span class="m">\(\dens \s \dr x\)</span>. On peut le voir comme suit : soit une aire <span class="m">\(A\)</span> transversale au flux incident. Dans le volume délimité par cette
+aire et par l’épaisseur <span class="m">\(\dr x\)</span> il y a <span class="m">\(\dens A\dr x\)</span> cibles. La probabilité qu’un projectile soit diffusé par une cible en particulier en
+passant dans cette aire <span class="m">\(A\)</span> est <span class="m">\(\s /A\)</span>. Donc la probabilité qu’il soit diffusé par l’une des cibles présentes est
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x40-86001r8"></a>\begin{equation} \dens A\dr x \times \frac \s A = \dens \s \dr x \tag{7.8}\end{equation}</div>
+<p>Cela suppose bien sûr que les différentes cibles diffusent de manière incohérente; autrement dit, que les
+ondes de matière diffusées sur des cibles différentes n’interfèrent pas entre elles. Dans ce cas, le flux <span class="m">\(\Phi (x)\)</span>
+du faisceau décroit en rapport avec la proportion de particules diffusées entre les positions <span class="m">\(x\)</span> et <span class="m">\(x+\dr x\)</span> :
+</p><div class="equation"><a id="x40-86002r9"></a>\begin{equation} \Phi (x+\dr x) = \Phi (x) - \Phi (x)\dens \s \dr x \implies \del \Phi x = -\Phi \dens \s \tag{7.9}\end{equation}</div>
+<p>Il s’ensuit que l’intensité du faisceau incident diminuera de façon exponentielle en fonction de <span class="m">\(x\)</span> :
+</p><div class="equation"><a id="x40-86003r10"></a>\begin{equation} \Phi (x) = \Phi (0) \er ^{-\dens \s x} \tag{7.10}\end{equation}</div>
+<p>On peut aussi décrire cette atténuation par une longueur caractéristique <span class="m">\(\xi =(\dens \s )^{-1}\)</span>, appelée <em>longueur d’atténuation</em>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="formule-de-rutherford"><span class="num">4</span>   <a id="x40-870004"></a>Formule de Rutherford</h4></summary>
+<p>Dans le cas d’une particule de charge <span class="m">\(e_1\)</span> diffusant sur une particule de charge <span class="m">\(e_2\)</span>, la section différentielle de diffusion
+est donnée par la formule suivante : </p><div class="equation" id="eq-eq-Rutherford"><a id="x40-87001r11"></a>\begin{equation} \boxEq {\del \s \Om = \pfrac {e_1e_2}{4\pi \eps _0}^2\frac 1{16 T^2} {\rm cosec}^4\frac \t 2} \tag{7.11}\end{equation}</div>
+<p>où <span class="m">\(T\)</span> est l’énergie cinétique des particules du faisceau loin de la cible et <span class="m">\(\t \)</span> est l’angle de diffusion (l’angle polaire en
+coordonnées sphériques si l’axe des <span class="m">\(z\)</span> coïncide avec la direction du faisceau). C’est la célèbre <em>formule de
+Rutherford</em>.
+</p>
+<figure class="cote" id="fig-7.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/hyperbole.svg" alt="Figure 7.5 – Trajectoire hyperbolique d’une particule chargée déviée par une autre de même charge, avec angle de diffusion \(\theta \) et paramètre d’impact \(b\)." loading="lazy" style="width:16.4em;aspect-ratio:171.768/85.123"><a id="x40-87002r5"></a>
+
+<figcaption><span class="fig-num"> Figure 7.5 – </span><span class="content">Trajectoire hyperbolique d’une particule chargée déviée par une autre de même charge, avec angle de diffusion <span class="m">\(\theta \) </span>et paramètre
+ d’impact <span class="m">\(b\)</span>.                                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Rutherford démontra cette formule en utilisant la mécanique newtonienne et la loi de Coulomb comme potentiel
+d’interaction entre les deux particules : </p><div class="equation"><a id="x40-87003r12"></a>\begin{equation} V(r) = \frac {e_1 e_2}{4\pi \eps _0 r} \tag{7.12}\end{equation}</div>
+<p>On peut montrer que la trajectoire d’une particule chargée, déviée par un potentiel répulsif comme
+ci-haut, est une hyperbole, et que la relation entre l’angle de diffusion <span class="m">\(\t \)</span> et le paramètre d’impact <span class="m">\(b\)</span> est
+</p><div class="equation"><a id="x40-87004r13"></a>\begin{equation} \cot \frac \t 2 = \frac {8\pi \eps _0 Tb}{e_1 e_2} \tag{7.13}\end{equation}</div>
+<p>En supposant que la densité du faisceau est uniforme sur la surface effective du diffuseur, le nombre de particules
+incidentes par unité de temps ayant un paramètre d’impact compris entre <span class="m">\(b\)</span> et <span class="m">\(b+\dr b\)</span> est </p><div class="equation"><a id="x40-87005r14"></a>\begin{equation} 2\pi b \Phi \,\dr b \tag{7.14}\end{equation}</div>
+<p>Ces particules seront déviées de manière uniforme en <span class="m">\(\p \)</span>, mais entre des angles de diffusion <span class="m">\(\t \)</span> et <span class="m">\(\t +\dr \t \)</span>, ce qui correspond à
+un angle solide total <span class="m">\(2\pi \sin \t \,\dr \t \)</span>. Or le nombre de particules par unité de temps déviées dans cet angle solide est, par
+définition de la section différentielle de diffusion, <span class="m">\(2\pi \sin \t \,\dr \t \times \Phi \times \dr \s /\dr \Om \)</span>. La section différentielle est donc généralement
+</p><div class="equation" id="eq-eq-section_differentielle"><a id="x40-87006r15"></a>\begin{equation} \del \s \Om = \left |\frac {2\pi b\,\dr b}{2\pi \sin \t \,\dr \t }\right | = \frac {b}{\sin \t }\left |\del b\t \right | = \left |\frac {b}{2\sin (\t /2)\cos (\t /2)}\del b\t \right | \tag{7.15}\end{equation}</div>
+<p>(les valeurs absolues sont nécessaires puisqu’une augmentation de <span class="m">\(b\)</span> correspond à une diminution de <span class="m">\(\t \)</span>, autrement
+dit <span class="m">\(\dr \t /\dr b&lt;0\)</span>). Dans le cas qui nous occupe, </p><div class="equation"><a id="x40-87007r16"></a>\begin{equation} \del b\t = -\frac {e_1 e_2}{16\pi \eps _0 T}{\rm cosec}^2\frac \t 2 \tag{7.16}\end{equation}</div>
+<p>et on retrouve la formule de Rutherford (<a href="#eq-eq-Rutherford">7.11</a>).
+</p>
+<figure class="cote" id="fig-7.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/rutherford.svg" alt="Figure 7.6 – Section différentielle de Rutherford (7.11) en fonction de l’angle de diffusion \(\theta \), normalisée par sa valeur à \(\theta =\pi \)." loading="lazy" style="width:27.3em;aspect-ratio:339.84/226.08"><a id="x40-87008r6"></a>
+
+<figcaption><span class="fig-num"> Figure 7.6 – </span><span class="content">Section différentielle de Rutherford (<a href="#eq-eq-Rutherford">7.11</a>) en fonction de l’angle de diffusion <span class="m">\(\theta \)</span>, normalisée par sa valeur à <span class="m">\(\theta =\pi \)</span>.          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Ce qui est remarquable dans la formule (<a href="#eq-eq-Rutherford">7.11</a>) est que la probabilité d’une forte déviation diminue très rapidement
+avec l’angle, comme illustré à la fig. <a href="#fig-7.6">7.6</a>. La probabilité d’une forte déviation est faible, mais non nulle, et ce sont
+ces déviations qui confirment la petite taille du noyau positif de l’atome. En pratique, l’expérience de
+Geiger-Marsden est de nature statistique : il faut compter un très grand nombre d’évènements, chacun se
+manifestant par un scintillement passager observé au microscope à l’intérieur d’une plage de temps donnée. Les
+projectiles frappent les atomes d’or de manière aléatoire et des erreurs statistiques sont inévitables,
+quoiqu’elles diminuent avec le nombre de collisions observées. L’erreur statistique est plus grande pour
+les angles plus grands, car le nombre de particules déviées à ces grands angles est beaucoup plus
+faible.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse30.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="le-modele-atomique-de-bohr"><span class="num">C</span>   <a id="x41-88000C"></a>Le modèle atomique de Bohr</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><span class="num">1</span>   <a id="x41-890001"></a>Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</h4></summary>
+<p>Le modèle nucléaire de l’atome présente des difficultés insurmontables dans le contexte de la physique classique.
+<span class="marge">Écrasement de l’électron classique sur le noyau</span>Premièrement, même dans le cas le plus simple, celui d’un atome
+d’hydrogène isolé, on ne peut comprendre comment un électron en orbite autour d’un noyau positif pourrait
+conserver une orbite stable. En effet, selon les lois de l’électromagnétisme, toute particule chargée en accélération
+émet des ondes électromagnétiques et doit donc perdre de l’énergie dans le processus. On peut calculer sans peine
+qu’un électron en orbite autour d’un noyau d’hydrogène devrait s’écraser sur celui-ci dans un temps très court, de
+l’ordre de <span class="m">\(10^{-11}\)</span>s (voir l’exemple <a href="#x41-89002x2">7.2</a>).
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x41-89001r2"></a>
+<a id="x41-89002x2"></a>
+<p><span class="boite-num">Calcul 7.2</span> Écrasement d’un électron classique sur le noyau
+</p>
+</div>
+<p>Une particule non relativiste de charge <span class="m">\(e\)</span> qui subit une accélération <span class="m">\(a\)</span> émet un rayonnement électromagnétique
+principalement dans la direction perpendiculaire à l’accélération, avec une puissance donnée par la <em>formule de
+Larmor </em>: </p><div class="equation"><a id="x41-89003r17"></a>\begin{equation} P = \eeqp \frac {2a^2}{3c^3} \tag{7.17}\end{equation}</div>
+
+<p>Calculons cette puissance pour un électron (masse <span class="m">\(m_e\)</span>) en orbite circulaire de rayon <span class="m">\(r\)</span> autour du noyau d’hydrogène.
+Dans ce cas, l’accélération de l’électron est l’accélération centripète <span class="m">\(v^2/r\)</span>, <span class="m">\(v\)</span> étant la vitesse de l’électron sur son orbite.
+Cette accélération est également donnée par la loi de Coulomb : </p><div class="equation"><a id="x41-89004r18"></a>\begin{equation} \frac {m_ev^2}r = \eeqp \frac 1{r^2} \implies \hff m_ev^2 = \eeqp \frac 1{2r} \tag{7.18}\end{equation}</div>
+
+<p>L’énergie totale (cinétique et potentielle) de l’électron est alors </p><div class="equation" id="eq-eq-Evsr"><a id="x41-89005r19"></a>\begin{equation} E = \eeqp \frac 1{2r} - \eeqp \frac 1{r} = -\eeqp \frac 1{2r} \tag{7.19}\end{equation}</div>
+
+<p>L’accélération peut alors être exprimée en fonction de <span class="m">\(r\)</span>, et donc de l’énergie <span class="m">\(E\)</span> : </p><div class="equation"><a id="x41-89006r20"></a>\begin{equation} a = \frac {v^2}r = \eeqp \frac 1{m_er^2} = \eeqpi \frac {4E^2}{m_e} \tag{7.20}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>La puissance rayonnée selon la formule de Larmor est donc </p><div class="equation"><a id="x41-89007r21"></a>\begin{equation} P = \eeqp \frac {2a^2}{3c^3} = \eeqpi \frac {32E^4}{3m_e^2c^3 } = -\del Et~~. \tag{7.21}\end{equation}</div>
+
+<p>Comme indiqué ci-dessus, cette puissance est également l’opposé de la dérivée de l’énergie de l’électron par
+rapport au temps. Nous avons donc la relation différentielle suivante : </p><div class="equation"><a id="x41-89008r22"></a>\begin{equation} \eeqpi \frac {32}{3m_e^2c^3}\dr t = -\frac {\dr E}{E^4} \tag{7.22}\end{equation}</div>
+
+<p>qui s’intègre facilement pour donner </p><div class="equation"><a id="x41-89009r23"></a>\begin{equation} \eeqpi \frac {32}{3m_e^2c^3}(t-t_0) = \frac 1{3E^3} \tag{7.23}\end{equation}</div>
+
+<p>où une constante d’intégration a été ajoutée, sous la forme du temps <span class="m">\(t_0\)</span> auquel l’énergie tend vers <span class="m">\(-\infty \)</span> (notons que <span class="m">\(t&lt;t_0\)</span>,
+donc chaque membre de cette équation est toujours négatif). Le temps de vie restant à l’atome classique, à partir
+d’un état d’énergie <span class="m">\(E\)</span>, est donc </p><div class="equation"><a id="x41-89010r24"></a>\begin{equation} \Delta t = t_0-t = -\eeqp \frac {m_e^2c^3}{32E^3} = -\eeqp \frac {(m_ec^2)^2}{32E^3 c} \tag{7.24}\end{equation}</div>
+
+<p>Évaluons ce temps pour un électron qui se trouve dans un état d’énergie <span class="m">\(E={-13{,}6\,\mathrm{eV}}\)</span>, soit l’énergie d’ionisation de
+l’hydrogène. On trouve alors </p><div class="equation"><a id="x41-89011r25"></a>\begin{equation} \Delta t = {1{,}439\,\mathrm{MeV\,fm}} \frac {({0{,}511\,\mathrm{MeV}})^2}{32(13,6)^3 10^{-18}}\frac 1{{3\times 10^{23}\,\mathrm{fm/s}}} = {1{,}5\times 10^{-11}\,\mathrm{s}} \tag{7.25}\end{equation}</div>
+
+</div>
+<p><span class="marge">Impossibilité des propriétés permanentes de la matière</span>Deuxièmement, dès lors que l’atome d’hydrogène n’est
+plus isolé ou qu’on considère un atome à plus d’un électron, le mouvement des électrons devrait être chaotique et
+imprévisible selon les conditions du moment. Bref, l’état de l’atome devrait être constamment changeant, sans
+aucune stabilité. Impossible alors de comprendre comment chaque élément chimique pourrait avoir des propriétés
+stables et permanentes.
+</p><p><span class="marge">Différence d’avec le système solaire</span>Remarquons ici la différence importante entre le système solaire, qui est
+manifestement stable, et un atome à plusieurs électrons. Le système solaire est gouverné par la force de
+gravitation dont la grandeur est proportionnelle au produit des masses des deux objets impliqués. Comme les
+planètes ont des masses très petites en comparaison du Soleil, c’est ce dernier qui domine la force exercée sur
+chaque planète, de sorte que l’influence des autres planètes sur une planète quelconque est petite et peut être
+traitée comme une <em>perturbation </em>qui n’affecte pas la stabilité de l’ensemble. Par contre, les forces
+électriques entre les différents électrons sont comparables en grandeur à celle qui est exercée par l’objet
+central (le noyau) sur chaque électron; donc elles ne peuvent pas être traitées comme de simples
+perturbations et le mouvement simultané de tous les électrons et du noyau devrait être considéré, ce qui
+ne peut en toute généralité constituer un état stable. Ce qui précède est un raisonnement certes
+qualitatif, mais tout à fait imparable. La mécanique classique ne peut pas s’appliquer au mouvement des
+électrons dans l’atome. Elle se trouve en contradiction flagrante avec la permanence des propriétés de la
+matière.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="hypotheses-de-bohr"><span class="num">2</span>   <a id="x41-900002"></a>Hypothèses de Bohr</h4></summary>
+<p>Niels <span class="nom">Bohr </span>(1885/1962), suite à un stage postdoctoral sous la direction de Rutherford (1911/1912), publia en 1913
+une série d’articles dans lesquels il décrit une théorie inspirée du modèle nucléaire de l’atome et des idées de
+Planck sur les quanta. Cette théorie parvient à expliquer les valeurs des raies spectrales de l’atome d’hydrogène et
+constitue un déblocage considérable dans la compréhension de l’atome. Bohr met de l’avant les hypothèses
+                                                                                         
+                                                                                         
+suivantes :
+     </p><ol><li>L’atome n’existe de manière stable que dans certains états, qui ont des énergies bien définies. On
+     peut noter ces énergies <span class="m">\(E_n\)</span>, <span class="m">\(n\)</span> étant un entier positif servant à numéroter ces différents états.
+     </li><li>L’atome n’émet pas de rayonnement électromagnétique lorsqu’il est dans l’un de ces états.
+     </li><li>Lorsque l’atome passe d’un état d’énergie <span class="m">\(E_n\)</span> à un état d’énergie <span class="m">\(E_m &lt; E_n\)</span>, l’atome émet un quantum de lumière
+     à la fréquence <span class="m">\(\nu = (E_n-E_m)/h\)</span>, où <span class="m">\(h\)</span> est la constante de Planck.
+     </li><li>Inversement, l’atome ne peut absorber la lumière que par un quantum de fréquence <span class="m">\(\nu = (E_n-E_m)/h\)</span>, en même temps
+     qu’il passe d’un état d’énergie <span class="m">\(E_m\)</span> vers un état d’énergie <span class="m">\(E_n&gt;E_m\)</span>.
+     </li><li>La condition qui détermine les états stables de l’atome d’hydrogène est la quantification du moment
+     cinétique de l’électron, qui doit être un multiple entier de la constante de Planck divisée par <span class="m">\(2\pi \)</span> : <div class="equation">\[ L = m_evr = n\hbar \Quad \hbar := \frac h{2\pi } \]</div>
+     </li></ol>
+<p>Cette dernière condition peut sembler obscure, mais est en fait reliée assez étroitement au raisonnement de Planck
+sur l’échange de quanta d’énergie entre des oscillateurs constituant le corps noir. En fait, cette condition peut
+aussi s’écrire ainsi : </p><div class="equation" id="eq-quantif-Bohr"><a id="x41-90006r26"></a>\begin{equation} \oint \pv \cdot \dr \rv = n h \tag{7.26}\end{equation}</div>
+<p>où l’intégrale est prise le long de l’orbite, sur une période. C’est sous cette forme que la condition a été
+formulée par Bohr et par ses successeurs (Sommerfeld et Wilson). Voyons comment elle est équivalente
+à une quantification du moment cinétique, au moins pour une orbite circulaire. Comme <span class="m">\(\pv \)</span> est alors
+parallèle à <span class="m">\(\dr \rv \)</span> et de grandeur constante, l’intégrande est constant et l’intégrale devient <span class="m">\(|\pv |2\pi r=2\pi L\)</span>, où <span class="m">\(L=|\pv |r\)</span> est la grandeur
+du moment cinétique. On retrouve donc la condition <span class="m">\(L=n h/2\pi \)</span>. Il est courant d’utiliser le symbole <span class="m">\(\hbar = h/2\pi \)</span>. Donc
+</p><div class="equation" id="eq-quantif-Bohr2"><a id="x41-90007r27"></a>\begin{equation} L=n\hbar ~~. \qquad \mbox {(orbite circulaire)} \tag{7.27}\end{equation}</div>
+<p>Cette condition permet de calculer les niveaux d’énergie de l’atome d’hydrogène, comme détaillé dans
+l’exemple <a href="#x41-90009x3">7.3</a>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x41-90008r3"></a>
+<a id="x41-90009x3"></a>
+<p><span class="boite-num">Calcul 7.3</span> Niveaux d’énergie de l’atome de Bohr
+</p>
+</div>
+<p>L’énergie d’un électron en orbite circulaire autour d’un noyau d’hydrogène est donnée par l’éq. (<a href="#eq-eq-Evsr">7.19</a>) :
+</p><div class="equation"><a id="x41-90010r28"></a>\begin{equation} E = -\eeqp \frac 1{2r} \tag{7.28}\end{equation}</div>
+
+<p>D’autre part, sachant que </p><div class="equation"><a id="x41-90011r29"></a>\begin{equation} m_ev^2 = \eeqp \frac 1r \mtext {alors} L^2 = (m_evr)^2 = \eeqp m_er = -\left (\eeqp \right )^2 \frac {m_e}{2E} \tag{7.29}\end{equation}</div>
+
+<p>La condition de quantification étant <span class="m">\(L = n\hbar \)</span>, on trouve </p><div class="equation" id="eq-eq-spectreBohr"><a id="x41-90012r30"></a>\begin{equation} E_n = -\left (\eeqp \right )^2 \frac {m_e}{2L^2} = -\left (\eeqp \right )^2 \frac {m_e}{2n^2 \hbar ^2} \tag{7.30}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>On peut aussi écrire cette formule comme </p><div class="equation"><a id="x41-90013r31"></a>\begin{equation} E_n = -\left (\eeqp \right ) \frac 1{2n^2a_0} \Quad \boxEq {a_0 = \frac {\hbar ^2}{m_e}\eeqpi } = {0{,}529\,\mathrm{Å}} \tag{7.31}\end{equation}</div>
+
+<p>où <span class="m">\(a_0\)</span>, qui a les unités d’une longueur, est le <em>rayon de Bohr</em>. Il s’agit du rayon de l’orbite de Bohr la plus
+basse.
+</p><p>L’énergie du niveau le plus bas (<span class="m">\(n=1\)</span>) est </p><div class="equation"><a id="x41-90014r32"></a>\begin{align} E_1 &amp;= -\left (\eeqp \right )^2 \frac {m_e}{2h^2} = -\left (\eeqp \right )^2 \frac {m_ec^2}{2\hbar ^2c^2} \notag \\ &amp;= -({1{,}439\,\mathrm{MeV\,fm}})^2 \frac {{0{,}511\,\mathrm{MeV}}}{2\cdot ({197\,\mathrm{MeV\,fm}})^2} \notag \\ &amp;= {-1{,}363\times 10^{-5}\,\mathrm{MeV}} = {-13{,}63\,\mathrm{eV}} \tag{7.32}\end{align}</div>
+
+<p>On définit une unité d’énergie, le Rydberg (Ry), par cette valeur : </p><div class="equation"><a id="x41-90015r33"></a>\begin{equation} {1\,\mathrm{Ry}} = {13{,}605\,693\,122\,990(15)\,\mathrm{eV}}~~. \tag{7.33}\end{equation}</div>
+
+</div>
+<figure class="cote" id="fig-7.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/spectre_hydrogene.svg" alt="Figure 7.7 – Raies spectrales associées aux transitions entre les états stables de l’atome d’hydrogène. La longueur d’onde est indiquée sur une échelle logarithmique. La raie \(\alpha \) de chaque série correspond à la longueur d’onde la plus grande, donc la plus petite différence d’énergie, soit la transition entre les états \(n+1\) et \(n\). [source: wikimedia (adapté).]" loading="lazy" style="width:27.3em;aspect-ratio:450/175"><a id="x41-90016r7"></a>
+
+<figcaption><span class="fig-num"> Figure 7.7 – </span><span class="content">Raies spectrales associées aux transitions entre les états stables de l’atome d’hydrogène. La longueur d’onde est indiquée
+ sur une échelle logarithmique. La raie <span class="m">\(\alpha \) </span>de chaque série correspond à la longueur d’onde la plus grande, donc la plus petite différence
+ d’énergie, soit la transition entre les états <span class="m">\(n+1\) </span>et <span class="m">\(n\)</span>.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Hydrogen_spectrum.svg">wikimedia</a> (adapté).]</span>                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-7.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/transitions_hydrogene.svg" alt="Figure 7.8 – Représentation schématique des principales transitions dans l’atome d’hydrogène. Les longueurs d’onde sont indiquées. [source: wikimedia (adapté).]" loading="lazy" style="width:21.8em;aspect-ratio:470/385"><a id="x41-90017r8"></a>
+
+<figcaption><span class="fig-num"> Figure 7.8 – </span><span class="content">Représentation schématique des principales transitions dans l’atome d’hydrogène. Les longueurs d’onde sont indiquées.
+ <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Hydrogen_transitions.svg">wikimedia</a> (adapté).]</span>                                                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="spectre-de-lhydrogene"><span class="num">3</span>   <a id="x41-910003"></a>Spectre de l’hydrogène</h4></summary>
+<p>Le spectre de l’atome d’hydrogène contient quatre raies dans le visible, de longueurs d’onde \(410\) \(\mathrm {nm}\), \(434\) \(\mathrm {nm}\), \(486\) \(\mathrm {nm}\) et \(656\) \(\mathrm {nm}\). Ces raies
+furent observées dans la lumière solaire par Joseph <span class="nom">von Fraunhofer </span>(1787/1826) dès 1814. En 1885, Johann
+<span class="nom">Balmer </span>(1825/1898) trouva, par essai et erreur, une formule mathématique simple décrivant ces quatre raies :
+</p><div class="equation"><a id="x41-91001r34"></a>\begin{equation} \frac 1\lambda = R_H\left ( \frac 14 - \frac 1{m^2}\right ) \Quad R_H = {1{,}096\,78\times 10^{7}\,\mathrm{m^{-1}}}~~,~~ m=3,4,5,6 \tag{7.34}\end{equation}</div>
+<p><span class="m">\(R_H\)</span> est appelée <em>constante de Rydberg</em>, d’après Janne <span class="nom">Rydberg </span>(1854/1919), qui généralisa ainsi la formule de Balmer en
+1888 : </p><div class="equation"><a id="x41-91002r35"></a>\begin{equation} \frac 1\lambda = R_H\left ( \frac 1{n^2} - \frac 1{m^2} \right ) \Quad m&gt;n~,~n=1,2,3,\dots \tag{7.35}\end{equation}</div>
+<p>La formule de Rydberg était essentiellement le fruit de la numérologie, car aucune raie associée à <span class="m">\(n\ne 2\)</span>
+n’avait été observée à l’époque. La série de Lyman (<span class="m">\(n=1\)</span>), qui se situe dans l’ultraviolet, fut découverte
+par Theodore <span class="nom">Lyman </span>(1874/1954) en 1906; la série de Paschen (<span class="m">\(n=3\)</span>), qui se situe dans l’infrarouge, fut
+découverte par Louis Carl Heinrich Friedrich <span class="nom">Paschen </span>(1865/1947) en 1908. S’ensuivirent les séries de
+<span class="nom">Brackett </span>(<span class="m">\(n=4\)</span>, 1922), <span class="nom">Pfund </span>(<span class="m">\(n=5\)</span>, 1924) et <span class="nom">Humphreys </span>(<span class="m">\(n=6\)</span>, 1953). Il est remarquable qu’une formule aussi simple,
+basée sur des nombres entiers, puisse décrire le spectre d’émission des ondes électromagnétiques par
+l’hydrogène.
+</p><p><span class="marge">Pythagorisme</span>Cette formule contient des relents de <em>pythagorisme</em>. En effet, Pythagore soutenait que les nombres
+entiers sont à l’origine de toutes choses, ce qui était confirmé aux yeux de ses disciples par les sons harmonieux
+produits par une corde dont la vibration possède un nombre entier de nœuds. L’un des développements les plus
+remarquables de la physique moderne est l’analogie entre la vibration d’une corde et le mouvement des électrons
+au sein des atomes, analogie qui ne sera complète qu’à l’avènement de la mécanique ondulatoire
+(1924-1926).
+</p><p>D’après le modèle de Bohr, les longueurs d’onde permises lors des transitions atomiques sont telles que
+</p><div class="equation"><a id="x41-91003r36"></a>\begin{equation} \frac 1\lambda = \frac \nu c = \frac 1{hc} (E_m-E_n) = \left (\eeqp \right )^2 \frac {m_e}{4\pi \hbar ^3c}\left ( \frac 1{n^2}- \frac 1{m^2}\right ) \tag{7.36}\end{equation}</div>
+<p>La valeur de la constante de Rydberg est donc expliquée par Bohr : </p><div class="equation"><a id="x41-91004r37"></a>\begin{align} R_\infty &amp;= \left (\eeqp \right )^2 \frac m{4\pi \hbar ^3c} = \left (\eeqp \right )^2 \frac {mc^2}{4\pi (\hbar c)^3} \notag \\ &amp;= ({1{,}439\,\mathrm{MeV\,fm}})^2 \frac {{0{,}511\,\mathrm{MeV}}}{4\pi \cdot ({197\,\mathrm{MeV\,fm}})^3} \notag \\ &amp;= {1{,}097\,373\times 10^{-8}\,\mathrm{fm^{-1}}} = {1{,}097\,373\times 10^{7}\,\mathrm{m^{-1}}} \tag{7.37}\end{align}</div>
+<p><span class="marge">Masse réduite</span>La petite différence d’avec la constante observée <span class="m">\(R_H\)</span> (et le symbole différent <span class="m">\(R_\infty \)</span>) vient de ce que nous
+avons utilisé la masse de l’électron au lieu de la masse réduite de l’électron et du proton, qui décrit plus
+exactement le mouvement relatif de l’électron et du noyau d’hydrogène. Cette masse réduite est
+</p><div class="equation"><a id="x41-91005r38"></a>\begin{equation} m^* = \frac {m_e m_p}{m_e + m_p} = {0{,}510\,720\,802\,\mathrm{MeV}} \tag{7.38}\end{equation}</div>
+<p>et mène alors à la valeur observée de <span class="m">\(R_H\)</span>, dans les barres d’erreur. Cette concordance explique le retentissement des
+travaux de Bohr.
+</p>
+<figure class="dessous" id="fig-7.9"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Franck-Hertz_schema.svg" alt="Figure 7.9 – À gauche : schéma de l’expérience de Franck et Hertz. [source: wikimedia (adapté).] À droite : résultats typiques. [source: wikimedia (adapté).]" loading="lazy" style="width:23.2em;aspect-ratio:631/253"><img src="figs/Franck-Hertz.svg" alt="Figure 7.9 – À gauche : schéma de l’expérience de Franck et Hertz. [source: wikimedia (adapté).] À droite : résultats typiques. [source: wikimedia (adapté).]" loading="lazy" style="width:16.4em;aspect-ratio:558.617/416.141">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 7.9 – </span><span class="content">À gauche : schéma de l’expérience de Franck et Hertz.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Schaltbild_Franck_Hertz_Versuch.png">wikimedia</a> (adapté).]</span> À droite : résultats typiques.  <span class="source">[source:
+ <a href="https://commons.wikimedia.org/wiki/File:Franck-Hertz_en.svg">wikimedia</a> (adapté).]</span>                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="experience-de-franck-et-hertz"><span class="num">4</span>   <a id="x41-920004"></a>Expérience de Franck et Hertz</h4></summary>
+<p>La quantification des niveaux d’énergie de l’atome fut clairement démontrée dans une expérience célèbre réalisée en 1914 par James
+<span class="nom">Franck</span><span class="footnote-mark"><a href="#fn4x12" id="fn4x12-bk"><sup class="textsuperscript">4</sup></a></span><a id="x41-92001f4"></a> (1882/1964)
+et Gustav <span class="nom">Hertz</span><span class="footnote-mark"><a href="#fn5x12" id="fn5x12-bk"><sup class="textsuperscript">5</sup></a></span><a id="x41-92003f5"></a>
+(1887/1975). Cette expérience fut réalisée sans que ses auteurs n’aient connaissance des travaux de Bohr. Le
+principe en est le suivant (voir fig. <a href="#fig-7.9">7.9</a>) : Un tube partiellement vidé contient une cathode, d’où jaillissent des
+électrons, une anode, qui les recueille, et une grille (au centre). Une différence de potentiel <span class="m">\(U_h\)</span> chauffe la cathode et
+lui fait émettre des électrons qui sont accélérés par une différence de potentiel variable <span class="m">\(U_b\)</span> vers la grille. Les
+électrons sont ensuite ralentis avant d’aboutir à l’anode. Le tube contient une vapeur de mercure, qui s’obtient en
+chauffant une gouttelette de mercure située dans le tube, dont la pression est très basse (ce qui abaisse la
+température d’évaporation du mercure). Le courant qui passe de la cathode à l’anode est mesuré en A. La
+variation d’énergie cinétique d’un électron entre la cathode et l’anode est <span class="m">\(U_b-U_g\)</span>. En pratique, on observe le
+courant en fonction de cette variation (voir fig. <a href="#fig-7.9">7.9</a>). On s’attend à ce que le courant augmente avec le
+voltage, car le courant est proportionnel à la vitesse moyenne des électrons dans le tube. On observe
+cependant une série de maximums séparés par des minimums, sur un fond qui augmente de manière
+monotone. Les minimums se produisent à tous les multiples de <span class="m">\({4{,}9\,\mathrm{V}}\)</span>. L’interprétation est la suivante :
+Les électrons accélérés par la grille subissent deux sortes de collision avec les atomes de mercure :
+(1) des collisions élastiques, qui changent la direction des électrons sans en changer l’énergie (la
+masse de l’électron est très petite en comparaison de celle de l’atome de mercure) et (2) des collisions
+inélastiques, au cours desquelles l’énergie interne de l’atome est modifiée. Il se trouve que l’énergie
+transférée à l’atome de mercure au cours de ces collisions inélastiques est toujours égale à <span class="m">\({4{,}9\,\mathrm{eV}}\)</span>. L’atome
+passe alors de son état fondamental à son premier état excité, pour ensuite émettre un photon et
+retomber dans son état fondamental. L’électron qui émerge de cette collision aura donc une énergie
+cinétique de <span class="m">\({4{,}9\,\mathrm{eV}}\)</span> inférieure à sa valeur tout juste avant la collision et devra de nouveau être accéléré pour
+parvenir à l’anode, si <span class="m">\(U_g\)</span> est le moindrement ajusté pour stopper les électrons qui n’ont pas une énergie
+suffisante. Il est donc normal que le courant chute quand le voltage est suffisant pour une première
+vague de collisions inélastiques. Si le voltage est suffisant, les électrons secondaires à la première
+collision inélastique gagneront suffisamment d’énergie pour pouvoir subir une deuxième perte de <span class="m">\({4{,}9\,\mathrm{eV}}\)</span>, et
+ainsi de suite. En pratique, les premières collisions inélastiques auront lieu dans une région assez
+bien définie du tube, les deuxièmes dans une autre région plus éloignée de la cathode, etc. Dans le
+cas du mercure, les photons émis sont dans l’ultraviolet. Dans le cas d’autres éléments, la lumière
+peut tomber dans le visible et les régions d’émission formeraient une suite de strates clairement
+séparées.
+</p><p><span class="marge">Impact de l’expérience de Franck et Hertz</span>L’expérience de Franck et Hertz démontre que l’atome ne peut absorber
+de l’énergie que <em>par quanta</em>, et que cette propriété ne se manifeste pas seulement par l’absorption de photons,
+mais aussi par un transfert d’énergie provenant d’une autre source, soit des électrons accélérés. La quantification
+de l’énergie est donc une propriété de l’atome lui-même, pas uniquement de l’émission de lumière par
+l’atome.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x41-92002x4"></a><span class="note-num"><a href="#fn4x12-bk" id="fn4x12">4.</a></span>James Franck apparait dans cette <a href="https://archive.org/details/FranckHertzExperiment">vidéo</a> explicative de l’expérience, datant de 1961. Voir les 10 dernières minutes.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x41-92004x4"></a><span class="note-num"><a href="#fn5x12-bk" id="fn5x12">5.</a></span>Gustav Hertz était le neveu de Heinrich Hertz, le découvreur des ondes électromagnétiques.</p></aside> 
+                        </div> 
+<a id="tailtse31.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="theorie-de-bohrsommerfeld"><span class="num">D</span>   <a id="x42-93000D"></a>Théorie de Bohr-Sommerfeld</h2></summary>
+
+
+<p>Bohr supposa que les orbites stables des électrons autour du noyau étaient circulaires. En outre, il ne tint pas
+compte des effets de la relativité restreinte. Arnold <span class="nom">Sommerfeld </span>(1868/1951) remédia à cette situation et
+construisit un modèle plus complet de l’atome d’hydrogène, en plus d’expliquer une partie de la structure fine du
+spectre de l’hydrogène. En fait, à chaque mouvement périodique de l’atome on peut associer une règle de
+quantification similaire à celle de Bohr. Une orbite elliptique possède deux mouvements périodiques : l’angle
+polaire <span class="m">\(\p \)</span> est une fonction périodique du temps, ainsi que la coordonnée radiale <span class="m">\(r\)</span>, qui n’est pas constante
+dans une orbite elliptique, mais qui est néanmoins une fonction périodique du temps (voir fig. <a href="#fig-7.10">7.10</a>).
+Sommerfeld appliqua alors la règle suivante à la composante radiale de la quantité de mouvement :
+</p><div class="equation"><a id="x42-93001r39"></a>\begin{equation} \oint p_r \dr r = k\hbar \Quad k=1,2,3,\dots \tag{7.39}\end{equation}</div>
+<p>et obtint une série d’orbites elliptiques possibles pour une même énergie totale.
+</p>
+<figure class="dessous" id="fig-7.10"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ellipse_periodique.pdf.png" alt="Figure 7.10 – Angle polaire \(\p \) (à gauche) et coordonnée radiale \(r\) (à droite) en fonction du temps dans une orbite elliptique. On illustre le mouvement sur 3 périodes." loading="lazy" style="width:100%;aspect-ratio:487.3/145.3"><a id="x42-93002r10"></a>
+
+<figcaption><span class="fig-num"> Figure 7.10 – </span><span class="content">Angle polaire <span class="m">\(\p \) </span>(à gauche) et coordonnée radiale <span class="m">\(r\) </span>(à droite) en fonction du temps dans une orbite elliptique. On illustre le
+ mouvement sur 3 périodes.                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Détaillons un peu, sans tenir compte des effets relativistes. L’énergie totale d’un électron en orbite quelconque
+autour du noyau d’hydrogène peut s’exprimer comme suit en fonction de la composante radiale <span class="m">\(p_r\)</span> de la quantité de
+mouvement et du moment cinétique <span class="m">\(L\)</span> : </p><div class="equation"><a id="x42-93003r40"></a>\begin{equation} E = \frac {p_r^2}{2m_e} + \frac {L^2}{2m_er^2} - \eeqp \frac 1r \tag{7.40}\end{equation}</div>
+<p>La partie angulaire de l’énergie cinétique est comprise dans le deuxième terme. Le moment cinétique <span class="m">\(L\)</span> est
+lui-même quantifié selon la règle <span class="m">\(L=\ell \hbar \)</span>, où <span class="m">\(\ell \)</span> est un entier <span class="m">\(\geq 0\)</span>, noté <span class="m">\(n\)</span> dans l’éq. (<a href="#eq-quantif-Bohr2">7.27</a>). La condition de quantification devient
+alors </p><div class="equation"><a id="x42-93004r41"></a>\begin{equation} \oint p_r \dr r = \oint \dr r\;\sqrt {2m_eE - \frac {L^2}{r^2} + \eeqp \frac {2m_e}r} = k\hbar \tag{7.41}\end{equation}</div>
+<p>Cette intégrale peut être calculée (par la méthode dite des <em>résidus</em>) et nous permet d’isoler <span class="m">\(E\)</span> en fonction des entiers <span class="m">\(k\)</span>
+et <span class="m">\(\ell \)</span> : </p><div class="equation"><a id="x42-93005r42"></a>\begin{equation} E = -\left (\eeqp \right )^2 \frac m{2n^2 \hbar ^2} \qquad n:= k+\ell \tag{7.42}\end{equation}</div>
+<figure class="cote" id="fig-7.11"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/orbites_elliptiques.svg" alt="Figure 7.11 – Orbites elliptiques quantifiées considérées par Sommerfeld. Elles ont des moments cinétiques différents \(L=\ell \hbar \), mais le même nombre quantique principal \(n\) (ici \(n=5\)). Notez que le cas \(\ell =0\) est représenté par un segment de droite (une ellipse d’excentricité 1). Toutes les ellipses ont le même demi-grand axe, donc correspondent à la même énergie." loading="lazy" style="width:24.6em;aspect-ratio:257/130"><a id="x42-93006r11"></a>
+
+<figcaption><span class="fig-num"> Figure 7.11 – </span><span class="content">Orbites elliptiques quantifiées considérées par Sommerfeld. Elles ont des moments cinétiques différents <span class="m">\(L=\ell \hbar \)</span>, mais le même
+ nombre quantique principal <span class="m">\(n\) </span>(ici <span class="m">\(n=5\)</span>). Notez que le cas <span class="m">\(\ell =0\) </span>est représenté par un segment de droite (une ellipse d’excentricité 1). Toutes les
+ ellipses ont le même demi-grand axe, donc correspondent à la même énergie.                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Nombres quantiques principal et orbital</span>On introduit alors le <em>nombre quantique principal </em><span class="m">\(n\)</span>, qui est un entier positif,
+qu’on distingue du <em>nombre quantique orbital </em><span class="m">\(\ell \)</span>, qui est un entier positif ou nul, mais strictement inférieur à <span class="m">\(n\)</span> (car
+l’entier <span class="m">\(k\)</span> ci-dessus doit être <span class="m">\(\geq 1\)</span>). Il ressort de cette analyse qu’un niveau d’énergie caractérisé par l’entier <span class="m">\(n\)</span>
+contient plus d’un état : plusieurs valeurs possibles de <span class="m">\(\ell \)</span> (de 0 à <span class="m">\(n-1\)</span>) correspondent à une même valeur de
+<span class="m">\(n\)</span>.
+</p>
+<figure class="cote" id="fig-7.12"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/atome.svg" alt="Figure 7.12 – Représentation traditionnelle de l’atome de Bohr-Sommerfeld, dans laquelle trois orbites dans des plans différents (donc associées à des valeurs différentes du nombre quantique magnétique) sont représentées." loading="lazy" style="width:9.5em;aspect-ratio:140.5/124.84"><a id="x42-93007r12"></a>
+
+<figcaption><span class="fig-num"> Figure 7.12 – </span><span class="content">Représentation traditionnelle de l’atome de Bohr-Sommerfeld, dans laquelle trois orbites dans des plans différents (donc
+ associées à des valeurs différentes du nombre quantique magnétique) sont représentées.                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Quantification spatiale</span>En plus de cela, Sommerfeld considère que l’orbite elliptique de l’électron n’est pas
+nécessairement toujours dans le même plan. En fonction des coordonnées sphériques <span class="m">\((r,\t ,\p )\)</span>, cela se traduit par une
+valeur de <span class="m">\(\t \)</span> qui n’est pas fixée à <span class="m">\(\pi /2\)</span> (l’équateur), mais qui peut aussi varier de manière périodique dans le temps. Il est
+alors amené à introduire une condition de quantification additionnelle, pour la composante en <span class="m">\(z\)</span> du moment
+cinétique, qui ne représente pas le moment cinétique total si le plan de l’orbite n’est pas perpendiculaire à l’axe
+des <span class="m">\(z\)</span> : </p><div class="equation"><a id="x42-93008r43"></a>\begin{equation} L_z = m\hbar \tag{7.43}\end{equation}</div>
+<p>L’entier <span class="m">\(m\)</span> est appelé <em>nombre quantique magnétique</em>, pour une raison qui deviendra claire après notre
+discussion de l’effet Zeeman un peu plus bas. Dans le cas où l’orbite est précisément dans le plan <span class="m">\(xy\)</span>, alors <span class="m">\(m\)</span>
+coïncide avec <span class="m">\(\ell \)</span>, ou encore <span class="m">\(-\ell \)</span> si l’électron orbite en sens inverse. Sinon, l’entier <span class="m">\(m\)</span> s’échelonne entre <span class="m">\(-\ell \)</span> et <span class="m">\(\ell \)</span>.
+Nous avons alors affaire à une <em>quantification spatiale</em>, soit une orientation quantifiée de l’orbite dans
+l’espace.
+</p><p>Résumons le domaine de variation des trois nombres quantiques <span class="m">\(n\)</span>, <span class="m">\(\ell \)</span> et <span class="m">\(m\)</span> : </p><div class="equation"><a id="x42-93009r44"></a>\begin{equation} n = 1,~2,~3,~4,\dots \Quad \ell = 0,~1,~2,\dots , n-1 \Quad m = -l,~-l+1, \dots ,~l-1,~l \tag{7.44}\end{equation}</div>
+<p>Chaque valeur de <span class="m">\(\ell \)</span> est associée à <span class="m">\(2\ell +1\)</span> valeurs de <span class="m">\(m\)</span>, et le nombre total d’états possibles pour une valeur donnée de <span class="m">\(n\)</span> est
+</p><div class="equation"><a id="x42-93010r45"></a>\begin{equation} \sum _{\ell = 0}^{n-1} (2\ell +1) = 2\hff n(n-1) + n = n^2 \tag{7.45}\end{equation}</div>
+<p><span class="marge">Nature de la théorie de Bohr-Sommerfeld</span>La théorie atomique de Bohr-Sommerfeld mérite à peine le
+nom de <em>théorie</em>. Elle ne constitue pas un ensemble de règles universelles que les électrons doivent
+respecter en toutes circonstances. Elle ne décrit que l’atome d’hydrogène (ou plus généralement
+les ions ne contenant qu’un seul électron) et ses règles semblent tirées de nulle part, vaguement
+inspirées des idées de Planck. Elle constitue cependant l’inspiration de la vraie mécanique quantique,
+qui verra le jour une dizaine d’années plus tard. Le processus inductif qui a mené les physiciens de
+la théorie de Bohr à la mécanique quantique est certes intéressant d’un point de vue historique,
+mais ne constitue en aucun cas une <em>dérivation </em>ou une <em>preuve </em>de la mécanique quantique. Il faut le
+considérer d’un point de vue <em>créatif</em>, comme une suite de tâtonnements menant à une théorie plus
+universelle.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse32.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="le-spin-de-lelectron"><span class="num">E</span>   <a id="x43-94000E"></a>Le spin de l’électron</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="notion-de-moment-magnetique"><span class="num">1</span>   <a id="x43-950001"></a>Notion de moment magnétique</h4></summary>
+<p>Le modèle de Bohr repose sur la quantification du moment cinétique orbital de l’électron, selon la règle <span class="m">\(L=n\hbar \)</span>. Or, une
+manière de révéler expérimentalement le moment cinétique d’une particule chargée est de la placer dans un
+champ magnétique. Classiquement, on sait que le champ magnétique ne peut pas modifier l’énergie d’une
+particule chargée, car il ne peut accomplir aucun travail, la force qu’il exerce sur cette particule étant toujours
+perpendiculaire à sa vitesse : <span class="m">\(\Fv = q\vv \pvec \Bv \)</span>. Par contre, il est d’expérience évident qu’un aimant peut exercer une force, et qu’un
+champ magnétique peut exercer une force sur un aimant. D’où vient cette apparente contradiction? Ampère
+croyait que les aimants sont en fait constitués de boucles de courant microscopiques, qu’on pourrait assimiler,
+dans une vision plus moderne, à des électrons en orbite autour du noyau. Ce mouvement orbital des
+électrons représente un courant électrique en boucle et donc crée un champ magnétique. L’électron en
+orbite se comporte donc comme un aimant microscopique et possède ce qu’on appelle un <em>moment
+magnétique</em>.
+</p><p><span class="marge">Moment magnétique</span>En électromagnétisme classique, le moment magnétique d’une boucle de courant <span class="m">\(I\)</span> entourant
+une aire <span class="m">\(A\)</span> est défini comme un vecteur dont la direction <span class="m">\(\nh \)</span> est perpendiculaire à la boucle (en suivant la
+règle de la main droite) et dont la grandeur est égale au produit de l’aire de la boucle et du courant :
+</p><div class="equation" id="eq-eq-momentmag"><a id="x43-95001r46"></a>\begin{equation} \mv = I A \nh \tag{7.46}\end{equation}</div>
+<p>Les unités du moment magnétique sont donc des <span class="m">\({\mathrm{A\,m^2}}\)</span>. Le moment magnétique représente la «force» ou l’«intensité»
+d’un aimant. Le fait capital est qu’un moment magnétique placé dans un champ magnétique uniforme <span class="m">\(\Bv \)</span> possède
+une énergie magnétique </p><div class="equation" id="eq-eq-energie_mB"><a id="x43-95002r47"></a>\begin{equation} E_M = -\mv \cdot \Bv \tag{7.47}\end{equation}</div>
+<p>qui dépend de son orientation par rapport au champ magnétique. Cette énergie est minimale quand le moment
+magnétique est orienté parallèlement au champ <span class="m">\(\Bv \)</span>. <span class="marge">Couple sur un moment magnétique</span>D’après les
+principes de la mécanique newtonienne, ceci cause un couple sur le moment magnétique, donné par
+</p><div class="equation"><a id="x43-95003r48"></a>\begin{equation} \Nv = \mv \pvec \Bv \tag{7.48}\end{equation}</div>
+<p><span class="marge">Force sur un aimant</span>De plus, le champ magnétique peut exercer une force sur un aimant s’il est variable dans
+l’espace, car l’expression <span class="m">\(-\mv \cdot \Bv \)</span> dépend alors de la position et se comporte comme une énergie potentielle, qui produit
+alors une force <span class="m">\(\Fv = \D (\mv \cdot \Bv )\)</span>.
+                                                                                         
+                                                                                         
+</p><p><span class="marge">Moment magnétique associé à un ensemble de particules</span>La définition plus fondamentale du moment magnétique
+s’exprime en fonction d’un ensemble de <span class="m">\(N\)</span> particules chargées en mouvement : </p><div class="equation" id="eq-eq-moment_mag2"><a id="x43-95004r49"></a>\begin{equation} \mv = \hff \sum _i q_i\rv _i\pvec \vv _i \tag{7.49}\end{equation}</div>
+<p>où <span class="m">\(q_i\)</span> est la charge de la particule n<span class="m">\(^{\rm \underline o}\)</span>  <span class="m">\(i\)</span>, <span class="m">\(\rv _i\)</span> sa position et <span class="m">\(\vv _i\)</span> sa vitesse.
+</p><p>Comment peut-on relier cette définition à celle donnée ci-dessus en fonction d’une boucle de courant?
+Considérons à cet effet une distribution de particules chargées, formant une espèce de collier, de <span class="m">\(N\)</span> particules de
+charge <span class="m">\(q\)</span> suivant une orbite de rayon <span class="m">\(r\)</span> et de période <span class="m">\(T\)</span>. Le courant associé est <span class="m">\(Nq/T\)</span> (la quantité de charge
+qui passe par un point donné du collier par unité de temps). L’aire de la boucle est <span class="m">\(\pi r^2\)</span> et la vitesse <span class="m">\(v\)</span>
+des charges est <span class="m">\(2\pi r/T\)</span>. La grandeur du moment magnétique associé est donc, selon la définition (<a href="#eq-eq-momentmag">7.46</a>),
+</p><div class="equation"><a id="x43-95005r50"></a>\begin{equation} |\mv | = \frac {Nq}{T}\pi r^2 = \hf Nq vr \tag{7.50}\end{equation}</div>
+<p>D’un autre côté, la définition (<a href="#eq-eq-moment_mag2">7.49</a>) donne le même résultat, considérant que la vitesse <span class="m">\(\vv _i\)</span> est perpendiculaire à <span class="m">\(\rv _i\)</span> et
+que la direction de <span class="m">\(\mv \)</span> est perpendiculaire au plan de l’orbite.
+</p><p>On peut comparer l’expression (<a href="#eq-eq-moment_mag2">7.49</a>) à celle du moment cinétique total du même ensemble de particules :
+</p><div class="equation"><a id="x43-95006r51"></a>\begin{equation} \Lv = \sum _i m_i\rv _i\pvec \vv _i~~, \tag{7.51}\end{equation}</div>
+<p>où on a remplacé la charge <span class="m">\(q_i\)</span> par la masse <span class="m">\(m_i\)</span> et omis le facteur <span class="m">\(\hff \)</span>. En somme, si toutes les particules du
+système sont identiques (ou à tout le moins ont le même rapport charge sur masse <span class="m">\(q/M\)</span>), on peut écrire
+</p><div class="equation"><a id="x43-95007r52"></a>\begin{equation} \mv = \frac {q}{2M}\Lv = \gamma \Lv \tag{7.52}\end{equation}</div>
+<p>où on a introduit le <em>facteur gyromagnétique </em><span class="m">\(\gamma \)</span>, propre à chaque particule.
+</p><p><span class="marge">Quantification du moment magnétique</span>Dans le modèle de Bohr-Sommerfeld, le moment magnétique d’un électron
+en orbite est donc quantifié comme suit : </p><div class="equation"><a id="x43-95008r53"></a>\begin{equation} |\mv | = \ell \mu _B \Quad \mu _B := \frac {e\hbar }{2m_e} \tag{7.53}\end{equation}</div>
+<p>où <span class="m">\(\mu _B\)</span> est appelé le <em>magnéton de Bohr </em>et <span class="m">\(\ell \)</span> est le nombre quantique orbital. En somme, le magnéton de Bohr <span class="m">\(\mu _B\)</span>
+est un «atome de moment magnétique», soit le plus petit moment magnétique possible d’origine
+électronique. Notons que si on avait affaire à une particule chargée plus massive, comme le proton, le
+moment magnétique élémentaire serait alors beaucoup plus petit, dans le même rapport que celui des
+masses.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="leffet-zeeman"><span class="num">2</span>   <a id="x43-960002"></a>L’effet Zeeman</h4></summary>
+<p>Faraday a longtemps tenté de détecter un quelconque effet du champ magnétique sur les propriétés de la matière,
+sans grand succès. En 1896, Pieter <span class="nom">Zeeman </span>(1865/1943) découvre un tel effet sur les raies spectrales : une raie
+spectrale donnée peut se séparer en sous-raies sous l’effet d’un champ magnétique, de manière proportionnelle au
+champ. Zeeman se voit attribuer le prix Nobel de physique en 1902 pour cette découverte. Dans le contexte du
+modèle de Bohr, cela signifie que l’énergie quantifiée de l’électron est affectée par le champ magnétique, ce qui est
+certainement en rapport avec la formule (<a href="#eq-eq-energie_mB">7.47</a>). L’interprétation dans le contexte du modèle de Bohr-Sommerfeld
+est la suivante : Si un champ magnétique <span class="m">\(B\zh \)</span> est appliqué dans la direction <span class="m">\(z\)</span>, alors on devra ajouter à l’énergie de
+                                                                                         
+                                                                                         
+l’électron une contribution proportionnelle à <span class="m">\(\Lv \cdot \Bv \)</span>, donc à <span class="m">\(L_z\)</span>, qui fera alors intervenir le nombre quantique magnétique <span class="m">\(m\)</span> :
+</p><div class="equation" id="eq-eq-Zeeman_normal"><a id="x43-96001r54"></a>\begin{equation} \Delta E_n = m\mu _B B \tag{7.54}\end{equation}</div>
+<p>(le signe <span class="m">\(-\)</span> de la formule (<a href="#eq-eq-energie_mB">7.47</a>) est compensé par le signe de la charge de l’électron (<span class="m">\(-e\)</span>)). Ainsi la séparation des
+niveaux d’énergie en sous-niveaux entraine une séparation des raies observées. On comprend maintenant
+pourquoi <span class="m">\(m\)</span> est appelé <em>nombre quantique magnétique</em>.
+</p>
+<figure class="cote" id="fig-7.13"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Zeeman.svg" alt="Figure 7.13 – Représentation schématique de la division des niveaux d’énergie dans l’effet Zeeman pour l’hydrogène. Les lignes pointillées indiquent l’évolution des niveaux d’énergie en fonction du champ magnétique. [source: wikimedia (adapté)]" loading="lazy" style="width:16.4em;aspect-ratio:792/612"><a id="x43-96002r13"></a>
+
+<figcaption><span class="fig-num"> Figure 7.13  –  </span><span class="content">Représentation  schématique  de  la  division  des  niveaux  d’énergie  dans  l’effet  Zeeman  pour  l’hydrogène.  Les  lignes
+ pointillées indiquent l’évolution des niveaux d’énergie en fonction du champ magnétique.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Zeeman_p_s_doublet.svg">wikimedia</a> (adapté)]</span>           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="le-spin-de-lelectron1"><span class="num">3</span>   <a id="x43-970003"></a>Le spin de l’électron</h4></summary>
+<p>Tout cela semble simple en principe. La réalité est plus complexe, car on distingue un effet Zeeman <em>normal</em>, pour
+lequel la formule simple (<a href="#eq-eq-Zeeman_normal">7.54</a>) fonctionne, d’un effet Zeeman <em>anormal</em>, qu’on ne comprend pas à l’époque. Comme
+<span class="m">\(2\ell +1\)</span> est nécessairement impair, un niveau donné devrait se séparer en un nombre impair de sous-niveaux. Mais dans
+plusieurs cas il se sépare en deux sous-niveaux (ou plus généralement, un nombre pair de sous-niveaux), comme si
+la possibilité <span class="m">\(m=0\)</span> n’existait pas. La solution à ce dilemme, quoique peu satisfaisante à l’époque de son introduction, fut
+proposée en 1924 par Wolfgang <span class="nom">Pauli </span>(1900/1958), alors professeur à Hambourg. Pauli proposa que l’électron
+possède un nombre quantique additionnel, qui peut prendre deux valeurs, et qui se comporte comme un
+moment cinétique dans l’effet Zeeman. Une idée semblable fut proposée par George <span class="nom">Uhlenbeck</span>
+(1900/1988) et Samuel <span class="nom">Goudsmit </span>(1902/1978) à l’Université de Leyde, en attribuant à l’électron un moment
+cinétique intrinsèque (ou <em>spin</em>). Ce moment cinétique intrinsèque devait aussi être quantifié, mais
+différemment : sa valeur devait être <span class="m">\(s=\hff \hbar \)</span> (un demi quantum) et donc ses deux projections le long de
+l’axe <span class="m">\(z\)</span> seraient <span class="m">\(s_z = \pm \hff \hbar \)</span>. En contrepartie, pour expliquer l’effet Zeeman anormal, le facteur gyromagnétique
+associé au spin devait être deux fois plus grand que pour le moment cinétique orbital de l’électron :
+</p><div class="equation" id="eq-eq-gfactor1"><a id="x43-97001r55"></a>\begin{equation} \mv = -\frac {e}{m_e}\Sv \mtext {ou encore} \gamma = \frac {2\mu _B}\hbar = g\frac {\mu _B}\hbar \tag{7.55}\end{equation}</div>
+<p>où on a introduit le facteur <span class="m">\(g\)</span>, ou <em>facteur de Landé</em>, qui vaut <span class="m">\(2\)</span> pour l’électron.
+</p><p>L’introduction du spin pouvait maintenant à peu près expliquer l’effet Zeeman, normal et anormal, mais
+demeurait mystérieuse :
+     </p><ol><li>Si l’électron possède un moment cinétique intrinsèque, c’est donc qu’il a une taille finie et qu’il
+     tourne sur lui-même. C’est du moins la vision classique que ce concept de spin impose. Mais alors
+     est-il composé d’éléments encore plus petits?
+     </li><li>Dans ce cas, et étant donné la très petite taille de l’électron, on est forcé de conclure que l’électron
+     tourne sur lui-même à une vitesse supérieure à celle de la lumière à sa surface.</li></ol>
+<p>On comprend maintenant que le spin est une propriété intrinsèque de l’électron, qui existe même si ce dernier est
+parfaitement ponctuel. C’est Paul <span class="nom">Dirac </span>qui en donnera une explication satisfaisante (voir section
+<a href="quantique-E.html#lequation-de-dirac">9.E</a>).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="atome-a-plusieurs-electrons"><span class="num">4</span>   <a id="x43-980004"></a>Atome à plusieurs électrons</h4></summary>
+<p>Bohr tenta aussi d’expliquer la structure des atomes au-delà de l’élément hydrogène. La théorie de
+Bohr-Sommerfeld est malheureusement en échec pour décrire correctement les niveaux d’énergie de ces atomes.
+En fait, l’interaction coulombienne entre les électrons complique considérablement la question et le problème est
+insoluble classiquement. Quoiqu’il soit plus facile à traiter dans la nouvelle mécanique quantique (post 1925), il
+                                                                                         
+                                                                                         
+demeure quand même très difficile.
+</p><p>Par contre, l’introduction du spin de l’électron permet de mieux comprendre la structure des atomes comportant
+plus d’un électron, à condition de lui adjoindre encore une autre règle, également proposée par Pauli, le <em>principe
+d’exclusion </em>:
+     </p><blockquote class="quote">
+     <p>Dans un atome à plusieurs électrons, au plus un électron peut occuper un état quantifié, tout
+     en tenant compte du fait que deux valeurs différentes du spin définissent deux états différents.</p></blockquote>
+<p>C’est pour ce principe que Pauli reçut le prix Nobel de physique en 1945.
+</p><p>Ainsi, même si on ne peut pas calculer précisément les niveaux d’énergie des atomes à plusieurs électrons, on
+suppose qu’ils suivent le même modèle général que l’atome d’hydrogène, à savoir que le moment cinétique est
+quantifié et que les nombres quantiques principal, orbital et magnétique (auquel on ajoute le spin) peuvent encore
+étiqueter les différents états. En particulier, en raison de l’existence du spin, le nombre d’états associé à
+une valeur <span class="m">\(n\)</span> du nombre quantique principal est <span class="m">\(2n^2\)</span> au lieu de <span class="m">\(n^2\)</span>. Dans ce contexte, la notion de <em>couche
+électronique </em>apparait. La première couche correspond au niveau <span class="m">\(n=1\)</span>, qui comporte maintenant <span class="m">\(2n^2 = 2\)</span> états. La
+deuxième couche correspond à <span class="m">\(n=2\)</span> et comporte <span class="m">\(2n^2 = 8\)</span> états. On parvient alors à expliquer partiellement la
+structure du tableau périodique. Nous n’insisterons pas sur ce point, quoiqu’il soit très important,
+parce que (i) ces notions sont abondamment décrites dans le cours de chimie générale du niveau
+collégial et (ii) la réalité est en fait plus complexe et ne peut pas être expliquée de manière satisfaisante
+dans le contexte de la théorie de Bohr-Sommerfeld. La nouvelle mécanique quantique (post 1925) est
+requise.
+</p><p>Notons cependant que le moment cinétique de l’atome est alors la somme des moments cinétiques des différents
+électrons. Comme les électrons d’une couche prennent toutes les valeurs possibles de <span class="m">\(m\)</span> et du spin, le moment
+cinétique net est nul. On peut donc avoir des atomes à plusieurs électrons ne possédant, par exemple,
+qu’un seul électron sur une couche supérieure (les éléments alcalins) et qui se comportent d’une
+manière assez voisine d’un atome d’hydrogène. La théorie de Bohr-Sommerfeld peut alors trouver
+un champ d’application un peu plus large que celui d’expliquer seulement la structure de l’atome
+d’hydrogène.
+</p>
+<figure class="cote" id="fig-7.14"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Stern-Gerlach.svg" alt="Figure 7.14 – Schéma de l’expérience de Stern et Gerlach." loading="lazy" style="width:24.6em;aspect-ratio:271/184"><a id="x43-98001r14"></a>
+
+<figcaption><span class="fig-num"> Figure 7.14 – </span><span class="content">Schéma de l’expérience de Stern et Gerlach.                                                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="lexperience-de-stern-et-gerlach"><span class="num">5</span>   <a id="x43-990005"></a>L’expérience de Stern et Gerlach</h4></summary>
+<p>Terminons cette section en décrivant une expérience capitale, conçue par Otto <span class="nom">Stern </span>(1888/1969) en 1921 et
+réalisée en 1922 par Walther <span class="nom">Gerlach </span>(1889/1979). Stern perfectionna la technique des faisceaux moléculaires,
+grâce à laquelle un faisceau mono-énergétique de molécules ou d’atomes peut être construit dans une enceinte
+sous vide. Ce faisceau peut être soumis à un gradient de champ magnétique dans cette enceinte
+(fig. <a href="#fig-7.14">7.14</a>).<span class="footnote-mark"><a href="#fn6x12" id="fn6x12-bk"><sup class="textsuperscript">6</sup></a></span><a id="x43-99001f6"></a>
+Si l’atome possède un moment cinétique, par exemple celui associé à un seul électron dans un niveau <span class="m">\(\ell =0\)</span>, alors ce
+moment cinétique se comporte comme un spin et mène à deux valeurs de la projection en <span class="m">\(z\)</span> du moment
+cinétique total. Il possède donc un moment magnétique qui lui aussi ne peut prendre que deux valeurs
+quantifiées.
+</p>
+<figure class="cote" id="fig-7.15"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Stern-Gerlach_photo.jpg" alt="Figure 7.15 – Photo (carte postale) du résultat original de l’expérience de Stern &amp; Gerlach. [source: Archive Niels Bohr, Copenhague.]" loading="lazy" style="width:21.8em;aspect-ratio:400/264"><a id="x43-99003r15"></a>
+
+<figcaption><span class="fig-num"> Figure 7.15 – </span><span class="content">Photo (carte postale) du résultat original de l’expérience de Stern &amp; Gerlach.  <span class="source">[source: Archive Niels Bohr, Copenhague.]</span> </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Or, en passant au travers de l’aimant, l’atome, quoique neutre, subira une force magnétique proportionnelle au
+gradient du champ magnétique. En effet, puisque l’énergie de l’atome dans ce champ est donnée par <span class="m">\(V(\rv ) = -\mv \cdot \Bv (\rv )\)</span> et que
+<span class="m">\(\Bv \)</span> dépend de la position, une force <span class="m">\(\Fv = -\grad V(\rv )\)</span> sera ressentie par l’atome. Essentiellement, l’atome sera attiré
+dans la direction qui diminue son énergie magnétique. Si son moment magnétique est quantifié
+dans la direction de <span class="m">\(\Bv \)</span>, cela entraine qu’il sera attiré vers la région de plus fort champ, alors que si son
+moment magnétique est quantifié dans la direction opposée, il sera attiré vers la région de plus faible
+champ.
+</p><p>En détectant l’impact des atomes sur une émulsion photographique, Gerlach a pu constater la quantification
+spatiale : la plaque montrait deux taches distinctes, correspondant à deux états quantifiés nettement séparés, alors
+que le résultat classique attendu serait une seule tache diffuse s’échelonnant entre les deux valeurs réellement
+mesurées (fig. <a href="#fig-7.15">7.15</a>). Cette expérience démontre donc l’existence de la quantification spatiale et du spin, par des
+moyens autres que spectroscopiques.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>Trois découvertes de la fin du XIXe siècle ouvrent la voie à l’étude de la structure atomique : les
+     rayons X, l’électron et la radioactivité.
+     </li><li>L’expérience de Geiger et Marsden – la diffusion de particules <span class="m">\(\alpha \)</span> à grand angle par une mince feuille
+     d’or – élimine le modèle du «plum pudding» au profit du <em>modèle nucléaire </em>: la charge positive et
+     presque toute la masse de l’atome sont concentrées dans un noyau minuscule.
+     </li><li>Les   expériences   de   diffusion   s’analysent   au   moyen   de   la   <em>section   efficace</em>,   dont   la   forme
+     différentielle (<a href="#eq-eq-section_differentielle">7.15</a>) relie l’angle de diffusion au paramètre d’impact. Pour une force coulombienne,
+     on obtient la formule de Rutherford (<a href="#eq-eq-Rutherford">7.11</a>).
+     </li><li>Le modèle nucléaire est classiquement instable : un électron en orbite rayonne et devrait s’écraser
+     sur le noyau. Bohr postule donc des orbites stationnaires, une condition de quantification (<a href="#eq-quantif-Bohr2">7.27</a>) et
+     l’émission d’un photon lors d’un saut entre niveaux; il obtient ainsi le spectre (<a href="#eq-eq-spectreBohr">7.30</a>) et retrouve la
+     constante de Rydberg. L’expérience de Franck et Hertz confirme directement l’existence de niveaux
+     discrets.
+     </li><li>La règle de quantification de Bohr-Sommerfeld (<a href="#eq-quantif-Bohr">7.26</a>) généralise cette condition, étend le modèle aux
+     orbites elliptiques et introduit les nombres quantiques principal et orbital, ainsi que la quantification
+     spatiale.
+     </li><li>Un électron en orbite porte un moment magnétique (<a href="#eq-eq-momentmag">7.46</a>) dont l’énergie dans un champ (<a href="#eq-eq-energie_mB">7.47</a>)
+     sépare  les  niveaux  :  c’est  l’effet  Zeeman  normal (<a href="#eq-eq-Zeeman_normal">7.54</a>).  Les  anomalies  observées,  l’expérience
+     de  Stern  et  Gerlach  et  la  structure  des  atomes  à  plusieurs  électrons  exigent  une  propriété
+     supplémentaire, le <em>spin</em>, dont le rapport gyromagnétique (<a href="#eq-eq-gfactor1">7.55</a>) est le double de celui du moment
+                                                                                         
+                                                                                         
+     orbital.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x43-99002x5"></a><span class="note-num"><a href="#fn6x12-bk" id="fn6x12">6.</a></span>Voir à cet effet cette <a href="https://www.youtube.com/watch?v=BDAzFIJu9_E">vidéo</a>.</p></aside> 
+                                                                      </div> 
+<a id="tailtse33.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes5"><span class="num">F</span>   <a id="x44-100000F"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100001r1"></a>
+<a id="x44-100002x1"></a>
+<p><span class="boite-num">Problème 7.1</span> Énergie caractéristique par analyse dimensionnelle
+</p>
+</div>
+<p>Construisez une quantité ayant les unités de l’énergie à l’aide des constantes électromagnétiques (<span class="m">\(e\)</span>, <span class="m">\(\eps _0\)</span>), de la masse <span class="m">\(m_e\)</span>
+de l’électron et de la constante de Planck <span class="m">\(h\)</span>, à l’exclusion de la vitesse de la lumière <span class="m">\(c\)</span>. Cette quantité devrait
+représenter une énergie caractéristique d’un électron en interaction électrique dans un contexte non relativiste.
+Que représente-t-elle précisément?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Dans la loi de Coulomb, la charge et la constante <span class="m">\(\eps _0\)</span> n’apparaissent que dans la combinaison <span class="m">\(k = e^2/4\pi \eps _0\)</span>, qui a les unités d’une
+énergie multipliée par une longueur : <span class="m">\([k] = {\mathrm{J\,m}} = {\mathrm{kg\,m^3\,s^{-2}}}\)</span>. Cherchons une énergie de la forme <span class="m">\(E = k^a\,m_e^b\,h^c\)</span>, sachant que <span class="m">\([h] = {\mathrm{J\,s}} = {\mathrm{kg\,m^2\,s^{-1}}}\)</span> et que <span class="m">\([E] = {\mathrm{kg\,m^2\,s^{-2}}}\)</span>. En égalant les
+puissances de chaque unité de base : </p><div class="equation">\begin{equation*} \text {kg}: a+b+c = 1 \qquad \text {m}: 3a+2c = 2 \qquad \text {s}: -2a-c = -2 \end{equation*}</div>
+<p>La troisième équation donne <span class="m">\(c = 2-2a\)</span>; en substituant dans la deuxième, <span class="m">\(3a+4-4a=2\)</span>, d’où <span class="m">\(a=2\)</span>, <span class="m">\(c=-2\)</span> et <span class="m">\(b=1\)</span>. Donc </p><div class="equation">\begin{equation*} E \sim \frac {m_ek^2}{h^2} = \frac {m_ee^4}{16\pi ^2\eps _0^2h^2} \end{equation*}</div>
+<p>L’analyse dimensionnelle ne fixe pas le facteur numérique. Avec le facteur <span class="m">\(2\pi ^2\)</span>, on obtient le Rydberg :
+</p><div class="equation">\begin{equation*} \mathrm {Ry} = \frac {m_ee^4}{8\eps _0^2h^2} = \frac {m_e}{2\hbar ^2}\left (\eeqp \right )^2 = {13{,}6\,\mathrm{eV}} \end{equation*}</div>
+<p>C’est l’énergie d’ionisation de l’atome d’hydrogène, c’est-à-dire l’énergie de liaison de son état fondamental (<span class="m">\(E_1 = -\mathrm {Ry}\)</span>),
+comme on l’a vu dans le modèle de Bohr. C’est l’échelle naturelle des énergies atomiques (de l’ordre
+de l’électronvolt à la dizaine d’électronvolts), qui gouverne la chimie et les spectres optiques. En
+fonction de la constante de structure fine, on peut aussi écrire <span class="m">\(\mathrm {Ry} = \frac 12\alpha ^2m_ec^2\)</span> : c’est une énergie beaucoup plus
+petite que l’énergie de masse de l’électron, ce qui justifie le traitement non relativiste de l’atome
+d’hydrogène.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100003r2"></a>
+                                                                                         
+                                                                                         
+<a id="x44-100004x2"></a>
+<p><span class="boite-num">Problème 7.2</span> Diffusion par une sphère dure
+</p>
+</div>
+<p>Considérons un potentiel répulsif <span class="m">\(V(r)\)</span> infiniment dur, défini par la relation suivante : </p><div class="equation"><a id="x44-100005r56"></a>\begin{equation} V(r) = \begin{cases} 0 &amp; \qquad (r&gt;a)\\ \infty &amp; \qquad (r&lt;a) \end{cases} \tag{7.56}\end{equation}</div>
+
+<p>Ce potentiel décrit effectivement une «sphère dure» de rayon <span class="m">\(a\)</span> sur laquelle des particules ponctuelles peuvent
+diffuser.
+</p><p><span class="partie">A</span> Trouvez la relation entre le paramètre d’impact <span class="m">\(b\)</span> et l’angle de diffusion <span class="m">\(\t \)</span>. Indice : La conservation du
+moment cinétique de la particule diffusée entraine que le paramètre d’impact est le même avant et
+après la collision. Un simple diagramme du processus et un peu de géométrie élémentaire font le
+reste.
+</p><p><span class="partie">B</span> Calculez la section différentielle de diffusion ainsi que la section efficace. Qu’y a-t-il de remarquable dans ces
+résultats?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La réflexion de la particule sur la surface de la sphère se fait de telle manière que les deux angles marqués <span class="m">\(i\)</span> sur la
+figure ci-dessous sont égaux. Cette propriété est la seule façon de conserver le moment cinétique, car elle s’assure
+que le paramètre d’impact est le même avant et après la collision ou, dit autrement, que la collision inverse est
+également possible. Il s’ensuit que l’angle de diffusion est <span class="m">\(\theta =\pi -2i\)</span>. D’autre part, la relation entre <span class="m">\(b\)</span> et <span class="m">\(i\)</span> s’obtient par
+trigonométrie élémentaire : </p><div class="equation"><a id="x44-100006r1"></a>\begin{equation} b=a\sin i = a\sin (\pi /2-\t /2) = a\cos (\t /2) \tag{S.1}\end{equation}</div>
+
+<p>Donc </p><div class="equation"><a id="x44-100007r2"></a>\begin{equation} \left |\del b\t \right | = \hff a \sin (\t /2) \tag{S.2}\end{equation}</div>
+
+<p>et, d’après la relation (<a href="#eq-eq-section_differentielle">7.15</a>), </p><div class="equation"><a id="x44-100008r3"></a>\begin{equation} \del \s \Om = \frac b{\sin \t } \left |\del b\t \right | = \frac 12 a^2 \frac {\cos (\t /2)\sin (\t /2)}{\sin \t } = \frac 14 a^2~, \tag{S.3}\end{equation}</div>
+
+<p>soit une constante indépendante des angles (première propriété remarquable). La section efficace est alors donnée
+par l’angle solide total (<span class="m">\(4\pi \)</span>) multiplié par la section différentielle, soit <span class="m">\(\s =\pi a^2\)</span>, c’est-à-dire la section géométrique de la
+sphère (deuxième propriété remarquable, quoiqu’attendue).
+</p>
+<div class="rangee">
+<img src="figs/sphere_dure.svg" alt="Figure" loading="lazy" style="width:13.7em;aspect-ratio:150.75/133.221">
+
+</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100009r3"></a>
+                                                                                         
+                                                                                         
+<a id="x44-100010x3"></a>
+<p><span class="boite-num">Problème 7.3</span> L’expérience de Geiger et Marsden
+</p>
+</div>
+<p>Des particules <span class="m">\(\alpha \)</span> d’énergie cinétique <span class="m">\(K={5\,\mathrm{MeV}}\)</span> sont dirigées sur une mince feuille d’or (\(\ce {^{197}_{79}Au}\), masse
+volumique <span class="m">\(\rho \approx {2\times 10^{4}\,\mathrm{kg/m^3}}\)</span>) d’épaisseur <span class="m">\(t={1\,\mathrm{\mu  m}}\)</span>. On néglige le recul du noyau d’or. Vous pouvez utiliser <span class="m">\(197^{1/3}\approx 5,8\)</span> et <span class="m">\(4^{1/3}\approx 1,6\)</span>.
+</p><p><span class="partie">A</span> Exprimez la distance minimale d’approche <span class="m">\(d\)</span> d’une particule <span class="m">\(\alpha \)</span> en collision frontale avec un noyau d’or, et
+estimez-la. Comparez-la à la somme des rayons des deux noyaux. Quelle énergie minimale faudrait-il donner aux
+particules <span class="m">\(\alpha \)</span> pour qu’elles «touchent» le noyau?
+</p><p><span class="partie">B</span> La relation entre le paramètre d’impact et l’angle de diffusion est <span class="m">\(b = \frac d2\cot (\t /2)\)</span>. Exprimez la section efficace <span class="m">\(\s \)</span> pour une
+diffusion à un angle supérieur à <span class="m">\(90^\circ \)</span> et estimez-la.
+</p><p><span class="partie">C</span> Exprimez la fraction des particules <span class="m">\(\alpha \)</span> incidentes déviées à plus de <span class="m">\(90^\circ \)</span> par la feuille, en fonction de <span class="m">\(\s \)</span>, <span class="m">\(\rho \)</span>, <span class="m">\(t\)</span>, de la masse
+molaire de l’or et du nombre d’Avogadro, et estimez-en l’ordre de grandeur. Pourquoi ce résultat était-il
+incompatible avec le modèle de Thomson?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Au point de rebroussement, toute l’énergie cinétique est convertie en énergie potentielle électrique (<span class="m">\(Z_1=2\)</span>, <span class="m">\(Z_2=79\)</span>) :
+</p><div class="equation">\[ K = \frac {Z_1Z_2e^2}{4\pi \eps _0d} \qquad \Rightarrow \qquad \boxed {d = \frac {Z_1Z_2}{K}\,\frac {e^2}{4\pi \eps _0}} = \frac {158\times {1{,}44\,\mathrm{MeV\,fm}}}{{5\,\mathrm{MeV}}} \approx \boxed {{45\,\mathrm{fm}}} \]</div>
+<p>La somme des rayons est <span class="m">\(1,2\times (5,8+1,6){\mathrm{fm}}\approx {9\,\mathrm{fm}}\)</span>, environ 5 fois moins. Les particules <span class="m">\(\alpha \)</span> ne s’approchent donc jamais assez du noyau pour
+que l’interaction forte intervienne : seule la force de Coulomb agit, et la formule de Rutherford est
+valable. Pour que les noyaux se touchent, il faudrait une énergie 5 fois plus grande, soit environ
+<span class="m">\({25\,\mathrm{MeV}}\)</span>.
+</p><p><span class="partie">B</span> L’angle de diffusion diminue quand <span class="m">\(b\)</span> augmente : toutes les particules ayant <span class="m">\(b&lt;b(90^\circ )\)</span> sont déviées à plus de <span class="m">\(90^\circ \)</span>. Comme <span class="m">\(\cot 45^\circ =1\)</span>, <span class="m">\(b(90^\circ )=d/2\)</span>, et
+</p><div class="equation">\[ \boxed {\s = \pi b(90^\circ )^2 = \frac {\pi d^2}4} \approx \frac {3\times ({45\,\mathrm{fm}})^2}4 \approx {1500\,\mathrm{fm^2}} = \boxed {{1{,}5\times 10^{-27}\,\mathrm{m^2}}} \]</div>
+<p><span class="partie">C</span> La densité de noyaux d’or est <span class="m">\(n = \rho N_0/M_{\rm Au}\)</span>, et la fraction de particules déviées (pour une feuille mince) est
+</p><div class="equation">\[ \boxed {f = n\s t = \frac {\rho N_0}{M_{\rm Au}}\,\s \,t} \qquad n\approx \frac {{2\times 10^{4}\,\mathrm{kg/m^3}}\times {6\times 10^{23}\,\mathrm{mol^{-1}}}}{{0{,}2\,\mathrm{kg/mol}}} = {6\times 10^{28}\,\mathrm{m^{-3}}} \]</div>
+<div class="equation">\[ f\approx {6\times 10^{28}\,\mathrm{m^{-3}}}\times {1{,}5\times 10^{-27}\,\mathrm{m^2}}\times {1\times 10^{-6}\,\mathrm{m}}\approx \boxed {{1\times 10^{-4}\,\mathrm{}}} \]</div>
+<p>Environ une particule sur dix mille est rétrodiffusée. Dans le modèle de Thomson, la charge positive est répartie
+sur tout le volume de l’atome (<span class="m">\(\sim {0{,}1\,\mathrm{nm}}\)</span>) : le champ électrique n’est jamais assez intense pour dévier une particule aussi
+énergétique de plus d’une fraction de degré. Une déviation à grand angle exige que la charge positive (et la masse)
+soit concentrée dans un volume minuscule : le noyau.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100011r4"></a>
+<a id="x44-100012x4"></a>
+<p><span class="boite-num">Problème 7.4</span> Élargissement Doppler d’une raie du sodium
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>L’éclairage public est souvent à base de lampes à décharge basées sur une vapeur de sodium. La longueur d’onde
+d’émission est de <span class="m">\({589\,\mathrm{nm}}\)</span>. Cette raie spectrale du sodium est élargie en raison de l’effet Doppler provenant de la vitesse
+aléatoire des atomes de sodium dans la vapeur. Les lampes au sodium opèrent à une température de <span class="m">\({543\,\mathrm{K}}\)</span>. Le théorème
+d’équipartition en mécanique statistique stipule que l’énergie cinétique de translation moyenne d’une molécule
+dans un gaz est de <span class="m">\(\frac 32 k_BT\)</span>. Sachant cela, calculez l’élargissement Doppler de la raie du sodium dans une telle
+lampe.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’énergie cinétique moyenne d’un atome de sodium est </p><div class="equation">\[ \left\langle  \hf mv^2\right\rangle  = \frac 32 k_BT \]</div>
+<p>La vitesse quadratique moyenne est alors <span class="m">\(v = \sqrt {3k_BT/m}\)</span>. Le décalage Doppler (le changement relatif de fréquence ou de
+longueur d’onde) est alors </p><div class="equation">\[ \sqrt {\Frac {1+v/c}{1-v/c}} - 1 \approx \frac vc \]</div>
+<p>L’élargissement est <span class="m">\(2\lambda v/c\)</span> (le facteur 2 comptant pour les deux directions, éloignement et rapprochement, donc
+augmentation et diminution de la longueur d’onde). Pour <span class="m">\(\la = {589\,\mathrm{nm}}\)</span> et <span class="m">\(T={543\,\mathrm{K}}\)</span>, cela donne <span class="m">\(\Delta \la = {0{,}0030\,\mathrm{nm}}\)</span>. Il s’agit d’une estimation : seule la
+composante de la vitesse le long de la ligne de visée cause un décalage Doppler, et un calcul plus précis de la
+largeur à mi-hauteur de la raie donne <span class="m">\(\la \sqrt {8\ln 2\,k_BT/mc^2}\approx {0{,}0020\,\mathrm{nm}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100013r5"></a>
+<a id="x44-100014x5"></a>
+<p><span class="boite-num">Problème 7.5</span> Recul d’un atome lors de l’émission d’un photon
+</p>
+</div>
+<p>Un atome de masse <span class="m">\(M\)</span>, au repos, passe d’un niveau excité au niveau fondamental en émettant un photon. La
+différence d’énergie entre les deux niveaux est <span class="m">\(\Delta E\)</span>.
+</p><p><span class="partie">A</span> Quelle est l’énergie du photon émis si on tient compte du recul de l’atome?
+</p><p><span class="partie">B</span> Au premier ordre en <span class="m">\(\Delta E/Mc^2\)</span>, quelle est la correction que le recul représente en comparaison du résultat sans recul
+(c’est-à-dire dans la limite <span class="m">\(M\to \infty \)</span>)?
+</p><p><span class="partie">C</span> Que vaut cette correction, en pourcentage, pour l’atome d’hydrogène, entre son premier état excité et le
+fondamental?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On doit conserver l’énergie et la quantité de mouvement. Si <span class="m">\(p\)</span> est la grandeur de la quantité de mouvement du
+photon émis, égale à la grandeur de la quantité de mouvement de l’atome qui recule dans la direction opposée,
+                                                                                         
+                                                                                         
+alors </p><div class="equation">\[ \Delta E = \frac {p^2}{2m} + pc \]</div>
+<p>C’est une équation quadratique en <span class="m">\(p\)</span> qu’on peut facilement résoudre à l’aide des formules habituelles :
+</p><div class="equation">\[ p = -mc \pm \sqrt {m^2c^2+ 2m\Delta E} = mc\left [ \sqrt {1 + \Frac {2\Delta E}{mc^2}} - 1 \right ] \]</div>
+<p>C’est manifestement la racine positive qu’il faut choisir.
+</p><p><span class="partie">B</span> On utilise le développement du binôme : </p><div class="equation">\[ (1+\eps )^r = 1 + r\eps + \frac {r(r-1)}2 \eps ^2 + \cdots \]</div>
+<p>où <span class="m">\(r=\hff \)</span> et <span class="m">\(\eps = 2\Delta E/mc^2\)</span>. On trouve </p><div class="equation">\[ pc = \Delta E - \frac {\Delta E^2}{2mc^2} = \Delta E\left ( 1 - \frac {\Delta E}{2mc^2} \right ) \]</div>
+<p>La correction recherchée est le deuxième terme : l’énergie du photon est moins grande que dans le cas sans recul,
+dans une proportion <span class="m">\(\Delta E/2mc^2\)</span>.
+</p><p><span class="partie">C</span> Pour l’atome d’hydrogène, <span class="m">\(\Delta E = \ffrac 34\,{\mathrm{Ry}} = \ffrac 34\times {13{,}6\,\mathrm{eV}}\)</span> et <span class="m">\(mc^2 \approx {938\,\mathrm{MeV}}\)</span>. Donc </p><div class="equation">\[ \frac {\Delta E}{2mc^2} \approx \frac {0,75\times 13,6}{2\times 938\times 10^6} = 5,44\ala {-9} = 5,44\ala {-7}\% \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100015r6"></a>
+<a id="x44-100016x6"></a>
+<p><span class="boite-num">Problème 7.6</span> Quantification de Bohr-Sommerfeld de l’oscillateur
+</p>
+</div>
+<p>Considérez un oscillateur harmonique de masse <span class="m">\(m\)</span> en dimension un. L’énergie potentielle prend la forme <span class="m">\(V(x) = \hf m\om ^2 x^2\)</span>, où <span class="m">\(\om \)</span> est la
+fréquence angulaire associée à l’oscillateur.
+</p><p>Montrez que la règle de quantification de Bohr-Sommerfeld <span class="m">\(\oint \pv \cdot \dr \rv = n h\)</span> mène aux niveaux d’énergie <span class="m">\(E_n = n\hbar \om \)</span>. Indice : exprimez <span class="m">\(p\)</span> (la
+quantité de mouvement) en fonction de l’énergie totale <span class="m">\(E\)</span> et de <span class="m">\(x\)</span> et identifiez bien les bornes d’intégration à
+partir de la forme de l’intégrande. Une autre façon d’obtenir le résultat désiré est de tout exprimer (<span class="m">\(p\)</span>
+et <span class="m">\(x\)</span>) en fonction du temps <span class="m">\(t\)</span>, connaissant le mouvement précis de l’oscillateur, et d’intégrer sur une
+période.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La condition de quantification de Bohr-Sommerfeld est </p><div class="equation">\begin{equation*} \oint p \dr x = n h \end{equation*}</div>
+<p>où l’intégrale est prise sur une période complète du mouvement. L’énergie de l’oscillateur est </p><div class="equation">\begin{equation*} E = \frac {p^2}{2m} + \hf m\om ^2 x^2 \end{equation*}</div>
+<p>En exprimant <span class="m">\(p\)</span> en fonction de <span class="m">\(E\)</span> et <span class="m">\(x\)</span>, la condition de quantification devient </p><div class="equation">\begin{equation*} nh = \oint \sqrt {2m(E-V(x))}\dr x = \oint \sqrt {2mE-m^2\om ^2x^2}\dr x = m\om \oint \sqrt {2E/m\om ^2-x^2}\dr x = m\om \oint \sqrt {A^2-x^2}\dr x \end{equation*}</div>
+<p>où on a défini l’amplitude <span class="m">\(A\)</span> telle que <span class="m">\(\hf m\om ^2 A^2 = E\)</span>. On procède au changement de variables <span class="m">\(x = A\sin \t \)</span>, donc <span class="m">\(\dr x = A\cos \t \dr \t \)</span> et l’intégrale devient
+</p><div class="equation">\begin{equation*} nh = m\om A^2 \oint \sqrt {1-\sin ^2\t }\cos \t \dr \t = \frac {2E}{\om } \oint \cos ^2\t \dr \t \end{equation*}</div>
+<p>L’intégrale doit se faire sur une période complète, ce qui correspond à un intervalle de 0 à <span class="m">\(2\pi \)</span> pour <span class="m">\(\t \)</span>. Or la valeur
+moyenne de <span class="m">\(\cos ^2\t \)</span> sur une période est de <span class="m">\(\hf \)</span>, donc l’intégrale vaut <span class="m">\(\pi \)</span>. Il reste donc </p><div class="equation">\begin{equation*} n h = \frac {2\pi E}{\om } \mtext {ou encore} E = n\hbar \om \end{equation*}</div>
+<p>L’énergie est bel et bien quantifiée en multiples entiers de <span class="m">\(\hbar \om =h\nu \)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100017r7"></a>
+<a id="x44-100018x7"></a>
+<p><span class="boite-num">Problème 7.7</span> Orbites de Bohr de l’atome d’hydrogène
+</p>
+</div>
+<p><span class="partie">A</span> Dans le modèle de Bohr de l’atome d’hydrogène, quel est le rayon de l’orbite du niveau <span class="m">\(n\)</span>?
+</p><p><span class="partie">B</span> Dans le modèle de Bohr de l’atome d’hydrogène, quelle est la période de l’orbite du niveau <span class="m">\(n\)</span>?
+</p><p><span class="partie">C</span> Un atome d’hydrogène dans son premier état excité retombe dans l’état fondamental au bout d’environ <span class="m">\({1\times 10^{-8}\,\mathrm{s}}\)</span>. Dans
+une perspective classique, combien de révolutions l’électron pourrait-il accomplir dans ce laps de
+temps?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le rayon <span class="m">\(r_n\)</span> est relié à l’énergie par la relation suivante : </p><div class="equation">\[ E_n = -\hf \eeqp \frac 1{r_n} \]</div>
+<p>Donc </p><div class="equation">\[ r_n = -\hf \eeqp \frac 1{E_n} = n^2 a_0 \]</div>
+<p><span class="partie">B</span>
+</p><p>La période <span class="m">\(T\)</span> de l’orbite de Bohr est </p><div class="equation">\[ T = \frac {2\pi }\om \mtext {où} L = I\om = mr^2\om \quad ,\quad L = n\hbar \]</div>
+<p>Le rayon <span class="m">\(r\)</span> est donné en <span class="partie">A</span>. Donc </p><div class="equation">\[ T = \frac {2\pi I}{L} = 2\pi \frac {m(n^2a_0)^2}{L} = 2\pi n^3\frac {ma_0^2}{\hbar } = 2\pi n^3\frac {\hbar ^3}{m} \left (\eeqpi \right )^2 = n^3T_0 \]</div>
+<p>où </p><div class="equation">\[ T_0 = \frac {2\pi }c\frac {\hbar c}{mc^2} \alpha ^{-2} = \frac {2\pi }c \frac {{197\,\mathrm{MeV\,fm}}}{{0{,}511\,\mathrm{MeV}}} 137^2 = {1{,}51\times 10^{-16}\,\mathrm{s}} \]</div>
+<p><span class="partie">C</span> Il faut trouver la période de l’orbite de Bohr associée à <span class="m">\(n=2\)</span>, soit environ <span class="m">\({1{,}2\times 10^{-15}\,\mathrm{s}}\)</span>. Cela laisse le temps de faire <span class="m">\(10^7\)</span> révolutions,
+bref un très grand nombre.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100019r8"></a>
+<a id="x44-100020x8"></a>
+<p><span class="boite-num">Problème 7.8</span> Vitesse de l’électron dans l’atome d’hydrogène
+</p>
+</div>
+<p>Du point de vue classique, quelle est la vitesse typique d’un électron dans l’état fondamental de l’atome
+d’hydrogène? Pour répondre à cette question, utilisez le modèle de Bohr et sa prédiction du rayon et du moment
+cinétique de cet état.
+</p>
+<details class="solution"><summary>Solution</summary>
+                                                                                         
+                                                                                         
+<p>Référons-nous à l’exemple <a href="#x41-90009x3">7.3</a>. La vitesse <span class="m">\(v\)</span> est liée au moment cinétique quantifié par </p><div class="equation">\[ L = mvr = \hbar \]</div>
+<p>Donc </p><div class="equation">\[ v = \frac {\hbar }{mr} = \frac {\hbar }{ma_0} \]</div>
+<p>Mais le rayon de Bohr est </p><div class="equation">\[ a_0 = \frac {\hbar ^2}{m} \left (\eeqpi \right ) = \frac {\hbar ^2}{m} \frac 1{\alpha \hbar c} = \frac {\hbar }{mc} \frac 1\alpha \Quad \alpha \equiv \frac {e^2}{4\pi \eps _0}\frac 1{\hbar c}\approx \frac 1{137} \]</div>
+<p>Donc </p><div class="equation">\[ v = \frac {\hbar }{ma_0} = \alpha c \sim \frac c{137} \]</div>
+<p>Remarquablement, la vitesse caractéristique est donnée par la constante de structure fine fois <span class="m">\(c\)</span>. Le mouvement de
+l’électron dans l’atome est donc non relativiste.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100021r9"></a>
+<a id="x44-100022x9"></a>
+<p><span class="boite-num">Problème 7.9</span> Les raies de Pickering et l’hélium ionisé
+</p>
+</div>
+<p>En 1912, l’astronome anglais Alfred <span class="nom">Fowler </span>publia les résultats d’une expérience visant à confirmer une
+observation de l’astronome américain Edward C. Pickering sur le spectre de l’étoile <span class="m">\(\zeta \)</span> Puppis. Cette expérience
+confirmait la découverte de plusieurs nouvelles séries de raies spectrales associées semble-t-il à l’hydrogène,
+décrites par des formules proches de celle de Balmer : </p><div class="equation">\begin{align*} \frac 1\lambda &amp;= R_H\left ( \frac 1{(3/2)^2} - \frac 1{m^2}\right ) &amp;&amp;m=2,3,4,\dots \\ \frac 1\lambda &amp;= R_H\left ( \frac 1{(3/2)^2} - \frac 1{(m+1/2)^2}\right ) &amp;&amp;m=2,3,4,\dots \\ \frac 1\lambda &amp;= R_H\left ( \frac 1{2^2} - \frac 1{m^2}\right ) &amp;&amp;m=3,4,5\dots \\ \frac 1\lambda &amp;= R_H\left ( \frac 1{2^2} - \frac 1{(m+1/2)^2}\right ) &amp;&amp;m=2,3,4,\dots \end{align*}</div>
+<p>Ces nouvelles séries semblaient à première vue contredire le modèle de Bohr. Mais Bohr démontra au contraire
+qu’elles renforçaient son modèle. Expliquez comment Bohr y est parvenu. Indice : Bohr pensa à la présence
+d’hélium ionisé dans l’étoile.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Bohr remarqua simplement que ces lignes spectrales correspondaient à celles de l’hélium ionisé. Si on
+multiplie par 4 au numérateur et au dénominateur, on trouve que ces nouvelles séries s’expriment ainsi :
+</p><div class="equation">\begin{align*} \frac 1\lambda &amp;= 4R_H\left ( \frac 1{3^2} - \frac 1{(2m)^2}\right ) &amp;&amp;m=2,3,4,\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{3^2} - \frac 1{(2m+1)^2}\right ) &amp;&amp;m=2,3,4,\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{4^2} - \frac 1{(2m)^2}\right ) &amp;&amp;m=3,4,5\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{4^2} - \frac 1{(2m+1)^2}\right ) &amp;&amp;m=2,3,4,\dots \end{align*}</div>
+<p>qu’on peut également écrire ainsi : </p><div class="equation">\begin{align*} \frac 1\lambda &amp;= 4R_H\left ( \frac 1{3^2} - \frac 1{m^2}\right ) &amp;&amp;m=4,6,8,\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{3^2} - \frac 1{m^2}\right ) &amp;&amp;m=5,7,9,\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{4^2} - \frac 1{m^2}\right ) &amp;&amp;m=6,8,10\dots \\ \frac 1\lambda &amp;= 4R_H\left ( \frac 1{4^2} - \frac 1{m^2}\right ) &amp;&amp;m=5,7,9,\dots \end{align*}</div>
+<p>Ce sont donc les séries normales pour l’hélium (les deux premières associées à <span class="m">\(n=3\)</span> et les deux dernières
+à <span class="m">\(n=4\)</span>). On remplace <span class="m">\(e^2\)</span> par <span class="m">\(Ze^2\)</span> où <span class="m">\(Z=2\)</span> dans l’expression de la constante de Rydberg, ce qui explique le facteur
+4.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100023r10"></a>
+<a id="x44-100024x10"></a>
+<p><span class="boite-num">Problème 7.10</span> Positronium
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Le <em>positronium </em>est un atome formé d’un électron et d’un positron (ou anti-électron), particule dont la masse est
+identique à celle de l’électron, mais de charge opposée.
+</p><p><span class="partie">A</span> En tenant compte de la <em>masse réduite </em>des deux particules, quelle est la taille caractéristique du positronium en
+comparaison avec l’atome d’hydrogène?
+</p><p><span class="partie">B</span> Le positronium est instable : l’électron et le positron peuvent s’annihiler et produire deux photons, ce qu’on
+représente par l’équation réactionnelle <span class="m">\(e^+e^- \to 2\g \)</span>. La vie moyenne du positronium est de <span class="m">\({0{,}12\,\mathrm{ns}}\)</span>. Dans le cadre du modèle de Bohr,
+combien de révolutions les deux particules accomplissent-elles l’une autour de l’autre pendant ce
+temps?
+</p><p><span class="partie">C</span> Expliquez pourquoi l’électron et le positron ne peuvent pas s’annihiler en un seul photon, c’est-à-dire pourquoi
+deux photons sont nécessaires.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La masse qui apparait dans la formule du rayon de Bohr <span class="m">\(a_0 = (\hbar ^2/m)\eeqpi \)</span> est la masse réduite des deux particules impliquées,
+donnée par la formule </p><div class="equation">\[ \frac 1m = \frac 1{m_1} + \frac 1{m_2}~~.\]</div>
+<p>Dans le cas de l’atome d’hydrogène, cette masse est pratiquement la même que celle de l’électron (car <span class="m">\(m_1=m_e\)</span> et <span class="m">\(m_2=m_p\sim 1840m_e\)</span>), alors
+que pour le positronium elle est exactement la moitié de celle de l’électron (<span class="m">\(m_1=m_2=m_e\)</span>). Le positronium est par conséquent
+deux fois plus gros que l’atome d’hydrogène.
+</p><p><span class="partie">B</span> La période de la première orbite de Bohr est <span class="m">\(T_0=2\pi \hbar /mc^2\alpha ^2 = {3{,}02\times 10^{-16}\,\mathrm{s}}\)</span> pour le positronium (deux fois la période correspondante de
+l’atome d’hydrogène, en raison de la masse réduite deux fois plus petite). Le rapport entre la vie moyenne et cette
+période est donc de <span class="m">\(1,2\ala {-10}/3,02\ala {-16}\sim 4\ala 5\)</span>, somme toute une vie moyenne assez longue.
+</p><p><span class="partie">C</span> La désintégration du positronium nécessite deux photons afin de conserver à la fois l’énergie et la quantité de
+mouvement. Clairement, si on se place dans le référentiel du positronium, la quantité de mouvement
+totale est nulle, ce qui ne peut être le cas d’un seul photon, alors que deux photons émis dans des
+directions opposées et se partageant l’énergie totale du positronium peuvent conserver la quantité de
+mouvement.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x44-100025r11"></a>
+<a id="x44-100026x11"></a>
+<p><span class="boite-num">Problème 7.11</span> Effet Zeeman et expérience de Stern-Gerlach
+</p>
+</div>
+<p>On donne le magnéton de Bohr <span class="m">\(\mu _B \approx {9\times 10^{-24}\,\mathrm{J/T}} \approx {6\times 10^{-5}\,\mathrm{eV/T}}\)</span>.
+</p><p><span class="partie">A</span> Une raie rouge du cadmium (<span class="m">\(\la \approx {640\,\mathrm{nm}}\)</span>) présente un effet Zeeman normal : dans un champ magnétique, elle se sépare en
+trois composantes. Expliquez l’origine de ces trois composantes. Exprimez l’écart relatif <span class="m">\(\Delta \la /\la \)</span> entre deux
+composantes voisines en fonction de <span class="m">\(\mu _BB\)</span> et de l’énergie du photon, puis estimez <span class="m">\(\Delta \la \)</span> dans un champ de
+                                                                                         
+                                                                                         
+<span class="m">\({1\,\mathrm{T}}\)</span>.
+</p><p><span class="partie">B</span> Dans l’expérience de Stern et Gerlach, des atomes d’argent (masse <span class="m">\(M\approx {1{,}8\times 10^{-25}\,\mathrm{kg}}\)</span>) se déplaçant à <span class="m">\(v={500\,\mathrm{m/s}}\)</span> traversent,
+sur une longueur <span class="m">\(\ell ={5\,\mathrm{cm}}\)</span>, un champ magnétique dont le gradient est <span class="m">\(\partial B_z/\partial z = {1000\,\mathrm{T/m}}\)</span>. Leur moment magnétique selon <span class="m">\(z\)</span>
+vaut <span class="m">\(\pm \mu _B\)</span>. Exprimez la déviation <span class="m">\(\Delta z\)</span> des atomes à la sortie de l’aimant en fonction de ces quantités, puis
+estimez-la.
+</p><p><span class="partie">C</span> Pourquoi l’observation de deux taches (et non d’un nombre impair) est-elle incompatible avec un moment
+cinétique purement orbital?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Dans un champ <span class="m">\(B\)</span> selon <span class="m">\(z\)</span>, chaque niveau d’énergie est déplacé de <span class="m">\(\Delta E = m\mu _BB\)</span>, où <span class="m">\(m\)</span> est le nombre quantique magnétique. Les
+transitions permises entre deux niveaux obéissent à la règle de sélection <span class="m">\(\Delta m=0,\pm 1\)</span> : l’énergie du photon est donc <span class="m">\(E_\g \)</span>, <span class="m">\(E_\g +\mu _BB\)</span> ou <span class="m">\(E_\g -\mu _BB\)</span>, d’où
+trois raies équidistantes (effet Zeeman normal). Comme <span class="m">\(E_\g = hc/\la \)</span>, une petite variation d’énergie donne <span class="m">\(|\Delta \la |/\la = \Delta E/E_\g \)</span> :
+</p><div class="equation">\[ \boxed {\frac {\Delta \la }\la = \frac {\mu _BB}{E_\g } = \frac {\mu _BB\,\la }{hc}} \qquad E_\g = \frac {{1240\,\mathrm{eV\,nm}}}{{640\,\mathrm{nm}}}\approx {2\,\mathrm{eV}} \]</div>
+<div class="equation">\[ \frac {\Delta \la }\la \approx \frac {{6\times 10^{-5}\,\mathrm{eV}}}{{2\,\mathrm{eV}}} = {3\times 10^{-5}\,\mathrm{}} \qquad \Rightarrow \qquad \boxed {\Delta \la \approx {3\times 10^{-5}\,\mathrm{}}\times {640\,\mathrm{nm}}\approx {0{,}02\,\mathrm{nm}}} \]</div>
+<p>Un spectroscope de bonne résolution est nécessaire pour observer cet effet.
+</p><p><span class="partie">B</span> L’énergie magnétique est <span class="m">\(-\mu _zB_z\)</span>, d’où une force <span class="m">\(F_z = \mu _z\,\partial B_z/\partial z = \pm \mu _B\,\partial B_z/\partial z\)</span>, constante dans l’aimant. L’atome y passe un temps <span class="m">\(\ell /v\)</span> et subit une
+accélération <span class="m">\(F/M\)</span> : </p><div class="equation">\[ \boxed {\Delta z = \hf \frac {F}{M}\left (\frac \ell v\right )^2 = \frac {\mu _B\,(\partial B_z/\partial z)\,\ell ^2}{2Mv^2}} \]</div>
+<p>Numériquement : <span class="m">\(F\approx {9\times 10^{-24}\,\mathrm{J/T}}\times {1000\,\mathrm{T/m}}={9\times 10^{-21}\,\mathrm{N}}\)</span>, <span class="m">\(F/M\approx {5\times 10^{4}\,\mathrm{m/s^2}}\)</span>, <span class="m">\(\ell /v = {1\times 10^{-4}\,\mathrm{s}}\)</span> : </p><div class="equation">\[ \Delta z \approx \hf \times {5\times 10^{4}\,\mathrm{m/s^2}}\times {1\times 10^{-8}\,\mathrm{s^2}}\approx \boxed {{0{,}25\,\mathrm{mm}}} \]</div>
+<p>de part et d’autre de l’axe, soit deux taches séparées d’environ un demi-millimètre (on observe en réalité deux
+taches séparées d’environ <span class="m">\({0{,}2\,\mathrm{mm}}\)</span>).
+</p><p><span class="partie">C</span> Un moment cinétique orbital <span class="m">\(\ell \)</span> (entier) donne <span class="m">\(2\ell +1\)</span> valeurs de <span class="m">\(m\)</span>, un nombre impair, et donc un nombre impair de
+taches (dont une non déviée, <span class="m">\(m=0\)</span>). Deux taches impliquent un moment cinétique demi-entier, <span class="m">\(s=\hf \)</span>, avec
+deux projections <span class="m">\(\pm \hbar /2\)</span> : c’est le <em>spin </em>de l’électron (l’argent a un seul électron de valence, dans un état
+<span class="m">\(\ell =0\)</span>).
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse34.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quanta-complet.html">← 6. Premières manifestations des quanta</a><a class="apres" href="ondulatoire-complet.html">8. La mécanique ondulatoire →</a></nav>
+</main>
+</div>
+</body>
+</html>

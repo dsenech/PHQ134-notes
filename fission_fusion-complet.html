@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12. Fission et fusion – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a><ol><li><a href="#fission-induite"><b>A</b> Fission induite</a><ol><li><a href="#fission-spontanee"><b>1</b> Fission spontanée</a></li><li><a href="#fission-induite1"><b>2</b> Fission induite</a></li><li><a href="#reaction-en-chaine"><b>3</b> Réaction en chaine</a></li></ol></li><li><a href="#les-reacteurs-nucleaires"><b>B</b> Les réacteurs nucléaires</a><ol><li><a href="#stabilite-du-reacteur"><b>1</b> Stabilité du réacteur</a></li><li><a href="#reacteurs-naturels"><b>2</b> Réacteurs naturels</a></li></ol></li><li><a href="#les-surgenerateurs"><b>C</b> Les surgénérateurs</a><ol><li><a href="#les-surgenerateurs-au-thorium"><b>1</b> Les surgénérateurs au thorium</a></li></ol></li><li><a href="#la-nucleosynthese"><b>D</b> La nucléosynthèse</a><ol><li><a href="#nucleosynthese-primordiale"><b>1</b> Nucléosynthèse primordiale</a></li><li><a href="#le-cycle-du-proton"><b>2</b> Le cycle du proton</a></li><li><a href="#les-reactions-catalytiques"><b>3</b> Les réactions catalytiques</a></li><li><a href="#combustion-de-lhelium"><b>4</b> Combustion de l’hélium</a></li><li><a href="#combustion-du-carbone-et-de-loxygene"><b>5</b> Combustion du carbone et de l’oxygène</a></li><li><a href="#combustion-du-silicium-et-audela"><b>6</b> Combustion du silicium et au-delà</a></li></ol></li><li><a href="#la-fusion-nucleaire-sur-terre"><b>E</b> La fusion nucléaire sur Terre</a></li><li><a href="#problemes10"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="fission_fusion.html">Une page par section</a></p></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="fission-et-fusion"></a><a id="x70-18200012"></a><span class="num">12</span> Fission et fusion</h1>
+
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch12.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="fission-induite"><span class="num">A</span>   <a id="x71-183000A"></a>Fission induite</h2></summary>
+
+
+
+                                                                                         
+                                                                                         
+<details class="sous-section" open><summary><h4 id="fission-spontanee"><span class="num">1</span>   <a id="x71-1840001"></a>Fission spontanée</h4></summary>
+<p>La formule de Bethe-Weizsäcker (<a href="noyaux-C.html#eq-eq-BW">10.25</a>) nous apprend que l’énergie de liaison par nucléon est maximale pour des
+nucléides situés autour du cuivre (<span class="m">\(A=63\)</span>). En réalité, ce maximum est atteint pour le nickel (<span class="m">\(A=62\)</span>) et le fer (<span class="m">\(A=58\)</span>). Il est donc
+théoriquement possible d’extraire de l’énergie de noyaux plus lourds en les scindant en fragments plus légers. Ce
+processus peut se produire spontanément, sans stimulation externe. On parle alors de <em>fission spontanée</em>. Il est
+cependant plutôt rare, car il nécessite une déformation du noyau qui doit passer par un état intermédiaire
+d’énergie plus élevée (voir fig. <a href="#fig-12.1">12.1</a>). Cette barrière de potentiel doit être franchie par effet tunnel, ce qui rend le
+processus très improbable.
+</p><p>Par exemple, la demi-vie par fission spontanée de \(\ce {^{238}_{}U}\) est de <span class="m">\({8{,}5\times 10^{15}\,\mathrm{\text {années}}}\)</span>, ce qui est beaucoup plus long
+que la demi-vie causée par la désintégration <span class="m">\(\alpha \)</span> du même nucléide, soit <span class="m">\({4{,}47\times 10^{9}\,\mathrm{an}}\)</span>. Dit autrement, le rapport
+d’embranchement de la fission spontanée pour \(\ce {^{238}_{}U}\) est de <span class="m">\(5,4\ala {-5}\)</span>. Le nucléide ayant la demi-vie de
+fission spontanée la plus courte est \(\ce {^{252}_{}Cf}\) (californium, un élément artificiel), à
+<span class="m">\({2{,}6\,\mathrm{\text {années}}}\)</span>.
+</p>
+<figure class="cote" id="fig-12.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fission_goutte.svg" alt="Figure 12.1 – Un noyau sphérique qui se scinde en deux fragments sphériques doit passer par un état intermédiaire déformé qui augmente l’énergie de surface tout en diminuant l’énergie de Coulomb. Cela constitue une barrière de potentiel." loading="lazy" style="width:24.6em;aspect-ratio:365.858/134.212"><a id="x71-184001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 12.1 – </span><span class="content">Un noyau sphérique qui se scinde en deux fragments sphériques doit passer par un état intermédiaire déformé qui
+ augmente l’énergie de surface tout en diminuant l’énergie de Coulomb. Cela constitue une barrière de potentiel.                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="fission-induite1"><span class="num">2</span>   <a id="x71-1850002"></a>Fission induite</h4></summary>
+<p>Une manière d’augmenter le taux de fission est d’exciter le noyau initial, en particulier en le bombardant avec des
+neutrons, ce qui lui permet de franchir la barrière de potentiel de fission sans nécessairement avoir recours à
+l’effet tunnel. La <em>fission induite </em>est l’absorption d’un neutron par un noyau, suivie de la fission de ce noyau en
+fragments. Cette réaction libère une quantité d’énergie importante (variable selon la nature précise des
+fragments) en plus de libérer des neutrons (généralement 2 ou 3). La distribution statistique des fragments est
+illustrée à la fig. <a href="#fig-12.2">12.2</a>. Les neutrons secondaires peuvent à leur tour réagir avec d’autres noyaux, induire une
+fission et libérer d’autres neutrons, etc. Il s’ensuit une <em>réaction en chaine </em>qui peut soit s’atténuer, soit devenir
+explosive, soit être contrôlée.
+</p>
+<figure class="cote" id="fig-12.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fragments_fission.svg" alt="Figure 12.2 – Distribution statistique du nombre de masse \(A\) pour les produits de la fission. Les différentes couleurs correspondent à différents nucléides d’origine : \(\ce {^{233}_{}U}\), \(\ce {^{235}_{}U}\), \(\ce {^{239}_{}Pu}\)et un mélange de 65% \(\ce {^{235}_{}U}\)et 35% \(\ce {^{239}_{}Pu}\). [source: wikimedia]" loading="lazy" style="width:30.0em;aspect-ratio:809/655"><a id="x71-185001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 12.2 – </span><span class="content">Distribution statistique du nombre de masse <span class="m">\(A\) </span>pour les produits de la fission. Les différentes couleurs correspondent
+ à différents nucléides d’origine : \(\ce {^{233}_{}U}\), \(\ce {^{235}_{}U}\), \(\ce {^{239}_{}Pu}\)et un
+ mélange de 65% \(\ce {^{235}_{}U}\)et 35% \(\ce {^{239}_{}Pu}\).  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:ThermalFissionYield.svg">wikimedia</a>]</span>                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Nucléides fissiles</span>Les nucléides qui peuvent subir une fission par absorption d’un neutron lent sont qualifiés de
+<em>fissiles</em>. \(\ce {^{235}_{92}U}\) et \(\ce {^{239}_{94}Pu}\) sont les nucléides fissiles par
+excellence. Ils possèdent un nombre impair de neutrons et pair de protons, de sorte que l’absorption d’un
+neutron supplémentaire mène à un état excité d’un noyau pair-pair. Comme les noyaux pair-pair sont
+plus liés que les autres, l’énergie de cet état excité, par rapport à celle de l’état fondamental, est
+particulièrement élevée, et cette énergie peut être suffisante pour faire franchir au noyau la barrière de
+fission.
+</p>
+<figure class="dessous" id="fig-12.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fission.svg" alt="Figure 12.3 – Probabilité d’absorption d’un neutron dans un micron d’uranium naturel (composé à 99,3% de \(\ce {^{238}_{92}U}\)et de 0,7% de \(\ce {^{235}_{92}U}\)) menant soit à la fission, soit à l’absorption radiative. Notez l’échelle logarithmique des deux axes. Données : sections efficaces évaluées ENDF/B-VIII.1 à \(293{,}6\,\)K (bibliothèque Lib81 du Los Alamos National Laboratory)." loading="lazy" style="width:41.6em;aspect-ratio:424.8/311.76"><a id="x71-185002r3"></a>
+
+<figcaption><span class="fig-num"> Figure 12.3   –   </span><span class="content">Probabilité   d’absorption   d’un   neutron   dans   un   micron   d’uranium   naturel   (composé   à   99,3%   de   \(\ce
+ {^{238}_{92}U}\)et de 0,7% de \(\ce {^{235}_{92}U}\)) menant soit à la fission, soit à l’absorption radiative. Notez
+ l’échelle logarithmique des deux axes. Données : sections efficaces évaluées ENDF/B-VIII.1 à <span class="m">\(293{,}6\,\)</span>K (bibliothèque Lib81 du Los Alamos
+ National Laboratory).                                                                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Absorption radiative</span>La fission induite est cependant en concurrence avec d’autres processus, en particulier
+l’absorption radiative, par laquelle le noyau excité émet un rayon gamma plutôt que de fissionner. La possibilité
+d’une réaction en chaine de fission dépend de l’importance relative de l’absorption radiative et de
+la fission, ce qui dépend de la composition isotopique du milieu et de l’énergie des neutrons. La
+figure <a href="#fig-12.3">12.3</a> illustre la probabilité d’absorption d’un neutron dans un micron d’uranium naturel (cette
+probabilité est proportionnelle à la section efficace et à la densité de l’uranium), pour les processus décrits
+par
+     </p><ol><li>\(\ce {^{A}_{92}U}\)(n,<span class="m">\(\g \)</span>) : capture d’un neutron par le \(\ce {^{A}_{92}U}\), suivie d’une
+     émission gamma (<span class="m">\(A=235\)</span> ou 238).
+     </li><li>\(\ce {^{A}_{92}U}\)(n,f) : capture d’un neutron par le \(\ce {^{A}_{92}U}\), suivie d’une
+     fission (<span class="m">\(A=235\)</span> ou 238).</li></ol>
+<p>On notera les caractéristiques suivantes de ces courbes :
+     </p><ol><li>La capture radiative est très importante entre <span class="m">\({5\,\mathrm{eV}}\)</span> et <span class="m">\({1\,\mathrm{keV}}\)</span> et comporte un très grand nombre de résonances,
+     associées aux états excités des noyaux. Cependant, la capture radiative par \(\ce {^{238}_{92}U}\)
+     mène à la formation de plutonium, aussi une substance fissile, par la séquence suivante : <div class="equation" id="eq-eq-UtoPu"><a id="x71-185006r1"></a>\begin{align} \iso {238}{92}U + n &amp;\goesto {} \iso {239}{92}U + \g \notag \\ \iso {239}{92}U &amp;\goesto {{34\,\mathrm{min}}}\iso {239}{93}{Np} + {\rm e}^- + \bar \nu _e \notag \\ \iso {239}{93}{Np} &amp;\goesto {{81\,\mathrm{j}}} \iso {239}{94}{Pu} + {\rm e}^- + \bar \nu _e \tag{12.1}\end{align}</div>
+
+     <p><span class="marge">Le plutonium</span>Le \(\ce {^{239}_{94}Pu}\) se désintègre par émission <span class="m">\(\alpha \)</span> en \(\ce {^{235}_{92}U}\)
+     avec une demi-vie de <span class="m">\({24{,}1\,\mathrm{ka}}\)</span>, suffisamment longue pour qu’il soit possible de l’utiliser. Le \(\ce
+     {^{239}_{94}Pu}\) est le principal combustible utilisé dans l’armement nucléaire.
+     </p></li><li>La fission induite de \(\ce {^{238}_{92}U}\) possède un seuil élevé (environ <span class="m">\({1\,\mathrm{MeV}}\)</span>), mais devient après cela
+     le processus le plus probable.
+     </li><li>La fission induite de \(\ce {^{235}_{92}U}\) est le processus dominant dans l’uranium naturel (et a
+     fortiori dans l’uranium enrichi) pour des neutrons de basse énergie (<span class="m">\(&lt; {500\,\mathrm{meV}}\)</span>). Notez que la température ambiante (<span class="m">\({293\,\mathrm{K}}\)</span>)
+     est indiquée sur l’échelle.
+     </li><li>À basse énergie, la section efficace varie en fonction inverse de la vitesse des neutrons (<span class="m">\(\sigma \propto 1/v\)</span>). Cela se comprend
+     bien en fonction de la durée <span class="m">\(\Delta t\)</span> du séjour d’un neutron au sein d’un noyau, soit <span class="m">\(\Delta t\sim d/v\)</span>, <span class="m">\(d\)</span> étant le diamètre du
+     noyau. Comme les processus quantiques sont bien souvent caractérisés par une probabilité
+     constante par unité de temps, il est naturel que la probabilité d’interaction soit proportionnelle à
+     <span class="m">\(\Delta t\)</span>.</li></ol>
+<figure class="dessous" id="fig-12.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/reaction_en_chaine.pdf.png" alt="Figure 12.4 – Schéma d’une réaction en chaine. [source: wikimedia]" loading="lazy" style="width:19.1em;aspect-ratio:1002.1/1615.1"><a id="x71-185010r4"></a>
+
+<figcaption><span class="fig-num"> Figure 12.4 – </span><span class="content">Schéma d’une réaction en chaine. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Kernspaltungs-Kettenreaktion_(Uran_235).svg">wikimedia</a>]</span>                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="reaction-en-chaine"><span class="num">3</span>   <a id="x71-1860003"></a>Réaction en chaine</h4></summary>
+<p>La fission d’un noyau entraine l’éjection, parmi les fragments plus massifs, de deux ou trois neutrons
+secondaires : en moyenne 2,47 pour \(\ce {^{235}_{92}U}\) et 2,89 pour \(\ce {^{239}_{94}Pu}\).
+Appelons <span class="m">\(k\)</span> le nombre moyen de neutrons secondaires qui causent aussi une fission induite. Bien sûr, <span class="m">\(k\)</span>
+n’est pas égal à 2 ou 3, car en général des neutrons s’échappent du matériau, ou encore leur capture
+ne mène pas à une fission, mais à une émission gamma. Si <span class="m">\(k\)</span> est supérieur à l’unité cependant, une
+réaction en chaine se produit. On dit que la réaction est <em>critique </em>si <span class="m">\(k=1\)</span>, <em>surcritique </em>si <span class="m">\(k&gt;1\)</span> et <em>sous-critique </em>si
+<span class="m">\(k&lt;1\)</span>.
+</p><p>Les neutrons secondaires possèdent au départ une énergie comprise entre <span class="m">\({0{,}1\,\mathrm{MeV}}\)</span> et <span class="m">\({1\,\mathrm{MeV}}\)</span>. Dans le \(\ce {^{235}_{92}U}\) pur
+ou dans l’uranium suffisamment enrichi (<span class="m">\(\sim 20\%\)</span> de \(\ce {^{235}_{92}U}\)), le sort le plus probable de ces neutrons
+est la capture par un noyau de \(\ce {^{235}_{92}U}\), suivie d’une autre fission. Il est donc possible
+d’obtenir un <span class="m">\(k&gt;1\)</span> dans ce cas, si la géométrie de l’échantillon le permet. En clair, il faut assembler une
+masse critique de \(\ce {^{235}_{92}U}\), afin que les neutrons secondaires aient une probabilité
+suffisante d’être absorbés avant de s’échapper de l’échantillon. Les armes nucléaires sont basées sur ce
+principe.
+</p><p>Dans l’uranium naturel, ou insuffisamment enrichi, les neutrons secondaires subiront préférablement une capture
+radiative par \(\ce {^{238}_{92}U}\) et la réaction s’arrêtera. Afin de maintenir la réaction en chaine dans un
+réacteur nucléaire, il faut donc ralentir les neutrons à l’aide d’un <em>modérateur</em>.<span class="marge">Modérateur</span>Un modérateur est un
+matériau qui fait subir des collisions élastiques aux neutrons, donc sans les absorber. Plus le nucléide modérateur
+est léger, plus grande est la part de l’énergie du neutron qui lui est cédée à chaque collision : on montre sans
+peine que lors d’une collision élastique avec un nucléide de nombre de masse <span class="m">\(A\)</span>, le neutron perd en
+moyenne une fraction <span class="m">\(2A/(1+A)^2\)</span> de son énergie cinétique. Le neutron finit par être <em>thermalisé</em>, c’est-à-dire
+que son énergie cinétique est décrite par la distribution de Maxwell-Boltzmann, à la température
+du réacteur (quelques centaines de degrés). Les modérateurs les plus utilisés sont le carbone (sous
+forme de graphite) et l’eau lourde (<span class="m">\(\rm D_2O\)</span>, où D symbolise le <em>deutérium</em>, dont le noyau est le <em>deutéron </em>\(\ce
+{^{2}_{1}H}\)).
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse56.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="les-reacteurs-nucleaires"><span class="num">B</span>   <a id="x72-187000B"></a>Les réacteurs nucléaires</h2></summary>
+
+
+<p>Un réacteur nucléaire est un dispositif de conversion d’énergie nucléaire en chaleur, basé sur une réaction en
+chaine contrôlée. Il s’agit en fait d’une machine thermique, qui alimente une turbine à gaz, sauf pour le fait que la
+source de chaleur est une réaction de fission contrôlée plutôt qu’une réaction de combustion ordinaire. La fission
+d’un noyau de \(\ce {^{235}_{92}U}\) peut produire environ <span class="m">\({200\,\mathrm{MeV}}\)</span> d’énergie cinétique pour les produits, soit
+environ <span class="m">\(10^7\)</span> fois ce que produit, par molécule, une réaction chimique typique. Plus précisément, un gramme de
+matière fissile produit <span class="m">\(\rm 7\ala {10}\,J\)</span>, alors qu’un gramme de charbon produit, par combustion, <span class="m">\(\rm 3,3\ala {4}\,J\)</span>. On distingue les éléments
+suivants d’un réacteur :
+     </p><ol><li>Le combustible : il contient un matériau fissile, mais en faible pourcentage. Par exemple : l’uranium
+     naturel (0,7% de \(\ce {^{235}_{92}U}\)), l’uranium enrichi (jusqu’à 3%) ou même un mélange
+     contenant du plutonium et du \(\ce {^{233}_{92}U}\) issu du thorium (voir plus bas).
+     </li><li>Le modérateur : du graphite, de l’eau lourde, ou même de l’eau ordinaire.
+     </li><li>Le caloporteur : le fluide qui circule au sein du réacteur pour en évacuer la chaleur. Dans la plupart
+     des cas, ce fluide circule dans un circuit primaire, et un échange thermique a lieu avec un autre
+     fluide (de l’eau, typiquement) qui circule dans un circuit secondaire et qui est transformé en vapeur
+     au contact de l’échangeur de chaleur. C’est cette vapeur qui alimente la turbine à gaz qui fournit
+     le travail mécanique et génère la puissance électrique. Certains types de réacteurs ne comportent
+     qu’un circuit : c’est le caloporteur qui alimente directement la turbine dans ce cas. Le gaz est alors
+     recyclé : condensé et re-circulé dans le réacteur.
+     </li><li>Le contrôleur : le matériau qui sert à contrôler la criticité de la réaction en chaine. Typiquement des
+     barres de cadmium ou de bore qu’on peut mécaniquement introduire dans le réacteur afin d’absorber
+     des neutrons.
+     </li><li>Le réflecteur : les parois du réacteur doivent le plus possible réfléchir des neutrons vers l’intérieur
+     du réacteur, au lieu de les absorber, ou les laisser fuir. Les matériaux les plus utilisés sont le graphite
+     et le béryllium.</li></ol>
+<p>De plus, comme un réacteur est une machine thermique, son fonctionnement requiert un réservoir chaud (le
+réacteur lui-même) et un réservoir froid, fourni par un circuit de refroidissement alimenté typiquement par un
+cours d’eau situé à proximité.
+</p><p>Il existe plusieurs technologies nucléaires ou <em>filières</em>, qui diffèrent notamment par le type de combustible utilisé, le
+                                                                                         
+                                                                                         
+modérateur et le caloporteur. Le tableau <a href="#tab-12.1">12.1</a> résume les caractéristiques principales de chacune des filières. Elles
+ont chacune leurs avantages et inconvénients, à la fois techniques et économiques. Les réacteurs fonctionnant à
+l’uranium naturel ont l’avantage de diminuer les couts en combustible, mais aussi de contourner les difficiles
+technologies d’enrichissement de l’uranium (avantage notable pour les pays qui n’ont pas accès à
+ces technologies). Par contre, la filière CANDU, la seule encore en fonction qui utilise l’uranium
+naturel, requiert de l’eau lourde comme modérateur et caloporteur, et la séparation isotopique de
+l’hydrogène, même si elle est moins couteuse que celle de l’uranium, est tout de même dispendieuse.
+L’utilisation de l’eau lourde (plutôt que l’eau ordinaire) comme caloporteur dans le CANDU est nécessaire,
+car la plus faible concentration en matière fissile demande un caloporteur qui absorbe très peu les
+neutrons.
+</p><p>La filière la plus répandue dans le monde est celle du réacteur à eau sous pression (REP) qui forme le
+gros de la puissance nucléaire française et une bonne partie de la puissance américaine. La France
+est le pays où la fraction de la puissance électrique d’origine nucléaire est la plus élevée (environ
+70%).
+</p>
+<figure class="dessous" id="fig-12.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Centrale_nucleaire_REP.png" alt="Figure 12.5 – Schéma de fonctionnement global d’une centrale nucléaire de type REP. [source: wikimedia.]" loading="lazy" style="width:32.7em;aspect-ratio:1865/1331"><a id="x72-187006r5"></a>
+
+<figcaption><span class="fig-num"> Figure 12.5 – </span><span class="content">Schéma de fonctionnement global d’une centrale nucléaire de type REP.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Centrale_nucléaire_REP.png">wikimedia</a>.]</span>                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-12.1"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 12.1 – </span><span class="content">Liste abrégée des principales filières nucléaires.                                                </span></figcaption>
+<div class="center">
+
+<div class="tabular"> <table><tr><td> <strong>Filière       </strong></td><td> <strong>combustible                                                                                   </strong></td><td> <strong>modérateur   </strong></td><td> <strong>caloporteur          </strong></td><td> <p><strong>remarque</strong>                                                </p></td>
+</tr><tr><td>
+ UNGG         </td><td> U naturel                                                                                          </td><td> graphite           </td><td> gaz                          </td><td> <p>Royaume-Uni,    France.    Abandonné
+   depuis 1969.                                              </p></td>
+</tr><tr><td>
+ eau lourde   </td><td> U naturel                                                                                          </td><td> <span class="m">\(\rm D_2O\)</span>            </td><td> <span class="m">\(\rm D_2O\)</span>sous pression        </td><td> <p>CANDU        (CANada        Deutérium
+   Uranium)                                                  </p></td>
+</tr><tr><td>
+ REP             </td><td> U enrichi 3%                                                                                     </td><td> eau                  </td><td> eau sous pression   </td><td> <p>France,   USA.   50%   de   la   puissance
+   mondiale installée.                                   </p></td>
+</tr><tr><td> BWR           </td><td> U enrichi                                                                                          </td><td> eau                  </td><td> eau &amp; vapeur         </td><td> <p>USA, Suède, Allemagne, Japon                </p></td>
+</tr><tr><td> HTR            </td><td> U enrichi + thorium                                                                        </td><td> graphite           </td><td> hélium (1 circuit)   </td><td> <p>expérimental (USA, Allemagne)              </p></td>
+</tr><tr><td> RBMK         </td><td> U enrichi 1,8%                                                                                  </td><td> graphite           </td><td> eau (1 circuit)         </td><td> <p>45% de l’ex URSS, dont Tchernobyl         </p></td>
+</tr><tr><td> AHWR        </td><td> \(\ce {ThO2}\), \(\ce {PuO2}\), \(\ce {^{233}UO2}\) </td><td> <span class="m">\(\rm D_2O\)</span>+ carbone       </td><td> eau sous pression   </td><td> <p>Inde (expérimental)                                  </p></td>
+</tr></table>                                                                                                             </div></div>
+</figure>
+</div>
+<p>La première centrale nucléaire reliée au réseau électrique fut inaugurée en 1954 à Obninsk en Union
+soviétique; elle ne produisait que <span class="m">\({5\,\mathrm{MW}}\)</span>. Elle fut suivie de Calder Hall (<span class="m">\({50\,\mathrm{MW}}\)</span>, Sellafield, Royaume-Uni, 1956)
+et de Shippingport (<span class="m">\({60\,\mathrm{MW}}\)</span>, Pennsylvanie, 1957). Le premier réacteur CANDU fut en opération de 1962 à
+1987.
+</p><p>Un réacteur CANDU développe typiquement une puissance de <span class="m">\({800\,\mathrm{MW}}\)</span>; les nouveaux CANDU ACR-1000 seront plutôt de
+<span class="m">\({1300\,\mathrm{MW}}\)</span>. Les réacteurs REP plus récents (ex. Flamanville, en France, ou Taishan, en Chine) développent autour de
+<span class="m">\({1700\,\mathrm{MW}}\)</span>.<span class="footnote-mark"><a href="#fn1x17" id="fn1x17-bk"><sup class="textsuperscript">1</sup></a></span><a id="x72-187008f1"></a>.
+</p><p>Outre la production d’électricité, les réacteurs nucléaires sont aussi utilisés pour la propulsion de sous-marins et
+de navires. Le premier sous-marin à propulsion nucléaire fut le USS Nautilus (1954); de tels sous-marins sont
+opérés par les États-Unis, la Russie, la France, le Royaume-Uni, la Chine et l’Inde. Plusieurs accidents graves
+impliquant des sous-marins nucléaires russes et américains ont été rapportés. Le premier navire de surface à
+propulsion nucléaire fut le brise-glace soviétique <em>Lénine </em>en 1957. Les États-Unis et la France opèrent également
+des porte-avions nucléaires.
+
+</p>
+<details class="sous-section" open><summary><h4 id="stabilite-du-reacteur"><span class="num">1</span>   <a id="x72-1880001"></a>Stabilité du réacteur</h4></summary>
+<p>Un réacteur nucléaire doit être conçu de sorte que le facteur de multiplication <span class="m">\(k\)</span> soit contrôlable et stable. Les
+barres de contrôle en cadmium ou en bore sont essentielles, mais insuffisantes : l’insertion mécanique requiert un
+temps de l’ordre de la seconde, alors que l’échelle de temps caractéristique de la réaction en chaine est de
+l’ordre de la milliseconde. Une réaction surcritique par 1% seulement (<span class="m">\(k=1,01\)</span>) pourrait doubler d’intensité
+en <span class="m">\({30\,\mathrm{ms}}\)</span> et la situation serait catastrophique.<span class="marge">Émission retardée de neutrons</span>La situation est sauvée par
+l’émission retardée de neutrons : parmi les produits de la fission, plusieurs sont des émetteurs bêta
+avec des vies moyennes de plusieurs secondes, et les produits secondaires de ces émetteurs peuvent
+émettre des neutrons. Ces neutrons contribuent au bilan général des neutrons, mais ont un effet
+                                                                                         
+                                                                                         
+temporisateur en raison du temps caractéristique plus long qui gouverne leur émission. Ces neutrons
+retardés représentent 0,7% des neutrons dans un réacteur à l’uranium, mais permettent de garder le
+réacteur sous contrôle si <span class="m">\(k\)</span> n’excède pas l’unité de plus d’un millième, environ. D’autre part, il faut
+concevoir le réacteur de manière à ce que le gradient de <span class="m">\(k\)</span> en température soit négatif (<span class="m">\(\dr k/\dr T &lt; 0\)</span>), de sorte
+qu’un emballement du réacteur provoque une diminution de <span class="m">\(k\)</span>. La filière RBMK, dont le réacteur de
+Tchernobyl, avait au contraire un <span class="m">\(\dr k/\dr T\)</span> positif; mais la situation a semble-t-il été corrigée après l’accident de
+1986.
+</p>
+<figure class="cote" id="fig-12.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Oklo.svg" alt="Figure 12.6 – Représentation schématique de la géologie du site d’Oklo (Gabon). (1) zones de réacteurs naturels; (2) Grès; (3) couche de minerai d’uranium; (4) granit. [source: wikimedia.]" loading="lazy" style="width:16.4em;aspect-ratio:1512/841"><a id="x72-188001r6"></a>
+
+<figcaption><span class="fig-num"> Figure 12.6 – </span><span class="content">Représentation schématique de la géologie du site d’Oklo (Gabon). (1) zones de réacteurs naturels; (2) Grès; (3) couche
+ de minerai d’uranium; (4) granit.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg">wikimedia</a>.]</span>                                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="reacteurs-naturels"><span class="num">2</span>   <a id="x72-1890002"></a>Réacteurs naturels</h4></summary>
+<p>En 1972, une analyse de la composition isotopique de l’uranium provenant de la mine d’Oklo au Gabon a révélé
+une concentration isotopique de \(\ce {^{235}_{}U}\) de seulement 0,60% au lieu du 0,72% habituel. Cette
+découverte a déclenché une étude qui a conclu à l’existence de réacteurs nucléaires naturels, qui auraient été en
+opération il y a 1,7 milliard d’années, à une époque où la concentration de \(\ce {^{235}_{}U}\) dans
+l’uranium naturel était de 3,1%. Comme la période de \(\ce {^{235}_{}U}\) est plus courte que celle de \(\ce
+{^{238}_{}U}\), le rapport de concentration <span class="m">\(\iso {235}{}U/\iso {238}{}U\)</span> diminue au cours du temps, donc était plus élevé à une époque
+reculée. Or une concentration de 3,1% est suffisante pour qu’un réacteur <em>naturel </em>soit opérationnel avec un
+modérateur à l’eau ordinaire. L’eau souterraine pénétrant dans les fissures des formations uranifères servait de
+modérateur. Les filons de minerai d’uranium naturel servaient de combustible. La température augmentant
+avec l’activité du réacteur (quelques centaines de degrés <span class="m">\(^\circ \rm C\)</span>), le modérateur pouvait être partiellement
+évaporé, ce qui entrainait une baisse de la réactivité, qui était suivie d’un retour de l’eau souterraine,
+suivi d’une augmentation de l’activité, et ainsi de suite : le réacteur était donc en fonctionnement
+cyclique.
+</p><p>La résultante de ce cycle fut une consommation partielle du \(\ce {^{235}_{}U}\) dans le gisement, d’où sa
+concentration réduite à 0,60% de celle de l’uranium naturel. On estime que, dans ce gisement, environ 5 tonnes de
+\(\ce {^{235}_{}U}\) furent consommées de la sorte, correspondant à un défaut de masse de
+\(4\mathord {,}6\) \(\mathrm {kg}\).
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x72-187009xB"></a><span class="note-num"><a href="#fn1x17-bk" id="fn1x17">1.</a></span>Par comparaison, la centrale hydro-électrique Robert-Bourassa (ex LG2) au Québec a une puissance de <span class="m">\({5616\,\mathrm{MW}}\)</span></p></aside> 
+                </div> 
+<a id="tailtse57.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="les-surgenerateurs"><span class="num">C</span>   <a id="x73-190000C"></a>Les surgénérateurs</h2></summary>
+
+
+<p>Un surgénérateur (angl. <em>breeder reactor</em>) est un réacteur qui produit plus de matière fissile qu’il n’en consomme.
+Dans un tel réacteur, une partie des neutrons produits sert à entretenir la réaction en chaine, alors qu’une autre
+partie sert à transmuter un élément dit <em>fertile </em>en matière fissile. Tous les réacteurs nucléaires ont en partie cette
+fonction, car les neutrons produits dans un réacteur classique sont en partie absorbés par le \(\ce
+{^{238}_{92}U}\) présent dans le combustible, ce qui produit du \(\ce {^{239}_{94}Pu}\), qui
+est fissile. Dans un réacteur REP, environ un tiers de l’énergie provient de la fission du plutonium
+produit dans le réacteur lui-même, et les deux tiers de la fission du \(\ce {^{235}_{92}U}\).
+Un véritable surgénérateur, cependant, vise à produire plus de combustible récupérable qu’il n’en
+consomme.
+</p><p>Les <em>surgénérateurs à neutrons rapides </em>(angl. <em>fast breeder reactors, FBR</em>) se dispensent de modérateur, car la réaction
+(<a href="#eq-eq-UtoPu">12.1</a>) a une plus grande section efficace à haute énergie que pour les neutrons thermiques. Les réacteurs de ce
+type utilisent (ou utilisaient) du métal liquide comme caloporteur (sodium ou plomb, principalement) ou de
+l’hélium : l’eau est à éviter en raison de son effet modérateur sur les neutrons. La technologie est ou a été mise à
+l’essai par plusieurs pays (USA, Russie, France, Inde, Japon, Corée) mais n’est pas économiquement viable
+actuellement. Le plus puissant surgénérateur de ce type construit est Superphénix (Creys-Malville, France), mis
+hors service en 1997.
+
+</p>
+<details class="sous-section" open><summary><h4 id="les-surgenerateurs-au-thorium"><span class="num">1</span>   <a id="x73-1910001"></a>Les surgénérateurs au thorium</h4></summary>
+<p>Depuis quelques années on discute de plus en plus des avantages des surgénérateurs à neutrons thermiques basés
+sur le thorium (\(\ce {^{232}_{90}Th}\)). L’idée est cependant ancienne, car la première centrale
+américaine (Shippingport) était précisément de ce type. Expliquons sommairement de quoi il s’agit. Le
+thorium est le goulot d’étranglement de l’une des trois chaines de désintégration alpha, avec une vie
+moyenne de 20 milliards d’années. C’est donc un matériau peu radioactif, qui plus est de 3 à 4 fois
+plus abondant que l’uranium dans la croute terrestre. Cependant, ce n’est pas un matériau fissile
+et donc a priori ne peut pas complètement remplacer le \(\ce {^{235}_{92}U}\) ou le \(\ce
+{^{239}_{94}Pu}\). Par contre, le thorium est un matériau fertile, qui produit l’isotope fissile artificiel
+\(\ce {^{233}_{92}U}\) (dont la vie moyenne est 229 Ka) lorsque bombardé par des neutrons :
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x73-191001r2"></a>\begin{align} \iso {232}{90}{Th} + n &amp;\goesto {} \iso {233}{90}{Th} + \g \notag \\ \iso {233}{90}{Th} &amp;\goesto {32m}\iso {233}{91}{Pa} + {\rm e}^- + \bar \nu _e \notag \\ \iso {233}{91}{Pa} &amp;\goesto {39j}\iso {233}{92}{U} + {\rm e}^- + \bar \nu _e \tag{12.2}\end{align}</div>
+<p>Le \(\ce {^{233}_{92}U}\) est alors le combustible direct de la filière.
+</p><p>Les avantages de cette filière sont les suivants :
+     </p><ol><li>La filière repose sur le thorium naturel et il n’est donc pas nécessaire de recourir à la séparation
+     isotopique; le thorium est environ 3 à 4 fois plus abondant que l’uranium, à peu près à égalité avec
+     le plomb.
+     </li><li>La section d’absorption des neutrons thermiques par le thorium est plus de trois fois supérieure à
+     celle de l’uranium naturel, ce qui rend la production de \(\ce {^{233}_{92}U}\) très efficace,
+     même dans un réacteur aux dimensions réduites. De plus, même si la section efficace de fission
+     de \(\ce {^{233}_{92}U}\) est comparable à celle de \(\ce {^{235}_{92}U}\) et de \(\ce
+     {^{239}_{94}P}\)u,  la  section  de  capture  radiative  est  considérablement  plus  petite,  ce  qui
+     améliore l’économie des neutrons et permet aussi de diminuer les dimensions du réacteur.
+     </li><li>La   production   de   neutrons   secondaires   est   plus   élevée   via   le   \(\ce {^{233}_{92}U}\)
+     (2,49/fission)  que  via  le  \(\ce {^{235}_{92}U}\) (2,43/fission).  Par  conséquent  la  combustion
+     nucléaire est plus efficace et moins de déchets sont produits.
+     </li><li>Les produits de la fission de \(\ce {^{233}_{92}U}\) contiennent moins de nucléides radioactifs
+     à longue demi-vie que pour \(\ce {^{235}_{92}U}\); ceci facilite la gestion à long terme des
+     déchets.
+     </li><li>La filière au thorium se prête mal à la prolifération nucléaire (c’est-à-dire à la fabrication d’armes
+     nucléaires).  Ceci  parce  que  le  \(\ce {^{233}_{92}U}\) produit  par  la  réaction,  qui  pourrait
+     alimenter  une  arme  nucléaire,  est  accompagné  d’une  proportion  de  \(\ce {^{232}_{92}U}\)
+     (demi-vie de <span class="m">\({69\,\mathrm{ans}}\)</span>) dont la chaine de désintégration produit des rayons gamma de haute énergie; ceux-ci
+     rendent le mélange d’isotopes d’uranium produit très difficile à manipuler et à séparer, et en rendent
+     la détection et le traçage d’autant plus facile.
+     </li><li>Dans un concept basé sur un combustible solide, les propriétés chimiques et physiques du \(\ce
+     {ThO2}\) sont  supérieures  à  celles  du  \(\ce {UO2}\) :  plus  petit  coefficient  de  dilatation
+     thermique,  meilleure  conductivité  thermique,  point  de  fusion  plus  élevé.  D’autre  part,  le  \(\ce
+     {ThO2}\) n’est  pas  sujet  à  une  oxydation  additionnelle,  contrairement  au  \(\ce {UO2}\).  Ces
+     avantages diminuent les risques d’accidents nucléaires.</li></ol>
+<p>Le concept le plus prometteur basé sur le thorium repose non pas sur un combustible solide refroidi à l’eau, mais
+sur un combustible liquide : un sel de thorium (\(\ce {ThF4}\)) ou d’uranium (\(\ce {UF4}\)). L’utilisation
+d’un sel en fusion permet d’opérer un transfert de chaleur à plus haute température et plus basse pression, ce qui
+réduit les risques d’accidents mécaniques. De plus, le combustible liquide voit sa section d’absorption de neutrons
+diminuer quand la température augmente, ce qui ajoute une sécurité passive importante à l’opération du réacteur.
+En plus, l’utilisation du combustible liquide permet d’isoler temporairement le \(\ce {^{233}_{91}Pa}\) du
+flux de neutrons, ce qui prévient la formation de \(\ce {^{232}_{92}U}\) et réduit encore la production de
+déchets radioactifs.
+</p><p>La filière au thorium ne peut pas éliminer complètement les autres, car le démarrage du réacteur doit se faire à
+                                                                                         
+                                                                                         
+l’aide d’un combustible fissile, comme le plutonium ou l’uranium enrichi, afin d’initier la réaction. Après un mois
+ou deux, suffisamment de \(\ce {^{233}_{92}U}\) a été produit pour entretenir les réactions. Les premières
+rations de combustible d’un réacteur au thorium doivent donc contenir un matériau fissile comme
+initiateur.
+</p><p>Bien qu’expérimentée dans les années 1950 et 1960, la technologie basée sur le thorium n’a pas été complètement
+développée, malgré ses promesses. Cela est en partie attribuable à l’inertie – beaucoup d’efforts ayant été
+déployés pour mettre au point la technologie basée sur le combustible solide à l’uranium – et aussi au fait que les
+principaux pays impliqués désiraient produire du plutonium aux fins d’armement nucléaire. Un effort
+supplémentaire important sera requis pour raffiner l’ingénierie de cette filière, mais des réacteurs de recherche
+sont en opération, notamment en Inde. La Chine a également annoncé en 2011 qu’elle se lançait dans cette
+direction. La filière au thorium représente pour plusieurs l’avenir de l’énergie nucléaire, voire de l’énergie tout
+court.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse58.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="la-nucleosynthese"><span class="num">D</span>   <a id="x74-192000D"></a>La nucléosynthèse</h2></summary>
+
+
+<p>L’univers foisonne de réacteurs nucléaires, car les étoiles ne sont autre chose que des machines nucléaires
+contrôlées par la pression gravitationnelle. Le processus de création des nucléides à partir des protons est appelé
+<em>nucléosynthèse</em>. Elle se divise en deux parties : celle qui se produit au tout début de l’univers (nucléosynthèse
+primordiale) et celle qui se produit au cœur des étoiles (nucléosynthèse stellaire).
+
+</p>
+<details class="sous-section" open><summary><h4 id="nucleosynthese-primordiale"><span class="num">1</span>   <a id="x74-1930001"></a>Nucléosynthèse primordiale</h4></summary>
+<p>Nous ne décrirons pas en détail ici la théorie du big bang, selon laquelle l’univers connu est le fruit d’une
+expansion qui a commencé il y a 13,8 milliards d’années. Dans son évolution, le rayon de l’univers a augmenté en
+même temps que diminuaient sa densité et sa température. Environ <span class="m">\({225\,\mathrm{s}}\)</span> après le big bang, l’univers est
+constitué principalement de protons, de neutrons, d’électrons, de neutrinos et de photons. Les neutrons
+existent non seulement parce que leur vie moyenne est plus longue (<span class="m">\(\sim 900\)</span>s), mais aussi parce que leur
+désintégration par émission bêta est compensée par le processus inverse, également probable à cette
+température.
+</p>
+<figure class="cote" id="fig-12.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/BBN.svg" alt="Figure 12.7 – Schéma réactionnel de la nucléosynthèse primordiale. La notation \(A{\longrightarrow \atop (a,b)}D\) signifie \(A+a\to b+D\) et est couramment utilisée pour décrire les réactions nucléaires. [source: wikimedia]." loading="lazy" style="width:25.3em;aspect-ratio:528/528"><a id="x74-193001r7"></a>
+
+<figcaption><span class="fig-num"> Figure 12.7 – </span><span class="content">Schéma réactionnel de la nucléosynthèse primordiale. La notation <span class="m">\(A{\longrightarrow \atop (a,b)}D\) </span>signifie <span class="m">\(A+a\to b+D\) </span>et est couramment utilisée pour décrire les
+ réactions nucléaires. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Main_nuclear_reaction_chains_for_Big_Bang_nucleosynthesis.svg">wikimedia</a>]</span>.                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>À partir de ce moment, la réaction suivante est en rupture d’équilibre : </p><div class="equation"><a id="x74-193002r3"></a>\begin{equation} n + p \to d + \g + {2{,}22\,\mathrm{MeV}} \tag{12.3}\end{equation}</div>
+<p>En effet, les photons impliqués perdent de l’énergie en raison de l’expansion rapide de l’Univers, ce qui signifie
+que la réaction de photodésintégration du deutéron (c’est-à-dire la réaction inverse) s’effectue moins rapidement
+que la réaction directe, résultant en une densité suffisante de deutérons pour que les réactions suivantes soient
+importantes : </p><div class="equation"><a id="x74-193003r4"></a>\begin{equation}\begin{aligned} p + d &amp;\to \iso 32{He} + \g + {5{,}49\,\mathrm{MeV}} \\ n + d &amp;\to t + \g + {6{,}26\,\mathrm{MeV}} \end{aligned}\tag{12.4}\end{equation}</div>
+<p>où <span class="m">\(t\)</span> symbolise le <em>tritium </em>(\(\ce {^{3}_{1}H}\)), un isotope d’hydrogène avec une vie moyenne
+d’environ <span class="m">\({18\,\mathrm{ans}}\)</span>. Comme ces deux réactions sont plus exothermiques que la première, les réactions inverses
+(photodésintégration) sont moins probables. Une fois cette étape franchie, les réactions suivantes ont lieu :
+</p><div class="equation"><a id="x74-193004r5"></a>\begin{align} t + p &amp;\to \alpha + \g + {19{,}81\,\mathrm{MeV}} \notag \\ \iso 32{He} + n &amp;\to \alpha + \g + {20{,}58\,\mathrm{MeV}} \notag \\ t + d &amp;\to \alpha + n + {17{,}59\,\mathrm{MeV}} \notag \\ d + d &amp;\to \alpha + \g + {23{,}85\,\mathrm{MeV}} \tag{12.5}\end{align}</div>
+<p>De l’hélium est alors formé, et les modèles cosmologiques prévoient que la quasi-totalité de l’hélium existant dans
+l’univers (soit environ 24% de la masse baryonique, ou environ 8% des noyaux par nombre) provient de cette
+nucléosynthèse primordiale.
+</p><p>Après 30 minutes d’existence, ces réactions cessent : la température et la densité ont trop diminué pour les
+soutenir. Les réactions nucléaires ne reprendront qu’une fois les étoiles formées, un million d’années plus
+tard...
+</p><p>Remarquons que les réactions jouant un rôle dans la nucléosynthèse primordiale n’impliquent pas l’interaction
+faible, mais uniquement l’interaction nucléaire forte ou l’interaction électromagnétique. Ainsi aucun neutrino
+n’est émis. L’interaction faible n’aurait pas le temps d’accomplir quoi que ce soit dans un temps aussi court que <span class="m">\({30\,\mathrm{min}}\)</span>,
+en raison de la petitesse des sections efficaces associées.
+</p><p>Notons qu’après environ un million d’années, la température de l’univers sera suffisamment basse pour que les
+atomes se forment. Les photons, qui sont environ un milliard de fois plus nombreux que les électrons, se
+découplent en majeure partie de la matière et subissent un décalage vers le rouge, en fait vers les micro-ondes qui
+constituent le rayonnement fossile observable aujourd’hui.
+</p><p>La théorie de la nucléosynthèse primordiale a été proposée par Ralph <span class="nom">Alpher </span>(1921/2007) et George <span class="nom">Gamow </span>(1904/1968) dans
+un célèbre article<span class="footnote-mark"><a href="#fn2x17" id="fn2x17-bk"><sup class="textsuperscript">2</sup></a></span><a id="x74-193005f2"></a>
+auquel Gamow, avec son sens de l’humour habituel, a ajouté Hans Bethe comme auteur afin de réaliser une
+euphonie avec les trois premières lettres de l’alphabet grec (<span class="m">\(\alpha ,\b ,\g \)</span>).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="le-cycle-du-proton"><span class="num">2</span>   <a id="x74-1940002"></a>Le cycle du proton</h4></summary>
+<p>Une fois les étoiles formées, d’autres réactions nucléaires se produisent au cœur des étoiles, là où la densité et la
+température sont suffisantes. La condensation du plasma stellaire, causée par la gravité, est freinée
+par la pression de dégénérescence électronique, provenant du principe d’exclusion de Pauli : toute
+réduction du volume dans lequel évoluent les électrons cause une augmentation de l’énergie du
+gaz d’électrons, comme dans la matière condensée. Si la masse de l’étoile est supérieure à <span class="m">\(0,1 M_\odot \)</span> (<span class="m">\(M_\odot \)</span> est la
+                                                                                         
+                                                                                         
+masse du Soleil), alors la température du cœur peut atteindre <span class="m">\({1\times 10^{7}\,\mathrm{K}}\)</span> et la combustion de l’hydrogène peut
+commencer.<span class="footnote-mark"><a href="#fn3x17" id="fn3x17-bk"><sup class="textsuperscript">3</sup></a></span><a id="x74-194001f3"></a>
+L’effet net de cette combustion est : </p><div class="equation"><a id="x74-194003r6"></a>\begin{equation} 4p + 2e^- \to \alpha + 2\nu _e + {26{,}7\,\mathrm{MeV}} \tag{12.6}\end{equation}</div>
+<p>Dans le détail, ceci est produit par les quatre réactions suivantes : </p><div class="subequations"><div class="equation" id="eq-cyclepp">\begin{align} p + p &amp;\to d + e^+ + \nu _e + {0{,}42\,\mathrm{MeV}} \tag{12.7a}\\ p + d &amp;\to \iso 32{He} + \g + {5{,}49\,\mathrm{MeV}} \tag{12.7b}\\ \iso 32{He} + \iso 32{He} &amp;\to p + p + \alpha + {12{,}86\,\mathrm{MeV}} \tag{12.7c}\\ e^+ + e^- &amp;\to 2\g + {1{,}02\,\mathrm{MeV}} \tag{12.7d}\end{align}</div>
+</div>
+<p><span class="marge">Rôle de l’interaction faible</span>La réaction (a) est causée par l’interaction faible. Sa section efficace est infime, de
+l’ordre de <span class="m">\({1\times 10^{-21}\,\mathrm{fm^2}}\)</span>. C’est donc cette réaction qui contrôle la vitesse de toutes les autres. On montre que la
+vie moyenne d’un proton dans cet environnement est de <span class="m">\({1\times 10^{10}\,\mathrm{\text {années}}}\)</span>. C’est la lenteur de cette réaction qui fait
+que les étoiles ne sont pas des bombes thermonucléaires et que leur combustion est suffisamment
+lente, entre autres, pour permettre à la vie d’apparaitre et d’évoluer sur Terre. C’est aussi ce qui
+permet de créer des neutrons à partir des protons, ce qui ne peut être fait via l’interaction forte ou
+électromagnétique.
+</p><p>Le cycle de réaction (<a href="#eq-cyclepp">12.7</a>) constitue le chemin principal (I) du cycle proton-proton. Des variantes du cycle existent
+(numérotées II à IV, voir <a href="https://en.wikipedia.org/wiki/Proton–proton_chain">l’article wikipédia</a>) mais le cycle (<a href="#eq-cyclepp">12.7</a>) domine dans le Soleil.
+</p>
+<figure class="cote" id="fig-12.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/CNO.pdf.png" alt="Figure 12.8 – Le cycle Carbone-Azote-Oxygène (CNO). [source: wikimedia]" loading="lazy" style="width:21.8em;aspect-ratio:941.2/968.1"><a id="x74-194004r8"></a>
+
+<figcaption><span class="fig-num"> Figure 12.8 – </span><span class="content">Le cycle Carbone-Azote-Oxygène (CNO).  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:CNO_Cycle.svg?lang=fr">wikimedia</a>]</span>                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="les-reactions-catalytiques"><span class="num">3</span>   <a id="x74-1950003"></a>Les réactions catalytiques</h4></summary>
+<p>La production d’hélium à partir de protons peut aussi se faire dans deux cycles de réactions qui comportent un
+catalyseur, c’est-à-dire un nucléide qui participe à la chaine de réaction, mais qui est produit en
+quantité égale à la quantité consommée. Il s’agit de la chaine catalysée à l’hélium, et de la chaine CNO
+(carbone-azote-oxygène). Les réactions de la chaine CNO sont les suivantes (voir aussi fig. <a href="#fig-12.8">12.8</a>) :
+</p><div class="equation"><a id="x74-195001r7"></a>\begin{align} \iso {12}6C + p &amp;\to \iso {13}7N + \gamma + {1{,}95\,\mathrm{MeV}} \notag \\ \iso {13}7N &amp;\to \iso {13}6C + e^+ + \nu _e + {2{,}22\,\mathrm{MeV}} \notag \\ \iso {13}6C + p &amp;\to \iso {14}7N + \gamma + {7{,}54\,\mathrm{MeV}} \notag \\ \iso {14}7N + p &amp;\to \iso {15}8O + \gamma + {7{,}35\,\mathrm{MeV}} \notag \\ \iso {15}8O &amp;\to \iso {15}7N + e^+ + \nu _e + {2{,}75\,\mathrm{MeV}} \notag \\ \iso {15}7N + p &amp;\to \iso {12}6C + \alpha + {4{,}96\,\mathrm{MeV}} \tag{12.8}\end{align}</div>
+<p>On voit que le <span class="m">\(\iso {12}6C\)</span> consommé au début est restitué à la fin. Ce cycle réactionnel n’est évidemment possible
+que dans les étoiles qui possèdent déjà une certaine concentration de noyaux de C, N et O. Dans
+les étoiles massives (<span class="m">\(M&gt;1,3M_\odot \)</span>), on peut montrer théoriquement que ce cycle constitue la source d’énergie
+principale.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="combustion-de-lhelium"><span class="num">4</span>   <a id="x74-1960004"></a>Combustion de l’hélium</h4></summary>
+<p>Lorsque la combustion d’hydrogène s’achève par épuisement du combustible, le destin de l’étoile dépend de sa
+masse. Si celle-ci est inférieure à <span class="m">\(0,25M_\odot \)</span>, l’étoile s’éteint progressivement et devient une naine blanche.
+Sinon, la contraction gravitationnelle, qui était contenue par la pression de rayonnement résultant
+de la combustion de l’hydrogène, peut parvenir à augmenter la température jusqu’à <span class="m">\({1\times 10^{8}\,\mathrm{K}}\)</span> au cœur de
+l’étoile.<span class="footnote-mark"><a href="#fn4x17" id="fn4x17-bk"><sup class="textsuperscript">4</sup></a></span><a id="x74-196001f4"></a>
+À ce stade, la combustion de l’hélium commence. L’effet net est le suivant : </p><div class="equation"><a id="x74-196003r8"></a>\begin{equation} 3\alpha \to \iso {12}{6}C + {7{,}27\,\mathrm{MeV}} \tag{12.9}\end{equation}</div>
+<p>Les réactions séparées sont les suivantes : </p><div class="equation"><a id="x74-196004r9"></a>\begin{equation}\begin{aligned} \alpha + \alpha &amp;\to \iso 84{Be} - {0{,}09\,\mathrm{MeV}} \\ \alpha + \iso 84{Be} &amp;\to \iso {12}{6}C + 2\g + {7{,}37\,\mathrm{MeV}} \end{aligned}\tag{12.10}\end{equation}</div>
+<p>La première de ces réactions est endothermique et le \(\ce {^{8}_{4}Be}\) est très instable, avec une vie
+moyenne de <span class="m">\(10^{-16}\)</span>s. <span class="marge">Rôle crucial d’une résonance</span>Fort heureusement, la deuxième réaction possède une section efficace
+considérable en raison de la présence d’une résonance à <span class="m">\({287\,\mathrm{keV}}\)</span> d’énergie relative (pour un exemple élémentaire de la
+notion de résonance, voir le problème  <a href="ondulatoire-D.html#x49-116026x10">8.10</a>). Sans cette résonance, la suite des réactions ne pourrait avoir lieu et
+l’univers serait encore composé d’éléments légers; la vie ne serait pas apparue. Le Soleil n’a pas encore atteint ce
+stade de combustion : il devrait l’atteindre dans environ 5 milliards d’années. Les étoiles plus massives
+franchissent cette étape plus rapidement.
+
+</p>
+                                                                                         
+                                                                                         
+</details><details class="sous-section" open><summary><h4 id="combustion-du-carbone-et-de-loxygene"><span class="num">5</span>   <a id="x74-1970005"></a>Combustion du carbone et de l’oxygène</h4></summary>
+<p>Une fois terminée la combustion de l’hélium, un autre processus s’ensuit après contraction et augmentation de la
+température si <span class="m">\(M&gt;4M_\odot \)</span> : la combustion du carbone, qui nécessite une température de l’ordre de <span class="m">\({6\times 10^{8}\,\mathrm{K}}\)</span>. La température requise
+est plus élevée, parce que les réactions impliquées doivent vaincre des barrières coulombiennes de plus en plus
+élevées au fur et à mesure que les noyaux participants sont plus gros. Les réactions particulières sont :
+</p><div class="equation"><a id="x74-197001r10"></a>\begin{align} \iso {12}{6}C + \iso {12}{6}C &amp;\to \iso {20}{10}{Ne} + \alpha + {4{,}62\,\mathrm{MeV}} \notag \\ &amp;\to \iso {23}{11}{Na} + p + {2{,}24\,\mathrm{MeV}} \notag \\ &amp;\to \iso {23}{12}{Mg} + n {-2{,}61\,\mathrm{MeV}} \notag \\ &amp;\to \iso {24}{12}{Mg} + \g + {13{,}93\,\mathrm{MeV}} \notag \\ &amp;\to \iso {16}{8}O + 2\alpha {-0{,}114\,\mathrm{MeV}} \tag{12.11}\end{align}</div>
+<p>Lorsque la température atteint <span class="m">\({2\times 10^{9}\,\mathrm{K}}\)</span>, un cycle de combustion de l’oxygène se produit : </p><div class="equation"><a id="x74-197002r11"></a>\begin{align} \iso {16}{8}O + \iso {16}{8}O &amp;\to \iso {24}{12}{Mg} + 2\alpha {-0{,}393\,\mathrm{MeV}} \notag \\ &amp;\to \iso {28}{14}{Si} + \alpha + {9{,}59\,\mathrm{MeV}} \notag \\ &amp;\to \iso {31}{15}{P} + p +{7{,}68\,\mathrm{MeV}} \notag \\ &amp;\to \iso {31}{16}{S} + n + {1{,}46\,\mathrm{MeV}} \notag \\ &amp;\to \iso {32}{16}S + \g +{16{,}54\,\mathrm{MeV}} \tag{12.12}\end{align}</div>
+</details><details class="sous-section" open><summary><h4 id="combustion-du-silicium-et-audela"><span class="num">6</span>   <a id="x74-1980006"></a>Combustion du silicium et au-delà</h4></summary>
+<p>Une température encore plus grande pourrait en principe favoriser la combustion d’éléments comme le silicium
+selon un schéma similaire à celui du carbone ou de l’oxygène. Mais une température plus élevée favorise aussi
+une photodésintégration (endothermique) du silicium : </p><div class="equation"><a id="x74-198001r12"></a>\begin{equation} \g + \iso {28}{14}{Si} \to \iso {27}{13}{Al} + p {-11{,}58\,\mathrm{MeV}} \Quad \g + \iso {28}{14}{Si} \to \iso {24}{12}{Mg} +\alpha {-9{,}98\,\mathrm{MeV}} \tag{12.13}\end{equation}</div>
+<p>Cette photodésintégration permet aux noyaux déjà présents de capturer les protons et particules
+alpha ainsi produites et de construire peu à peu des noyaux plus lourds. Ce processus se poursuit
+jusqu’à l’obtention des noyaux les plus stables, autour du fer. On appelle ce processus la <em>combustion du
+silicium</em>.
+</p>
+<figure class="dessous" id="fig-12.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/nucleogenese.pdf.png" alt="Figure 12.9 – Tableau périodique et origine des éléments. [source: wikimedia]." loading="lazy" style="width:100%;aspect-ratio:1456/728.2"><a id="x74-198002r9"></a>
+
+<figcaption><span class="fig-num"> Figure 12.9 – </span><span class="content">Tableau périodique et origine des éléments.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Nucleosynthesis_periodic_table-fr_final.svg">wikimedia</a>]</span>.                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les éléments plus lourds que le fer sont formés par capture progressive de neutrons. Ces processus ne sont pas
+énergétiquement favorables, mais possibles à haute température. Ces captures sont suivies d’une
+émission bêta, qui ramène les nucléides vers la courbe de stabilité. On distingue deux chaines de
+processus :
+     </p><ol><li>le processus <em>lent </em>: le taux de capture de neutrons (<span class="m">\(\Gamma _n\)</span>) est inférieur au taux d’émission bêta (<span class="m">\(\Gamma _n\ll \Gamma _\b \)</span>). Dans
+     ce  cas,  les  nucléides  produits  se  rapprochent  de  la  courbe  de  stabilité  avant  d’absorber  d’autres
+     neutrons, et l’évolution se produit essentiellement le long de la courbe de stabilité. La source de
+     neutrons pour ce processus n’est pas encore clairement élucidée.
+     </li><li>Le  processus  <em>rapide  </em>:  dans  le  cas  contraire  (<span class="m">\(\Gamma _n\gg \Gamma _\b \)</span>),  la  capture  de  neutrons  est  rapide  et  les  nucléides
+     évoluent vers des valeurs élevées de <span class="m">\(A\)</span> un peu au-dessous de la courbe d’émission de neutrons. La
+     source de neutrons pour ce processus pourrait être l’explosion d’une supernova ou la fusion de deux
+     étoiles à neutrons. Il est probable que les éléments plus lourds que le fer ne soient formés que par
+     ce type de processus. Le système solaire serait alors un système de deuxième génération, fruit de
+     la condensation des restes d’une étoile primitive, plus lourde, qui aurait explosé il y a environ 6
+     milliards d’années.</li></ol>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x74-193006x1"></a><span class="note-num"><a href="#fn2x17-bk" id="fn2x17">2.</a></span>R.A Alpher, H.A Bethe, G. Gamow, <em>The Origin of Chemical Elements</em>, Physical Review. <strong>73 </strong>(7) : 803–804 (1948).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x74-194002x2"></a><span class="note-num"><a href="#fn3x17-bk" id="fn3x17">3.</a></span>On emploie librement le mot « combustion » dans ce contexte, mais il s’agit bien sûr de réaction nucléaire sans aucun rapport avec la
+combustion chimique.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x74-196002x4"></a><span class="note-num"><a href="#fn4x17-bk" id="fn4x17">4.</a></span>La densité est fixée par la température, via l’équation d’état de l’étoile.</p></aside> 
+                                       </div> 
+<a id="tailtse59.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-fusion-nucleaire-sur-terre"><span class="num">E</span>   <a id="x75-199000E"></a>La fusion nucléaire sur Terre</h2></summary>
+
+
+<p>La réaction de fusion est possible sur Terre, mais pas sous la forme du cycle proton-proton, qui est beaucoup trop
+lent en raison de la réaction (<a href="#eq-cyclepp">12.7</a>a). Les bombes thermonucléaires (ou « bombes H ») sont basées sur les réactions
+suivantes : </p><div class="equation" id="eq-eq-fusion"><a id="x75-199001r13"></a>\begin{align} d + d &amp;\to \iso 32{He} + n + {3{,}27\,\mathrm{MeV}} \notag \\ d + d &amp;\to t + p + {4{,}03\,\mathrm{MeV}} \notag \\ d + t &amp;\to \iso 42{He} + n + {17{,}6\,\mathrm{MeV}} \notag \\ t + t &amp;\to \iso 42{He} + n + n + {11{,}27\,\mathrm{MeV}} \notag \\ \iso 63{Li} + n &amp;\to \iso 42{He} + t + {4{,}79\,\mathrm{MeV}} \notag \\ d + \iso 32{He} &amp;\to \iso 42{He} + p + {18{,}35\,\mathrm{MeV}} \tag{12.14}\end{align}</div>
+<p>Le deutérium et le tritium sont donc des éléments essentiels – le combustible – de ces engins de destruction. Ils
+entrent typiquement sous la forme des composés chimiques LiD et LiT. La chaleur nécessaire pour initier la
+réaction (pour vaincre la barrière de Coulomb) est fournie par une explosion atomique ordinaire qui fait office de
+détonateur et qui produit une quantité énorme de rayons X. Cet effet est amplifié en entourant le combustible de
+matière plastique qui émet des rayons X suite à sa destruction par le détonateur atomique. C’est le schéma dit de
+Teller-Ulam. La puissance des bombes H est pratiquement illimitée. La plus puissante jamais testée (en 1961, par
+les Soviétiques) faisait 58 mégatonnes de TNT équivalent, soit 4 000 fois la puissance de la bombe
+d’Hiroshima.
+</p><p>L’explosion de cette bombe, surnommée <em>Tsar Bomba </em>par les Américains, a détruit toutes les maisons d’un village abandonné
+situé à <span class="m">\({55\,\mathrm{km}}\) </span>de l’épicentre. Des brulures du troisième degré auraient pu être infligées à <span class="m">\({100\,\mathrm{km}}\) </span>de l’épicentre. Des fenêtres ont éclaté à <span class="m">\({900\,\mathrm{km}}\)</span>,
+et même plus loin, en Finlande et en Norvège, à des milliers de km de l’épicentre, en raison d’un effet de focalisation
+atmosphérique. L’explosion, quoiqu’aérienne, fut détectée comme un séisme de magnitude 5 à 5,25 et une onde sismique
+détectable fit trois fois le tour de la Terre.
+</p><p>La fusion contrôlée est un domaine de recherche très actif (et très couteux). Plusieurs pays mettent maintenant
+leurs ressources en commun afin de réaliser un plasma contrôlé, confiné dans un tokamak, qui pourrait peut-être
+produire plus d’énergie qu’il n’en consomme; c’est le projet <a href="https://fr.wikipedia.org/wiki/ITER">ITER</a>.
+</p><p><span class="marge">Porvenance du tritium</span>Les réactions (<a href="#eq-eq-fusion">12.14</a>) requièrent du tritium (<span class="m">\(t=\iso 31{H}\)</span>). Le tritium s’obtient généralement de deux
+façons :
+     </p><ol><li>Par bombardement du deutérium (<span class="m">\(d=\iso 21H\)</span>) avec des neutrons. En pratique, cela se produit autour d’un
+     réacteur CANDU parce qu’il est modéré à l’eau lourde. Le Canada produit environ 2\(\mathrm {kg}\) de tritium par
+     an et possède le plus grand stock au monde. Ce tritium n’est pas destiné à l’armement nucléaire.
+     La plus grande partie est réservée au projet ITER. Une autre partie se transforme en <span class="m">\(\iso 32{He}\)</span> par émission
+     <span class="m">\(\beta ^-\)</span> (demi-vie de 12,3 ans), ce qui contribue au stock mondial de cet isotope rare, indispensable à la
+                                                                                         
+                                                                                         
+     cryogénie extrême (réfrigérateurs à dilution, pour atteindre les milikelvins) nécessaire au domaine
+     émergent de l’informatique quantique.
+     </li><li>Par bombardement du <span class="m">\(\iso 63{Li}\)</span> (isotope constituant 7,5% du lithium naturel) par des neutrons : <span class="m">\(n+\iso 63{Li}\to \iso 42{He}+\iso 31H\)</span>. Cela se fait
+     aussi dans un réacteur nucléaire, par insertion de tiges contenant du lithium, sous la forme d’une
+     alumine (<span class="m">\(\rm LiAlO_2\)</span>). C’est principalement de cette manière que le département de l’énergie américain produit
+     du tritium pour l’armement nucléaire.</li></ol>
+<p>Notons que le stock stratégique de tritium doit être fréquemment renouvelé en raison de sa demi-vie relativement
+courte de 12 ans. Une partie importante (entre 50% et 65%) de la production de <span class="m">\(\iso 32{He}\)</span> provient justement de la
+maintenance des armes thermonucléaires.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>La <em>fission </em>libère de l’énergie parce que l’énergie de liaison par nucléon est plus grande pour les
+     fragments  que  pour  le  noyau  lourd  initial.  Spontanée  pour  quelques  noyaux  seulement,  elle  est
+     surtout <em>induite  </em>par capture d’un neutron : le \(\ce {^{235}_{92}U}\) est fissile par neutrons
+     lents, alors que le \(\ce {^{238}_{92}U}\) ne l’est que par neutrons rapides.
+     </li><li>Chaque fission libère en moyenne quelques neutrons, ce qui rend possible une <em>réaction en chaine</em>,
+     caractérisée par un facteur de multiplication et par la notion de masse critique.
+     </li><li>Un <em>réacteur  </em>maintient cette réaction en chaine à la limite de la criticité : le modérateur ralentit
+     les neutrons jusqu’aux énergies thermiques et les barres de contrôle absorbent l’excédent. Ce sont
+     les neutrons retardés qui rendent le contrôle possible en pratique. Les réacteurs naturels d’Oklo
+     montrent que le phénomène s’est déjà produit spontanément.
+     </li><li>Les  <em>surgénérateurs  </em>produisent  du  combustible  fissile  à  partir  de  noyaux  fertiles  :  le  \(\ce
+     {^{238}_{92}U}\) mène   au   \(\ce {^{239}_{94}Pu}\) (<a href="#eq-eq-UtoPu">12.1</a>),   et   le   thorium   à   l’\(\ce
+     {^{233}_{92}U}\).
+     </li><li>La  <em>nucléosynthèse  </em>explique  l’origine  des  éléments.  La  nucléosynthèse  primordiale  ne  produit
+     essentiellement que l’hydrogène et l’hélium; les étoiles poursuivent par le cycle du proton (<a href="#eq-cyclepp">12.7</a>) et par
+     les cycles catalytiques, puis par les combustions successives de l’hélium, du carbone, de l’oxygène
+     et du silicium, qui s’arrêtent au voisinage du fer.
+     </li><li>Sur Terre, la fusion n’est réalisée de manière incontrôlée que dans les bombes thermonucléaires, à
+     base de deutérium et de tritium, amorcées par une explosion atomique (schéma de Teller-Ulam). La
+     fusion contrôlée, dont le projet ITER et son tokamak sont l’exemple principal, reste un objectif de
+     recherche.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse60.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes10"><span class="num">F</span>   <a id="x76-200000F"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200001r1"></a>
+<a id="x76-200002x1"></a>
+<p><span class="boite-num">Problème 12.1</span> Recul des noyaux dans un modérateur
+</p>
+</div>
+<p>Démontrez que la fraction d’énergie cinétique perdue par le neutron lorsqu’il entre en collision élastique avec un
+noyau de nombre de masse <span class="m">\(A\)</span> au repos est en moyenne <span class="m">\(2A/(1+A)^2\)</span>. Supposez que, dans le référentiel du centre de masse du
+système, la section différentielle de diffusion du neutron est isotrope. Indice : Étudiez la collision dans le
+référentiel du centre de masse; exprimez le cosinus de l’angle de diffusion <span class="m">\(\t \)</span> dans ce référentiel en fonction des
+quantités de mouvement du neutron avant et après la collision et exprimez ces dernières quantités en
+fonction des quantités correspondantes dans le référentiel du laboratoire, dans lequel le noyau est au
+repos.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span> les quantités de mouvement du neutron avant et après la collision, dans le référentiel du laboratoire, et <span class="m">\(\pv _1'\)</span>, <span class="m">\(\pv _2'\)</span>
+les quantités correspondantes dans le référentiel du centre de masse. La correspondance entre les deux est
+</p><div class="equation">\[ \pv _a' = \pv _a - m\Vv \]</div>
+<p>où <span class="m">\(\Vv \)</span> est la vitesse du centre de masse, donnée par </p><div class="equation">\[ \Vv = \frac {m}{m+M}\vv _1 = \frac 1{m+M}\pv _1 \]</div>
+<p>où <span class="m">\(m\)</span> est la masse du neutron et <span class="m">\(M\)</span> celle du noyau (<span class="m">\(M/m = A\)</span>). Donc </p><div class="equation">\[ \pv '_1 = \pv _1 -\frac {m}{m+M}\pv _1 = \frac {M}{m+M} \pv _1 = \frac {A}{1+A}\pv _1 \]</div>
+<p>et </p><div class="equation">\[ \pv '_2 = \pv _2 - \frac {m}{m+M}\pv _1 = \pv _2 - \frac 1{1+A}\pv _1 \]</div>
+<p>Dans le référentiel du centre de masse, la grandeur de la quantité de mouvement est la même avant et
+après la collision. Seule la direction change, et l’angle de diffusion <span class="m">\(\t \)</span> se trouve par le produit scalaire <span class="m">\(\pv '_1\cdot \pv '_2\)</span> :
+</p><div class="equation">\[ \pv '_1\cdot \pv '_2 = |\pv '_1|^2 \cos \t \]</div>
+<p>L’énergie cinétique du neutron après la collision, dans le référentiel du laboratoire, est </p><div class="equation">\begin{align*} K_2 &amp;= \frac 1{2m}\pv _2^2 \\ &amp;= \frac 1{2m} \left (\pv '_2 + \frac 1{1+A}\pv _1\right )^2 \\ &amp;= \frac 1{2m} \left ((\pv '_2)^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2{1+A}\pv '_2\cdot \pv _1\right ) \notag \\ &amp;= \frac 1{2m} \left ((\pv '_1)^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2A\pv '_2\cdot \pv '_1\right ) \\ &amp;= \frac 1{2m} \left (\pfrac {A}{1+A}^2\pv _1^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2A\cos \t |\pv _1'|^2\right ) \\ &amp;= \frac {\pv _1^2}{2m} \left (\pfrac {A}{1+A}^2 + \pfrac 1{1+A}^2 + \frac {2A}{(1+A)^2}\cos \t \right ) \\ &amp;= \frac {1+A^2}{(1+A)^2}K_1 + \frac {2A}{(1+A)^2}K_1\cos \t \end{align*}</div>
+<p>Comme la section différentielle est isotrope dans le référentiel du centre de masse, la valeur moyenne <span class="m">\(\L \cos \t \R \)</span> s’annule :
+</p><div class="equation">\[ \L \cos \t \R = \frac 1{4\pi }\int \dr \p \dr \cos \t \;\cos \t = \hf \int _{-1}^1\dr z \,z = 0 \]</div>
+<p>Il s’agit d’une valeur moyennée sur les angles solides, ce qui équivaut ici à une moyenne sur tous les paramètres
+d’impact possibles du neutron sur la cible. On trouve donc, en moyenne </p><div class="equation">\[ K_2 = \frac {1+A^2}{(1+A)^2}K_1 \]</div>
+                                                                                         
+                                                                                         
+<p>et donc la perte relative d’énergie cinétique lors de la collision est </p><div class="equation">\[ \frac {K_1-K_2}{K_1} = 1 - \frac {1+A^2}{(1+A)^2} = \frac {2A}{(1+A)^2} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200003r2"></a>
+<a id="x76-200004x2"></a>
+<p><span class="boite-num">Problème 12.2</span> Flux et détection des neutrinos
+</p>
+</div>
+<p>La chaine de réactions de fusion qui se produisent au cœur du Soleil peut se résumer par la réaction nette
+</p><div class="equation"><a id="x76-200005r14"></a>\begin{equation} {\rm 4p + 2e^- \to \iso 42{He}} + 2\nu _e + {26{,}72\,\mathrm{MeV}} \tag{12.15}\end{equation}</div>
+
+<p>La luminosité du Soleil est de <span class="m">\({3{,}83\times 10^{26}\,\mathrm{W}}\)</span>. On suppose que 2% de l’énergie émise par le Soleil est indétectable (c’est-à-dire
+sous forme de neutrinos).
+</p><p><span class="partie">A</span> D’après ces données, quel devrait être le flux de neutrinos sur Terre (en nombre de neutrinos par seconde par <span class="m">\({\mathrm{m^2}}\)</span>)?
+La distance Terre-Soleil est de <span class="m">\({1{,}49\times 10^{11}\,\mathrm{m}}\)</span>.
+</p><p><span class="partie">B</span> Un détecteur de neutrinos en opération en 1968 était formé de <span class="m">\({600\,\mathrm{tonnes}}\)</span> de <span class="m">\(\rm C_2Cl_4\)</span> (perchloréthylène, le solvant utilisé dans
+l’industrie du nettoyage à sec). Le chlore naturel est composé à 24,24% de \(\ce {^{37}_{17}Cl}\), et les
+neutrinos participent à la réaction </p><div class="equation" id="eq-ClAr"><a id="x76-200006r15"></a>\begin{equation} \iso {37}{17}{Cl} + \nu _e \to {\rm e}^- + \iso {37}{18}{Ar} \tag{12.16}\end{equation}</div>
+
+<p>Cependant, le seuil de cette réaction est de <span class="m">\({0{,}814\,\mathrm{MeV}}\)</span> et la vaste majorité des neutrinos solaires (ceux de la réaction <span class="m">\(p+p\)</span>,
+d’énergie inférieure à <span class="m">\({0{,}42\,\mathrm{MeV}}\)</span>) ne peuvent convenir. Nous supposerons que les seuls neutrinos contribuant de manière
+importante proviennent de la désintégration </p><div class="equation" id="eq-BBe"><a id="x76-200007r16"></a>\begin{equation} \iso 85B \to \iso 84{Be^*} + e^+ + \nu _e + {14{,}02\,\mathrm{MeV}} \tag{12.17}\end{equation}</div>
+
+<p>et le nombre de neutrinos produits par cette désintégration représente un dix-millième (<span class="m">\(10^{-4}\)</span>) du nombre total de
+neutrinos émis par le Soleil. La section efficace de la réaction (<a href="#eq-ClAr">12.16</a>) (moyennée sur les énergies possibles du
+neutrino provenant de la désintégration (<a href="#eq-BBe">12.17</a>)) est de <span class="m">\({1\times 10^{-46}\,\mathrm{m^2}}\)</span>. À combien de réactions comme celle-ci doit-on s’attendre
+par jour, dans le détecteur en question?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La puissance du Soleil est <span class="m">\({3{,}83\times 10^{26}\,\mathrm{W}} = {2{,}39\times 10^{45}\,\mathrm{eV\,s^{-1}}}\)</span>. En divisant par la surface d’une sphère dont le rayon est la distance Terre-Soleil, on
+trouve le flux de puissance en provenance du Soleil : <span class="m">\({8{,}57\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}}\)</span>. Cette valeur doit être ajustée pour tenir compte de la
+puissance qui s’échappe via les neutrinos, en multipliant par 1,02 : <span class="m">\({8{,}74\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}}\)</span>. On sait par ailleurs que 2 neutrinos sont
+produits pour chaque <span class="m">\({26{,}72\,\mathrm{MeV}}\)</span> d’énergie venant de la réaction de fusion, et donc le flux de neutrinos est
+</p><div class="equation"><a id="x76-200008r32"></a>\begin{equation} {2\over {26{,}72\,\mathrm{MeV}}}{8{,}74\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}} = {6{,}54\times 10^{14}\,\mathrm{m^{-2}\,s^{-1}}} \tag{S.34}\end{equation}</div>
+
+<p><span class="partie">B</span> Le <span class="m">\(\rm C_2Cl_4\)</span> a une masse molaire de <span class="m">\({166\,\mathrm{g}}\)</span>. <span class="m">\({600\,\mathrm{tonnes}}\)</span> (<span class="m">\(={6\times 10^{8}\,\mathrm{g}}\)</span>) contiennent donc <span class="m">\(2,18\ala {30}\)</span> molécules, soit <span class="m">\(2,11\ala {30}\)</span> atomes de \(\ce {^{37}_{17}Cl}\). La
+section efficace de la réaction est de <span class="m">\({1{,}0\times 10^{-46}\,\mathrm{m^2}}\)</span>, et le flux de neutrinos ayant la bonne énergie est <span class="m">\(1,0\ala {-4}\)</span> fois le flux total, soit <span class="m">\({6{,}54\times 10^{10}\,\mathrm{m^{-2}\,s^{-1}}}\)</span>. Le
+nombre de réactions par unité de temps est donc </p><div class="equation"><a id="x76-200009r33"></a>\begin{equation} {6{,}54\times 10^{10}\,\mathrm{m^{-2}\,s^{-1}}} \times {1\times 10^{-46}\,\mathrm{m^2}} \times 2,11\ala {30} ={1{,}4\times 10^{-5}\,\mathrm{s^{-1}}} = {1{,}2\,\mathrm{jour^{-1}}} \tag{S.35}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200010r3"></a>
+<a id="x76-200011x3"></a>
+<p><span class="boite-num">Problème 12.3</span> Défaut de masse de la Tsar Bomba
+</p>
+</div>
+<p>Quel défaut de masse (en kg) fut libéré lors de l’explosion de la plus puissante bombe H de l’histoire (Tsar Bomba),
+qui avait une puissance de \(50\) \(\mathrm {Mt}\) de TNT? Chaque gramme de TNT dégage \(4184\) \(\mathrm {J}\) d’énergie.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Une mégatonne de TNT correspond à <span class="m">\(10^{12}\)</span> grammes. L’énergie libérée par l’explosion est donc </p><div class="equation">\begin{equation*} E = 50\ala {12}\times {4184\,\mathrm{J}} = {2{,}09\times 10^{17}\,\mathrm{J}} \end{equation*}</div>
+<p>D’après la relation d’Einstein, le défaut de masse correspondant est </p><div class="equation">\begin{equation*} \Delta m = \frac {E}{c^2} = \frac {{2{,}09\times 10^{17}\,\mathrm{J}}}{({3{,}00\times 10^{8}\,\mathrm{m/s}})^2} = {2{,}33\,\mathrm{kg}} \end{equation*}</div>
+<p>Il s’agit de la diminution de la masse totale du système (noyaux, électrons et rayonnement confinés) entre l’état
+initial et l’état final; l’énergie correspondante est emportée sous forme d’énergie cinétique des produits et de
+rayonnement.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200012r4"></a>
+<a id="x76-200013x4"></a>
+<p><span class="boite-num">Problème 12.4</span> Énergie de fission du plutonium
+</p>
+</div>
+<p>Calculez l’énergie libérée par la réaction de fission induite suivante, d’après la formule semi-empirique des
+masses : </p><div class="equation"><a id="x76-200014r17"></a>\begin{equation} n + \iso {239}{94}{Pu} \to \iso {95}{40}{Zr} + \iso {142}{54}{Xe} + 3n \tag{12.18}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p>Le nombre de nucléons est conservé (<span class="m">\(1+239 = 95+142+3\)</span>) et les neutrons libres ont une énergie de liaison nulle. L’énergie libérée (la
+valeur <span class="m">\(Q\)</span> de la réaction) est donc la différence entre l’énergie de liaison des produits et celle du noyau initial :
+</p><div class="equation">\begin{equation*} Q = B(95,40) + B(142,54) - B(239,94) \end{equation*}</div>
+<p>Calculons chaque énergie de liaison à l’aide de la formule de Bethe-Weizsäcker (<a href="noyaux-C.html#eq-eq-BW">10.25</a>) et des paramètres (<a href="noyaux-C.html#eq-BWparam">10.26</a>) :
+</p>
+<div class="center">
+
+<div class="tabular"> <table><tr><td> noyau                                       </td><td>    <span class="m">\(a_vA\)</span>    </td><td>   <span class="m">\(a_sA^{2/3}\)</span>   </td><td>   <span class="m">\(a_cZ^2/A^{1/3}\)</span>   </td><td>   <span class="m">\(a_a(A-2Z)^2/A\)</span>   </td><td>  <span class="m">\(\delta \)</span>  </td><td>   <span class="m">\(B\)</span> (\(\mathrm {MeV}\))      </td>
+</tr><tr><td> \(\ce {^{95}_{40}Zr}\)  </td><td> 1478,2  </td><td> 358,7  </td><td> 244,4  </td><td>  55,1   </td><td>  0    </td><td>  819,9   </td>
+</tr><tr><td> \(\ce {^{142}_{54}Xe}\) </td><td> 2209,5  </td><td> 469,0  </td><td> 389,6  </td><td> 189,6  </td><td> 1,0  </td><td> 1162,4  </td>
+</tr><tr><td> \(\ce {^{239}_{94}Pu}\) </td><td> 3718,8  </td><td> 663,6  </td><td> 992,4  </td><td> 253,4  </td><td>  0    </td><td> 1809,5  </td>
+</tr></table>                                                                                         </div></div>
+<p>(\(\ce {^{95}_{40}Zr}\) a un nombre impair de nucléons, d’où <span class="m">\(\delta =0\)</span>; \(\ce {^{142}_{54}Xe}\) est pair-pair,
+d’où <span class="m">\(\delta =12/\sqrt {142}={1{,}0\,\mathrm{MeV}}\)</span>; \(\ce {^{239}_{94}Pu}\) a <span class="m">\(A\)</span> impair, d’où <span class="m">\(\delta =0\)</span>.) On trouve donc </p><div class="equation">\begin{equation*} Q = 819,9 + 1162,4 - 1809,5 \approx {173\,\mathrm{MeV}} \end{equation*}</div>
+<p>Ce résultat est comparable à l’énergie typique d’une fission, soit environ \(200\) \(\mathrm {MeV}\). L’essentiel de l’énergie provient de la
+diminution de la répulsion coulombienne : le terme de Coulomb passe de \(992\) \(\mathrm {MeV}\) à <span class="m">\(244+390 = {634\,\mathrm{MeV}}\)</span>, alors que le terme de surface
+n’augmente que d’environ \(164\) \(\mathrm {MeV}\).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200015r5"></a>
+<a id="x76-200016x5"></a>
+<p><span class="boite-num">Problème 12.5</span> Réserves de deutérium des océans
+</p>
+</div>
+<p>La consommation mondiale annuelle d’énergie est d’environ \(25\,000\) \(\mathrm {TWh}\). Supposons qu’on puisse un jour contrôler la fusion,
+en particulier qu’on réussisse à domestiquer la réaction suivante : </p><div class="equation"><a id="x76-200017r18"></a>\begin{equation} d + d \to t + p + {4{,}03\,\mathrm{MeV}}~~. \tag{12.19}\end{equation}</div>
+
+<p>Sachant que les océans couvrent les deux tiers de la surface de la Terre, avec une profondeur moyenne de \(3\) \(\mathrm {km}\), et que
+l’abondance relative du deutérium sur l’hydrogène ordinaire est de <span class="m">\(0,015\%\)</span>, pour combien d’années pourrait-on assurer
+les besoins énergétiques du monde? Supposez que la consommation est constante et que la fusion est utilisée dans
+une machine thermique avec une efficacité de <span class="m">\(33\%\)</span>. Le rayon de la Terre est de \(6380\) \(\mathrm {km}\). La densité de l’eau peut être prise
+comme <span class="m">\({1\,\mathrm{g/cm^3}}\)</span>. Bien sûr, la valeur de sa masse molaire est utile.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="volume-et-masse-deau"> <a id="x76-201000"></a><strong>Volume et masse d’eau.</strong></span>
+Les océans couvrent les deux tiers de la surface <span class="m">\(4\pi R^2\)</span> de la Terre, sur une profondeur moyenne <span class="m">\(h={3\,\mathrm{km}}\)</span> : </p><div class="equation">\begin{equation*} V = \frac 23\times 4\pi R^2 h = \frac 23\times 4\pi \,({6{,}38\times 10^{6}\,\mathrm{m}})^2\times {3000\,\mathrm{m}} = {1{,}023\times 10^{18}\,\mathrm{m^3}} \end{equation*}</div>
+<p>ce qui correspond à une masse d’eau de \(1\mathord {,}023\times 10^{21}\) \(\mathrm {kg}\), soit \(1\mathord {,}023\times 10^{24}\) \(\mathrm {g}\).
+
+</p>
+<p><span class="paragraphHead" id="nombre-de-noyaux-de-deuterium"> <a id="x76-202000"></a><strong>Nombre de noyaux de deutérium.</strong></span>
+                                                                                         
+                                                                                         
+La masse molaire de l’eau étant de \(18\mathord {,}0\) \(\mathrm {g}/\mathrm {mol}\), le nombre de molécules d’eau est </p><div class="equation">\begin{equation*} N_{\rm H_2O} = \frac {{1{,}023\times 10^{24}\,\mathrm{g}}}{{18{,}0\,\mathrm{g/mol}}}\times 6,022\ala {23} = 3,42\ala {46} \end{equation*}</div>
+<p>Chaque molécule contient deux atomes d’hydrogène, d’où <span class="m">\(N_{\rm H} = 6,84\ala {46}\)</span> et un nombre de deutérons </p><div class="equation">\begin{equation*} N_d = 1,5\ala {-4}\times N_{\rm H} = 1,03\ala {43} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="reserve-denergie"> <a id="x76-203000"></a><strong>Réserve d’énergie.</strong></span>
+Chaque réaction consomme deux deutérons et libère \(4\mathord {,}03\) \(\mathrm {MeV}\). L’énergie disponible est donc </p><div class="equation">\begin{equation*} E = \frac {N_d}2\times {4{,}03\,\mathrm{MeV}} = {2{,}07\times 10^{43}\,\mathrm{MeV}} = {3{,}31\times 10^{30}\,\mathrm{J}} = {9{,}20\times 10^{26}\,\mathrm{Wh}} \end{equation*}</div>
+<p>Avec une efficacité de 33%, l’énergie utile est de \(3\mathord {,}04\times 10^{26}\) \(\mathrm {Wh}\), et la durée de la réserve est </p><div class="equation">\begin{equation*} \frac {{3{,}04\times 10^{26}\,\mathrm{Wh}}}{{2{,}5\times 10^{16}\,\mathrm{Wh/an}}} \approx 1,2\ala {10}\ \text {ans} \end{equation*}</div>
+<p>soit environ douze milliards d’années, près de trois fois l’âge de la Terre. Même si on utilisait seulement une
+infime fraction des océans, la réserve serait pratiquement inépuisable à l’échelle humaine.
+
+</p>
+<p><span class="paragraphHead" id="remarque"> <a id="x76-204000"></a><strong>Remarque.</strong></span>
+Une erreur fréquente consiste à prendre un nombre d’atomes d’hydrogène égal au nombre de molécules d’eau (<span class="m">\(3,42\ala {46}\)</span>),
+c’est-à-dire à oublier le facteur 2 dû aux deux atomes d’hydrogène par molécule; on trouverait alors une durée
+deux fois plus courte (<span class="m">\(6\ala 9\)</span> années). La conclusion qualitative reste évidemment la même.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204001r6"></a>
+<a id="x76-204002x6"></a>
+<p><span class="boite-num">Problème 12.6</span> Fusion deutérium-tritium
+</p>
+</div>
+<p>La réaction de fusion visée par les réacteurs comme ITER est </p><div class="equation">\[ d + t \to \alpha + n \]</div>
+<p>Les énergies de liaison sont <span class="m">\(B(d)={2{,}22\,\mathrm{MeV}}\)</span>, <span class="m">\(B(t)={8{,}48\,\mathrm{MeV}}\)</span> et <span class="m">\(B(\alpha )={28{,}30\,\mathrm{MeV}}\)</span>.
+</p><p><span class="partie">A</span> Exprimez l’énergie <span class="m">\(Q\)</span> libérée par cette réaction en fonction des énergies de liaison et calculez-la.
+</p><p><span class="partie">B</span> En négligeant la quantité de mouvement initiale, exprimez la fraction de cette énergie emportée par le neutron
+en fonction du rapport des masses <span class="m">\(m_\alpha /m_n\)</span>. Que vaut-elle approximativement? Pourquoi est-ce important pour la
+conception d’un réacteur?
+</p><p><span class="partie">C</span> Exprimez la hauteur <span class="m">\(V_B\)</span> de la barrière de Coulomb entre le deutéron et le triton, en supposant qu’ils doivent se
+toucher, et estimez-la (utilisez <span class="m">\(2^{1/3}\approx 1,26\)</span> et <span class="m">\(3^{1/3}\approx 1,44\)</span>). Estimez l’ordre de grandeur de la température à laquelle l’énergie cinétique
+moyenne <span class="m">\(\frac 32k_BT\)</span> serait égale à cette barrière.
+</p><p><span class="partie">D</span> Les plasmas de fusion fonctionnent à environ <span class="m">\({1{,}5\times 10^{8}\,\mathrm{K}}\)</span>. Expliquez pourquoi la fusion est néanmoins possible à cette
+température.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La masse d’un noyau est <span class="m">\(M = Zm_p + Nm_n - B/c^2\)</span>. Le nombre total de protons et de neutrons est le même de part et d’autre de la
+réaction, et le neutron libre a une énergie de liaison nulle. Dans l’expression <span class="m">\(Q = [M(d)+M(t)-M(\alpha )-m_n]c^2\)</span>, les masses des protons et des
+neutrons se compensent et il reste </p><div class="equation">\[ \boxed {Q = B(\alpha ) - B(d) - B(t)} = 28,30 - 2,22 - 8,48 = \boxed {{17{,}6\,\mathrm{MeV}}} \]</div>
+<p><span class="partie">B</span> La quantité de mouvement initiale étant négligeable, les deux produits ont des quantités de mouvement égales
+et opposées : <span class="m">\(|\pv _\alpha | = |\pv _n| = p\)</span>. Comme <span class="m">\(Q\ll mc^2\)</span>, on peut utiliser <span class="m">\(T=p^2/2m\)</span>, de sorte que </p><div class="equation">\[ \frac {T_n}{T_\alpha } = \frac {m_\alpha }{m_n} \quad \Rightarrow \quad \boxed {\frac {T_n}{Q} = \frac {T_n}{T_n+T_\alpha } = \frac {m_\alpha }{m_\alpha +m_n} = \frac {m_\alpha /m_n}{1+m_\alpha /m_n} \approx \frac 45} \]</div>
+<p>car <span class="m">\(m_\alpha \approx 4m_n\)</span>. Le neutron emporte donc environ 80% de l’énergie, soit <span class="m">\(T_n\approx {14\,\mathrm{MeV}}\)</span>, contre <span class="m">\(T_\alpha \approx {3{,}5\,\mathrm{MeV}}\)</span>.
+</p><p>Comme il est électriquement neutre, le neutron n’est pas confiné par le champ magnétique et s’échappe du
+plasma : seule l’énergie de la particule <span class="m">\(\alpha \)</span> sert à maintenir le plasma chaud. L’énergie des neutrons doit être
+récupérée sous forme de chaleur dans une couverture entourant le plasma, qui sert aussi à produire le tritium (par
+la réaction <span class="m">\(n + \iso 63{Li}\to t + \alpha \)</span>). Enfin, ces neutrons très énergétiques endommagent les matériaux de la paroi et les rendent
+radioactifs.
+</p><p><span class="partie">C</span> Avec <span class="m">\(R = r_0A^{1/3}\)</span> (<span class="m">\(r_0\approx {1{,}2\,\mathrm{fm}}\)</span>), la distance entre les centres des deux noyaux qui se touchent est <span class="m">\(r_0(2^{1/3}+3^{1/3})\)</span>, et l’énergie potentielle électrique (<span class="m">\(Z_1=Z_2=1\)</span>)
+est </p><div class="equation">\[ \boxed {V_B = \frac {e^2/4\pi \eps _0}{r_0\left (2^{1/3}+3^{1/3}\right )}} \approx \frac {{1{,}44\,\mathrm{MeV\,fm}}}{{1{,}2\,\mathrm{fm}}\times 2,7} \approx \frac {{1{,}44\,\mathrm{MeV\,fm}}}{{3{,}2\,\mathrm{fm}}} \approx \boxed {{0{,}45\,\mathrm{MeV}}} \]</div>
+<p>La température pour laquelle <span class="m">\(\frac 32k_BT = V_B\)</span> est </p><div class="equation">\[ T = \frac {2V_B}{3k_B} \approx \frac {{0{,}9\times 10^{6}\,\mathrm{eV}}}{3\times {8{,}6\times 10^{-5}\,\mathrm{eV/K}}} \approx \frac {{0{,}9\times 10^{6}\,\mathrm{}}}{{2{,}6\times 10^{-4}\,\mathrm{}}}{\mathrm{K}} \sim \boxed {{3\times 10^{9}\,\mathrm{K}}} \]</div>
+<p><span class="partie">D</span> À <span class="m">\({1{,}5\times 10^{8}\,\mathrm{K}}\)</span>, <span class="m">\(k_BT\approx {8{,}6\times 10^{-5}\,\mathrm{eV/K}}\times {1{,}5\times 10^{8}\,\mathrm{K}}\approx {13\,\mathrm{keV}}\)</span> : l’énergie cinétique moyenne (<span class="m">\(\sim {20\,\mathrm{keV}}\)</span>) est environ 20 fois plus petite que la barrière. La fusion est néanmoins
+possible pour deux raisons, qui agissent ensemble :
+     </p><ol><li>L’<em>effet tunnel </em>: les noyaux n’ont pas besoin de franchir la barrière par-dessus. Ils peuvent la traverser
+     avec une probabilité qui augmente très rapidement avec l’énergie, et qui est appréciable pour des
+     noyaux légers de faible charge (<span class="m">\(Z_1Z_2=1\)</span>).
+     </li><li>La  <em>distribution  de  Maxwell-Boltzmann  </em>:  <span class="m">\(\frac 32k_BT\)</span>  n’est  qu’une  moyenne,  et  une  fraction  des  noyaux
+     (décroissant comme <span class="m">\(\er ^{-E/k_BT}\)</span>) a une énergie plusieurs fois supérieure.</li></ol>
+<p>Le produit de ces deux facteurs (l’un croissant, l’autre décroissant avec l’énergie) est maximal à quelques dizaines
+de keV : ce sont ces noyaux qui fusionnent. Le très grand nombre de noyaux dans le plasma compense la faible
+probabilité de fusion par collision.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204005r7"></a>
+<a id="x76-204006x7"></a>
+<p><span class="boite-num">Problème 12.7</span> Toxicité du plutonium
+</p>
+</div>
+<p>Un journaliste à l’<em>International Herald Tribune </em>écrivait en 1996 que \(200\) \(\mathrm {g}\) de plutonium pouvait tuer tous les humains
+sur Terre. Lors du transport d’un échantillon de \(50\) \(\mathrm {g}\) de plutonium au Canada en 2000, plusieurs médias se
+sont dits inquiets pour la sécurité des habitants du pays en cas d’accident de transport. Le \(\ce
+{^{239}_{94}Pu}\) est un émetteur <span class="m">\(\alpha \)</span> avec une période de <span class="m">\({24\,100\,\mathrm{ans}}\)</span>; la particule <span class="m">\(\alpha \)</span> est émise avec une énergie cinétique de
+\(5\mathord {,}157\) \(\mathrm {MeV}\).
+                                                                                         
+                                                                                         
+</p><p><span class="partie">A</span> Une source de \(200\) \(\mathrm {g}\) de plutonium émettrait quelle énergie sous forme de rayonnement <span class="m">\(\alpha \)</span> pendant un an, en
+joules?
+</p><p><span class="partie">B</span> Pourquoi n’est-ce pas un problème pour une personne vivant à proximité?
+</p><p><span class="partie">C</span> Quelle masse ingérée (disons injectée) de \(\ce {^{239}_{94}Pu}\) relâcherait dans le corps une dose
+mortelle de \(4\) \(\mathrm {Sv}\) en une journée?
+</p><p><span class="partie">D</span> Répétez la partie précédente, cette fois pour le \(\ce {^{210}_{84}Po}\), qui émet un <span class="m">\(\alpha \)</span> de <span class="m">\({5{,}41\,\mathrm{MeV}}\)</span> avec une période
+de <span class="m">\({138\,\mathrm{j}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La constante de désintégration du \(\ce {^{239}_{94}Pu}\) est </p><div class="equation">\begin{equation*} \Gamma = \frac {\ln 2}{T_{1/2}} = \frac {0,693}{24100\times {3{,}156\times 10^{7}\,\mathrm{s}}} = {9{,}11\times 10^{-13}\,\mathrm{s^{-1}}} \end{equation*}</div>
+<p>et le nombre de noyaux dans \(200\) \(\mathrm {g}\) est <span class="m">\(N = (200/239)\times 6,022\ala {23} = 5,04\ala {23}\)</span>. L’activité est donc </p><div class="equation">\begin{equation*} I = \Gamma N = {4{,}59\times 10^{11}\,\mathrm{Bq}} \end{equation*}</div>
+<p>Comme la période est très longue, cette activité est constante sur un an. L’énergie émise sous forme de particules <span class="m">\(\alpha \)</span>
+pendant un an est </p><div class="equation">\begin{equation*} E = I\times {3{,}156\times 10^{7}\,\mathrm{s}}\times {5{,}157\,\mathrm{MeV}}\times {1{,}602\times 10^{-13}\,\mathrm{J/MeV}} = {1{,}2\times 10^{7}\,\mathrm{J}} \end{equation*}</div>
+<p>soit l’équivalent d’environ trois kilogrammes de TNT, répartis sur toute une année (une puissance moyenne
+d’environ \(0\mathord {,}4\) \(\mathrm {W}\)).
+</p><p><span class="partie">B</span> Les particules <span class="m">\(\alpha \)</span> de quelques \(\mathrm {MeV}\) ont un très faible pouvoir de pénétration : elles sont arrêtées par quelques
+centimètres d’air, par une feuille de papier ou par la couche superficielle (morte) de la peau. Une
+source externe de plutonium ne cause donc pratiquement aucune dose aux personnes à proximité,
+d’autant plus que le plutonium transporté est enfermé dans un contenant. Le danger n’existe que si
+le plutonium est inhalé ou ingéré : les particules <span class="m">\(\alpha \)</span> déposent alors toute leur énergie dans les tissus
+environnants.
+</p><p><span class="partie">C</span> La dose efficace est reliée à la dose absorbée <span class="m">\(D\)</span> (énergie déposée par unité de masse) par <span class="m">\(E=w_Rw_TD\)</span>, avec <span class="m">\(w_R=20\)</span> pour les particules
+<span class="m">\(\alpha \)</span>. Considérons une irradiation uniforme du corps entier (<span class="m">\(w_T=1\)</span> au total) d’une personne de \(70\) \(\mathrm {kg}\). Une dose de \(4\) \(\mathrm {Sv}\) correspond
+alors à une dose absorbée de \(0\mathord {,}2\) \(\mathrm {Gy}\), soit une énergie de \(14\) \(\mathrm {J}\) déposée en une journée. Chaque becquerel dépose <span class="m">\({86\,400\,\mathrm{s}}\times {5{,}157\,\mathrm{MeV}} = {7{,}14\times 10^{-8}\,\mathrm{J}}\)</span> par jour. Il
+faut donc une activité de </p><div class="equation">\begin{equation*} I = \frac {{14\,\mathrm{J}}}{{7{,}14\times 10^{-8}\,\mathrm{J}}} = {1{,}96\times 10^{8}\,\mathrm{Bq}} \quad \implies \quad N = \frac I\Gamma = 2,15\ala {20} \end{equation*}</div>
+<p>ce qui correspond à une masse </p><div class="equation">\begin{equation*} m = \frac {N}{N_A}\times {239\,\mathrm{g/mol}} \approx {85\,\mathrm{mg}} \end{equation*}</div>
+<p>En réalité, le plutonium ingéré ou injecté ne se répartit pas uniformément : il se concentre surtout dans les
+os et le foie, où la dose locale est beaucoup plus élevée. Si on suppose que l’énergie est déposée
+dans environ \(1\) \(\mathrm {kg}\) de tissu (énergie requise de \(0\mathord {,}2\) \(\mathrm {J}\) par jour), la masse nécessaire est 70 fois plus petite :
+</p><div class="equation">\begin{equation*} m \approx {1{,}2\,\mathrm{mg}} \end{equation*}</div>
+<p>Ce résultat correspond donc à une dose déposée dans un kilogramme de tissu. Dans les deux cas, on est très loin
+de l’affirmation selon laquelle \(200\) \(\mathrm {g}\) pourraient tuer toute l’humanité (soit \(25\) \(\mathrm {ng}\) par personne) : même si chaque
+personne ingérait sa part, cette quantité serait des dizaines de milliers de fois inférieure à la dose
+mortelle.
+</p><p><span class="partie">D</span> Pour le \(\ce {^{210}_{84}Po}\), la constante de désintégration est <span class="m">\(\Gamma = \ln 2/({138\,\mathrm{j}}) = {5{,}81\times 10^{-8}\,\mathrm{s^{-1}}}\)</span>, environ 64000 fois plus grande que
+celle du \(\ce {^{239}_{94}Pu}\). La décroissance pendant une journée est négligeable (<span class="m">\(1\,\mathrm {j}\ll {138\,\mathrm{j}}\)</span>). Avec la même
+hypothèse (énergie de \(0\mathord {,}2\) \(\mathrm {J}\) déposée en une journée, soit \(4\) \(\mathrm {Sv}\) dans \(1\) \(\mathrm {kg}\) de tissu), chaque becquerel dépose <span class="m">\({86\,400\,\mathrm{s}}\times {5{,}41\,\mathrm{MeV}} = {7{,}49\times 10^{-8}\,\mathrm{J}}\)</span> par jour, d’où
+</p><div class="equation">\begin{equation*} I = {2{,}67\times 10^{6}\,\mathrm{Bq}} \quad \implies \quad N = \frac I\Gamma = 4,59\ala {13} \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p>ce qui correspond à une masse </p><div class="equation">\begin{equation*} m = \frac {N}{N_A}\times {210\,\mathrm{g/mol}} = {1{,}6\times 10^{-8}\,\mathrm{g}} \approx {0{,}016\,\mathrm{\mu  \gram}} \end{equation*}</div>
+<p>(ou \(1\mathord {,}1\) \(\mathrm {\mu g}\) pour une irradiation uniforme du corps entier). On peut aussi obtenir ce résultat directement à
+partir de la partie précédente : la masse requise est proportionnelle à <span class="m">\(M/(\Gamma E_\alpha )\)</span>, où <span class="m">\(M\)</span> est la masse molaire. Donc
+</p><div class="equation">\begin{equation*} m_{\rm Po} = {1{,}2\,\mathrm{mg}}\times \frac {138}{24100\times 365,25}\times \frac {5,157}{5,41}\times \frac {210}{239} = {0{,}016\,\mathrm{\mu  \gram}} \end{equation*}</div>
+<p>(il ne faut pas oublier le dernier facteur, le rapport des masses molaires, sans lequel on trouverait <span class="m">\(1,82\ala {-2}\,\mu \)</span>g). Le
+polonium 210 est donc des dizaines de milliers de fois plus toxique que le plutonium, en raison de
+sa période beaucoup plus courte : c’est le poison qui a servi à assassiner Alexandre Litvinenko en
+2006.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204007r8"></a>
+<a id="x76-204008x8"></a>
+<p><span class="boite-num">Problème 12.8</span> Propriétés d’un neutron thermique
+</p>
+</div>
+<p>Pour un neutron thermique moyen (<span class="m">\({300\,\mathrm{K}}\)</span>), calculez (i) l’énergie cinétique en eV, (ii) la vitesse , (iii) la longueur d’onde
+de de Broglie. Supposez simplement que l’énergie cinétique du neutron respecte la condition d’équipartition :
+<span class="m">\(E_{\rm cin.}=\frac 32 k_BT\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="i-energie-cinetique"> <a id="x76-205000"></a><strong>(i) Énergie cinétique.</strong></span>
+Selon la condition d’équipartition proposée, </p><div class="equation">\begin{equation*} E_{\rm cin.} = \frac 32k_BT = \frac 32\times {8{,}617\times 10^{-5}\,\mathrm{eV/K}}\times {300\,\mathrm{K}} = {0{,}0388\,\mathrm{eV}} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="ii-vitesse"> <a id="x76-206000"></a><strong>(ii) Vitesse.</strong></span>
+Le neutron est non relativiste (<span class="m">\(E_{\rm cin.}\ll mc^2 = {939{,}6\,\mathrm{MeV}}\)</span>), donc </p><div class="equation">\begin{equation*} v = c\sqrt {\frac {2E_{\rm cin.}}{mc^2}} = c\sqrt {\frac {2\times {0{,}0388\,\mathrm{eV}}}{{939{,}6\times 10^{6}\,\mathrm{eV}}}} = 9,09\ala {-6}c = {2720\,\mathrm{m/s}} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="iii-longueur-donde-de-de-broglie"> <a id="x76-207000"></a><strong>(iii) Longueur d’onde de de Broglie.</strong></span>
+</p>
+<div class="equation">\begin{equation*} \la = \frac hp = \frac {2\pi \hbar c}{mc^2\,(v/c)} = \frac {2\pi \times {197{,}3\,\mathrm{MeV\,fm}}}{{939{,}6\,\mathrm{MeV}}\times 9,09\ala {-6}} = {1{,}45\times 10^{5}\,\mathrm{fm}} = {0{,}145\,\mathrm{nm}} \end{equation*}</div>
+Cette longueur d’onde est comparable aux distances interatomiques dans les solides, ce qui permet d’utiliser les
+neutrons thermiques pour étudier la structure des cristaux par diffraction.
+                                                                                         
+                                                                                         
+
+<p><span class="paragraphHead" id="remarque1"> <a id="x76-208000"></a><strong>Remarque.</strong></span>
+En physique des réacteurs, on utilise plutôt la convention selon laquelle un neutron thermique a l’énergie <span class="m">\(k_BT\)</span> (et non
+<span class="m">\(\frac 32k_BT\)</span>), soit la vitesse la plus probable de la distribution de Maxwell-Boltzmann (\(2200\) \(\mathrm {m}/\mathrm {s}\) environ à température ambiante).
+Avec cette convention, on trouve <span class="m">\(E={0{,}0259\,\mathrm{eV}}\)</span>, <span class="m">\(v={2224\,\mathrm{m/s}}\)</span> et <span class="m">\(\la = {0{,}178\,\mathrm{nm}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-208001r9"></a>
+<a id="x76-208002x9"></a>
+<p><span class="boite-num">Problème 12.9</span> Efficacité de la bombe Fat Man
+</p>
+</div>
+<p>La première bombe au plutonium, <em>Fat man</em>, a dégagé <span class="m">\({21\,\mathrm{kt}}\)</span> de TNT équivalent (soit <span class="m">\({88\,\mathrm{TJ}}\)</span>) et contenait <span class="m">\({6{,}2\,\mathrm{kg}}\)</span> de plutonium. En
+supposant que chaque fission génère en moyenne \(207\) \(\mathrm {MeV}\), quelle était l’efficacité de la bombe, c’est-à-dire quel
+pourcentage des noyaux de plutonium ont fissionné?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le nombre de noyaux de plutonium dans la bombe est </p><div class="equation">\begin{equation*} N = \frac {{6200\,\mathrm{g}}}{{239\,\mathrm{g/mol}}}\times 6,022\ala {23} = 1,56\ala {25} \end{equation*}</div>
+<p>Si tous ces noyaux fissionnaient, l’énergie libérée serait </p><div class="equation">\begin{equation*} E_{\rm max} = N\times {207\,\mathrm{MeV}} = {3{,}23\times 10^{27}\,\mathrm{MeV}} = {5{,}18\times 10^{14}\,\mathrm{J}} = {518\,\mathrm{TJ}} \end{equation*}</div>
+<p>L’énergie effectivement libérée étant de \(88\) \(\mathrm {TJ}\), la fraction des noyaux qui ont fissionné est </p><div class="equation">\begin{equation*} \frac {{88\,\mathrm{TJ}}}{{518\,\mathrm{TJ}}} \approx 0,17 = 17\% \end{equation*}</div>
+<p>La plus grande partie du plutonium a été dispersée par l’explosion avant d’avoir pu fissionner : dès que la réaction
+en chaine commence à libérer son énergie, le cœur se dilate et devient sous-critique.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse61.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="radioactivite-complet.html">← 11. La radioactivité</a><a class="apres" href="instruments-complet.html">13. Accélérateurs et détecteurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

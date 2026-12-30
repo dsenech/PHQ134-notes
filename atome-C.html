@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.C Le modèle atomique de Bohr – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a href="atome-A.html"><b>A</b> Introduction</a><ol><li><a href="atome-A.html#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="atome-A.html#lelectron"><b>2</b> L’électron</a></li><li><a href="atome-A.html#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a href="atome-B.html"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="atome-B.html#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="atome-B.html#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="atome-B.html#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="atome-B.html#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a aria-current="page" href="atome-C.html"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="atome-C.html#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="atome-C.html#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="atome-C.html#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="atome-C.html#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a href="atome-D.html"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a href="atome-E.html"><b>E</b> Le spin de l’électron</a><ol><li><a href="atome-E.html#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="atome-E.html#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="atome-E.html#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="atome-E.html#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="atome-E.html#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="atome-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="atome.html">7. La structure de l’atome</a></p>
+
+<h2 id="le-modele-atomique-de-bohr"><span class="num">C</span>   <a id="x41-88000C"></a>Le modèle atomique de Bohr</h2>
+
+<details class="sous-section" open><summary><h4 id="impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><span class="num">1</span>   <a id="x41-890001"></a>Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</h4></summary>
+<p>Le modèle nucléaire de l’atome présente des difficultés insurmontables dans le contexte de la physique classique.
+<span class="marge">Écrasement de l’électron classique sur le noyau</span>Premièrement, même dans le cas le plus simple, celui d’un atome
+d’hydrogène isolé, on ne peut comprendre comment un électron en orbite autour d’un noyau positif pourrait
+conserver une orbite stable. En effet, selon les lois de l’électromagnétisme, toute particule chargée en accélération
+émet des ondes électromagnétiques et doit donc perdre de l’énergie dans le processus. On peut calculer sans peine
+qu’un électron en orbite autour d’un noyau d’hydrogène devrait s’écraser sur celui-ci dans un temps très court, de
+l’ordre de <span class="m">\(10^{-11}\)</span>s (voir l’exemple <a href="#x41-89002x2">7.2</a>).
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x41-89001r2"></a>
+<a id="x41-89002x2"></a>
+<p><span class="boite-num">Calcul 7.2</span> Écrasement d’un électron classique sur le noyau
+</p>
+</div>
+<p>Une particule non relativiste de charge <span class="m">\(e\)</span> qui subit une accélération <span class="m">\(a\)</span> émet un rayonnement électromagnétique
+principalement dans la direction perpendiculaire à l’accélération, avec une puissance donnée par la <em>formule de
+Larmor </em>: </p><div class="equation"><a id="x41-89003r17"></a>\begin{equation} P = \eeqp \frac {2a^2}{3c^3} \tag{7.17}\end{equation}</div>
+
+<p>Calculons cette puissance pour un électron (masse <span class="m">\(m_e\)</span>) en orbite circulaire de rayon <span class="m">\(r\)</span> autour du noyau d’hydrogène.
+Dans ce cas, l’accélération de l’électron est l’accélération centripète <span class="m">\(v^2/r\)</span>, <span class="m">\(v\)</span> étant la vitesse de l’électron sur son orbite.
+Cette accélération est également donnée par la loi de Coulomb : </p><div class="equation"><a id="x41-89004r18"></a>\begin{equation} \frac {m_ev^2}r = \eeqp \frac 1{r^2} \implies \hff m_ev^2 = \eeqp \frac 1{2r} \tag{7.18}\end{equation}</div>
+
+<p>L’énergie totale (cinétique et potentielle) de l’électron est alors </p><div class="equation" id="eq-eq-Evsr"><a id="x41-89005r19"></a>\begin{equation} E = \eeqp \frac 1{2r} - \eeqp \frac 1{r} = -\eeqp \frac 1{2r} \tag{7.19}\end{equation}</div>
+
+<p>L’accélération peut alors être exprimée en fonction de <span class="m">\(r\)</span>, et donc de l’énergie <span class="m">\(E\)</span> : </p><div class="equation"><a id="x41-89006r20"></a>\begin{equation} a = \frac {v^2}r = \eeqp \frac 1{m_er^2} = \eeqpi \frac {4E^2}{m_e} \tag{7.20}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>La puissance rayonnée selon la formule de Larmor est donc </p><div class="equation"><a id="x41-89007r21"></a>\begin{equation} P = \eeqp \frac {2a^2}{3c^3} = \eeqpi \frac {32E^4}{3m_e^2c^3 } = -\del Et~~. \tag{7.21}\end{equation}</div>
+
+<p>Comme indiqué ci-dessus, cette puissance est également l’opposé de la dérivée de l’énergie de l’électron par
+rapport au temps. Nous avons donc la relation différentielle suivante : </p><div class="equation"><a id="x41-89008r22"></a>\begin{equation} \eeqpi \frac {32}{3m_e^2c^3}\dr t = -\frac {\dr E}{E^4} \tag{7.22}\end{equation}</div>
+
+<p>qui s’intègre facilement pour donner </p><div class="equation"><a id="x41-89009r23"></a>\begin{equation} \eeqpi \frac {32}{3m_e^2c^3}(t-t_0) = \frac 1{3E^3} \tag{7.23}\end{equation}</div>
+
+<p>où une constante d’intégration a été ajoutée, sous la forme du temps <span class="m">\(t_0\)</span> auquel l’énergie tend vers <span class="m">\(-\infty \)</span> (notons que <span class="m">\(t&lt;t_0\)</span>,
+donc chaque membre de cette équation est toujours négatif). Le temps de vie restant à l’atome classique, à partir
+d’un état d’énergie <span class="m">\(E\)</span>, est donc </p><div class="equation"><a id="x41-89010r24"></a>\begin{equation} \Delta t = t_0-t = -\eeqp \frac {m_e^2c^3}{32E^3} = -\eeqp \frac {(m_ec^2)^2}{32E^3 c} \tag{7.24}\end{equation}</div>
+
+<p>Évaluons ce temps pour un électron qui se trouve dans un état d’énergie <span class="m">\(E={-13{,}6\,\mathrm{eV}}\)</span>, soit l’énergie d’ionisation de
+l’hydrogène. On trouve alors </p><div class="equation"><a id="x41-89011r25"></a>\begin{equation} \Delta t = {1{,}439\,\mathrm{MeV\,fm}} \frac {({0{,}511\,\mathrm{MeV}})^2}{32(13,6)^3 10^{-18}}\frac 1{{3\times 10^{23}\,\mathrm{fm/s}}} = {1{,}5\times 10^{-11}\,\mathrm{s}} \tag{7.25}\end{equation}</div>
+
+</div>
+<p><span class="marge">Impossibilité des propriétés permanentes de la matière</span>Deuxièmement, dès lors que l’atome d’hydrogène n’est
+plus isolé ou qu’on considère un atome à plus d’un électron, le mouvement des électrons devrait être chaotique et
+imprévisible selon les conditions du moment. Bref, l’état de l’atome devrait être constamment changeant, sans
+aucune stabilité. Impossible alors de comprendre comment chaque élément chimique pourrait avoir des propriétés
+stables et permanentes.
+</p><p><span class="marge">Différence d’avec le système solaire</span>Remarquons ici la différence importante entre le système solaire, qui est
+manifestement stable, et un atome à plusieurs électrons. Le système solaire est gouverné par la force de
+gravitation dont la grandeur est proportionnelle au produit des masses des deux objets impliqués. Comme les
+planètes ont des masses très petites en comparaison du Soleil, c’est ce dernier qui domine la force exercée sur
+chaque planète, de sorte que l’influence des autres planètes sur une planète quelconque est petite et peut être
+traitée comme une <em>perturbation </em>qui n’affecte pas la stabilité de l’ensemble. Par contre, les forces
+électriques entre les différents électrons sont comparables en grandeur à celle qui est exercée par l’objet
+central (le noyau) sur chaque électron; donc elles ne peuvent pas être traitées comme de simples
+perturbations et le mouvement simultané de tous les électrons et du noyau devrait être considéré, ce qui
+ne peut en toute généralité constituer un état stable. Ce qui précède est un raisonnement certes
+qualitatif, mais tout à fait imparable. La mécanique classique ne peut pas s’appliquer au mouvement des
+électrons dans l’atome. Elle se trouve en contradiction flagrante avec la permanence des propriétés de la
+matière.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="hypotheses-de-bohr"><span class="num">2</span>   <a id="x41-900002"></a>Hypothèses de Bohr</h4></summary>
+<p>Niels <span class="nom">Bohr </span>(1885/1962), suite à un stage postdoctoral sous la direction de Rutherford (1911/1912), publia en 1913
+une série d’articles dans lesquels il décrit une théorie inspirée du modèle nucléaire de l’atome et des idées de
+Planck sur les quanta. Cette théorie parvient à expliquer les valeurs des raies spectrales de l’atome d’hydrogène et
+constitue un déblocage considérable dans la compréhension de l’atome. Bohr met de l’avant les hypothèses
+                                                                                         
+                                                                                         
+suivantes :
+     </p><ol><li>L’atome n’existe de manière stable que dans certains états, qui ont des énergies bien définies. On
+     peut noter ces énergies <span class="m">\(E_n\)</span>, <span class="m">\(n\)</span> étant un entier positif servant à numéroter ces différents états.
+     </li><li>L’atome n’émet pas de rayonnement électromagnétique lorsqu’il est dans l’un de ces états.
+     </li><li>Lorsque l’atome passe d’un état d’énergie <span class="m">\(E_n\)</span> à un état d’énergie <span class="m">\(E_m &lt; E_n\)</span>, l’atome émet un quantum de lumière
+     à la fréquence <span class="m">\(\nu = (E_n-E_m)/h\)</span>, où <span class="m">\(h\)</span> est la constante de Planck.
+     </li><li>Inversement, l’atome ne peut absorber la lumière que par un quantum de fréquence <span class="m">\(\nu = (E_n-E_m)/h\)</span>, en même temps
+     qu’il passe d’un état d’énergie <span class="m">\(E_m\)</span> vers un état d’énergie <span class="m">\(E_n&gt;E_m\)</span>.
+     </li><li>La condition qui détermine les états stables de l’atome d’hydrogène est la quantification du moment
+     cinétique de l’électron, qui doit être un multiple entier de la constante de Planck divisée par <span class="m">\(2\pi \)</span> : <div class="equation">\[ L = m_evr = n\hbar \Quad \hbar := \frac h{2\pi } \]</div>
+     </li></ol>
+<p>Cette dernière condition peut sembler obscure, mais est en fait reliée assez étroitement au raisonnement de Planck
+sur l’échange de quanta d’énergie entre des oscillateurs constituant le corps noir. En fait, cette condition peut
+aussi s’écrire ainsi : </p><div class="equation" id="eq-quantif-Bohr"><a id="x41-90006r26"></a>\begin{equation} \oint \pv \cdot \dr \rv = n h \tag{7.26}\end{equation}</div>
+<p>où l’intégrale est prise le long de l’orbite, sur une période. C’est sous cette forme que la condition a été
+formulée par Bohr et par ses successeurs (Sommerfeld et Wilson). Voyons comment elle est équivalente
+à une quantification du moment cinétique, au moins pour une orbite circulaire. Comme <span class="m">\(\pv \)</span> est alors
+parallèle à <span class="m">\(\dr \rv \)</span> et de grandeur constante, l’intégrande est constant et l’intégrale devient <span class="m">\(|\pv |2\pi r=2\pi L\)</span>, où <span class="m">\(L=|\pv |r\)</span> est la grandeur
+du moment cinétique. On retrouve donc la condition <span class="m">\(L=n h/2\pi \)</span>. Il est courant d’utiliser le symbole <span class="m">\(\hbar = h/2\pi \)</span>. Donc
+</p><div class="equation" id="eq-quantif-Bohr2"><a id="x41-90007r27"></a>\begin{equation} L=n\hbar ~~. \qquad \mbox {(orbite circulaire)} \tag{7.27}\end{equation}</div>
+<p>Cette condition permet de calculer les niveaux d’énergie de l’atome d’hydrogène, comme détaillé dans
+l’exemple <a href="#x41-90009x3">7.3</a>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x41-90008r3"></a>
+<a id="x41-90009x3"></a>
+<p><span class="boite-num">Calcul 7.3</span> Niveaux d’énergie de l’atome de Bohr
+</p>
+</div>
+<p>L’énergie d’un électron en orbite circulaire autour d’un noyau d’hydrogène est donnée par l’éq. (<a href="#eq-eq-Evsr">7.19</a>) :
+</p><div class="equation"><a id="x41-90010r28"></a>\begin{equation} E = -\eeqp \frac 1{2r} \tag{7.28}\end{equation}</div>
+
+<p>D’autre part, sachant que </p><div class="equation"><a id="x41-90011r29"></a>\begin{equation} m_ev^2 = \eeqp \frac 1r \mtext {alors} L^2 = (m_evr)^2 = \eeqp m_er = -\left (\eeqp \right )^2 \frac {m_e}{2E} \tag{7.29}\end{equation}</div>
+
+<p>La condition de quantification étant <span class="m">\(L = n\hbar \)</span>, on trouve </p><div class="equation" id="eq-eq-spectreBohr"><a id="x41-90012r30"></a>\begin{equation} E_n = -\left (\eeqp \right )^2 \frac {m_e}{2L^2} = -\left (\eeqp \right )^2 \frac {m_e}{2n^2 \hbar ^2} \tag{7.30}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>On peut aussi écrire cette formule comme </p><div class="equation"><a id="x41-90013r31"></a>\begin{equation} E_n = -\left (\eeqp \right ) \frac 1{2n^2a_0} \Quad \boxEq {a_0 = \frac {\hbar ^2}{m_e}\eeqpi } = {0{,}529\,\mathrm{Å}} \tag{7.31}\end{equation}</div>
+
+<p>où <span class="m">\(a_0\)</span>, qui a les unités d’une longueur, est le <em>rayon de Bohr</em>. Il s’agit du rayon de l’orbite de Bohr la plus
+basse.
+</p><p>L’énergie du niveau le plus bas (<span class="m">\(n=1\)</span>) est </p><div class="equation"><a id="x41-90014r32"></a>\begin{align} E_1 &amp;= -\left (\eeqp \right )^2 \frac {m_e}{2h^2} = -\left (\eeqp \right )^2 \frac {m_ec^2}{2\hbar ^2c^2} \notag \\ &amp;= -({1{,}439\,\mathrm{MeV\,fm}})^2 \frac {{0{,}511\,\mathrm{MeV}}}{2\cdot ({197\,\mathrm{MeV\,fm}})^2} \notag \\ &amp;= {-1{,}363\times 10^{-5}\,\mathrm{MeV}} = {-13{,}63\,\mathrm{eV}} \tag{7.32}\end{align}</div>
+
+<p>On définit une unité d’énergie, le Rydberg (Ry), par cette valeur : </p><div class="equation"><a id="x41-90015r33"></a>\begin{equation} {1\,\mathrm{Ry}} = {13{,}605\,693\,122\,990(15)\,\mathrm{eV}}~~. \tag{7.33}\end{equation}</div>
+
+</div>
+<figure class="cote" id="fig-7.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/spectre_hydrogene.svg" alt="Figure 7.7 – Raies spectrales associées aux transitions entre les états stables de l’atome d’hydrogène. La longueur d’onde est indiquée sur une échelle logarithmique. La raie \(\alpha \) de chaque série correspond à la longueur d’onde la plus grande, donc la plus petite différence d’énergie, soit la transition entre les états \(n+1\) et \(n\). [source: wikimedia (adapté).]" loading="lazy" style="width:27.3em;aspect-ratio:450/175"><a id="x41-90016r7"></a>
+
+<figcaption><span class="fig-num"> Figure 7.7 – </span><span class="content">Raies spectrales associées aux transitions entre les états stables de l’atome d’hydrogène. La longueur d’onde est indiquée
+ sur une échelle logarithmique. La raie <span class="m">\(\alpha \) </span>de chaque série correspond à la longueur d’onde la plus grande, donc la plus petite différence
+ d’énergie, soit la transition entre les états <span class="m">\(n+1\) </span>et <span class="m">\(n\)</span>.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Hydrogen_spectrum.svg">wikimedia</a> (adapté).]</span>                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-7.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/transitions_hydrogene.svg" alt="Figure 7.8 – Représentation schématique des principales transitions dans l’atome d’hydrogène. Les longueurs d’onde sont indiquées. [source: wikimedia (adapté).]" loading="lazy" style="width:21.8em;aspect-ratio:470/385"><a id="x41-90017r8"></a>
+
+<figcaption><span class="fig-num"> Figure 7.8 – </span><span class="content">Représentation schématique des principales transitions dans l’atome d’hydrogène. Les longueurs d’onde sont indiquées.
+ <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Hydrogen_transitions.svg">wikimedia</a> (adapté).]</span>                                                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="spectre-de-lhydrogene"><span class="num">3</span>   <a id="x41-910003"></a>Spectre de l’hydrogène</h4></summary>
+<p>Le spectre de l’atome d’hydrogène contient quatre raies dans le visible, de longueurs d’onde \(410\) \(\mathrm {nm}\), \(434\) \(\mathrm {nm}\), \(486\) \(\mathrm {nm}\) et \(656\) \(\mathrm {nm}\). Ces raies
+furent observées dans la lumière solaire par Joseph <span class="nom">von Fraunhofer </span>(1787/1826) dès 1814. En 1885, Johann
+<span class="nom">Balmer </span>(1825/1898) trouva, par essai et erreur, une formule mathématique simple décrivant ces quatre raies :
+</p><div class="equation"><a id="x41-91001r34"></a>\begin{equation} \frac 1\lambda = R_H\left ( \frac 14 - \frac 1{m^2}\right ) \Quad R_H = {1{,}096\,78\times 10^{7}\,\mathrm{m^{-1}}}~~,~~ m=3,4,5,6 \tag{7.34}\end{equation}</div>
+<p><span class="m">\(R_H\)</span> est appelée <em>constante de Rydberg</em>, d’après Janne <span class="nom">Rydberg </span>(1854/1919), qui généralisa ainsi la formule de Balmer en
+1888 : </p><div class="equation"><a id="x41-91002r35"></a>\begin{equation} \frac 1\lambda = R_H\left ( \frac 1{n^2} - \frac 1{m^2} \right ) \Quad m&gt;n~,~n=1,2,3,\dots \tag{7.35}\end{equation}</div>
+<p>La formule de Rydberg était essentiellement le fruit de la numérologie, car aucune raie associée à <span class="m">\(n\ne 2\)</span>
+n’avait été observée à l’époque. La série de Lyman (<span class="m">\(n=1\)</span>), qui se situe dans l’ultraviolet, fut découverte
+par Theodore <span class="nom">Lyman </span>(1874/1954) en 1906; la série de Paschen (<span class="m">\(n=3\)</span>), qui se situe dans l’infrarouge, fut
+découverte par Louis Carl Heinrich Friedrich <span class="nom">Paschen </span>(1865/1947) en 1908. S’ensuivirent les séries de
+<span class="nom">Brackett </span>(<span class="m">\(n=4\)</span>, 1922), <span class="nom">Pfund </span>(<span class="m">\(n=5\)</span>, 1924) et <span class="nom">Humphreys </span>(<span class="m">\(n=6\)</span>, 1953). Il est remarquable qu’une formule aussi simple,
+basée sur des nombres entiers, puisse décrire le spectre d’émission des ondes électromagnétiques par
+l’hydrogène.
+</p><p><span class="marge">Pythagorisme</span>Cette formule contient des relents de <em>pythagorisme</em>. En effet, Pythagore soutenait que les nombres
+entiers sont à l’origine de toutes choses, ce qui était confirmé aux yeux de ses disciples par les sons harmonieux
+produits par une corde dont la vibration possède un nombre entier de nœuds. L’un des développements les plus
+remarquables de la physique moderne est l’analogie entre la vibration d’une corde et le mouvement des électrons
+au sein des atomes, analogie qui ne sera complète qu’à l’avènement de la mécanique ondulatoire
+(1924-1926).
+</p><p>D’après le modèle de Bohr, les longueurs d’onde permises lors des transitions atomiques sont telles que
+</p><div class="equation"><a id="x41-91003r36"></a>\begin{equation} \frac 1\lambda = \frac \nu c = \frac 1{hc} (E_m-E_n) = \left (\eeqp \right )^2 \frac {m_e}{4\pi \hbar ^3c}\left ( \frac 1{n^2}- \frac 1{m^2}\right ) \tag{7.36}\end{equation}</div>
+<p>La valeur de la constante de Rydberg est donc expliquée par Bohr : </p><div class="equation"><a id="x41-91004r37"></a>\begin{align} R_\infty &amp;= \left (\eeqp \right )^2 \frac m{4\pi \hbar ^3c} = \left (\eeqp \right )^2 \frac {mc^2}{4\pi (\hbar c)^3} \notag \\ &amp;= ({1{,}439\,\mathrm{MeV\,fm}})^2 \frac {{0{,}511\,\mathrm{MeV}}}{4\pi \cdot ({197\,\mathrm{MeV\,fm}})^3} \notag \\ &amp;= {1{,}097\,373\times 10^{-8}\,\mathrm{fm^{-1}}} = {1{,}097\,373\times 10^{7}\,\mathrm{m^{-1}}} \tag{7.37}\end{align}</div>
+<p><span class="marge">Masse réduite</span>La petite différence d’avec la constante observée <span class="m">\(R_H\)</span> (et le symbole différent <span class="m">\(R_\infty \)</span>) vient de ce que nous
+avons utilisé la masse de l’électron au lieu de la masse réduite de l’électron et du proton, qui décrit plus
+exactement le mouvement relatif de l’électron et du noyau d’hydrogène. Cette masse réduite est
+</p><div class="equation"><a id="x41-91005r38"></a>\begin{equation} m^* = \frac {m_e m_p}{m_e + m_p} = {0{,}510\,720\,802\,\mathrm{MeV}} \tag{7.38}\end{equation}</div>
+<p>et mène alors à la valeur observée de <span class="m">\(R_H\)</span>, dans les barres d’erreur. Cette concordance explique le retentissement des
+travaux de Bohr.
+</p>
+<figure class="dessous" id="fig-7.9"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Franck-Hertz_schema.svg" alt="Figure 7.9 – À gauche : schéma de l’expérience de Franck et Hertz. [source: wikimedia (adapté).] À droite : résultats typiques. [source: wikimedia (adapté).]" loading="lazy" style="width:23.2em;aspect-ratio:631/253"><img src="figs/Franck-Hertz.svg" alt="Figure 7.9 – À gauche : schéma de l’expérience de Franck et Hertz. [source: wikimedia (adapté).] À droite : résultats typiques. [source: wikimedia (adapté).]" loading="lazy" style="width:16.4em;aspect-ratio:558.617/416.141">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 7.9 – </span><span class="content">À gauche : schéma de l’expérience de Franck et Hertz.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Schaltbild_Franck_Hertz_Versuch.png">wikimedia</a> (adapté).]</span> À droite : résultats typiques.  <span class="source">[source:
+ <a href="https://commons.wikimedia.org/wiki/File:Franck-Hertz_en.svg">wikimedia</a> (adapté).]</span>                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="experience-de-franck-et-hertz"><span class="num">4</span>   <a id="x41-920004"></a>Expérience de Franck et Hertz</h4></summary>
+<p>La quantification des niveaux d’énergie de l’atome fut clairement démontrée dans une expérience célèbre réalisée en 1914 par James
+<span class="nom">Franck</span><span class="footnote-mark"><a href="#fn4x12" id="fn4x12-bk"><sup class="textsuperscript">4</sup></a></span><a id="x41-92001f4"></a> (1882/1964)
+et Gustav <span class="nom">Hertz</span><span class="footnote-mark"><a href="#fn5x12" id="fn5x12-bk"><sup class="textsuperscript">5</sup></a></span><a id="x41-92003f5"></a>
+(1887/1975). Cette expérience fut réalisée sans que ses auteurs n’aient connaissance des travaux de Bohr. Le
+principe en est le suivant (voir fig. <a href="#fig-7.9">7.9</a>) : Un tube partiellement vidé contient une cathode, d’où jaillissent des
+électrons, une anode, qui les recueille, et une grille (au centre). Une différence de potentiel <span class="m">\(U_h\)</span> chauffe la cathode et
+lui fait émettre des électrons qui sont accélérés par une différence de potentiel variable <span class="m">\(U_b\)</span> vers la grille. Les
+électrons sont ensuite ralentis avant d’aboutir à l’anode. Le tube contient une vapeur de mercure, qui s’obtient en
+chauffant une gouttelette de mercure située dans le tube, dont la pression est très basse (ce qui abaisse la
+température d’évaporation du mercure). Le courant qui passe de la cathode à l’anode est mesuré en A. La
+variation d’énergie cinétique d’un électron entre la cathode et l’anode est <span class="m">\(U_b-U_g\)</span>. En pratique, on observe le
+courant en fonction de cette variation (voir fig. <a href="#fig-7.9">7.9</a>). On s’attend à ce que le courant augmente avec le
+voltage, car le courant est proportionnel à la vitesse moyenne des électrons dans le tube. On observe
+cependant une série de maximums séparés par des minimums, sur un fond qui augmente de manière
+monotone. Les minimums se produisent à tous les multiples de <span class="m">\({4{,}9\,\mathrm{V}}\)</span>. L’interprétation est la suivante :
+Les électrons accélérés par la grille subissent deux sortes de collision avec les atomes de mercure :
+(1) des collisions élastiques, qui changent la direction des électrons sans en changer l’énergie (la
+masse de l’électron est très petite en comparaison de celle de l’atome de mercure) et (2) des collisions
+inélastiques, au cours desquelles l’énergie interne de l’atome est modifiée. Il se trouve que l’énergie
+transférée à l’atome de mercure au cours de ces collisions inélastiques est toujours égale à <span class="m">\({4{,}9\,\mathrm{eV}}\)</span>. L’atome
+passe alors de son état fondamental à son premier état excité, pour ensuite émettre un photon et
+retomber dans son état fondamental. L’électron qui émerge de cette collision aura donc une énergie
+cinétique de <span class="m">\({4{,}9\,\mathrm{eV}}\)</span> inférieure à sa valeur tout juste avant la collision et devra de nouveau être accéléré pour
+parvenir à l’anode, si <span class="m">\(U_g\)</span> est le moindrement ajusté pour stopper les électrons qui n’ont pas une énergie
+suffisante. Il est donc normal que le courant chute quand le voltage est suffisant pour une première
+vague de collisions inélastiques. Si le voltage est suffisant, les électrons secondaires à la première
+collision inélastique gagneront suffisamment d’énergie pour pouvoir subir une deuxième perte de <span class="m">\({4{,}9\,\mathrm{eV}}\)</span>, et
+ainsi de suite. En pratique, les premières collisions inélastiques auront lieu dans une région assez
+bien définie du tube, les deuxièmes dans une autre région plus éloignée de la cathode, etc. Dans le
+cas du mercure, les photons émis sont dans l’ultraviolet. Dans le cas d’autres éléments, la lumière
+peut tomber dans le visible et les régions d’émission formeraient une suite de strates clairement
+séparées.
+</p><p><span class="marge">Impact de l’expérience de Franck et Hertz</span>L’expérience de Franck et Hertz démontre que l’atome ne peut absorber
+de l’énergie que <em>par quanta</em>, et que cette propriété ne se manifeste pas seulement par l’absorption de photons,
+mais aussi par un transfert d’énergie provenant d’une autre source, soit des électrons accélérés. La quantification
+de l’énergie est donc une propriété de l’atome lui-même, pas uniquement de l’émission de lumière par
+l’atome.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x41-92002x4"></a><span class="note-num"><a href="#fn4x12-bk" id="fn4x12">4.</a></span>James Franck apparait dans cette <a href="https://archive.org/details/FranckHertzExperiment">vidéo</a> explicative de l’expérience, datant de 1961. Voir les 10 dernières minutes.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x41-92004x4"></a><span class="note-num"><a href="#fn5x12-bk" id="fn5x12">5.</a></span>Gustav Hertz était le neveu de Heinrich Hertz, le découvreur des ondes électromagnétiques.</p></aside> 
+                        </div> 
+<a id="tailtse31.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="atome-B.html">← Le modèle nucléaire de l’atome</a><a class="apres" href="atome-D.html">Théorie de Bohr-Sommerfeld →</a></nav>
+</main>
+</div>
+</body>
+</html>

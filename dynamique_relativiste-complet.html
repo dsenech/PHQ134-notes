@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Dynamique relativiste – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a><ol><li><a href="#quantite-de-mouvement-et-energie"><b>A</b> Quantité de mouvement et énergie</a><ol><li><a href="#quadrivecteur-energieimpulsion"><b>1</b> Quadrivecteur énergie-impulsion</a></li><li><a href="#travail-et-energie"><b>2</b> Travail et énergie</a></li><li><a href="#particules-de-masse-nulle"><b>3</b> Particules de masse nulle</a></li></ol></li><li><a href="#force-et-quadriforce"><b>B</b> Force et quadriforce</a><ol><li><a href="#quadriforce"><b>1</b> Quadriforce</a></li></ol></li><li><a href="#collisions-relativistes-et-equivalence-masseenergie"><b>C</b> Collisions relativistes et équivalence masse-énergie</a></li><li><a href="#problemes3"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="dynamique_relativiste.html">Une page par section</a></p></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="dynamique-relativiste"></a><a id="x27-580005"></a><span class="num">5</span> Dynamique relativiste</h1>
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch5.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="quantite-de-mouvement-et-energie"><span class="num">A</span>   <a id="x28-59000A"></a>Quantité de mouvement et énergie</h2></summary>
+
+
+<p>Nous avons vu que la loi de Newton <span class="m">\(\Fv =m\av \)</span> est invariante par transformation de Galilée. Or, puisque la
+transformation de Galilée a été remplacée par la transformation de Lorentz, il faut également modifier la
+loi de Newton si on désire qu’elle demeure valable dans tous les référentiels inertiels. En fait, nous
+écrirons toujours la loi de Newton comme <span class="m">\(\Fv =\dot \pv \)</span>. C’est la définition de la quantité de mouvement <span class="m">\(\pv \)</span> qui va
+changer.
+</p><p>On sait que, lors d’une collision élastique, la quantité de mouvement et l’énergie sont conservées. Nous allons voir
+que ceci est impossible dans le cadre de la théorie de la relativité si on garde les définitions <span class="m">\(\pv =m\vv \)</span> et <span class="m">\(K=\hf mv^2\)</span>, et qu’il faut plutôt
+utiliser les expressions suivantes : </p><div class="equation" id="eq-pRel"><a id="x28-59001r1"></a>\begin{equation} \boxEq {\pv = \frac {m\vv }{\sqrt {1-v^2/c^2}} = mc\g \betav }  \tag{5.1}\end{equation}</div>
+<div class="equation" id="eq-eq-enerRel1"><a id="x28-59002r2"></a>\begin{equation} \boxEq {E = \frac {mc^2}{\sqrt {1-v^2/c^2}} = mc^2\g }  \tag{5.2}\end{equation}</div>
+<p>où <span class="m">\(K = E-mc^2\)</span>.
+</p><p><span class="marge">Incompatibilité de la forme newtonienne de la quantité de mouvement avec la relativité</span>Pour démontrer
+                                                                                         
+                                                                                         
+l’incompatibilité de la formule <span class="m">\(\pv =m\vv \)</span> avec la relativité, considérons le processus de collision illustré à la fig. <a href="#fig-5.1">5.1</a>. Deux
+particules identiques entrent en collision à la même vitesse <span class="m">\(v\)</span>, à un angle de <span class="m">\(45^\circ \)</span> par rapport à l’horizontale, dans le
+référentiel <span class="m">\(S\)</span>, et émergent de cette collision toujours avec le même angle. L’impulsion (ou quantité de mouvement)
+totale des deux particules est nulle, car <span class="m">\(S\)</span> est le référentiel du centre de masse du système. Autrement dit : <span class="m">\(v_x^A = -v_x^B\)</span> et <span class="m">\(v_y^A = -v_y^B\)</span>, où <span class="m">\(\vv ^A\)</span> et
+<span class="m">\(\vv ^B\)</span> représentent les vitesses des deux particules (<span class="m">\(A\)</span> et <span class="m">\(B\)</span>) avant la collision. Après la collision, le signe des composantes
+en <span class="m">\(y\)</span> des vitesses va s’inverser.
+</p><p>Déplaçons-nous maintenant dans un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(\Vv =V\xh \)</span> par rapport à <span class="m">\(S\)</span>. Calculons la
+composante verticale de l’impulsion totale avant et après la collision dans <span class="m">\(S'\)</span>, à l’aide de la relation (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) :
+</p><div class="equation"><a id="x28-59003r3"></a>\begin{equation} \begin{aligned} P_y^{\rm tot.} &amp;= \frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} + \frac 1\g \frac {mv^B_y}{1-v^B_xV/c^2} &amp; \\ &amp;= \frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} - \frac 1\g \frac {mv^A_y}{1+v^A_xV/c^2} &amp;\mtext {(avant)} \end{aligned} \tag{5.3}\end{equation}</div>
+<p>Cette quantité n’est pas nulle, contrairement à sa valeur dans le référentiel <span class="m">\(S\)</span>, en raison des signes différents devant <span class="m">\(v^A_x\)</span>
+au dénominateur. Après la collision, il faut simplement changer les signes des composantes en <span class="m">\(y\)</span> des vitesses :
+</p><div class="equation"><a id="x28-59004r4"></a>\begin{equation} \begin{aligned} P_y^{\rm tot.} &amp;= -\frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} - \frac 1\g \frac {mv^B_y}{1-v^B_xV/c^2} &amp; \\ &amp;= -\frac 1\g \frac {mv^A_y}{1-v^A_xV/c^2} + \frac 1\g \frac {mv^A_y}{1+v^A_xV/c^2} &amp;\mtext {(après)}\\ \end{aligned} \tag{5.4}\end{equation}</div>
+<p>Donc <span class="m">\(P_y^{\rm tot.}\)</span> est l’opposé de ce qu’il était avant la collision, et pourtant n’est pas nul. C’est donc que la quantité de
+mouvement n’est plus conservée dans <span class="m">\(S'\)</span> (par contre, elle est conservée dans la limite <span class="m">\(c\to \infty \)</span>). Il y a donc manifestement un
+problème avec l’expression newtonienne <span class="m">\(\pv = m\vv \)</span> de la quantité de mouvement.
+</p>
+<figure class="cote" id="fig-5.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/collRel.svg" alt="Figure 5.1 – Collision de deux particules à \(45^\circ \) dans le référentiel \(S\)." loading="lazy" style="width:13.6em;aspect-ratio:151.185/133.531"><a id="x28-59005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 5.1 – </span><span class="content">Collision de deux particules à <span class="m">\(45^\circ \) </span>dans le référentiel <span class="m">\(S\)</span>.                                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>La modification qu’on doit apporter est de remplacer </p><div class="equation"><a id="x28-59006r5"></a>\begin{equation} \pv = m\del \rv t \mtext {par} \pv = m\del \rv \tau \tag{5.5}\end{equation}</div>
+<p>où <span class="m">\(\tau \)</span> est le temps propre de la particule, c’est-à-dire le temps tel qu’il s’écoule dans le référentiel de la particule.
+Ceci équivaut à la relation (<a href="#eq-pRel">5.1</a>), car <span class="m">\(\dr \tau /\dr t=\sqrt {1-v^2/c^2}\)</span>.
+</p><p><span class="marge">Concept de masse relativiste</span>Cette modification de l’expression de la quantité de mouvement en fonction de la
+vitesse est souvent représentée par le concept de <em>masse relativiste</em>, par lequel la masse d’une particule
+dépend de sa vitesse ainsi : <span class="m">\(m(v) = m_0\g \)</span>. Il est alors possible de conserver l’expression <span class="m">\(\pv = m\vv \)</span> à condition de remplacer la
+masse au repos <span class="m">\(m_0\)</span> par la masse relativiste <span class="m">\(m(v)\)</span>. Ce concept a le mérite de représenter l’augmentation de
+l’inertie d’une particule quand sa vitesse augmente, c’est-à-dire la difficulté croissante d’accélérer la
+particule à l’aide d’une force donnée. Cependant, au total, le concept de masse dépendante de la
+vitesse n’est pas utile et génère plus de confusion qu’autre chose. En particulier, si ce concept était
+suffisant, on pourrait simplement conserver la deuxième loi de Newton sous sa forme habituelle et
+écrire <span class="m">\(\Fv = m(v)\av \)</span>. Or cette dernière expression est erronée, comme on le confirmera plus loin : il faut tenir
+compte du fait que la vitesse change en fonction du temps, donc la masse aussi, ce qui fait que la
+formule correcte serait plutôt <span class="m">\(\Fv = m(v)\av + \dot m(v)\vv \)</span>. Bref, dans ce cours, la notion de masse dépendant de la vitesse ne
+sera jamais utilisée et le symbole <span class="m">\(m\)</span> sera réservé à la masse constante d’une particule, sa masse au
+repos.
+
+</p>
+<details class="sous-section" open><summary><h4 id="quadrivecteur-energieimpulsion"><span class="num">1</span>   <a id="x28-600001"></a>Quadrivecteur énergie-impulsion</h4></summary>
+<p>En fait, on doit considérer le quadrivecteur énergie-impulsion (ou simplement quadrivecteur impulsion) défini par
+</p><div class="equation"><a id="x28-60001r6"></a>\begin{equation} \pq = m\uq = \left ( \frac {mc}{\sqrt {1-v^2/c^2}},\frac {m\vv }{\sqrt {1-v^2/c^2}} \right ) = mc\g (1, \betav ) \tag{5.6}\end{equation}</div>
+<p>Les composantes spatiales de ce quadrivecteur forment la quantité de mouvement relativiste. La
+composante temporelle est <span class="m">\(p^0 = E/c\)</span>, où <span class="m">\(E\)</span> est défini par l’expression (<a href="#eq-eq-enerRel1">5.2</a>). Montrons la pertinence de cette
+expression en étudiant sa limite non relativiste : dans l’approximation <span class="m">\(\beta \ll 1\)</span>, on trouve le développement limité
+</p><div class="equation"><a id="x28-60002r7"></a>\begin{equation} E = \frac {mc^2}{\sqrt {1-v^2/c^2}} \approx mc^2 + \hf mv^2 + \cdots \tag{5.7}\end{equation}</div>
+<p>Donc, modulo la constante additive <span class="m">\(mc^2\)</span>, <span class="m">\(E=p^0c\)</span> est l’énergie cinétique de la particule. En fait, on définit l’énergie <em>cinétique</em>
+relativiste comme la différence entre <span class="m">\(E\)</span> et la constante <span class="m">\(mc^2\)</span> : </p><div class="equation"><a id="x28-60003r8"></a>\begin{equation} K = E - mc^2 = mc^2 \left ( \frac 1{\sqrt {1-v^2/c^2}}-1 \right ) = mc^2(\g - 1) \tag{5.8}\end{equation}</div>
+<p>L’énergie cinétique n’est non nulle que si la vitesse de la particule est non nulle et elle coïncide avec l’expression <span class="m">\(\hf mv^2\)</span>
+quand la vitesse <span class="m">\(v\)</span> est petite par rapport à <span class="m">\(c\)</span>.
+</p><p><span class="marge">Conservation de l’énergie-impulsion dans tous les référentiels</span>La raison qui nous amène à utiliser
+les formes (<a href="#eq-pRel">5.1</a>) et (<a href="#eq-eq-enerRel1">5.2</a>) de l’impulsion et de l’énergie est que la conservation de ces quantités est
+maintenant valable dans tous les référentiels. Considérons un processus de collision élastique dans
+lequel deux particules ont respectivement des quadrivecteurs impulsion <span class="m">\(\pq _1\)</span> et <span class="m">\(\pq _2\)</span> avant la collision et des
+quadrivecteurs impulsion <span class="m">\(\pq _3\)</span> et <span class="m">\(\pq _4\)</span> après la collision. La conservation de l’énergie et de l’impulsion s’écrit
+</p><div class="equation"><a id="x28-60004r9"></a>\begin{equation} \pq _1 + \pq _2 - \pq _3 - \pq _4 = 0 \tag{5.9}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le membre de gauche de cette équation est un quadrivecteur. Si toutes ses composantes sont nulles dans un
+référentiel, elles seront aussi nulles dans tout autre référentiel inertiel, en raison de la transformation de Lorentz
+(<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>). Autrement dit, si l’énergie et l’impulsion sont conservées dans un référentiel, elles seront aussi conservées
+dans tout autre référentiel. C’est le résultat recherché.
+</p><p>Remarquons ici l’importance de l’énergie de masse <span class="m">\(mc^2\)</span> dans l’expression du quadrivecteur énergie-impulsion. Si on
+omettait cette contribution dans la composante temporelle <span class="m">\(p^0\)</span>, c’est-à-dire si on n’incluait que l’énergie cinétique,
+l’ensemble des 4 composantes <span class="m">\(p^{0,1,2,3}\)</span> ne formerait pas un véritable quadrivecteur et la conservation de l’énergie et de
+l’impulsion ne serait pas respectée dans tous les référentiels.
+</p><p><span class="marge">Transformation de l’énergie-impulsion</span>En substituant dans la transformation (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>) la forme <span class="m">\(\pq = (E/c,\pv )\)</span>, on voit que les
+composantes de l’impulsion et l’énergie <span class="m">\(E\)</span> se transforment donc ainsi quand on passe du référentiel <span class="m">\(S\)</span> au référentiel <span class="m">\(S'\)</span> :
+</p><div class="equation" id="eq-LorentzEM"><a id="x28-60005r10"></a>\begin{equation} \boxEq { \begin{aligned} p_x' &amp;= \g _V(p_x-\beta _V E/c) &amp;\Quad p_y'&amp;=p_y\\ E' &amp;= \g _V(E-Vp_x) &amp; p_z'&amp;=p_z \\ \end{aligned}} \tag{5.10}\end{equation}</div>
+<p>Notons la relation suivante entre l’énergie et l’impulsion : </p><div class="equation" id="eq-eq-enerMom"><a id="x28-60006r11"></a>\begin{equation} \boxEq {E^2 = \pv ^2 c^2 + m^2 c^4}  \tag{5.11}\end{equation}</div>
+<p>Cette relation provient de l’invariant </p><div class="equation" id="eq-Pinvariant"><a id="x28-60007r12"></a>\begin{equation} \pq \cdot \pq = m^2 \uq \cdot \uq = m^2c^2  \tag{5.12}\end{equation}</div>
+</details><details class="sous-section" open><summary><h4 id="travail-et-energie"><span class="num">2</span>   <a id="x28-610002"></a>Travail et énergie</h4></summary>
+<p>L’expression (<a href="#eq-eq-enerRel1">5.2</a>) de l’énergie a été justifiée ci-haut en montrant que cette quantité est conservée dans tous les
+référentiels lors de collisions élastiques. Donnons maintenant un argument complémentaire, basé sur la relation
+entre travail et énergie. Le théorème travail-énergie affirme que le travail, défini comme l’intégrale définie
+</p><div class="equation"><a id="x28-61001r13"></a>\begin{equation} W = \int _{\rm C} \Fv \cdot \dr \rv \tag{5.13}\end{equation}</div>
+<p>le long d’une trajectoire C, est la différence d’énergie cinétique entre la fin et le début du parcours, si <span class="m">\(\Fv =\dot \pv \)</span> le long de ce
+parcours. Calculons cette intégrale, sans référence à une trajectoire précise, à l’aide de l’expression (<a href="#eq-pRel">5.1</a>) de la
+quantité de mouvement, en supposant que <span class="m">\(\Fv = \dot \pv \)</span> : </p><div class="equation"><a id="x28-61002r14"></a>\begin{equation}\begin{split} W &amp;= \int \Fv \cdot \dr \rv = \int \del \pv t\cdot \dr \rv = \int \dr \pv \cdot \del \rv t = \int \dr \pv \cdot \vv \\ &amp;= \pv \cdot \vv - \int \pv \cdot \dr \vv = \pv \cdot \vv - m\int \frac {\vv \cdot \dr \vv }{\sqrt {1-v^2/c^2}} \\ &amp;= \frac {mv^2}{\sqrt {1-v^2/c^2}} - \hff m\int \frac {\dr v^2}{\sqrt {1-v^2/c^2}} = \frac {mv^2}{\sqrt {1-v^2/c^2}} +mc^2\sqrt {1-v^2/c^2} \\ &amp;= \frac {mc^2}{\sqrt {1-v^2/c^2}} \end{split}\tag{5.14}\end{equation}</div>
+<p>Donc le travail est </p><div class="equation"><a id="x28-61003r15"></a>\begin{equation} W = E_f - E_i \mtext {où} E = \frac {mc^2}{\sqrt {1-v^2/c^2}} \tag{5.15}\end{equation}</div>
+<p>Ceci confirme l’expression (<a href="#eq-eq-enerRel1">5.2</a>) de l’énergie d’une particule.
+</p><p><span class="marge">Confirmation expérimentale de la relation masse-énergie</span>Einstein proposa l’équivalent de la formule <span class="m">\(E=mc^2\)</span> en
+1905.<span class="footnote-mark"><a href="#fn1x8" id="fn1x8-bk"><sup class="textsuperscript">1</sup></a></span><a id="x28-61004f1"></a>
+Il était clair pour tous que l’énergie dégagée par une réaction chimique était trop faible pour
+représenter une différence de masse appréciable, mesurable à l’époque. La confirmation expérimentale
+de cette équivalence attendra 1932, lors d’une expérience fameuse menée par Cockcroft et Walton
+à l’aide d’un accélérateur de particules nouveau qui a permis d’étudier la réaction nucléaire
+suivante :<span class="footnote-mark"><a href="#fn2x8" id="fn2x8-bk"><sup class="textsuperscript">2</sup></a></span><a id="x28-61006f2"></a>
+</p><div class="equation"><a id="x28-61008r16"></a>\begin{equation} p + \ce {^7Li -&gt; \ce {^4He} + \ce {^4He}} ~~, \tag{5.16}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p><span class="marge">Prob. <a href="#x31-66016x8">5.8</a></span> au cours de laquelle des protons (<span class="m">\(p\)</span>) accélérés entrent en collision avec une cible fixe de <span class="m">\(\ce {^7Li}\)</span> et que deux
+particules alpha (<span class="m">\(\ce {^4He}\)</span>) sont émises. Cockcroft et Walton ont montré qu’une énergie supplémentaire de <span class="m">\({17{,}2\,\mathrm{MeV}}\)</span>
+était libérée par la réaction (voir problème <a href="#x31-66016x8">5.8</a>). À l’inverse, ce sont Frédéric Joliot et Irène Curie qui
+ont démontré pour la première fois la conversion d’énergie vers de la masse, lors de la détection
+du processus de création d’une paire électron-positron par un rayon gamma (un photon) en
+1933.<span class="footnote-mark"><a href="#fn3x8" id="fn3x8-bk"><sup class="textsuperscript">3</sup></a></span><a id="x28-61009f3"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="particules-de-masse-nulle"><span class="num">3</span>   <a id="x28-620003"></a>Particules de masse nulle</h4></summary>
+<p>La relation (<a href="#eq-eq-enerMom">5.11</a>) nous permet d’envisager des particules de masse nulle, pour lesquelles la relation entre l’énergie
+et l’impulsion est </p><div class="equation"><a id="x28-62001r17"></a>\begin{equation} E = |\pv |c \qquad \mtext {(masse nulle)} \tag{5.17}\end{equation}</div>
+<p>Ces particules se déplacent nécessairement à la vitesse de la lumière, sinon la relation (<a href="#eq-eq-enerRel1">5.2</a>) leur donne une énergie
+nulle. Les particules élémentaires suivantes sont considérées de masse nulle :
+     </p><ol><li>Le photon, dont le symbole est <span class="m">\(\g \)</span> (pour <em>rayon gamma</em>). On montre que la masse nulle du photon est
+     étroitement reliée à la décroissance en <span class="m">\(1/r^2\)</span> de la force électrique. Des observations électromagnétiques
+     à l’échelle du système solaire placent une borne supérieure à la masse du photon : <span class="m">\(m_\g &lt; {1\times 10^{-18}\,\mathrm{eV/c^2}}\)</span>, soit environ <span class="m">\(10^{-24}\)</span>
+     fois la masse de l’électron.
+     </li><li>Les trois espèces de neutrinos : <span class="m">\(\nu _e\)</span>, <span class="m">\(\nu _\mu \)</span>, <span class="m">\(\nu _\tau \)</span>. Ceux-ci ont longtemps été considérés de masse nulle, mais
+     l’observation des <em>oscillations de neutrinos </em>– une espèce se transformant en une autre au cours de sa
+     propagation – a établi que leurs masses ne le sont pas. Ces oscillations ne donnent cependant accès
+     qu’aux différences des carrés des masses; elles impliquent qu’au moins un des neutrinos a une masse
+     supérieure à <span class="m">\({0{,}05\,\mathrm{eV/c^2}}\)</span>, alors que les mesures directes ne fournissent qu’une borne supérieure, soit <span class="m">\(m&lt;{0{,}45\,\mathrm{eV/c^2}}\)</span> pour le
+     neutrino électronique. Ces masses demeurent si petites devant les énergies typiques des neutrinos
+     que l’approximation de masse nulle reste excellente en pratique.
+     </li><li>Le  graviton,  la  particule  associée  à  la  force  de  gravité,  comme  le  photon  est  associé  à  la  force
+     électromagnétique. Le graviton n’a jamais été détecté en tant que particule, parce que l’interaction
+     gravitationnelle  est  beaucoup  trop  faible  pour  manifester  des  effets  quantiques.  Cependant,  des
+     théories prévoient son existence et sa masse devrait être nulle.</li></ol>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61005x2"></a><span class="note-num"><a href="#fn1x8-bk" id="fn1x8">1.</a></span>Einstein notait l’énergie <span class="m">\(L\) </span>et la vitesse de la lumière <span class="m">\(V\)</span>. Sa formule, énoncée textuellement, était plutôt <span class="m">\(m=L/V^2\)</span>. Voir l’<a href="https://myweb.rz.uni-augsburg.de/~eckern/adp/history/einstein-papers/1905_18_639-641.pdf">article original</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61007x2"></a><span class="note-num"><a href="#fn2x8-bk" id="fn2x8">2.</a></span>J. D. Cockcroft and E. T. S. Walton, Experiments with high velocity positive ions. II. The disintegration of elements by high velocity
+protons, <a href="https://royalsocietypublishing.org/rspa/article/137/831/229/3226/Experiments-with-high-velocity-positive-ions-II">Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character 137, 229
+(1932)</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x28-61010x2"></a><span class="note-num"><a href="#fn3x8-bk" id="fn3x8">3.</a></span>I. Curie and F. Joliot, Électrons de matérialisation et de transmutation, <a href="https://hal.science/jpa-00233170/document">Journal de Physique et Le Radium <strong>4</strong>, 494 (1933)</a>.</p></aside> 
+      </div> 
+<a id="tailtse20.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="force-et-quadriforce"><span class="num">B</span>   <a id="x29-63000B"></a>Force et quadriforce</h2></summary>
+
+
+<p>La relation entre la force appliquée et la quantité de mouvement est </p><div class="equation" id="eq-eqmouvRel"><a id="x29-63001r18"></a>\begin{equation} \boxEq {\Fv = \del \pv t = \del {}t (m\g \vv )} \tag{5.18}\end{equation}</div>
+<p>C’est cette relation qui remplace <span class="m">\(\Fv =m\av \)</span> dans la dynamique relativiste.
+</p><p>Si on calcule explicitement la dérivée temporelle dans (<a href="#eq-eqmouvRel">5.18</a>), notamment en utilisant la relation (<a href="quadrivecteurs-C.html#eq-eq-dgammadt">4.27</a>), on trouve
+</p><div class="equation" id="eq-eq-forcerel"><a id="x29-63002r19"></a>\begin{equation} \Fv = m\g \av + m\g ^3\betav (\av \cdot \betav ) \tag{5.19}\end{equation}</div>
+<p>Dans le cas où la vitesse est parallèle à l’accélération, <span class="m">\(\betav (\av \cdot \betav ) = \av \beta ^2\)</span> et on obtient </p><div class="equation"><a id="x29-63003r20"></a>\begin{equation} \Fv = m\g \av + m\g ^3\b ^2\av = m\g \av (1+\b ^2\g ^2) = m\av \g ^3 \Quad (\av \|\vv ) \tag{5.20}\end{equation}</div>
+<p>car <span class="m">\((1+\b ^2\g ^2) = \g ^2\)</span>. Par contre, si la vitesse est perpendiculaire à l’accélération, alors <span class="m">\(\betav \cdot \av =0\)</span> et on obtient </p><div class="equation"><a id="x29-63004r21"></a>\begin{equation} \Fv = m\av \g \Quad (\av \bot \vv ) \tag{5.21}\end{equation}</div>
+<p>Les facteurs <span class="m">\(\g \)</span> et <span class="m">\(\g ^3\)</span> font qu’il est beaucoup plus difficile d’accélérer un objet (avec une force donnée) quand sa vitesse
+s’approche de <span class="m">\(c\)</span>. On apprend ici que ceci est encore plus vrai si <span class="m">\(\av \|\vv \)</span> que si <span class="m">\(\av \bot \vv \)</span>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x29-63005r1"></a>
+<a id="x29-63006x1"></a>
+<p><span class="boite-num">Calcul 5.1</span> Fréquence cyclotron relativiste
+</p>
+</div>
+<p>Considérons comme exemple le mouvement d’une particule de charge <span class="m">\(q\)</span> et de masse <span class="m">\(m\)</span> dans un champ magnétique
+uniforme <span class="m">\(\Bv =B\zh \)</span>. En relativité, la force magnétique est encore donnée par la formule <span class="m">\(\Fv = q\vv \pvec \Bv \)</span>. Donc, la dérivée <span class="m">\(\dr \pv /\dr t\)</span> est
+perpendiculaire à <span class="m">\(\vv \)</span>, c’est-à-dire à <span class="m">\(\pv \)</span>, et sa grandeur <span class="m">\(|\pv |\)</span> est donc constante, ainsi que la grandeur de <span class="m">\(\vv \)</span>. Donc l’accélération
+est toujours perpendiculaire à la vitesse et la particule a une trajectoire en hélice, comme dans le cas non
+                                                                                         
+                                                                                         
+relativiste. Cependant, la fréquence <span class="m">\(\om _c\)</span> de ce mouvement en hélice n’est plus donnée par <span class="m">\(qB/m\)</span>. En effet,
+</p><div class="equation"><a id="x29-63007r22"></a>\begin{equation} \del \pv t = m\av \g = q\vv \pvec \Bv \tag{5.22}\end{equation}</div>
+
+<p>L’accélération centripète associée à un mouvement circulaire uniforme de rayon <span class="m">\(r\)</span> est de grandeur <span class="m">\(v^2/r\)</span>. On peut donc
+écrire </p><div class="equation"><a id="x29-63008r23"></a>\begin{equation} \frac {m\g v^2}{r} = qvB \implies v = \frac {qBr}{m\g v}~~. \tag{5.23}\end{equation}</div>
+
+<p>Comme la fréquence de révolution est reliée à la vitesse et au rayon par la relation <span class="m">\(\om _c = v/r\)</span>, on trouve immédiatement
+</p><div class="equation"><a id="x29-63009r24"></a>\begin{equation} \om _c = \frac {qB}{m\g } = \frac {qB}{m}\sqrt {1-\b ^2} ~~. \tag{5.24}\end{equation}</div>
+
+<p>Dans l’approximation non-relativiste, cette fréquence, dite <em>fréquence cyclotron</em>, est indépendante de la vitesse, car <span class="m">\(\g \approx 1\)</span>.
+C’est cette indépendance qui permet au cyclotron de fonctionner, aux vitesses non-relativistes (voir à cet effet la
+section <a href="instruments-F.html#le-cyclotron">13.F.1</a>). Lorsque la vitesse de la particule accélérée dépasse environ 1% de la vitesse de la lumière, le
+schéma classique du cyclotron ne fonctionne plus.
+</p><p>Notons cependant la relation entre le rayon <span class="m">\(R\)</span> de la trajectoire et l’impulsion : </p><div class="equation"><a id="x29-63010r25"></a>\begin{equation} R = v/\om _c = \frac {mv\g }{qB} = \frac {|\pv |}{qB} \tag{5.25}\end{equation}</div>
+
+<p>La mesure de ce rayon, dans un détecteur de particules sous champ magnétique, permet de mesurer directement
+l’impulsion <span class="m">\(|\pv |\)</span>, et donc la vitesse et l’énergie.
+</p>
+</div>
+
+<details class="sous-section" open><summary><h4 id="quadriforce"><span class="num">1</span>   <a id="x29-640001"></a>Quadriforce</h4></summary>
+<p>On définit le quadrivecteur force, ou quadriforce, comme </p><div class="equation"><a id="x29-64001r26"></a>\begin{equation} \fq = m\aq = \del \pq \tau \tag{5.26}\end{equation}</div>
+<p>Cette expression constitue manifestement un quadrivecteur, proportionnel à la quadriaccélération. Comme <span class="m">\(\dr t/\dr \tau = \g \)</span>, on
+peut écrire </p><div class="equation"><a id="x29-64002r27"></a>\begin{equation} \fq = \g \del \pq t = \g \left ( \frac 1c \del Et, \Fv \right ) \tag{5.27}\end{equation}</div>
+<p>La composante temporelle est donc proportionnelle à la puissance <span class="m">\(P=\dr E/\dr t\)</span> impartie à la particule, alors que la composante
+spatiale est, à un facteur <span class="m">\(\g \)</span> près, la force habituelle.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse21.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="collisions-relativistes-et-equivalence-masseenergie"><span class="num">C</span>   <a id="x30-65000C"></a>Collisions relativistes et équivalence masse-énergie</h2></summary>
+
+
+<p>Tant et aussi longtemps qu’on ne considère que des problèmes de dynamique simples (force agissant sur une
+particule) ou des collisions élastiques, l’énergie au repos d’une particule (<span class="m">\(E=mc^2\)</span>) n’est d’aucune conséquence. On peut à
+juste titre la considérer comme une simple constante d’intégration.
+</p><p>Einstein a eu l’intuition de considérer ce terme comme une véritable énergie physique, c’est-à-dire susceptible de
+se transformer en d’autres formes. Autrement dit, la masse, ou l’inertie, est une forme d’énergie qui peut, lors de
+processus de collision inélastiques, se transformer en énergie cinétique ou vice-versa. Dans ce contexte, une
+collision inélastique est un processus où les particules sont altérées lors de la collision, c’est-à-dire une véritable
+<em>réaction</em>, où les produits diffèrent des réactifs.
+</p><p>L’analyse des processus de collision est grandement simplifiée lorsqu’on les étudie dans le référentiel du <em>centre
+d’impulsion</em>, le référentiel où la quantité de mouvement totale des particules est nulle. Dans ce référentiel, toute
+l’énergie cinétique des réactifs est disponible pour être convertie en masse. Si <span class="m">\(\Pv =P_x\xh \)</span> désigne la quantité de mouvement
+totale des réactifs dans un référentiel donné, et <span class="m">\(E\)</span> l’énergie totale correspondante (incluant l’énergie de masse),
+alors le référentiel du centre d’impulsion, <span class="m">\(S'\)</span>, se déplace à une vitesse <span class="m">\(\Vv =V\xh =\b _V c\xh \)</span> par rapport au référentiel de départ, et la
+composante en <span class="m">\(x\)</span> de l’impulsion totale dans ce référentiel est, d’après la transformation de Lorentz,
+</p><div class="equation"><a id="x30-65001r28"></a>\begin{equation} P'_x = \g _V(P_x -\b _V E/c) = 0 \implies \b _V = \frac {cP_x}{E} \tag{5.28}\end{equation}</div>
+<p>et donc l’énergie <span class="m">\(E'\)</span> dans ce référentiel est </p><div class="equation"><a id="x30-65002r29"></a>\begin{equation} E' = \g _V(E -c\b _V P_x) = \g _V E(1-\b _V^2) = \frac E{\g _V} \tag{5.29}\end{equation}</div>
+<p>ou encore : </p><div class="equation"><a id="x30-65003r30"></a>\begin{equation} \boxEq {E = \frac {E'}{\sqrt {1-V^2/c^2}}} \tag{5.30}\end{equation}</div>
+<p>Il s’agit ici d’une version relativiste du théorème de König, où <span class="m">\(E'\)</span> est l’<em>énergie interne </em>du système, c’est-à-dire
+l’énergie du système dans le référentiel où la quantité de mouvement est nulle. Si on considère le système comme
+un tout, on pourrait affirmer que <span class="m">\(E'/c^2\)</span> est la masse <span class="m">\(M\)</span> du système, alors que <span class="m">\(V\)</span> est sa vitesse; on retrouve alors la formule
+de l’énergie d’une particule ponctuelle : <span class="m">\(E = Mc^2/\sqrt {1-V^2/c^2}\)</span>.
+</p><p>Une formulation équivalente de cette relation, encore plus simple, relie l’énergie <span class="m">\(E\)</span> et l’impulsion <span class="m">\(\Pv \)</span> du système
+à l’énergie interne <span class="m">\(E'\)</span> en utilisant la propriété d’invariance de la combinaison <span class="m">\(E^2-P^2c^2\)</span>. Dans le référentiel
+du centre d’impulsion, cette quantité devient simplement <span class="m">\(E'^2\)</span>, car <span class="m">\(P'=0\)</span> dans ce cas. On peut donc écrire
+</p><div class="equation"><a id="x30-65004r31"></a>\begin{equation} E^2 - P^2c^2 = E'^2 \mtext {ou} E = \sqrt {E'^2 + P^2c^2} \tag{5.31}\end{equation}</div>
+<p>En mécanique non relativiste, l’énergie interne n’est pas conservée lors d’une collision inélastique. On devrait
+plutôt dire qu’elle peut se convertir en chaleur ou en énergie potentielle. Le point de vue relativiste est différent :
+l’énergie interne est toujours conservée, même lors de processus inélastiques, mais sa forme précise peut
+                                                                                         
+                                                                                         
+changer : elle peut être en partie cinétique, potentielle, inertielle, etc. (on ne fait pas toujours la distinction entre
+ces différentes formes). L’important est que les produits d’une collision inélastique n’ont pas nécessairement les
+mêmes masses que les réactifs. L’énergie cinétique interne peut se convertir en masse et vice-versa. La loi de
+conservation de la masse, énoncée par Lavoisier, ne tient plus; elle fait dorénavant partie de la loi de conservation
+de l’énergie.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x30-65005r2"></a>
+<a id="x30-65006x2"></a>
+<p><span class="boite-num">Calcul 5.2</span> Processus de collision inélastique
+</p>
+</div>
+<p>Par exemple, considérons une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(\eps \)</span> qui entre en collision avec une autre particule de
+même masse, initialement au repos. Cherchons quelle doit être la valeur minimale de <span class="m">\(\eps \)</span> pour que la collision puisse
+entrainer la création d’une paire particule-antiparticule de masses <span class="m">\(m'\)</span>, sans que les deux particules initiales soient
+annihilées.
+</p><p>La manière la plus simple de résoudre ce problème est d’utiliser le concept de <em>masse invariante</em>. La masse
+invariante <span class="m">\(M\)</span> d’un système de <span class="m">\(N\)</span> particules dont les quadrivecteurs impulsion sont notés <span class="m">\(\pq _1\)</span>, <span class="m">\(\pq _2\)</span>, ..., <span class="m">\(\pq _N\)</span> est définie par
+l’invariant </p><div class="equation"><a id="x30-65007r32"></a>\begin{equation} M^2c^2 = (\pq _1+\pq _2+\cdots +\pq _N)\cdot (\pq _1+\pq _2+\cdots +\pq _N) \tag{5.32}\end{equation}</div>
+
+<p>Si, par exemple, ces <span class="m">\(N\)</span> particules sont le fruit de la désintégration d’une seule particule initiale, alors le
+quadrivecteur impulsion de cette particule initiale est précisément la somme <span class="m">\(\pq = \pq _1+\pq _2+\cdots +\pq _N\)</span> (par conservation de l’énergie et de
+la quantité de mouvement) et alors la masse invariante est précisément la masse de cette particule, en vertu de la
+relation (<a href="#eq-Pinvariant">5.12</a>) : <span class="m">\(\pq \cdot \pq = M^2c^2\)</span>. La masse invariante permet précisément d’identifier, à l’aide des énergies et impulsions des
+produits d’une désintégration, la masse de la particule instable, indépendamment du référentiel
+utilisé.
+</p><p>Dans le cas qui nous occupe, nous avons un processus de création de paire de particules respectant la
+conservation de l’énergie et de la quantité de mouvement : </p><div class="equation"><a id="x30-65008r33"></a>\begin{equation} \pq _1 + \pq _2 = \pq _3 + \pq _4 + \pq _5 + \pq _6 \tag{5.33}\end{equation}</div>
+
+<p>où les quadrivecteurs impulsions associés aux deux particules initiales (la cible et le projectile avant la collision)
+apparaissent à gauche, et les quadrivecteurs impulsions associés aux quatre particules finales (la cible et le
+projectile après la collision et la nouvelle paire de particules) apparaissent à droite. Évaluons la masse invariante
+associée à chaque membre de cette égalité. Plaçons-nous dans le référentiel du laboratoire pour évaluer <span class="m">\((\pq _1+\pq _2)\cdot (\pq _1+\pq _2)\)</span>.
+Dans ce référentiel, <span class="m">\(\pq _1 = (\eps /c,p)\)</span> (le projectile a une quantité de mouvement <span class="m">\(p\)</span>) et <span class="m">\(\pq _2 = (mc,0)\)</span> (la cible est au repos). Donc
+</p><div class="equation"><a id="x30-65009r34"></a>\begin{equation}\begin{split} (\pq _1+\pq _2)\cdot (\pq _1+\pq _2) &amp;= (\eps /c+mc)^2 -p^2 = \eps ^2/c^2 + 2m\eps + m^2c^2 - p^2 \\ &amp;= 2m\eps + 2m^2c^2 = 2m(\eps +mc^2) \end{split}\tag{5.34}\end{equation}</div>
+
+<p>Plaçons-nous ensuite dans le référentiel du centre d’impulsion pour évaluer la masse invariante associée à <span class="m">\(\pq _3+\pq _4+\pq _5+\pq _6\)</span> et
+supposons en outre que nous sommes au seuil de la réaction, c’est-à-dire que l’énergie du projectile est tout juste
+suffisante pour créer la paire, sans qu’aucune énergie cinétique ne soit donnée à aucune des quatre particules.
+Dans ce cas, <span class="m">\(\pq _3=\pq _4=(mc,0)\)</span> et <span class="m">\(\pq _5=\pq _6=(m'c,0)\)</span>. Donc la masse invariante <span class="m">\(M\)</span> est telle que </p><div class="equation"><a id="x30-65010r35"></a>\begin{equation} M^2c^2 = (2mc+2m'c,0)\cdot (2mc+2m'c,0) = 4(m+m')^2c^2 \tag{5.35}\end{equation}</div>
+
+<p>et doit être identique à celle calculée dans le référentiel du laboratoire, soit </p><div class="equation"><a id="x30-65011r36"></a>\begin{equation} 2m(\eps +mc^2) = 4(m+m')^2c^2 \implies \eps = 2\left (1+\frac {m'}{m}\right )^2 mc^2 - mc^2 \tag{5.36}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>Cette valeur de <span class="m">\(\eps \)</span> est donc l’énergie de seuil du projectile dans le référentiel du laboratoire. On note qu’elle croit
+comme le carré de l’énergie de repos des nouvelles particules créées, ce qui implique que la combinaison cible <span class="m">\(+\)</span>
+projectile n’est pas la plus économique pour produire des particules nouvelles : il est plus sage de se
+placer d’emblée dans le référentiel du centre d’impulsion et d’utiliser un collisionneur, c’est-à-dire un
+système où deux projectiles de quantités de mouvement égales et opposées sont lancés l’un contre
+l’autre.
+</p><p>Notons que dans le cas particulier où <span class="m">\(m'=m\)</span>, la formule ci-dessus pour l’énergie de seuil se réduit à </p><div class="equation"><a id="x30-65012r37"></a>\begin{equation} \eps = 7mc^2 = \frac {mc^2}{\sqrt {1-\b ^2}} \tag{5.37}\end{equation}</div>
+
+<p>ce qui correspond à une vitesse de </p><div class="equation"><a id="x30-65013r38"></a>\begin{equation} \b =\sqrt {1-\frac 1{\g ^2}} \approx 1-\frac 1{2\g ^2} = 1-\frac 1{2\cdot 7^2} = 0,990 \tag{5.38}\end{equation}</div>
+
+</div>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>La quantité de mouvement newtonienne <span class="m">\(\pv =m\vv \)</span> est incompatible avec la relativité : sa conservation dans
+     un référentiel n’entrainerait pas sa conservation dans un autre. Il faut la remplacer par (<a href="#eq-pRel">5.1</a>), qu’on
+     obtient en dérivant la position par rapport au temps propre plutôt qu’au temps du laboratoire.
+     </li><li>L’énergie d’une particule libre est alors donnée par (<a href="#eq-eq-enerRel1">5.2</a>) : elle ne s’annule pas au repos, mais tend
+     vers l’<em>énergie de masse </em><span class="m">\(mc^2\)</span>. L’énergie cinétique est <span class="m">\(K=E-mc^2\)</span> et redonne <span class="m">\(\hf mv^2\)</span> à basse vitesse.
+     </li><li>L’énergie  et  la  quantité  de  mouvement  forment  ensemble  un  quadrivecteur  <span class="m">\(\pq =m\uq \)</span>,  qui  se  transforme
+     selon (<a href="#eq-LorentzEM">5.10</a>). Sa conservation dans un référentiel entraine donc sa conservation dans tous les autres.
+     Son invariant (<a href="#eq-Pinvariant">5.12</a>) fournit la relation (<a href="#eq-eq-enerMom">5.11</a>) entre énergie, impulsion et masse.
+     </li><li>Une particule de masse nulle est possible : elle obéit alors à <span class="m">\(E=|\pv |c\)</span> et se déplace nécessairement à la vitesse
+     <span class="m">\(c\)</span>. C’est le cas du photon.
+     </li><li>L’équation du mouvement devient (<a href="#eq-eqmouvRel">5.18</a>). La force n’est plus parallèle à l’accélération (<a href="#eq-eq-forcerel">5.19</a>) : la
+     réponse d’une particule dépend de l’angle entre la force appliquée et sa vitesse.
+     </li><li>Dans les collisions relativistes, c’est le quadrivecteur énergie-impulsion total qui est conservé. La
+     masse, elle, n’est plus additive : la différence de masse entre l’état initial et l’état final se retrouve en
+     énergie cinétique. C’est l’<em>équivalence masse-énergie</em>, qui rend possibles la création et l’annihilation
+     de particules.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse22.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes3"><span class="num">D</span>   <a id="x31-66000D"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66001r1"></a>
+<a id="x31-66002x1"></a>
+<p><span class="boite-num">Problème 5.1</span> Référentiel du centre d’impulsion
+</p>
+</div>
+<p>Une particule de masse <span class="m">\(m\)</span> et de vitesse <span class="m">\(u\)</span> entre en collision avec une autre particule de masse <span class="m">\(m\)</span>, mais au repos. Quelle
+est la vitesse <span class="m">\(V\)</span> du référentiel du centre d’impulsion, en fonction de <span class="m">\(u\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le 4-vecteur énergie-impulsion du système complet est <span class="m">\(\pq = \pq _A + \pq _B\)</span>, où </p><div class="equation">\begin{equation*} \pq _A = \left ( p^0_A , p^1_A, 0, 0 \right ) \mtext {et} \pq _B = \left ( mc , 0, 0, 0 \right ) \end{equation*}</div>
+<p>sont les 4-vecteurs énergie-impulsion des deux particules <span class="m">\(A\)</span> et <span class="m">\(B\)</span>, la deuxième étant au repos. Bien sûr,
+</p><div class="equation">\begin{equation*} p^0_A = mc\g = \frac {mc}{\sqrt {1-u^2/c^2}} \qquad p^1_A = mu\g = \frac {mu}{\sqrt {1-u^2/c^2}} \end{equation*}</div>
+<p>Dans le référentiel <span class="m">\(S'\)</span> du centre d’impulsion, la composante spatiale du 4-vecteur énergie-impulsion est nulle, par
+définition, et cette composante s’obtient via une transformation de Lorentz dont les paramètres sont <span class="m">\(\g _V\)</span> et <span class="m">\(\b _V\)</span> :
+</p><div class="equation">\begin{equation*} p^{\prime 1} = \g (p^1 - \beta _V p^0) = 0 \end{equation*}</div>
+<p>Donc </p><div class="equation">\begin{equation*} \beta _V = \frac {p^1}{p^0} = \frac {p^1_A}{p^0_A + p^0_B} = \frac {mu\g }{mc\g + mc} = \frac {u}{c + c/\g } = \frac 1c\frac {u}{1 + \sqrt {1-u^2/c^2}} \end{equation*}</div>
+<p>Bref, </p><div class="equation">\begin{equation*} V = c\beta _V = \frac {u}{1 + \sqrt {1-u^2/c^2}} \end{equation*}</div>
+<p>On remarque que <span class="m">\(V=u/2\)</span> dans la limite <span class="m">\(c\to \infty \)</span>. Au contraire, quand <span class="m">\(u\to c\)</span>, alors <span class="m">\(V\to c\)</span> aussi.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66003r2"></a>
+<a id="x31-66004x2"></a>
+<p><span class="boite-num">Problème 5.2</span> Émission d’un photon par un électron libre
+</p>
+</div>
+                                                                                         
+                                                                                         
+<p><span class="partie">A</span> Démontrez qu’il est impossible à un électron libre d’émettre un photon, i.e., démontrez que l’énergie et
+l’impulsion ne peuvent être simultanément conservées lors de ce processus. Pour faciliter les choses, placez-vous
+dans le référentiel de l’électron avant l’émission du photon.
+</p><p><span class="partie">B</span> Pourquoi alors un atome peut-il émettre un photon?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’énergie de l’état initial dans le référentiel de l’électron est <span class="m">\(mc^2\)</span>. En supposant que la quantité de mouvement est
+conservée, l’énergie de l’état final est nécessairement plus grande, car elle comprend l’énergie de
+masse <span class="m">\(mc^2\)</span> en plus de l’énergie du photon et de l’énergie cinétique de l’électron après l’émission du
+photon.
+</p><p><span class="partie">B</span> Le cas de l’atome est différent parce que l’atome change d’état : l’énergie de son état final est plus petite que
+celle de son état initial et cette différence compense l’énergie du photon et l’énergie cinétique de l’atome après
+l’émission du photon.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66005r3"></a>
+<a id="x31-66006x3"></a>
+<p><span class="boite-num">Problème 5.3</span> Particules ultra-relativistes
+</p>
+</div>
+<p><span class="partie">A</span> Montrez que lorsqu’une particule possède une énergie <span class="m">\(E\)</span> beaucoup plus grande que son énergie de repos <span class="m">\(mc^2\)</span>, sa
+vitesse <span class="m">\(v\)</span> et sa rapidité <span class="m">\(\eta \)</span> sont approximativement données par </p><div class="equation">\[ v/c \approx 1-\hf \left ({mc^2\over E}\right )^2\qquad \qquad \eta \approx \ln \left ({2E\over mc^2}\right ) \]</div>
+<p><span class="partie">B</span> Calculez la vitesse et la rapidité des particules suivantes : (i) un électron de <span class="m">\({50\,\mathrm{GeV}}\)</span> et (ii) un proton de <span class="m">\({1\,\mathrm{TeV}}\)</span> (ces énergies
+sont typiques des accélérateurs de particules des années 1990).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p><p>La relation entre énergie, vitesse (<span class="m">\(\b =v/c\)</span>) et rapidité est </p><div class="equation">\[ {E\over mc^2} = \g \qquad \g = {1\over \sqrt {1-\b ^2}}\qquad \tanh \eta = \b \]</div>
+<p>En exprimant <span class="m">\(\b \)</span> en fonction de <span class="m">\(\g \)</span>, on trouve </p><div class="equation">\[ \b = \sqrt {1 - {1\over \g ^2}} \]</div>
+<p>Dans le cas d’une particule de grande énergie, le facteur <span class="m">\(\g \)</span> est très grand et on peut appliquer le développement du
+binôme au premier ordre : </p><div class="equation">\[ \b \approx 1 - {1\over 2\g ^2} = 1 - \hf \pfrac {mc^2}{E}^2 \]</div>
+<p>Une particule ultrarelativiste possède aussi une rapidité assez grande : </p><div class="equation">\[ \tanh \eta = {\er ^\eta - \er ^{-\eta }\over \er ^\eta + \er ^{-\eta }} = {1 - \er ^{-2\eta }\over 1 + \er ^{-2\eta }} \]</div>
+<p>Comme <span class="m">\(\er ^{-2\eta }\)</span> est très petit, on peut encore appliquer le développement du binôme et </p><div class="equation">\[ \b = \tanh \eta \approx (1 - \er ^{-2\eta })(1 - \er ^{-2\eta }) \approx (1 - 2\er ^{-2\eta }) \]</div>
+<p>En inversant, on trouve </p><div class="equation">\[ \eta \approx -\hff \ln {1-\b \over 2} \approx -\hff \ln \left [ \frac 14\pfrac {mc^2}{E}^2 \right ] = \ln \pfrac {2E}{mc^2} \]</div>
+                                                                                         
+                                                                                         
+<p><span class="partie">B</span> Pour l’électron de <span class="m">\({50\,\mathrm{GeV}}\)</span>, comme la masse est <span class="m">\(m_e\approx {0{,}5\,\mathrm{MeV}}\)</span>, le facteur <span class="m">\(\g \)</span> est <span class="m">\(\g =10^5 = E/mc^2\)</span> et donc <span class="m">\(\b = 1-1/(2\g ^2) = 1-1/(2\ala {10}) = 1 - 5\ala {-11}\)</span>. D’autre part <span class="m">\(\eta =\ln (2\g ) = \ln (2\ala {5})\approx 12,2\)</span>.
+</p><p>Pour le proton de <span class="m">\({1\,\mathrm{TeV}}\)</span>, étant donnée la masse <span class="m">\(m_pc^2={938\,\mathrm{MeV}}\approx {1\,\mathrm{GeV}}\)</span>, le facteur <span class="m">\(\g \)</span> est <span class="m">\(\g \approx 10^3\)</span> et donc <span class="m">\(\b = 1-1/(2\g ^2) = 1-1/(2\ala {6}) = 1 - 5\ala {-7}\)</span> et <span class="m">\(\eta =\ln (2\g ) = \ln (2\ala {3})\approx 7,6\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66007r4"></a>
+<a id="x31-66008x4"></a>
+<p><span class="boite-num">Problème 5.4</span> Absorption d’un photon par un noyau
+</p>
+</div>
+<p>Un photon d’énergie <span class="m">\(\epsilon \)</span> est incident sur un noyau atomique de masse <span class="m">\(m\)</span>, au repos dans le référentiel <span class="m">\(S\)</span> du
+laboratoire.
+</p><p><span class="partie">A</span> Quelle est la vitesse <span class="m">\(V\)</span> par rapport à <span class="m">\(S\)</span> du référentiel du centre d’impulsion de ce système?
+</p><p><span class="partie">B</span> Quelle est l’énergie interne de ce système? Quelle est l’énergie disponible pour porter le noyau à un état de plus
+haute énergie, en supposant que le photon est complètement absorbé par le noyau?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Dans le référentiel <span class="m">\(S\)</span>, l’énergie totale du système est <span class="m">\(E = \epsilon + mc^2\)</span> et l’impulsion totale est <span class="m">\(P=\epsilon /c\)</span>. L’impulsion totale dans un
+référentiel se déplaçant à une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span> est <span class="m">\(P' = \g (P- EV/c^2)\)</span>. Pour que <span class="m">\(P'\)</span> soit nul, il faut que <span class="m">\(V=Pc^2/E\)</span>, ou, après substitution,
+</p><div class="equation">\[ V = {\epsilon c\over \epsilon + mc^2} \]</div>
+<p><span class="partie">B</span> L’énergie interne de ce système est son énergie dans le référentiel du centre d’impulsion. Pour la calculer, il
+suffit d’utiliser la transformation de Lorentz <span class="m">\(E' = \g (E- PV)\)</span>, où <span class="m">\(V=Pc^2/E\)</span>. On peut aussi raisonner à partir de la transformation inverse : <span class="m">\(E = \g (E'+ P'V)\)</span>
+où <span class="m">\(P'=0\)</span> (puisque <span class="m">\(S'\)</span> est le référentiel du centre d’impulsion) et donc <span class="m">\(E'=E/\g \)</span> (le résultat est le même). Avec la valeur de <span class="m">\(V\)</span> trouvée
+plus haut, on obtient <span class="m">\(E' = mc^2\sqrt {1 + 2\epsilon /mc^2}\)</span>. En fait, l’énergie disponible pour exciter le noyau à un niveau d’énergie plus élevé est
+<span class="m">\(E'-mc^2\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66009r5"></a>
+<a id="x31-66010x5"></a>
+<p><span class="boite-num">Problème 5.5</span> Création d’une paire électron-positron
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez qu’un rayon gamma (un photon de haute énergie) ne peut pas spontanément se transformer en une
+paire composée d’un électron et d’un positron (ce dernier étant l’antiparticule de l’électron, avec exactement la
+même masse). Autrement dit, démontrez que dans le processus </p><div class="equation">\[ \gamma \ce {-&gt; e^+ + e^-} \]</div>
+<p>la quantité de mouvement et l’énergie ne peuvent pas être simultanément conservées.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> Ceci étant, comment expliquer alors que la création de paires à partir de rayons gamma ait été observée dès
+1933 par l’équipe Joliot-Curie?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On peut toujours se déplacer dans le référentiel du centre d’impulsion de la paire électron-positron. Dans ce
+référentiel, si la quantité de mouvement est conservée, le rayon gamma initial devrait donc avoir une quantité de
+mouvement nulle, ce qui est impossible.
+</p><p><span class="partie">B</span> Le processus est possible si une autre particule (un noyau par exemple) intervient dans le problème pour
+absorber (ou fournir) la quantité de mouvement manquante. Concrètement, les particules de la paire peuvent
+interagir avec ce noyau via la force électrique et échanger de la quantité de mouvement avec lui. Cette interaction
+permet alors de conserver à la fois l’énergie et la quantité de mouvement.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66011r6"></a>
+<a id="x31-66012x6"></a>
+<p><span class="boite-num">Problème 5.6</span> Annihilation électron-positron
+</p>
+</div>
+<p>Un positron d’énergie <span class="m">\(E\)</span> entre en collision avec un électron au repos, s’annihile avec lui, ce qui produit
+deux photons. Si les deux photons sont émis le long de l’axe d’arrivée du positron, quelles sont leurs
+énergies?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Les deux photons vont nécessairement dans des directions opposées. En effet, du point de vue du référentiel du
+centre d’impulsion, les deux photons auraient des quantités de mouvement égales en grandeur et opposées en
+direction (directions <span class="m">\(\pm \xh \)</span>). Si on passe de ce référentiel vers le référentiel du laboratoire, on ne peut pas changer le
+sens des photons car ils vont déjà à la vitesse de la lumière.
+</p><p>Appelons <span class="m">\(E_1\)</span> et <span class="m">\(E_2\)</span> les énergies des photons qui vont respectivement dans les directions <span class="m">\(\pm \xh \)</span>. La conservation de l’énergie
+impose la condition suivante (dans le référentiel du laboratoire) : </p><div class="equation">\begin{equation*} E_1+E_2 = E + mc^2 \end{equation*}</div>
+<p>La conservation de la quantité de mouvement impose plutôt la condition suivante (notez le signe du deuxième
+terme) : </p><div class="equation">\begin{equation*} \frac {E_1}c - \frac {E_2}c = \sqrt {E^2/c^2-m^2c^2} = \frac 1c \sqrt {E^2-m^2c^4} \end{equation*}</div>
+<p>car la quantité de mouvement du positron incident est reliée à son énergie par <span class="m">\(p^2 + m^2c^2 = E^2/c^2\)</span>. Donc </p><div class="equation">\begin{equation*} E_1 - E_2 = \sqrt {E^2-m^2c^4} \end{equation*}</div>
+<p>En combinant (addition et soustraction) ces deux lois de conservation, on trouve immédiatement
+</p><div class="equation">\begin{equation*} E_1 = \frac 12\left ( mc^2 + E + \sqrt {E^2-m^2c^4} \right ) \qquad \qquad E_2 = \frac 12\left ( mc^2 + E - \sqrt {E^2-m^2c^4} \right ) \end{equation*}</div>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66013r7"></a>
+<a id="x31-66014x7"></a>
+<p><span class="boite-num">Problème 5.7</span> Collision photon-proton
+</p>
+</div>
+<p>Un photon d’énergie <span class="m">\(\eps \)</span> entre en collision avec un proton au repos et est rétrodiffusé. Après la collision, le
+proton a une énergie cinétique de <span class="m">\({2\,\mathrm{MeV}}\)</span>. Quelle était l’énergie <span class="m">\(\eps \)</span> du photon incident? La masse du proton est
+<span class="m">\(m_p={938\,\mathrm{MeV/c^2}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(E=mc^2+T\)</span> l’énergie totale du proton après la collision et <span class="m">\(T\)</span> son énergie cinétique. Soit <span class="m">\(\eps '\)</span> l’énergie du photon rétrodiffusé.
+La conservation de l’énergie et de la quantité de mouvement entraine les contraintes suivantes (on a multiplié par <span class="m">\(c\)</span>
+les quantités de mouvement) : </p><div class="equation">\begin{align*} \eps + mc^2 = \eps ' + E \\ \eps = -\eps ' +\sqrt {E^2-m^2c^4} \end{align*}</div>
+<p>En additionnant ces deux équations, on trouve </p><div class="equation">\begin{equation*} 2\eps + mc^2 = E + \sqrt {E^2-m^2c^4} \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} \eps = \frac 12\left (E + \sqrt {E^2-m^2c^4} -mc^2\right )~~. \end{equation*}</div>
+<p>Il reste à substituer les valeurs numériques : <span class="m">\(E={940\,\mathrm{MeV}}\)</span> et <span class="m">\(mc^2={938\,\mathrm{MeV}}\)</span> et on trouve <span class="m">\(\eps ={31{,}6\,\mathrm{MeV}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66015r8"></a>
+<a id="x31-66016x8"></a>
+<p><span class="boite-num">Problème 5.8</span> Expérience de Cockcroft et Walton
+</p>
+</div>
+<p>En 1932, Cockcroft et Walton ont pour la première fois confirmé expérimentalement l’équivalence masse-énergie
+(<span class="m">\(E=mc^2\)</span>) à l’aide de la réaction nucléaire suivante : </p><div class="equation">\[ \ce {p + ^7Li -&gt; ^4He + ^4He} ~~.\]</div>
+<p>Les protons (p) étaient accélérés à l’aide du nouvel accélérateur électrostatique conçu par les auteurs (voir Section
+<a href="instruments-E.html#generateur-cockcroftwalton">13.E.2</a>), à une énergie cinétique située entre \(150\) \(\mathrm {keV}\) et \(400\) \(\mathrm {keV}\). Cette réaction libère une énergie cinétique de \(17\mathord {,}2\) \(\mathrm {MeV}\)
+supplémentaire et donc comporte un déficit de masse correspondant. En supposant une énergie cinétique
+initiale de \(400\) \(\mathrm {keV}\) pour le proton et une cible de <span class="m">\(\ce {^7Li}\)</span> au repos, et en supposant que l’une des particules <span class="m">\(\alpha \)</span> (<span class="m">\(=\ce {^4He}\)</span>) est
+émise vers l’avant et l’autre vers l’arrière, calculez les énergies cinétiques des deux particules <span class="m">\(\alpha \)</span>, en
+<span class="m">\({\mathrm{keV}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Notons <span class="m">\(E\)</span> l’énergie totale (cinétique et de masse) du proton incident, <span class="m">\(pc=\sqrt {E^2-m_p^2c^4}\)</span> sa quantité de mouvement, et choisissons
+                                                                                         
+                                                                                         
+l’axe des <span class="m">\(x\)</span> le long de sa trajectoire. Le noyau <span class="m">\(\ce {^7Li}\)</span> étant au repos, les quadrivecteurs impulsion en jeu sont
+</p><div class="equation">\[ \pq _p = (E/c,\,p\xh ) \Quad \pq _{Li} = (Mc,\,0)~. \]</div>
+<p><strong>Masse invariante du système. </strong>La quantité de mouvement totale (initiale, donc aussi finale) est <span class="m">\(pc\)</span>, et l’énergie
+totale est <span class="m">\(E+Mc^2\)</span>. L’énergie interne <span class="m">\(E'\)</span> du système – son énergie totale telle que mesurée dans le référentiel du centre
+d’impulsion – est un invariant : </p><div class="equation">\[ E'^2 = (E+Mc^2)^2 - p^2c^2 = E^2+2EMc^2+M^2c^4-p^2c^2~. \]</div>
+<p>Comme <span class="m">\(p^2c^2=E^2-m_p^2c^4\)</span>, on trouve </p><div class="equation">\[ \boxEq {E' = \sqrt {m_p^2c^4+M^2c^4+2EMc^2}}~. \]</div>
+<p><strong>Désintégration dans le référentiel du centre d’impulsion. </strong>Dans ce référentiel, la quantité de
+mouvement totale est nulle : les deux particules <span class="m">\(\alpha \)</span>, de masses égales, se partagent donc également
+l’énergie disponible (<span class="m">\(E'/2\)</span> chacune) et sont émises dos-à-dos, avec une quantité de mouvement de grandeur
+</p><div class="equation">\[ p^*c = \sqrt {(E'/2)^2-m_\alpha ^2c^4} = \hf \sqrt {E'^2-4m_\alpha ^2c^4}~. \]</div>
+<p><strong>Retour au référentiel du laboratoire. </strong>Le référentiel du centre d’impulsion se déplace par rapport au
+laboratoire à une vitesse <span class="m">\(\b _V c\)</span> le long de l’axe des <span class="m">\(x\)</span>, avec </p><div class="equation">\[ \b _V = \frac {pc}{E+Mc^2} \Quad \g _V = \frac {E+Mc^2}{E'}~. \]</div>
+<p>L’énoncé précise que l’une des particules <span class="m">\(\alpha \)</span> est émise vers l’avant et l’autre vers l’arrière : leur émission dans le
+référentiel du centre d’impulsion se fait donc exactement le long de l’axe du mouvement (<span class="m">\(\t ^*=0\)</span> ou <span class="m">\(\pi \)</span>), et la
+transformation de Lorentz de l’énergie donne immédiatement </p><div class="equation">\[ E_{\alpha ,1,2} = \g _V\left (\frac {E'}2 \pm \b _V p^*c\right )~, \]</div>
+<p>où l’indice 1 (signe <span class="m">\(+\)</span>) désigne la particule émise vers l’avant et l’indice 2 (signe <span class="m">\(-\)</span>) celle émise vers l’arrière. En
+substituant <span class="m">\(\g _V\)</span> et <span class="m">\(\b _V\)</span> : </p><div class="equation">\[ \boxEq {E_{\alpha ,1,2} = \frac {E+Mc^2}2 \pm \frac {(pc)(p^*c)}{E'}}~, \]</div>
+<p>avec <span class="m">\(pc\)</span>, <span class="m">\(E'\)</span> et <span class="m">\(p^*c\)</span> donnés ci-dessus. Les énergies cinétiques correspondantes sont <span class="m">\(T_{\alpha ,i}=E_{\alpha ,i}-m_\alpha c^2\)</span>. On vérifie que <span class="m">\(E_{\alpha ,1}+E_{\alpha ,2}=E+Mc^2\)</span>, comme il se
+doit.
+</p><p><strong>Application numérique. </strong>Avec <span class="m">\(T_p={400\,\mathrm{keV}}\)</span> et <span class="m">\(m_pc^2={938{,}27\,\mathrm{MeV}}\)</span>, on a <span class="m">\(E=m_pc^2+T_p={938{,}67\,\mathrm{MeV}}\)</span> et <span class="m">\(pc={27{,}40\,\mathrm{MeV}}\)</span>. Le défaut de masse de la réaction correspond à l’énergie <span class="m">\(Q=(m_p+M-2m_\alpha )c^2={17{,}2\,\mathrm{MeV}}\)</span> donnée en
+énoncé; avec la masse standard du noyau <span class="m">\(\ce {^4He}\)</span>, <span class="m">\(m_\alpha c^2\approx {3727{,}4\,\mathrm{MeV}}\)</span>, ceci fixe <span class="m">\(Mc^2=2m_\alpha c^2+Q-m_pc^2\approx {6533{,}7\,\mathrm{MeV}}\)</span>. On calcule alors </p><div class="equation">\[ E' \approx {7472{,}3\,\mathrm{MeV}} \Quad p^*c\approx {255{,}9\,\mathrm{MeV}}~, \]</div>
+<p>d’où <span class="m">\(E_{\alpha ,1}\approx {3737{,}1\,\mathrm{MeV}}\)</span> et <span class="m">\(E_{\alpha ,2}\approx {3735{,}2\,\mathrm{MeV}}\)</span>, c’est-à-dire </p><div class="equation">\[ \boxEq {T_{\alpha ,1}\approx {9740\,\mathrm{keV}}~~(\text {vers l'avant}) \Quad T_{\alpha ,2}\approx {7860\,\mathrm{keV}}~~(\text {vers l'arrière})}~. \]</div>
+<p>On vérifie que <span class="m">\(T_{\alpha ,1}+T_{\alpha ,2}\approx {17{,}60\,\mathrm{MeV}}=T_p+Q\)</span>, comme il se doit.
+</p><p>Notons que <span class="m">\(T_p\)</span> et <span class="m">\(Q\)</span> sont tous deux très petits devant les énergies de masse en jeu (<span class="m">\(\sim {1\,\mathrm{GeV}}\)</span> pour le proton, <span class="m">\(\sim {4\,\mathrm{GeV}}\)</span> pour
+chaque <span class="m">\(\alpha \)</span>); un traitement non relativiste (conservation newtonienne de l’énergie cinétique et de la
+quantité de mouvement) donnerait un résultat pratiquement identique, à mieux que <span class="m">\({2\,\mathrm{keV}}\)</span> près. C’est donc
+essentiellement l’équivalence <span class="m">\(E=mc^2\)</span>, et non un effet cinématique relativiste, qui explique l’origine des \(17\mathord {,}2\) \(\mathrm {MeV}\)
+libérés.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66017r9"></a>
+<a id="x31-66018x9"></a>
+<p><span class="boite-num">Problème 5.9</span> Désintégration d’un pion en deux photons
+</p>
+</div>
+<p>La particule <span class="m">\(\pi _0\)</span> (pion neutre) peut se désintégrer en deux photons, qui partent dans des directions opposées et se
+partagent toute l’énergie de la particule (y compris son énergie de masse <span class="m">\(mc^2\)</span>). Supposons que les deux photons en
+question sont détectés le long de l’axe des <span class="m">\(x\)</span>, l’un vers l’avant et l’autre vers l’arrière. Supposons de plus que
+                                                                                         
+                                                                                         
+l’énergie du photon détecté vers l’avant est exactement deux fois plus grande que celle du photon détecté vers
+l’arrière. Quelle était alors la vitesse <span class="m">\(v\)</span> du pion qui s’est désintégré?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(E\)</span> l’énergie du photon émis vers l’arrière. Celle du photon émis vers l’avant est donc <span class="m">\(2E\)</span> et l’énergie totale est <span class="m">\(3E\)</span>. Si <span class="m">\(v\)</span>
+est la vitesse du pion avant désintégration, on peut donc écrire </p><div class="equation">\[ 3E = {mc^2\over \sqrt {1-v^2/c^2}} \]</div>
+<p>La quantité de mouvement du photon d’énergie <span class="m">\(E\)</span> est <span class="m">\(-E/c\)</span>, celle de l’autre photon est <span class="m">\(2E/c\)</span>, donc la quantité de mouvement
+totale est <span class="m">\(E/c\)</span>, qui est aussi la quantité de mouvement initiale du pion, soit </p><div class="equation">\[ {E\over c} = {mv\over \sqrt {1-v^2/c^2}} \mtext {ou encore} E = {mvc\over \sqrt {1-v^2/c^2}} \]</div>
+<p>En prenant le rapport de ces deux équations, on trouve </p><div class="equation">\[ {v\over c} = \ffrac 13 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66019r10"></a>
+<a id="x31-66020x10"></a>
+<p><span class="boite-num">Problème 5.10</span> Course entre un rayon cosmique et un photon
+</p>
+</div>
+<p>Un proton ultra-relativiste a une énergie de <span class="m">\({1\times 10^{20}\,\mathrm{eV}}\)</span>. S’il fait la course avec un photon, combien d’années sont nécessaires
+pour que le photon prenne une avance de <span class="m">\({1\,\mathrm{cm}}\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le proton a une masse <span class="m">\(m={938\,\mathrm{MeV}}/c^2\)</span>. Son facteur <span class="m">\(\g \)</span> est donc </p><div class="equation">\[ \g = \frac Em = \frac {10^{14}}{938} \]</div>
+<p>Dans ce cas <span class="m">\(\b \)</span> est si proche de 1 qu’on peut écrire </p><div class="equation">\[ \g ^2 = \frac 1{1-\b ^2} = \frac 1{(1-\b )(1+\b )} \approx \frac 1{2(1-\b )} \]</div>
+<p>et donc </p><div class="equation">\[ 1-\b = \frac 1{2\g ^2} \]</div>
+<p>Si <span class="m">\(v\)</span> est la vitesse du proton et <span class="m">\(\ell \)</span> est l’avance désirée (<span class="m">\({1\,\mathrm{cm}}\)</span>), alors le temps nécessaire <span class="m">\(t\)</span> pour prendre cette avance est
+</p><div class="equation">\[ t = \frac \ell {c-v} = \frac \ell c\frac 1{1-\b } = \frac {\ell 2\g ^2}{c} = \frac {{1\,\mathrm{cm}}}{{3\times 10^{10}\,\mathrm{cm/s}}}2\pfrac {10^{14}}{938}^2 = {24\,000\,\mathrm{ans}} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66021r11"></a>
+<a id="x31-66022x11"></a>
+<p><span class="boite-num">Problème 5.11</span> Effet Doppler dans une direction quelconque
+</p>
+</div>
+<p>Une onde lumineuse (ou un photon, si vous préférez) se propage dans la direction <span class="m">\(\nv \)</span> (un vecteur normé) à une
+fréquence <span class="m">\(f\)</span> dans un référentiel <span class="m">\(S\)</span>. Dans un référentiel <span class="m">\(S'\)</span>, qui se déplace à une vitesse <span class="m">\(\Vv \)</span> par rapport à <span class="m">\(S\)</span>, cette même onde
+                                                                                         
+                                                                                         
+possède une fréquence <span class="m">\(f'\)</span>.
+</p><p><span class="partie">A</span> Montrez que </p><div class="equation"><a id="x31-66023r39"></a>\begin{equation} f = \frac 1\g \frac {f'}{1-\nv \cdot \Vv /c} \tag{5.39}\end{equation}</div>
+
+<p>Indice : considérez la transformation de Lorentz de l’énergie-impulsion d’un photon, ainsi que la relation entre
+son énergie et sa quantité de mouvement.
+</p><p><span class="partie">B</span> Ce résultat est-il compatible avec la formule (<a href="Lorentz-E.html#eq-eq-Doppler3">3.52</a>)? Expliquez dans la même veine le cas <span class="m">\(\Vv \cdot \nv =0\)</span> (on parle d’<em>effet
+Doppler transverse</em>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Soit <span class="m">\(E\)</span> et <span class="m">\(\pv \)</span> l’énergie et la quantité de mouvement du photon dans <span class="m">\(S\)</span>. On sait que <span class="m">\(E = |\pv |c\)</span> (la masse du photon est nulle).
+Comme <span class="m">\((E/c,\pv )\)</span> est un 4-vecteur, l’énergie <span class="m">\(E'\)</span> dans <span class="m">\(S'\)</span> est </p><div class="equation">\begin{equation*} \frac {E'}c = \g \left ( \frac Ec - \beta p_x \right ) \end{equation*}</div>
+<p>Mais <span class="m">\(c\beta p_x = |\Vv ||\pv |\cos \t = \Vv \cdot \nv E/c\)</span>, où <span class="m">\(\t \)</span> est l’angle entre la direction <span class="m">\(\nv \)</span> du photon et l’axe des <span class="m">\(x\)</span>, soit l’axe de la vitesse <span class="m">\(\Vv \)</span>. On peut donc écrire
+</p><div class="equation">\begin{equation*} E' = E\g \left ( 1 - \Vv \cdot \nv /c \right ) \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} E = \frac 1\g \frac {E'}{1-\nv \cdot \Vv /c} \end{equation*}</div>
+<p>La même relation vaut pour la fréquence <span class="m">\(f=E/h\)</span>, <span class="m">\(h\)</span> étant la constante de Planck.
+</p><p><span class="partie">B</span> Dans le cas où <span class="m">\(\Vv \)</span> est parallèle à <span class="m">\(\nv \)</span>, on retrouve le résultat des notes sur l’effet Doppler : </p><div class="equation">\begin{equation*} f = \frac 1\g \frac {f'}{1-\nv \cdot \Vv /c} = \sqrt {1-V^2/c^2} \frac {f'}{1-V/c} = f'\sqrt {\frac {1+V/c}{1-V/c}} \end{equation*}</div>
+<p>Dans le cas <span class="m">\(\Vv \cdot \nv =0\)</span>, on trouve simplement </p><div class="equation">\begin{equation*} f = \frac 1\g f' \mtext {ou encore} T = \g T' \end{equation*}</div>
+<p>cette dernière égalité étant exprimée en fonction de la période <span class="m">\(T\)</span>. C’est simplement la relation de dilatation du
+temps entre une source en mouvement (référentiel <span class="m">\(S'\)</span>) et l’observateur (référentiel <span class="m">\(S\)</span>). Dans ce cas, il n’y a pas d’effet
+cinématique entre l’observateur et les fronts d’onde successifs, qui se déplacent perpendiculairement à
+l’observateur, mais il reste l’effet de dilatation du temps.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66024r12"></a>
+<a id="x31-66025x12"></a>
+<p><span class="boite-num">Problème 5.12</span> Désintégration du pion en muon
+</p>
+</div>
+<p>Un méson <span class="m">\(\pi \)</span> au repos (masse <span class="m">\(m_\pi = {139\,\mathrm{MeV}}/c^2\)</span>) se désintègre en un muon (masse <span class="m">\(m_\mu ={105\,\mathrm{MeV}}/c^2\)</span>) et un neutrino (masse <span class="m">\(m_\nu =0\)</span>). Quelle est la vitesse du
+muon (en fonction de <span class="m">\(c\)</span>)? Indice : appliquez les lois de conservation de l’énergie et de la quantité de mouvement. La
+vitesse d’une particule s’exprime facilement en fonction de sa quantité de mouvement et de son
+énergie.
+</p>
+<details class="solution"><summary>Solution</summary>
+                                                                                         
+                                                                                         
+<p>On applique la loi de conservation de l’énergie et de la composante en <span class="m">\(x\)</span> de la quantité de mouvement :
+</p><div class="equation">\[ m_\pi c^2 = E_\mu + E_\nu \mtext {et} 0 = p_\mu + p_\nu \]</div>
+<p>D’ailleurs, on sait que </p><div class="equation">\[ E_\nu = |p_\nu |c \Quad E_\mu = \sqrt {p_\mu ^2c^2 + m_\mu ^2c^4} \]</div>
+<p>On peut donc éliminer <span class="m">\(p_\nu \)</span>, soit le remplacer par <span class="m">\(-p_\mu \)</span>. Il reste donc </p><div class="equation">\[ m_\pi c^2 = c p_\mu + E_\mu = E_\mu + \sqrt {E_\mu ^2 - m_\mu ^2c^4} \]</div>
+<p>ou encore </p><div class="equation">\[ (m_\pi c^2 - E_\mu )^2 = E_\mu ^2 - m_\mu ^2c^4 \implies m^2_\pi c^4 - 2m_\pi c^2 E_\mu = -m_\mu ^2 c^4 \]</div>
+<p>donc, en isolant <span class="m">\(E_\mu \)</span>, </p><div class="equation">\[ E_\mu = \frac {m_\pi ^2 + m_\mu ^2}{2m_\pi }c^2 \]</div>
+<p>La vitesse <span class="m">\(\b \)</span> est égale au rapport <span class="m">\(p_\mu c/E_\mu \)</span>, mais </p><div class="equation">\[ p_\mu ^2 c^2 = E_\mu ^2 - m_\mu ^2 c^4 = \left (\frac {m_\pi ^2 + m_\mu ^2}{2m_\pi }\right )^2c^4 - m_\mu ^2 c^4 = \frac {(m_\pi -m_\mu )^2(m_\pi +m_\mu )^2}{(2m_\pi )^2}c^4 \]</div>
+<p>et donc </p><div class="equation">\[ p_\mu c = \frac {(m_\pi -m_\mu )(m_\pi +m_\mu )}{(2m_\pi )}c^2 \]</div>
+<p>Enfin, </p><div class="equation">\[ \b = \frac {p_\mu c}{E_\mu } = \frac {m_\pi ^2 - m_\mu ^2}{m_\pi ^2 + m_\mu ^2} = \frac {139^2-105^2}{139^2+105^2} = 0,273 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66026r13"></a>
+<a id="x31-66027x13"></a>
+<p><span class="boite-num">Problème 5.13</span> Cône d’émission des muons
+</p>
+</div>
+<p>Dans le repère du pion, les muons issus de sa désintégration se répartissent également dans toutes les directions
+de l’espace (donc de manière isotrope), avec une vitesse <span class="m">\(v=0,273c\)</span>. Si, au contraire, le pion est en mouvement, avec une
+énergie <span class="m">\(E\)</span>, les muons seront concentrés dans un cône dirigé vers l’avant. Calculez l’angle <span class="m">\(\t \)</span> du cône au sein duquel la
+moitié des muons sont émis, en fonction de <span class="m">\(E\)</span>. Que vaut cet angle (en degrés) si <span class="m">\(E={1\,\mathrm{GeV}}\)</span>? La masse du pion chargé <span class="m">\(\pi ^+\)</span> est de
+<span class="m">\({139\,\mathrm{MeV}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\b _\mu =0,273\)</span> la vitesse (par rapport à <span class="m">\(c\)</span>) du muon dans le référentiel du pion. Considérons un muon émis dans la direction <span class="m">\(y\)</span>
+dans le référentiel <span class="m">\(S'\)</span> du pion. Dans ce référentiel, la moitié des muons seront émis à droite de cette direction et
+l’autre moitié à gauche. Dans le référentiel du laboratoire, ce muon sera approximativement sur le cône (voir la
+remarque à la fin). Il faut donc trouver l’angle que fait ce muon avec l’axe des <span class="m">\(x\)</span> dans le référentiel du laboratoire, et
+</p><div class="equation">\[ \tan \t = \frac {p_y}{p_x} \]</div>
+<p>où <span class="m">\(p_x\)</span> et <span class="m">\(p_y\)</span> sont les composantes en <span class="m">\(x\)</span> et <span class="m">\(y\)</span> de la quantité de mouvement du muon. Si <span class="m">\(\g \)</span> et <span class="m">\(\b \)</span> sont les paramètres de la
+transformation de Lorentz qui nous font passer d’un référentiel à l’autre, alors </p><div class="equation">\[ p_y' = p_y \mtext {et} p_x = \g (p_x' + \b E_\mu '/c) \implies \tan \t = \frac c{\g \b }\frac {p_y'}{E_\mu '} \]</div>
+<p>car <span class="m">\(p_x'=0\)</span> dans <span class="m">\(S'\)</span>; <span class="m">\(E_\mu '\)</span> est l’énergie du muon dans <span class="m">\(S'\)</span>. Or <span class="m">\(cp'_y/E_\mu ' = \b _\mu = 0,273\)</span>. D’autre part, </p><div class="equation">\[ \b = \sqrt {1-1/\g ^2} \implies \g \b = \sqrt {\g ^2-1} \]</div>
+<p>Il reste donc </p><div class="equation">\[ \tan \t = \b _\mu \frac 1{\sqrt {\g ^2-1}} \]</div>
+<p>Comme <span class="m">\(\g = E/m_\pi c^2\)</span> (<span class="m">\(E\)</span> est l’énergie du pion), alors </p><div class="equation">\[ \tan \t = \b _\mu \frac 1{\sqrt {(E/m_\pi c^2)^2-1}} \]</div>
+<p>la valeur numérique de <span class="m">\(\g \)</span> est de <span class="m">\({1000\,\mathrm{MeV}}/{139\,\mathrm{MeV}}\)</span> et l’application numérique donne </p><div class="equation">\[ \tan \t = \frac {0,273}{\sqrt {(1000/139)^2-1}} \implies \t = 2,2^\circ ~~, \]</div>
+<p>donc un cône très étroit.
+                                                                                         
+                                                                                         
+</p><p><strong>Remarque </strong>: Ce raisonnement n’est qu’approximatif. Comme la vitesse du pion (<span class="m">\(\b \approx 0,99\)</span>) est plus grande que celle du
+muon dans <span class="m">\(S'\)</span> (<span class="m">\(\b _\mu =0,273\)</span>), même les muons émis vers l’arrière dans <span class="m">\(S'\)</span> se dirigent vers l’avant dans le laboratoire, et l’angle <span class="m">\(\t \)</span>
+n’est pas une fonction monotone de l’angle d’émission <span class="m">\(\t '\)</span> dans <span class="m">\(S'\)</span> : il atteint un maximum de <span class="m">\(2,28^\circ \)</span> pour <span class="m">\(\t '\)</span> légèrement
+supérieur à <span class="m">\(90^\circ \)</span>, puis retombe vers zéro quand <span class="m">\(\t '\to 180^\circ \)</span>. Une partie des muons émis vers l’arrière dans <span class="m">\(S'\)</span> se retrouvent donc à
+l’intérieur du cône de <span class="m">\(2,2^\circ \)</span>, qui contient en fait environ 74% des muons. Un calcul numérique (émission
+isotrope dans <span class="m">\(S'\)</span>) montre que l’angle du cône contenant exactement la moitié des muons est d’environ
+<span class="m">\(1,9^\circ \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66028r14"></a>
+<a id="x31-66029x14"></a>
+<p><span class="boite-num">Problème 5.14</span> Distribution angulaire des photons du pion neutre
+</p>
+</div>
+<p>Le pion neutre <span class="m">\(\pi ^0\)</span> est une particule instable de masse <span class="m">\(m={135\,\mathrm{MeV}}/c^2\)</span> qui se désintègre en émettant deux photons. Dans le
+référentiel du pion, les deux photons ont la même énergie et sont émis dans des directions opposées, de manière
+équiprobable dans toutes les directions, c’est-à-dire isotrope. Ce ne sera pas le cas dans un référentiel dans lequel
+le pion se déplace. Supposons donc que le pion possède une énergie <span class="m">\(E\)</span> dans le référentiel <span class="m">\(S\)</span> et qu’il
+se déplace dans la direction <span class="m">\(z\)</span>. Soit <span class="m">\(\t \)</span> l’angle que fait une direction donnée avec l’axe des <span class="m">\(z\)</span>, comme en
+coordonnées sphériques. L’objectif de ce problème est de calculer la probabilité d’émission d’un photon en
+fonction de <span class="m">\(\t \)</span>. Nous allons pour cela utiliser les relations suivantes, issues de problèmes précédents :
+</p><div class="equation">\begin{equation*} \om = \frac {\om _0}{1-\betav \cdot \nv }\frac 1\g \Quad \cos \t = \frac {\cos \t _0 + \b }{1+\b \cos \t _0} \end{equation*}</div>
+<p>La première de ces relations est la formule de l’effet Doppler dans une direction quelconque (prob. <a href="#x31-66022x11">5.11</a>) : <span class="m">\(\om _0\)</span> est
+l’énergie (ou la fréquence, selon votre préférence) d’un photon dans un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(c\betav \)</span> par
+rapport au référentiel <span class="m">\(S\)</span>, <span class="m">\(\nv \)</span> est la direction du photon dans <span class="m">\(S\)</span> et <span class="m">\(\g =(1-\b ^2)^{-1/2}\)</span>. La deuxième de ces équations relie l’angle <span class="m">\(\t \)</span> dans <span class="m">\(S\)</span> à
+l’angle correspondant <span class="m">\(\t _0\)</span> dans <span class="m">\(S'\)</span> (prob. <a href="Lorentz-F.html#x21-45016x13">3.13</a>).
+</p><p><span class="partie">A</span> Démontrez que la probabilité d’émission d’un photon entre un angle <span class="m">\(\t \)</span> et <span class="m">\(\t + \dr \t \)</span> est </p><div class="equation"><a id="x31-66030r40"></a>\begin{equation} P(\t )\dr \t = \frac 1{2\g ^2}\frac {\sin \t \dr \t }{(1-\b \cos \t )^2} \tag{5.40}\end{equation}</div>
+
+<p>et faites un schéma (ou un graphique) du coefficient de <span class="m">\(\sin \t \dr \t \)</span> en fonction de <span class="m">\(\t \)</span>, en coordonnées polaires si possible (si
+vous faites un graphique, supposez que <span class="m">\(\beta =0,8\)</span>).
+</p><p><span class="partie">B</span> Vérifiez que la probabilité est bien normalisée, c’est-à-dire que </p><div class="equation">\begin{equation*} \int _0^\pi \dr \t P(\t ) = 1 \end{equation*}</div>
+<p><span class="partie">C</span> L’énergie des photons ne sera pas distribuée de la même manière que le nombre de photons, car les photons
+dirigés vers l’avant auront une énergie plus élevée que ceux dirigés vers l’arrière. Montrez que l’énergie émise
+entre un angle <span class="m">\(\t \)</span> et <span class="m">\(\t + \dr \t \)</span>, par désintégration, est en moyenne </p><div class="equation"><a id="x31-66031r41"></a>\begin{equation} S(\t )\dr \t = -\frac {\om _0}{\g ^3}\frac {\dr \cos \t }{(1-\b \cos \t )^3} \tag{5.41}\end{equation}</div>
+
+<p><span class="partie">D</span> Calculez l’énergie totale émise par désintégration en intégrant sur les angles. La réponse est-elle raisonnable?
+Justifiez.
+</p>
+<details class="solution"><summary>Solution</summary>
+                                                                                         
+                                                                                         
+<p><span class="partie">A</span> Nous allons travailler avec la différentielle de <span class="m">\(\dr \cos \t \)</span> au lieu de <span class="m">\(\dr \t \)</span> car c’est <span class="m">\(\dr \cos \t \)</span> qui intervient dans l’expression de l’angle
+solide en coordonnées sphériques : <span class="m">\(\dr \Om = -\dr \cos \t \;\dr \p \)</span>. Dans ce problème rien ne dépend de l’angle azimutal <span class="m">\(\p \)</span>. On doit relier la
+différentielle <span class="m">\(\dr \cos \t \)</span> à <span class="m">\(\dr \cos \t _0\)</span>, d’après la formule donnée en énoncé : </p><div class="equation">\begin{equation*} \cos \t = \frac {\cos \t _0 + \b }{1+\b \cos \t _0}~~. \end{equation*}</div>
+<p>Il est souhaitable d’inverser cette formule, c’est-à-dire d’exprimer plutôt <span class="m">\(\cos \t _0\)</span> en fonction de <span class="m">\(\cos \t \)</span>. On peut bien sûr
+l’inverser avec un peu d’algèbre, mais le plus simple est de se rendre compte qu’elle fonctionne tout aussi bien
+dans l’autre sens si on change le signe de la vitesse : </p><div class="equation">\begin{equation*} \cos \t _0 = \frac {\cos \t - \b }{1-\b \cos \t }~~. \end{equation*}</div>
+<p>Calculons ensuite la différentielle : </p><div class="equation">\begin{align*} \dr \cos \t _0 &amp;= \frac {\dr \cos \t }{1-\b \cos \t } - \frac {\b -\cos \t }{(1-\b \cos \t )^2}\b \dr \cos \t \\ &amp;= \frac {\dr \cos \t }{1-\b \cos \t }\left \{ 1 - \b \frac {\b -\cos \t }{1-\b \cos \t } \right \} \\ &amp;= \frac 1{\g ^2} \frac {\dr \cos \t }{(1-\b \cos \t )^2} \end{align*}</div>
+<p>Or la probabilité d’émission de photons dans <span class="m">\(S'\)</span> par unité d’angle solide est uniforme (indépendante des angles).
+Comme l’élément d’angle solide est <span class="m">\(\dr \Om = -\dr \cos \t \;\dr \p \)</span> et que la probabilité par unité d’angle solide doit être <span class="m">\(1/4\pi \)</span> (l’angle solide total
+étant de <span class="m">\(4\pi \)</span>), on trouve, en intégrant sur l’angle azimutal de 0 à <span class="m">\(2\pi \)</span>, </p><div class="equation">\begin{equation*} P'(\t _0)\dr \t _0 = -\frac 1{4\pi }2\pi \dr \cos \t _0 = -\frac 12 \dr \cos \t _0 \end{equation*}</div>
+<p>On trouve bien 1 en intégrant cette dernière expression de <span class="m">\(\t _0=0\)</span> à <span class="m">\(\t _0=\pi \)</span>, c’est-à-dire en intégrant <span class="m">\(\cos \t _0\)</span> de <span class="m">\(1\)</span> à <span class="m">\(-1\)</span> (d’où le signe <span class="m">\(-\)</span>
+précédant <span class="m">\(\dr \cos \t \)</span>).
+</p><p>Par invariance de la probabilité d’un référentiel à l’autre, on doit avoir <span class="m">\(P'(\t _0)\dr \t _0=P(\t )\dr \t \)</span> et donc </p><div class="equation">\begin{equation*} P(\t )\dr \t = -\frac 12 \dr \cos \t _0 = -\frac 1{2\g ^2} \frac {\dr \cos \t }{(1-\b \cos \t )^2} \end{equation*}</div>
+<p>Bien sûr deux photons sont émis à chaque désintégration, mais comme on cherche une probabilité normalisée, il
+n’y a pas lieu à ce stade d’en tenir compte.
+</p><img src="figs/SOL-pion_neutre.svg" alt="Figure" loading="lazy" style="width:16.3em;aspect-ratio:339.84/339.84">
+<p><span class="partie">B</span> L’intégrale de la probabilité se fait aisément : en posant <span class="m">\(u=\cos \t \)</span>, on trouve </p><div class="equation">\begin{align*} &amp;-\frac 1{2\g ^2} \int _{1}^{-1} \frac {\dr u}{(1-\b u)^2} \\ &amp;= \frac 1{2\g ^2}\frac 1\b \left [\frac 1{1-\b u}\right ]_{-1}^1 \\ &amp;= \frac 1{2\g ^2}\frac 1\b \left \{ \frac 1{1-\b }-\frac 1{1+\b } \right \} \\ &amp;= \frac 1{2\g ^2}\frac 1\b \frac {2\b }{1-\b ^2} = 1 \end{align*}</div>
+<p><span class="partie">C</span> La distribution d’énergie est différente, car il faut pondérer la distribution de la probabilité par l’énergie <span class="m">\(\om \)</span> du
+photon, donnée par la formule de l’effet Doppler. On doit aussi multiplier par 2, car deux photons sont émis par
+désintégration. On trouve donc </p><div class="equation">\begin{equation*} S(\t )\dr \t = -\frac 1{\g ^2} \frac {\dr \cos \t }{(1-\b \cos \t )^2}\frac {\om _0}\g \frac 1{1-\b \cos \t } = -\frac 1{\g ^3} \frac {\om _0\dr \cos \t }{(1-\b \cos \t )^3} \end{equation*}</div>
+<p><span class="partie">D</span> Encore une fois, il faut intégrer sur <span class="m">\(u=\cos \t \)</span> de <span class="m">\(1\)</span> à <span class="m">\(-1\)</span> : </p><div class="equation">\begin{align*} &amp;-\frac {\om _0}{\g ^3} \int _1^{-1} \frac {\dr u}{(1-\b u)^3}\\ &amp;= \frac {\om _0}{2\g ^3}\frac 1\b \left [\frac 1{(1-\b u)^2}\right ]_{-1}^1 \\ &amp;= \frac {\om _0}{2\g ^3}\frac 1\b \left \{ \frac 1{(1-\b )^2}-\frac 1{(1+\b )^2} \right \} \\ &amp;= \frac {\om _0}{2\g ^3}\frac 1\b \frac {(1+\b )^2-(1-\b )^2}{(1-\b ^2)^2} \\ &amp;= \frac {\om _0}{2\g ^3}\frac 1\b \frac {4\b }{(1-\b ^2)^2} = 2\g \om _0 \end{align*}</div>
+<p>Or <span class="m">\(2\om _0\)</span> est l’énergie relâchée dans le référentiel du pion, soit <span class="m">\(mc^2\)</span>. Donc l’énergie totale est bien <span class="m">\(mc^2\g \)</span>, soit l’énergie du pion
+neutre dans le référentiel <span class="m">\(S\)</span> avant sa désintégration.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x31-66032r15"></a>
+<a id="x31-66033x15"></a>
+<p><span class="boite-num">Problème 5.15</span> Champs magnétique et électrique produits par un fil infini
+</p>
+</div>
+<p>Considérons un fil conducteur parfaitement droit et infini, le long de l’axe des <span class="m">\(x\)</span>. Ce fil porte une densité de charge
+positive <span class="m">\(\lambda _p\)</span> (par unité de longueur), stationnaire dans le référentiel <span class="m">\(S\)</span>, ainsi qu’une densité de charge négative <span class="m">\(\lambda _e = -\lambda _p\)</span>, se
+déplaçant à une vitesse <span class="m">\(-v\)</span> le long du fil, dans le référentiel <span class="m">\(S\)</span>. On peut imaginer que <span class="m">\(\lambda _p\)</span> représente les ions positifs du fil
+et <span class="m">\(\lambda _e\)</span> les électrons de conduction. Le courant électrique porté par les charges négatives est donc <span class="m">\(I=-\lambda _e v\)</span>. On considère en
+même temps une particule de charge <span class="m">\(q\)</span> se déplaçant à une vitesse <span class="m">\(V\xh \)</span> dans <span class="m">\(S\)</span>, à une distance <span class="m">\(r\)</span> du centre du
+fil.
+</p><p><span class="partie">A</span> Quelle est la force magnétique <span class="m">\(\Fv _B\)</span> agissant sur cette particule? Vous devez mettre à profit vos connaissances
+                                                                                         
+                                                                                         
+d’électricité et magnétisme pour calculer le champ magnétique à l’aide de la loi d’Ampère et exprimer votre
+réponse uniquement en fonction de <span class="m">\(q\)</span>, <span class="m">\(r\)</span>, <span class="m">\(\mu _0\)</span>, <span class="m">\(\lambda _p\)</span>, <span class="m">\(v\)</span> et <span class="m">\(V\)</span>. Notez que la charge électrique est un invariant de Lorentz, mais pas
+la densité de charge, en raison de la contraction des longueurs.
+</p><p><span class="partie">B</span> Déplaçons-nous dans un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span>, dans lequel la particule chargée
+est au repos. Dans <span class="m">\(S'\)</span>, la particule ne peut pas subir de force magnétique (sa vitesse est nulle) mais elle peut subir
+une force électrique. Calculez cette force électrique à l’aide de la loi de Gauss et des densités de charge (positive et
+négative) telles qu’elles apparaissent dans <span class="m">\(S'\)</span>. Note : le fil n’est plus neutre dans <span class="m">\(S'\)</span>. La contraction des longueurs
+intervient ici, telle qu’elle agit sur des objets immobiles dans <span class="m">\(S\)</span> ou déjà en mouvement dans <span class="m">\(S\)</span>. Le résultat du
+problème <a href="Lorentz-F.html#x21-45022x16">3.16</a> est utile.
+</p><p><span class="partie">C</span> Comment réconcilier les deux points de vue ci-dessus sur la force ressentie par la particule chargée?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le champ magnétique autour du fil est de grandeur <span class="m">\(B=\mu _0 I/2\pi r\)</span> et orienté de manière à circuler autour du fil. La force de
+Lorentz <span class="m">\(q\Vv \pvec \Bv \)</span> est dirigée vers le fil et a une grandeur </p><div class="equation">\begin{equation*} F_B = qVB = \frac {qV\mu _0 I}{2\pi r} = \frac {qV\mu _0 \lambda _p v}{2\pi r} \end{equation*}</div>
+<p><span class="partie">B</span> Dans <span class="m">\(S'\)</span>, la densité de charge positive est augmentée du facteur <span class="m">\(\g _V\)</span>, en raison de la contraction des
+longueurs et de l’invariance de la charge individuelle des ions. Elle est donc <span class="m">\(\lambda _p\g _V\)</span>. La densité de charge
+négative est affectée différemment par la contraction des longueurs, car le «fluide négatif» est déjà en
+mouvement. On doit alors utiliser la transformation du facteur <span class="m">\(\g \)</span> telle que calculée dans le problème <a href="Lorentz-F.html#x21-45022x16">3.16</a> :
+</p><div class="equation">\begin{equation*} \lambda _e' = \lambda _e \g _V (1 + Vv/c^2) \end{equation*}</div>
+<p>La densité de charge totale est donc </p><div class="equation">\begin{equation*} \lambda = \lambda _p\g _V + \lambda _e \g _V (1 + Vv/c^2) = \lambda _p\g _V - \lambda _p \g _V (1 + Vv/c^2) = -\lambda _p \g _V \frac {vV}{c^2} \end{equation*}</div>
+<p>D’après la loi de Gauss, le champ électrique à une distance <span class="m">\(r\)</span> du fil chargé est </p><div class="equation">\begin{equation*} E = \frac {\lambda }{2\pi \eps _0 r} = -\frac {\lambda _p vV \g _V }{2\pi \eps _0 c^2 r} \end{equation*}</div>
+<p>donc dirigé vers le centre du fil. La force électrique est donc (en grandeur) </p><div class="equation">\begin{equation*} F'_E = \frac {q\lambda _p vV \g _V }{2\pi \eps _0 c^2 r}~~. \end{equation*}</div>
+<p>Or, la vitesse de la lumière est reliée aux constantes <span class="m">\(\eps _0\)</span> et <span class="m">\(\mu _0\)</span> : <span class="m">\(c^2 = 1/\eps _0\mu _0\)</span>. On peut écrire la force électrique dans <span class="m">\(S'\)</span> comme suit :
+</p><div class="equation">\begin{equation*} F'_E = \frac {q\mu _0\lambda _p vV \g _V }{2\pi r} = \g _V F_B~~. \end{equation*}</div>
+<p><span class="partie">C</span> La force magnétique <span class="m">\(F_B\)</span> est ressentie dans <span class="m">\(S\)</span>. La force électrique <span class="m">\(F'_E\)</span> est ressentie dans <span class="m">\(S'\)</span>. La composante
+perpendiculaire à <span class="m">\(x\)</span> du quadrivecteur force <span class="m">\(\fc \)</span> dans <span class="m">\(S'\)</span> est donc <span class="m">\(F'_E\)</span>, alors que la composante correspondante
+dans <span class="m">\(S\)</span> est <span class="m">\(\g _V F_B\)</span>, car la particule est alors en mouvement à une vitesse <span class="m">\(V\)</span>. Comme ce sont des composantes
+transverses de la quadri-force, un quadrivecteur, elles ne changent pas de <span class="m">\(S\)</span> à <span class="m">\(S'\)</span> et donc <span class="m">\(F'_E = \g _V F_B\)</span>, comme calculé
+ci-haut.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse23.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quadrivecteurs-complet.html">← 4. Quadrivecteurs</a><a class="apres" href="quanta-complet.html">6. Premières manifestations des quanta →</a></nav>
+</main>
+</div>
+</body>
+</html>

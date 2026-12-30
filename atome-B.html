@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.B Le modèle nucléaire de l’atome – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a><ol><li><a href="atome-A.html"><b>A</b> Introduction</a><ol><li><a href="atome-A.html#les-rayons-x"><b>1</b> Les rayons X</a></li><li><a href="atome-A.html#lelectron"><b>2</b> L’électron</a></li><li><a href="atome-A.html#la-radioactivite"><b>3</b> La radioactivité</a></li></ol></li><li><a aria-current="page" href="atome-B.html"><b>B</b> Le modèle nucléaire de l’atome</a><ol><li><a href="atome-B.html#experience-de-geigermarsden"><b>1</b> Expérience de Geiger-Marsden</a></li><li><a href="atome-B.html#notion-de-section-efficace"><b>2</b> Notion de section efficace</a></li><li><a href="atome-B.html#longueur-dattenuation"><b>3</b> Longueur d’atténuation</a></li><li><a href="atome-B.html#formule-de-rutherford"><b>4</b> Formule de Rutherford</a></li></ol></li><li><a href="atome-C.html"><b>C</b> Le modèle atomique de Bohr</a><ol><li><a href="atome-C.html#impossibilite-de-decrire-le-mouvement-des-electrons-atomiques-a-laide-de-la-mecanique-classique"><b>1</b> Impossibilité de décrire le mouvement des électrons atomiques à l’aide de la mécanique classique</a></li><li><a href="atome-C.html#hypotheses-de-bohr"><b>2</b> Hypothèses de Bohr</a></li><li><a href="atome-C.html#spectre-de-lhydrogene"><b>3</b> Spectre de l’hydrogène</a></li><li><a href="atome-C.html#experience-de-franck-et-hertz"><b>4</b> Expérience de Franck et Hertz</a></li></ol></li><li><a href="atome-D.html"><b>D</b> Théorie de Bohr-Sommerfeld</a></li><li><a href="atome-E.html"><b>E</b> Le spin de l’électron</a><ol><li><a href="atome-E.html#notion-de-moment-magnetique"><b>1</b> Notion de moment magnétique</a></li><li><a href="atome-E.html#leffet-zeeman"><b>2</b> L’effet Zeeman</a></li><li><a href="atome-E.html#le-spin-de-lelectron1"><b>3</b> Le spin de l’électron</a></li><li><a href="atome-E.html#atome-a-plusieurs-electrons"><b>4</b> Atome à plusieurs électrons</a></li><li><a href="atome-E.html#lexperience-de-stern-et-gerlach"><b>5</b> L’expérience de Stern et Gerlach</a></li></ol></li><li><a href="atome-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="atome-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="atome.html">7. La structure de l’atome</a></p>
+
+<h2 id="le-modele-nucleaire-de-latome"><span class="num">B</span>   <a id="x40-83000B"></a>Le modèle nucléaire de l’atome</h2>
+<p><span class="marge">Modèle du Plum pudding</span>Suite à ses travaux sur l’électron, J.J. Thomson fait l’hypothèse audacieuse que les
+atomes sont en fait constitués d’électrons, emprisonnés dans une sorte de « gelée » de charge positive. Ce modèle
+de l’atome est appelé modèle du <em>plum pudding</em>, car les électrons y figurent comme les raisins au sein du célèbre
+dessert anglais. L’un de ses défauts est qu’il n’explique pas pourquoi les électrons restent ainsi fichés dans la
+masse positive de l’atome : le modèle est purement structural et ne comporte aucun mécanisme
+explicatif.
+</p><p><span class="marge">Modèle saturnien</span>Il sera remédié à ce défaut en 1904 par le Japonais Hantaro <span class="nom">Nagaoka </span>(1865/1950), qui propose
+un modèle « saturnien » de l’atome, dans lequel les électrons négatifs sont en orbite autour d’un
+centre positif et dense, comme les anneaux de Saturne par rapport à leur planète. Nagaoka est donc
+l’instigateur du modèle nucléaire de l’atome, mais à ce stade il ne s’agit que d’une hypothèse non
+vérifiée.
+</p>
+<figure class="cote" id="fig-7.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Geiger-Marsden_diagram.svg" alt="Figure 7.3 – Schéma de l’appareil de Geiger-Marsden, tiré de H. Geiger et E. Marsden, The Laws of Deflexion of a Particles through Large Angles, Philosophical Magazine, Series 6, Vol. 25, Number 148 (1913). La légende est comme suit : A : plate-forme tournante, B : cylindre métallique, C : joint étanche, D : diaphragme destiné à sélectionner un faisceau mince de particules alpha; F : feuille d’or; M : microscope; P : plaque de verre; R : source de radium; S : sulfure de zinc (écran fluorescent); T : tube à vide." loading="lazy" style="width:16.4em;aspect-ratio:400.504/424.428"><a id="x40-83001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 7.3 – </span><span class="content">Schéma de l’appareil de Geiger-Marsden, tiré de H. Geiger et E. Marsden, The Laws of Deflexion of a Particles through
+ Large Angles, Philosophical Magazine, Series 6, Vol. 25, Number 148 (1913). La légende est comme suit : A : plate-forme tournante, B :
+ cylindre métallique, C : joint étanche, D : diaphragme destiné à sélectionner un faisceau mince de particules alpha; F : feuille d’or; M :
+ microscope; P : plaque de verre; R : source de radium; S : sulfure de zinc (écran fluorescent); T : tube à vide.                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="experience-de-geigermarsden"><span class="num">1</span>   <a id="x40-840001"></a>Expérience de Geiger-Marsden</h4></summary>
+<p>Entre 1908 et 1911, Rutherford et ses collaborateurs Hans <span class="nom">Geiger </span>(1882/1945) et Ernest <span class="nom">Marsden </span>(1882/1970)
+procèdent à une série d’expériences dans lesquelles un faisceau de particules alpha est lancé contre une mince
+feuille d’or. Le schéma original de l’appareil est illustré à la figure <a href="#fig-7.3">7.3</a>. Une source de radium émet des particules
+alpha qui passent au travers d’un diaphragme afin d’en obtenir un faisceau mince. Ces particules sont déviées par
+la partie positive des atomes situés dans la mince feuille d’or (l’or est choisi pour sa malléabilité). La feuille
+doit être suffisamment mince pour que la probabilité qu’une particule alpha subisse deux collisions
+successives soit négligeable. Notons que les particules alpha étant environ 8000 fois plus massives que les
+électrons, elles ne sont pas, en pratique, déviées par ceux-ci, et seules les collisions avec la portion
+positive des atomes sont importantes. Les particules déviées peuvent frapper un écran fluorescent,
+ce qui provoque une lueur passagère qui est observée précisément à l’aide d’un microscope, dont
+l’orientation est ajustable (donc monté sur un goniomètre). On obtient ainsi des statistiques sur l’angle de
+déviation.
+</p><p>Si le modèle de Thomson était correct, les particules alpha, beaucoup plus lourdes que les électrons, devraient être
+faiblement déviées par la masse positive de l’atome, car une charge électrique uniformément répartie dans une
+sphère de la taille de l’atome ne peut pas être la source d’un champ électrique suffisamment intense pour dévier
+les particules alpha de manière importante. Voir à cet effet l’exemple <a href="#x40-84002x1">7.1</a>. Or l’observation montre que les
+particules alpha subissent des déviations parfois très grandes. Une forte déviation des particules alpha n’est
+possible que si la masse positive de l’atome est concentrée en un objet de taille inférieure à <span class="m">\(10^{-14}\)</span>m, soit au moins
+10 000 fois plus petit que l’atome lui-même. Le <em>modèle nucléaire </em>de l’atome est donc confirmé par son équipe en
+1911.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x40-84001r1"></a>
+<a id="x40-84002x1"></a>
+<p><span class="boite-num">Calcul 7.1</span> Rayon maximal du noyau d’après l’énergie des particules alpha
+</p>
+</div>
+<p>Un atome d’or (<span class="m">\(Z=79\)</span>) construit d’après le modèle de Thomson est bombardé par des particules alpha dont l’énergie
+cinétique est <span class="m">\(T={4{,}8\,\mathrm{MeV}}\)</span>. Dans le modèle du plum pudding, on suppose que la partie positive de l’atome est une sphère
+uniformément chargée de rayon <span class="m">\(R\)</span> et de charge <span class="m">\(Ze\)</span>. Le champ électrique créé par un tel objet s’obtient facilement du
+théorème de Gauss en électrostatique : </p><div class="equation"><a id="x40-84003r2"></a>\begin{equation} E(r) = \begin{cases} \Frac {Ze}{4\pi \eps _0}\Frac 1{r^2} \qquad (r&gt;R) \\[10pt] \Frac {Ze}{4\pi \eps _0}\Frac r{R^3} \qquad (r&lt;R) \end{cases} \tag{7.2}\end{equation}</div>
+
+<p>Le champ électrique est donc maximal à la surface de l’atome. Le potentiel électrique correspondant
+s’obtient par intégration : Comme <span class="m">\(E(r) = -\dr \Phi /\dr r\)</span>, si on suppose que le potentiel s’annule à l’infini, on doit calculer
+</p><div class="equation"><a id="x40-84004r3"></a>\begin{equation} \Phi (r) = -\int _{\infty }^r \dr r'E(r') = \begin{cases} \Frac {Ze}{4\pi \eps _0}\Frac 1{r} \qquad (r&gt;R) \\[10pt] \Frac {Ze}{4\pi \eps _0}\Frac 1{R} - \Frac {Ze}{4\pi \eps _0}\Frac {(r^2-R^2)}{2R^3} \qquad (r&lt;R) \end{cases} \tag{7.3}\end{equation}</div>
+
+<p>Le potentiel au centre de l’atome (<span class="m">\(r=0\)</span>) sera donc <span class="m">\(\Phi _0 = 3Ze/8\pi \eps _0 R\)</span>. Une particule alpha d’énergie <span class="m">\(E\)</span> et de charge <span class="m">\(2e\)</span> qui se dirige en
+                                                                                         
+                                                                                         
+ligne droite vers le centre de l’atome pourra l’atteindre si son énergie est égale ou supérieure à <span class="m">\(2e\Phi _0\)</span>, soit
+</p><div class="equation"><a id="x40-84005r4"></a>\begin{equation} E = \eeqp \frac {3Z}R \tag{7.4}\end{equation}</div>
+
+<p>Le rayon minimum pour que la particule alpha puisse atteindre le centre, et donc ne pas être rétrodiffusée, est
+</p><div class="equation"><a id="x40-84006r5"></a>\begin{equation} R = \eeqp \frac {3Z}E = 3\cdot 79\cdot {1{,}439\,\mathrm{MeV\,fm}} \frac 1{{4{,}8\,\mathrm{MeV}}} \approx {71\,\mathrm{fm}} \tag{7.5}\end{equation}</div>
+
+<p>Dans l’expérience de Geiger-Marsden, on observe des particules alpha qui sont rétrodiffusées (ou presque). On
+doit conclure que la taille de la partie positive de l’atome est inférieure à <span class="m">\({7{,}1\times 10^{-14}\,\mathrm{m}}\)</span>, alors que la taille physique des atomes
+devrait être de l’ordre de <span class="m">\(10^{-10}\)</span>m. Le modèle du plum pudding est donc faux et doit être remplacé par un modèle
+nucléaire.
+</p>
+</div>
+<figure class="cote" id="fig-7.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/section.svg" alt="Figure 7.4 – Un faisceau de particules de flux \(\Phi \) et d’impulsion \(\pv _1\) est incident sur une cible. L’angle de diffusion \(\theta \) est défini par rapport à l’axe des \(z\) (la direction de \(\pv _1\))." loading="lazy" style="width:18.3em;aspect-ratio:347.143/190.05"><a id="x40-84007r4"></a>
+
+<figcaption><span class="fig-num"> Figure 7.4 – </span><span class="content">Un faisceau de particules de flux <span class="m">\(\Phi \) </span>et d’impulsion <span class="m">\(\pv _1\) </span>est incident sur une cible. L’angle de diffusion <span class="m">\(\theta \) </span>est défini par rapport à
+ l’axe des <span class="m">\(z\) </span>(la direction de <span class="m">\(\pv _1\)</span>).                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="notion-de-section-efficace"><span class="num">2</span>   <a id="x40-850002"></a>Notion de section efficace</h4></summary>
+<p>Comprendre plus en détail le résultat de l’expérience de Geiger-Marsden requiert la notion de <em>section efficace</em>.
+Considérons un faisceau de particules, ayant toutes la même vitesse et la même direction, se dirigeant vers une
+cible (fig. <a href="#fig-7.4">7.4</a>). Ce faisceau est caractérisé par un flux <span class="m">\(\Phi \)</span>, soit le nombre de particules par unité de temps
+et de surface traversant une surface perpendiculaire au faisceau. Chaque particule peut interagir
+avec un objet dans la cible, le <em>diffuseur</em>, et être déviée dans une direction particulière <span class="m">\((\t ,\p )\)</span> (adoptons un
+système de coordonnées sphériques, avec l’axe du faisceau comme axe des <span class="m">\(z\)</span>). On supposera, pour
+simplifier, que le diffuseur est infiniment massif en comparaison des particules du faisceau et qu’il
+n’est pas affecté par les collisions. En principe, l’angle de diffusion <span class="m">\(\t \)</span> est uniquement déterminé par la
+distance <span class="m">\(b\)</span> entre l’axe de la particule incidente (parallèle à l’axe <span class="m">\(z\)</span>) et le diffuseur, ce qu’on appelle le
+<em>paramètre d’impact</em>, ainsi que par la forme précise de l’interaction entre le projectile et le diffuseur (voir
+fig. <a href="#fig-7.5">7.5</a>).
+</p><p>La <em>section différentielle de diffusion </em>est alors définie comme le nombre de particules diffusées dans la direction <span class="m">\((\t ,\p )\)</span>, par
+unité de temps et d’angle solide, divisé par le flux incident <span class="m">\(\Phi \)</span> : </p><div class="equation"><a id="x40-85001r6"></a>\begin{equation} \del \s \Om = \Frac {\hbox {\# de particules diffusées vers $(\t ,\p )$ par sec.}}{\hbox {flux incident $\times $ angle solide $\dr \Om $}} \tag{7.6}\end{equation}</div>
+<p>La section différentielle est une fonction des angles <span class="m">\((\t ,\p )\)</span> et possède les unités d’une surface. La <em>section efficace </em><span class="m">\(\s \)</span> est
+alors le nombre de particules déviées par unité de temps, divisé par le flux incident, soit l’intégrale sur les angles
+de la section différentielle : </p><div class="equation"><a id="x40-85002r7"></a>\begin{equation} \s = \int \dr \Omega \, \del \s \Om \tag{7.7}\end{equation}</div>
+<p>Autrement dit, le nombre de particules déviées par unité de temps est <span class="m">\(\s \Phi \)</span>.
+</p><p>Dans le cas d’une interaction de contact entre les particules ponctuelles et le diffuseur, ces dernières ne
+sont diffusées que si elles entrent en contact direct avec l’objet. Le nombre de particules dans cette
+situation (par unité de temps) est précisément <span class="m">\(\Phi \)</span> multiplié par l’aire transversale <span class="m">\(A\)</span> de l’objet. Donc,
+dans ce cas, on trouve <span class="m">\(\s =A\)</span>, d’où le nom de <em>section efficace</em>. En somme, dans un problème plus général
+(sans interaction de contact), la section efficace nous indique la capacité d’un diffuseur à dévier les
+particules incidentes, en donnant la superficie équivalente d’un objet qui diffuserait uniquement par
+contact.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="longueur-dattenuation"><span class="num">3</span>   <a id="x40-860003"></a>Longueur d’atténuation</h4></summary>
+<p>Considérons un milieu comportant une densité <span class="m">\(\dens \)</span> de cibles (nombre par unité de volume), ainsi qu’un faisceau de
+projectiles incident sur ce milieu. Après avoir traversé une épaisseur <span class="m">\(\dr x\)</span> du milieu, la fraction de projectiles diffusés
+sera <span class="m">\(\dens \s \dr x\)</span>. On peut le voir comme suit : soit une aire <span class="m">\(A\)</span> transversale au flux incident. Dans le volume délimité par cette
+aire et par l’épaisseur <span class="m">\(\dr x\)</span> il y a <span class="m">\(\dens A\dr x\)</span> cibles. La probabilité qu’un projectile soit diffusé par une cible en particulier en
+passant dans cette aire <span class="m">\(A\)</span> est <span class="m">\(\s /A\)</span>. Donc la probabilité qu’il soit diffusé par l’une des cibles présentes est
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x40-86001r8"></a>\begin{equation} \dens A\dr x \times \frac \s A = \dens \s \dr x \tag{7.8}\end{equation}</div>
+<p>Cela suppose bien sûr que les différentes cibles diffusent de manière incohérente; autrement dit, que les
+ondes de matière diffusées sur des cibles différentes n’interfèrent pas entre elles. Dans ce cas, le flux <span class="m">\(\Phi (x)\)</span>
+du faisceau décroit en rapport avec la proportion de particules diffusées entre les positions <span class="m">\(x\)</span> et <span class="m">\(x+\dr x\)</span> :
+</p><div class="equation"><a id="x40-86002r9"></a>\begin{equation} \Phi (x+\dr x) = \Phi (x) - \Phi (x)\dens \s \dr x \implies \del \Phi x = -\Phi \dens \s \tag{7.9}\end{equation}</div>
+<p>Il s’ensuit que l’intensité du faisceau incident diminuera de façon exponentielle en fonction de <span class="m">\(x\)</span> :
+</p><div class="equation"><a id="x40-86003r10"></a>\begin{equation} \Phi (x) = \Phi (0) \er ^{-\dens \s x} \tag{7.10}\end{equation}</div>
+<p>On peut aussi décrire cette atténuation par une longueur caractéristique <span class="m">\(\xi =(\dens \s )^{-1}\)</span>, appelée <em>longueur d’atténuation</em>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="formule-de-rutherford"><span class="num">4</span>   <a id="x40-870004"></a>Formule de Rutherford</h4></summary>
+<p>Dans le cas d’une particule de charge <span class="m">\(e_1\)</span> diffusant sur une particule de charge <span class="m">\(e_2\)</span>, la section différentielle de diffusion
+est donnée par la formule suivante : </p><div class="equation" id="eq-eq-Rutherford"><a id="x40-87001r11"></a>\begin{equation} \boxEq {\del \s \Om = \pfrac {e_1e_2}{4\pi \eps _0}^2\frac 1{16 T^2} {\rm cosec}^4\frac \t 2} \tag{7.11}\end{equation}</div>
+<p>où <span class="m">\(T\)</span> est l’énergie cinétique des particules du faisceau loin de la cible et <span class="m">\(\t \)</span> est l’angle de diffusion (l’angle polaire en
+coordonnées sphériques si l’axe des <span class="m">\(z\)</span> coïncide avec la direction du faisceau). C’est la célèbre <em>formule de
+Rutherford</em>.
+</p>
+<figure class="cote" id="fig-7.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/hyperbole.svg" alt="Figure 7.5 – Trajectoire hyperbolique d’une particule chargée déviée par une autre de même charge, avec angle de diffusion \(\theta \) et paramètre d’impact \(b\)." loading="lazy" style="width:16.4em;aspect-ratio:171.768/85.123"><a id="x40-87002r5"></a>
+
+<figcaption><span class="fig-num"> Figure 7.5 – </span><span class="content">Trajectoire hyperbolique d’une particule chargée déviée par une autre de même charge, avec angle de diffusion <span class="m">\(\theta \) </span>et paramètre
+ d’impact <span class="m">\(b\)</span>.                                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Rutherford démontra cette formule en utilisant la mécanique newtonienne et la loi de Coulomb comme potentiel
+d’interaction entre les deux particules : </p><div class="equation"><a id="x40-87003r12"></a>\begin{equation} V(r) = \frac {e_1 e_2}{4\pi \eps _0 r} \tag{7.12}\end{equation}</div>
+<p>On peut montrer que la trajectoire d’une particule chargée, déviée par un potentiel répulsif comme
+ci-haut, est une hyperbole, et que la relation entre l’angle de diffusion <span class="m">\(\t \)</span> et le paramètre d’impact <span class="m">\(b\)</span> est
+</p><div class="equation"><a id="x40-87004r13"></a>\begin{equation} \cot \frac \t 2 = \frac {8\pi \eps _0 Tb}{e_1 e_2} \tag{7.13}\end{equation}</div>
+<p>En supposant que la densité du faisceau est uniforme sur la surface effective du diffuseur, le nombre de particules
+incidentes par unité de temps ayant un paramètre d’impact compris entre <span class="m">\(b\)</span> et <span class="m">\(b+\dr b\)</span> est </p><div class="equation"><a id="x40-87005r14"></a>\begin{equation} 2\pi b \Phi \,\dr b \tag{7.14}\end{equation}</div>
+<p>Ces particules seront déviées de manière uniforme en <span class="m">\(\p \)</span>, mais entre des angles de diffusion <span class="m">\(\t \)</span> et <span class="m">\(\t +\dr \t \)</span>, ce qui correspond à
+un angle solide total <span class="m">\(2\pi \sin \t \,\dr \t \)</span>. Or le nombre de particules par unité de temps déviées dans cet angle solide est, par
+définition de la section différentielle de diffusion, <span class="m">\(2\pi \sin \t \,\dr \t \times \Phi \times \dr \s /\dr \Om \)</span>. La section différentielle est donc généralement
+</p><div class="equation" id="eq-eq-section_differentielle"><a id="x40-87006r15"></a>\begin{equation} \del \s \Om = \left |\frac {2\pi b\,\dr b}{2\pi \sin \t \,\dr \t }\right | = \frac {b}{\sin \t }\left |\del b\t \right | = \left |\frac {b}{2\sin (\t /2)\cos (\t /2)}\del b\t \right | \tag{7.15}\end{equation}</div>
+<p>(les valeurs absolues sont nécessaires puisqu’une augmentation de <span class="m">\(b\)</span> correspond à une diminution de <span class="m">\(\t \)</span>, autrement
+dit <span class="m">\(\dr \t /\dr b&lt;0\)</span>). Dans le cas qui nous occupe, </p><div class="equation"><a id="x40-87007r16"></a>\begin{equation} \del b\t = -\frac {e_1 e_2}{16\pi \eps _0 T}{\rm cosec}^2\frac \t 2 \tag{7.16}\end{equation}</div>
+<p>et on retrouve la formule de Rutherford (<a href="#eq-eq-Rutherford">7.11</a>).
+</p>
+<figure class="cote" id="fig-7.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/rutherford.svg" alt="Figure 7.6 – Section différentielle de Rutherford (7.11) en fonction de l’angle de diffusion \(\theta \), normalisée par sa valeur à \(\theta =\pi \)." loading="lazy" style="width:27.3em;aspect-ratio:339.84/226.08"><a id="x40-87008r6"></a>
+
+<figcaption><span class="fig-num"> Figure 7.6 – </span><span class="content">Section différentielle de Rutherford (<a href="#eq-eq-Rutherford">7.11</a>) en fonction de l’angle de diffusion <span class="m">\(\theta \)</span>, normalisée par sa valeur à <span class="m">\(\theta =\pi \)</span>.          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Ce qui est remarquable dans la formule (<a href="#eq-eq-Rutherford">7.11</a>) est que la probabilité d’une forte déviation diminue très rapidement
+avec l’angle, comme illustré à la fig. <a href="#fig-7.6">7.6</a>. La probabilité d’une forte déviation est faible, mais non nulle, et ce sont
+ces déviations qui confirment la petite taille du noyau positif de l’atome. En pratique, l’expérience de
+Geiger-Marsden est de nature statistique : il faut compter un très grand nombre d’évènements, chacun se
+manifestant par un scintillement passager observé au microscope à l’intérieur d’une plage de temps donnée. Les
+projectiles frappent les atomes d’or de manière aléatoire et des erreurs statistiques sont inévitables,
+quoiqu’elles diminuent avec le nombre de collisions observées. L’erreur statistique est plus grande pour
+les angles plus grands, car le nombre de particules déviées à ces grands angles est beaucoup plus
+faible.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse30.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="atome-A.html">← Introduction</a><a class="apres" href="atome-C.html">Le modèle atomique de Bohr →</a></nav>
+</main>
+</div>
+</body>
+</html>

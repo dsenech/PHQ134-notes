@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.A Relativité galiléenne – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a><ol><li><a aria-current="page" href="principe_relativite-A.html"><b>A</b> Relativité galiléenne</a><ol><li><a href="principe_relativite-A.html#espace-et-temps-newtoniens"><b>1</b> Espace et temps newtoniens</a></li><li><a href="principe_relativite-A.html#referentiels-inertiels"><b>2</b> Référentiels inertiels</a></li><li><a href="principe_relativite-A.html#transformation-de-galilee"><b>3</b> Transformation de Galilée</a></li></ol></li><li><a href="principe_relativite-B.html"><b>B</b> La vitesse de la lumière</a><ol><li><a href="principe_relativite-B.html#invariance-de-la-vitesse-de-la-lumiere"><b>1</b> Invariance de la vitesse de la lumière</a></li><li><a href="principe_relativite-B.html#rømer"><b>2</b> Rømer</a></li><li><a href="principe_relativite-B.html#aberration-des-etoiles"><b>3</b> Aberration des étoiles</a></li><li><a href="principe_relativite-B.html#mesures-terrestres-de-la-vitesse-de-la-lumiere"><b>4</b> Mesures terrestres de la vitesse de la lumière</a></li></ol></li><li><a href="principe_relativite-C.html"><b>C</b> Expérience de Michelson et Morley</a></li><li><a href="principe_relativite-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="principe_relativite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="principe_relativite.html">2. Le principe de relativité</a></p>
+
+<h2 id="relativite-galileenne"><span class="num">A</span>   <a id="x11-11000A"></a>Relativité galiléenne</h2>
+
+<details class="sous-section" open><summary><h4 id="espace-et-temps-newtoniens"><span class="num">1</span>   <a id="x11-120001"></a>Espace et temps newtoniens</h4></summary>
+<p>Newton a introduit une conception très mathématique de l’espace et du temps. Avant lui, la plupart des
+philosophes (incluant notablement Descartes) ne pouvaient pas concevoir l’espace indépendamment de la matière
+qu’il contient. Ils croyaient donc que l’espace vide était impossible. Newton, au contraire, conçoit l’espace comme
+un cadre géométrique dans lequel les évènements se déroulent au cours du temps, et il conçoit le temps comme
+une variable s’écoulant de la même manière partout, indépendamment de l’état du mouvement de
+                                                                                         
+                                                                                         
+l’observateur.
+</p><p>Par contre, Galilée, dans l’un de ses célèbres <em>dialogues</em>, explique que le mouvement peut être adéquatement décrit
+de plusieurs points de vue différents. On dirait aujourd’hui que la description des phénomènes physiques peut se
+faire de manière équivalente dans plusieurs <em>référentiels</em>. Premièrement, qu’est-ce qu’un référentiel?
+On pourrait le définir simplement comme un observateur sophistiqué, dans un état de mouvement
+déterminé, qui possède les moyens de mesurer le temps, ainsi que les distances aux autres objets. Deux
+observateurs en mouvement l’un par rapport à l’autre étudient les phénomènes à partir de référentiels
+différents.
+</p><p><span class="marge">Définition opératoire d’un référentiel </span>Soyons plus précis ici. Afin de pouvoir affirmer qu’un évènement distant s’est bel
+et bien produit à un instant <span class="m">\(t\)</span>, il faut être en mesure de détecter cet évènement, ce qui implique généralement d’être situé à
+proximité. Il faudrait donc, théoriquement, une armée d’observateurs distribués dans l’espace, chacun d’entre eux étant
+équipé d’une horloge standardisée qui puisse mesurer le temps, le même «temps standard» pour tous les observateurs. On
+peut supposer, par exemple, que tous les observateurs ont initialement synchronisé leurs horloges identiques
+avant de migrer vers leurs positions d’attache, pour ensuite échanger les résultats de leurs observations après
+coup, soit en se déplaçant vers une position commune ou en échangeant des signaux. Bref, on ne peut pas
+naïvement supposer qu’on peut mesurer la coordonnée temporelle d’un évènement distant, à moins d’avoir une
+théorie sur la propagation des signaux de communication (la propagation de la lumière), ce qui constitue un <em>a
+priori</em>.
+</p><p>Le <em>principe de relativité </em>stipule que les lois de la physique s’expriment de la même manière dans tous les
+référentiels <em>inertiels</em>. Autrement dit, il n’y a pas de référentiel particulier qu’on puisse qualifier d’<em>absolu</em>. Ce
+principe est avant tout un <em>fait d’expérience </em>et non pas un préjugé philosophique. Concrètement, il
+signifie qu’un observateur placé dans une «boite noire» au milieu de l’espace – un vaisseau spatial, si
+vous préférez – ne pourrait mener aucune expérience lui permettant d’affirmer qu’il se déplace à
+une vitesse absolue. Par exemple, s’il mesure la période d’un pendule à un certain instant, que son
+vaisseau accélère ensuite pendant une courte période pour se retrouver à une vitesse différente (mais
+constante), une nouvelle mesure de la période du pendule donnerait exactement le même résultat
+qu’auparavant.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="referentiels-inertiels"><span class="num">2</span>   <a id="x11-130002"></a>Référentiels inertiels</h4></summary>
+<p>Mais qu’entend-on au juste par <em>référentiel inertiel </em>? La question a été posée par Ernst <span class="nom">Mach </span>(1838/1916) qui, en
+dépit de ses idées parfois extrêmes, a eu le mérite de poser des questions profondes sur les fondements de la
+mécanique, en particulier sur les hypothèses sous-jacentes aux lois du mouvement de Newton. Un référentiel est
+<em>inertiel </em>si la première loi de Newton s’y applique : un objet qui ne subit aucune force s’y déplace à vitesse
+constante. Comment sait-on que l’objet ne subit aucune force? Nous devons supposer que les forces que les corps
+exercent les uns sur les autres décroissent assez rapidement en fonction de leur séparation, de sorte
+qu’on puisse imaginer un objet sur lequel les forces externes sont négligeables, s’il est assez éloigné
+des autres corps. Donc, dans un élan d’idéalisation, nous pouvons affirmer qu’un référentiel dans
+lequel un objet isolé se déplace à vitesse constante (en grandeur et en direction) est un référentiel
+inertiel.
+
+                                                                                         
+                                                                                         
+</p>
+</details><details class="sous-section" open><summary><h4 id="transformation-de-galilee"><span class="num">3</span>   <a id="x11-140003"></a>Transformation de Galilée</h4></summary>
+<p>Pour appliquer ce principe de relativité et lui donner un contenu pratique, il faut connaitre la transformation des
+coordonnées et du temps qui nous permet de passer d’un référentiel inertiel à un autre. Soit <span class="m">\((\rv ,t)\)</span> la position et le
+temps d’un évènement observé dans un référentiel <span class="m">\(S\)</span>, et <span class="m">\((\rv ',t')\)</span> les quantités correspondantes vues d’un
+référentiel <span class="m">\(S'\)</span> se déplaçant par rapport à <span class="m">\(S\)</span> à une vitesse constante <span class="m">\(\Vv \)</span>. Si en outre les origines <span class="m">\(O\)</span> et <span class="m">\(O'\)</span> des deux
+référentiels coïncident au temps <span class="m">\(t=0\)</span>, alors la position de <span class="m">\(O'\)</span> par rapport à <span class="m">\(O\)</span> est <span class="m">\(\rv _0 = \Vv t\)</span> (voir fig. <a href="#fig-2.1">2.1</a>). Comme <span class="m">\(\rv = \rv _0 + \rv '\)</span>, on trouve
+</p><div class="equation" id="eq-eq-galilee"><a id="x11-14001r1"></a>\begin{equation} \boxEq {\rv ' = \rv -\Vv t \Quad t' = t}~~. \tag{2.1}\end{equation}</div>
+<p>Cette relation porte le nom de <em>transformation de Galilée</em>. Autrement dit, le temps est le même dans les deux
+référentiels (c’est le temps absolu de Newton), mais les positions diffèrent. Il découle de la transformation
+ci-dessus que la vitesse d’un objet se transforme ainsi : </p><div class="equation" id="eq-eq-galilee2"><a id="x11-14002r2"></a>\begin{equation} \vv ' = \vv -\Vv \tag{2.2}\end{equation}</div>
+<p>Il suffit pour cela de dériver l’éq. (<a href="#eq-eq-galilee">2.1</a>) par rapport au temps, sachant que <span class="m">\(\Vv \)</span> est constant. Une deuxième dérivation
+par rapport au temps nous dit que l’accélération de l’objet est la même dans les deux référentiels :
+<span class="m">\(\av '=\av \)</span>.
+</p>
+<figure class="cote" id="fig-2.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/galilee.svg" alt="Figure 2.1 – Deux repères dont les origines \(O\) et \(O&#x27;\) et les axes coïncident à \(t=0\), alors que \(O&#x27;\) est animé d’une vitesse \(\Vv \) par rapport à \(O\)." loading="lazy" style="width:21.8em;aspect-ratio:234.99/110.06"><a id="x11-14003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 2.1 – </span><span class="content">Deux repères dont les origines <span class="m">\(O\) </span>et <span class="m">\(O'\) </span>et les axes coïncident à <span class="m">\(t=0\)</span>, alors que <span class="m">\(O'\) </span>est animé d’une vitesse <span class="m">\(\Vv \) </span>par rapport à <span class="m">\(O\)</span>.        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Voyons comment les lois du mouvement de Newton sont invariantes par rapport à la transformation de Galilée
+(<a href="#eq-eq-galilee">2.1</a>). La deuxième loi de Newton, <span class="m">\(\Fv =m\av \)</span>, sera aussi invariante par transformation de Galilée si la masse est la même
+dans les deux référentiels (on considère la masse comme une propriété intrinsèque de l’objet, indépendante de sa
+vitesse) et si <span class="m">\(\Fv '=\Fv \)</span>. Pour que cette dernière condition soit réalisée, il faut que la force exercée sur un objet ne
+dépende pas de la vitesse de cet objet par rapport au référentiel, mais uniquement par rapport aux
+autres objets en interaction avec lui. En général, si on considère un système de <span class="m">\(N\)</span> particules à des
+positions <span class="m">\(\rv _i\)</span> et ayant des vitesses <span class="m">\(\vv _i\)</span>, on doit supposer que la force totale <span class="m">\(\Fv _i\)</span> exercée sur la <span class="m">\(i\)</span>e particule ne
+dépend que des positions relatives <span class="m">\(\rv _i-\rv _j\)</span> et des vitesses relatives <span class="m">\(\vv _i-\vv _j\)</span> à un temps donné <span class="m">\(t\)</span> (ceci est vrai pour
+toutes les forces connues). En effet, ces quantités sont invariantes par transformation de Galilée :
+</p><div class="equation"><a id="x11-14004r3"></a>\begin{equation} \rv '_i-\rv '_j = \rv _i-\rv _j \Quad \vv '_i-\vv '_j = \vv _i-\vv _j \tag{2.3}\end{equation}</div>
+<p>Pour des lois de force respectant ces conditions, les lois du mouvement de Newton sont donc invariantes par
+transformation de Galilée. On appelle cet état de fait <em>l’invariance galiléenne</em>, qu’on élève en mécanique
+newtonienne au rang de principe : le <em>principe de relativité galiléenne</em>.
+</p><p>Il faut cependant noter que ce principe est en apparence violé si une particule se déplace, par exemple, dans un
+champ magnétique <span class="m">\(\Bv \)</span> et qu’on omet de transformer le champ en <span class="m">\(\Bv '\)</span>, le champ magnétique dans le référentiel <span class="m">\(S'\)</span>. De
+même, un objet en mouvement dans un milieu et qui subit une force dépendant de sa vitesse dans le milieu
+n’obéira pas (en apparence) au principe de Galilée si on omet d’effectuer également la transformation de Galilée
+sur le milieu. Il faut donc transformer toutes les composantes du système étudié lorsqu’on applique le principe de
+relativité galiléenne.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse6.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="principe_relativite.html">← 2. Le principe de relativité</a><a class="apres" href="principe_relativite-B.html">La vitesse de la lumière →</a></nav>
+</main>
+</div>
+</body>
+</html>

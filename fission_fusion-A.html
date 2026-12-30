@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.A Fission induite – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a><ol><li><a aria-current="page" href="fission_fusion-A.html"><b>A</b> Fission induite</a><ol><li><a href="fission_fusion-A.html#fission-spontanee"><b>1</b> Fission spontanée</a></li><li><a href="fission_fusion-A.html#fission-induite1"><b>2</b> Fission induite</a></li><li><a href="fission_fusion-A.html#reaction-en-chaine"><b>3</b> Réaction en chaine</a></li></ol></li><li><a href="fission_fusion-B.html"><b>B</b> Les réacteurs nucléaires</a><ol><li><a href="fission_fusion-B.html#stabilite-du-reacteur"><b>1</b> Stabilité du réacteur</a></li><li><a href="fission_fusion-B.html#reacteurs-naturels"><b>2</b> Réacteurs naturels</a></li></ol></li><li><a href="fission_fusion-C.html"><b>C</b> Les surgénérateurs</a><ol><li><a href="fission_fusion-C.html#les-surgenerateurs-au-thorium"><b>1</b> Les surgénérateurs au thorium</a></li></ol></li><li><a href="fission_fusion-D.html"><b>D</b> La nucléosynthèse</a><ol><li><a href="fission_fusion-D.html#nucleosynthese-primordiale"><b>1</b> Nucléosynthèse primordiale</a></li><li><a href="fission_fusion-D.html#le-cycle-du-proton"><b>2</b> Le cycle du proton</a></li><li><a href="fission_fusion-D.html#les-reactions-catalytiques"><b>3</b> Les réactions catalytiques</a></li><li><a href="fission_fusion-D.html#combustion-de-lhelium"><b>4</b> Combustion de l’hélium</a></li><li><a href="fission_fusion-D.html#combustion-du-carbone-et-de-loxygene"><b>5</b> Combustion du carbone et de l’oxygène</a></li><li><a href="fission_fusion-D.html#combustion-du-silicium-et-audela"><b>6</b> Combustion du silicium et au-delà</a></li></ol></li><li><a href="fission_fusion-E.html"><b>E</b> La fusion nucléaire sur Terre</a></li><li><a href="fission_fusion-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="fission_fusion-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="fission_fusion.html">12. Fission et fusion</a></p>
+
+<h2 id="fission-induite"><span class="num">A</span>   <a id="x71-183000A"></a>Fission induite</h2>
+
+                                                                                         
+                                                                                         
+<details class="sous-section" open><summary><h4 id="fission-spontanee"><span class="num">1</span>   <a id="x71-1840001"></a>Fission spontanée</h4></summary>
+<p>La formule de Bethe-Weizsäcker (<a href="noyaux-C.html#eq-eq-BW">10.25</a>) nous apprend que l’énergie de liaison par nucléon est maximale pour des
+nucléides situés autour du cuivre (<span class="m">\(A=63\)</span>). En réalité, ce maximum est atteint pour le nickel (<span class="m">\(A=62\)</span>) et le fer (<span class="m">\(A=58\)</span>). Il est donc
+théoriquement possible d’extraire de l’énergie de noyaux plus lourds en les scindant en fragments plus légers. Ce
+processus peut se produire spontanément, sans stimulation externe. On parle alors de <em>fission spontanée</em>. Il est
+cependant plutôt rare, car il nécessite une déformation du noyau qui doit passer par un état intermédiaire
+d’énergie plus élevée (voir fig. <a href="#fig-12.1">12.1</a>). Cette barrière de potentiel doit être franchie par effet tunnel, ce qui rend le
+processus très improbable.
+</p><p>Par exemple, la demi-vie par fission spontanée de \(\ce {^{238}_{}U}\) est de <span class="m">\({8{,}5\times 10^{15}\,\mathrm{\text {années}}}\)</span>, ce qui est beaucoup plus long
+que la demi-vie causée par la désintégration <span class="m">\(\alpha \)</span> du même nucléide, soit <span class="m">\({4{,}47\times 10^{9}\,\mathrm{an}}\)</span>. Dit autrement, le rapport
+d’embranchement de la fission spontanée pour \(\ce {^{238}_{}U}\) est de <span class="m">\(5,4\ala {-5}\)</span>. Le nucléide ayant la demi-vie de
+fission spontanée la plus courte est \(\ce {^{252}_{}Cf}\) (californium, un élément artificiel), à
+<span class="m">\({2{,}6\,\mathrm{\text {années}}}\)</span>.
+</p>
+<figure class="cote" id="fig-12.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fission_goutte.svg" alt="Figure 12.1 – Un noyau sphérique qui se scinde en deux fragments sphériques doit passer par un état intermédiaire déformé qui augmente l’énergie de surface tout en diminuant l’énergie de Coulomb. Cela constitue une barrière de potentiel." loading="lazy" style="width:24.6em;aspect-ratio:365.858/134.212"><a id="x71-184001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 12.1 – </span><span class="content">Un noyau sphérique qui se scinde en deux fragments sphériques doit passer par un état intermédiaire déformé qui
+ augmente l’énergie de surface tout en diminuant l’énergie de Coulomb. Cela constitue une barrière de potentiel.                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="fission-induite1"><span class="num">2</span>   <a id="x71-1850002"></a>Fission induite</h4></summary>
+<p>Une manière d’augmenter le taux de fission est d’exciter le noyau initial, en particulier en le bombardant avec des
+neutrons, ce qui lui permet de franchir la barrière de potentiel de fission sans nécessairement avoir recours à
+l’effet tunnel. La <em>fission induite </em>est l’absorption d’un neutron par un noyau, suivie de la fission de ce noyau en
+fragments. Cette réaction libère une quantité d’énergie importante (variable selon la nature précise des
+fragments) en plus de libérer des neutrons (généralement 2 ou 3). La distribution statistique des fragments est
+illustrée à la fig. <a href="#fig-12.2">12.2</a>. Les neutrons secondaires peuvent à leur tour réagir avec d’autres noyaux, induire une
+fission et libérer d’autres neutrons, etc. Il s’ensuit une <em>réaction en chaine </em>qui peut soit s’atténuer, soit devenir
+explosive, soit être contrôlée.
+</p>
+<figure class="cote" id="fig-12.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fragments_fission.svg" alt="Figure 12.2 – Distribution statistique du nombre de masse \(A\) pour les produits de la fission. Les différentes couleurs correspondent à différents nucléides d’origine : \(\ce {^{233}_{}U}\), \(\ce {^{235}_{}U}\), \(\ce {^{239}_{}Pu}\)et un mélange de 65% \(\ce {^{235}_{}U}\)et 35% \(\ce {^{239}_{}Pu}\). [source: wikimedia]" loading="lazy" style="width:30.0em;aspect-ratio:809/655"><a id="x71-185001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 12.2 – </span><span class="content">Distribution statistique du nombre de masse <span class="m">\(A\) </span>pour les produits de la fission. Les différentes couleurs correspondent
+ à différents nucléides d’origine : \(\ce {^{233}_{}U}\), \(\ce {^{235}_{}U}\), \(\ce {^{239}_{}Pu}\)et un
+ mélange de 65% \(\ce {^{235}_{}U}\)et 35% \(\ce {^{239}_{}Pu}\).  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:ThermalFissionYield.svg">wikimedia</a>]</span>                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Nucléides fissiles</span>Les nucléides qui peuvent subir une fission par absorption d’un neutron lent sont qualifiés de
+<em>fissiles</em>. \(\ce {^{235}_{92}U}\) et \(\ce {^{239}_{94}Pu}\) sont les nucléides fissiles par
+excellence. Ils possèdent un nombre impair de neutrons et pair de protons, de sorte que l’absorption d’un
+neutron supplémentaire mène à un état excité d’un noyau pair-pair. Comme les noyaux pair-pair sont
+plus liés que les autres, l’énergie de cet état excité, par rapport à celle de l’état fondamental, est
+particulièrement élevée, et cette énergie peut être suffisante pour faire franchir au noyau la barrière de
+fission.
+</p>
+<figure class="dessous" id="fig-12.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fission.svg" alt="Figure 12.3 – Probabilité d’absorption d’un neutron dans un micron d’uranium naturel (composé à 99,3% de \(\ce {^{238}_{92}U}\)et de 0,7% de \(\ce {^{235}_{92}U}\)) menant soit à la fission, soit à l’absorption radiative. Notez l’échelle logarithmique des deux axes. Données : sections efficaces évaluées ENDF/B-VIII.1 à \(293{,}6\,\)K (bibliothèque Lib81 du Los Alamos National Laboratory)." loading="lazy" style="width:41.6em;aspect-ratio:424.8/311.76"><a id="x71-185002r3"></a>
+
+<figcaption><span class="fig-num"> Figure 12.3   –   </span><span class="content">Probabilité   d’absorption   d’un   neutron   dans   un   micron   d’uranium   naturel   (composé   à   99,3%   de   \(\ce
+ {^{238}_{92}U}\)et de 0,7% de \(\ce {^{235}_{92}U}\)) menant soit à la fission, soit à l’absorption radiative. Notez
+ l’échelle logarithmique des deux axes. Données : sections efficaces évaluées ENDF/B-VIII.1 à <span class="m">\(293{,}6\,\)</span>K (bibliothèque Lib81 du Los Alamos
+ National Laboratory).                                                                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Absorption radiative</span>La fission induite est cependant en concurrence avec d’autres processus, en particulier
+l’absorption radiative, par laquelle le noyau excité émet un rayon gamma plutôt que de fissionner. La possibilité
+d’une réaction en chaine de fission dépend de l’importance relative de l’absorption radiative et de
+la fission, ce qui dépend de la composition isotopique du milieu et de l’énergie des neutrons. La
+figure <a href="#fig-12.3">12.3</a> illustre la probabilité d’absorption d’un neutron dans un micron d’uranium naturel (cette
+probabilité est proportionnelle à la section efficace et à la densité de l’uranium), pour les processus décrits
+par
+     </p><ol><li>\(\ce {^{A}_{92}U}\)(n,<span class="m">\(\g \)</span>) : capture d’un neutron par le \(\ce {^{A}_{92}U}\), suivie d’une
+     émission gamma (<span class="m">\(A=235\)</span> ou 238).
+     </li><li>\(\ce {^{A}_{92}U}\)(n,f) : capture d’un neutron par le \(\ce {^{A}_{92}U}\), suivie d’une
+     fission (<span class="m">\(A=235\)</span> ou 238).</li></ol>
+<p>On notera les caractéristiques suivantes de ces courbes :
+     </p><ol><li>La capture radiative est très importante entre <span class="m">\({5\,\mathrm{eV}}\)</span> et <span class="m">\({1\,\mathrm{keV}}\)</span> et comporte un très grand nombre de résonances,
+     associées aux états excités des noyaux. Cependant, la capture radiative par \(\ce {^{238}_{92}U}\)
+     mène à la formation de plutonium, aussi une substance fissile, par la séquence suivante : <div class="equation" id="eq-eq-UtoPu"><a id="x71-185006r1"></a>\begin{align} \iso {238}{92}U + n &amp;\goesto {} \iso {239}{92}U + \g \notag \\ \iso {239}{92}U &amp;\goesto {{34\,\mathrm{min}}}\iso {239}{93}{Np} + {\rm e}^- + \bar \nu _e \notag \\ \iso {239}{93}{Np} &amp;\goesto {{81\,\mathrm{j}}} \iso {239}{94}{Pu} + {\rm e}^- + \bar \nu _e \tag{12.1}\end{align}</div>
+
+     <p><span class="marge">Le plutonium</span>Le \(\ce {^{239}_{94}Pu}\) se désintègre par émission <span class="m">\(\alpha \)</span> en \(\ce {^{235}_{92}U}\)
+     avec une demi-vie de <span class="m">\({24{,}1\,\mathrm{ka}}\)</span>, suffisamment longue pour qu’il soit possible de l’utiliser. Le \(\ce
+     {^{239}_{94}Pu}\) est le principal combustible utilisé dans l’armement nucléaire.
+     </p></li><li>La fission induite de \(\ce {^{238}_{92}U}\) possède un seuil élevé (environ <span class="m">\({1\,\mathrm{MeV}}\)</span>), mais devient après cela
+     le processus le plus probable.
+     </li><li>La fission induite de \(\ce {^{235}_{92}U}\) est le processus dominant dans l’uranium naturel (et a
+     fortiori dans l’uranium enrichi) pour des neutrons de basse énergie (<span class="m">\(&lt; {500\,\mathrm{meV}}\)</span>). Notez que la température ambiante (<span class="m">\({293\,\mathrm{K}}\)</span>)
+     est indiquée sur l’échelle.
+     </li><li>À basse énergie, la section efficace varie en fonction inverse de la vitesse des neutrons (<span class="m">\(\sigma \propto 1/v\)</span>). Cela se comprend
+     bien en fonction de la durée <span class="m">\(\Delta t\)</span> du séjour d’un neutron au sein d’un noyau, soit <span class="m">\(\Delta t\sim d/v\)</span>, <span class="m">\(d\)</span> étant le diamètre du
+     noyau. Comme les processus quantiques sont bien souvent caractérisés par une probabilité
+     constante par unité de temps, il est naturel que la probabilité d’interaction soit proportionnelle à
+     <span class="m">\(\Delta t\)</span>.</li></ol>
+<figure class="dessous" id="fig-12.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/reaction_en_chaine.pdf.png" alt="Figure 12.4 – Schéma d’une réaction en chaine. [source: wikimedia]" loading="lazy" style="width:19.1em;aspect-ratio:1002.1/1615.1"><a id="x71-185010r4"></a>
+
+<figcaption><span class="fig-num"> Figure 12.4 – </span><span class="content">Schéma d’une réaction en chaine. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Kernspaltungs-Kettenreaktion_(Uran_235).svg">wikimedia</a>]</span>                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="reaction-en-chaine"><span class="num">3</span>   <a id="x71-1860003"></a>Réaction en chaine</h4></summary>
+<p>La fission d’un noyau entraine l’éjection, parmi les fragments plus massifs, de deux ou trois neutrons
+secondaires : en moyenne 2,47 pour \(\ce {^{235}_{92}U}\) et 2,89 pour \(\ce {^{239}_{94}Pu}\).
+Appelons <span class="m">\(k\)</span> le nombre moyen de neutrons secondaires qui causent aussi une fission induite. Bien sûr, <span class="m">\(k\)</span>
+n’est pas égal à 2 ou 3, car en général des neutrons s’échappent du matériau, ou encore leur capture
+ne mène pas à une fission, mais à une émission gamma. Si <span class="m">\(k\)</span> est supérieur à l’unité cependant, une
+réaction en chaine se produit. On dit que la réaction est <em>critique </em>si <span class="m">\(k=1\)</span>, <em>surcritique </em>si <span class="m">\(k&gt;1\)</span> et <em>sous-critique </em>si
+<span class="m">\(k&lt;1\)</span>.
+</p><p>Les neutrons secondaires possèdent au départ une énergie comprise entre <span class="m">\({0{,}1\,\mathrm{MeV}}\)</span> et <span class="m">\({1\,\mathrm{MeV}}\)</span>. Dans le \(\ce {^{235}_{92}U}\) pur
+ou dans l’uranium suffisamment enrichi (<span class="m">\(\sim 20\%\)</span> de \(\ce {^{235}_{92}U}\)), le sort le plus probable de ces neutrons
+est la capture par un noyau de \(\ce {^{235}_{92}U}\), suivie d’une autre fission. Il est donc possible
+d’obtenir un <span class="m">\(k&gt;1\)</span> dans ce cas, si la géométrie de l’échantillon le permet. En clair, il faut assembler une
+masse critique de \(\ce {^{235}_{92}U}\), afin que les neutrons secondaires aient une probabilité
+suffisante d’être absorbés avant de s’échapper de l’échantillon. Les armes nucléaires sont basées sur ce
+principe.
+</p><p>Dans l’uranium naturel, ou insuffisamment enrichi, les neutrons secondaires subiront préférablement une capture
+radiative par \(\ce {^{238}_{92}U}\) et la réaction s’arrêtera. Afin de maintenir la réaction en chaine dans un
+réacteur nucléaire, il faut donc ralentir les neutrons à l’aide d’un <em>modérateur</em>.<span class="marge">Modérateur</span>Un modérateur est un
+matériau qui fait subir des collisions élastiques aux neutrons, donc sans les absorber. Plus le nucléide modérateur
+est léger, plus grande est la part de l’énergie du neutron qui lui est cédée à chaque collision : on montre sans
+peine que lors d’une collision élastique avec un nucléide de nombre de masse <span class="m">\(A\)</span>, le neutron perd en
+moyenne une fraction <span class="m">\(2A/(1+A)^2\)</span> de son énergie cinétique. Le neutron finit par être <em>thermalisé</em>, c’est-à-dire
+que son énergie cinétique est décrite par la distribution de Maxwell-Boltzmann, à la température
+du réacteur (quelques centaines de degrés). Les modérateurs les plus utilisés sont le carbone (sous
+forme de graphite) et l’eau lourde (<span class="m">\(\rm D_2O\)</span>, où D symbolise le <em>deutérium</em>, dont le noyau est le <em>deutéron </em>\(\ce
+{^{2}_{1}H}\)).
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse56.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="fission_fusion.html">← 12. Fission et fusion</a><a class="apres" href="fission_fusion-B.html">Les réacteurs nucléaires →</a></nav>
+</main>
+</div>
+</body>
+</html>

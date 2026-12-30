@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Quadrivecteurs – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a><ol><li><a href="#quadrivecteurs1"><b>A</b> Quadrivecteurs</a></li><li><a href="#invariants-et-temps-propre"><b>B</b> Invariants et temps propre</a><ol><li><a href="#produit-scalaire-et-invariants"><b>1</b> Produit scalaire et invariants</a></li><li><a href="#ligne-dunivers-et-temps-propre"><b>2</b> Ligne d’univers et temps propre</a></li></ol></li><li><a href="#quadrivitesse-et-quadriacceleration"><b>C</b> Quadrivitesse et quadriaccélération</a><ol><li><a href="#quadrivitesse"><b>1</b> Quadrivitesse</a></li><li><a href="#transformation-des-vitesses-a-laide-de-la-quadrivitesse"><b>2</b> Transformation des vitesses à l’aide de la quadrivitesse</a></li><li><a href="#quadriacceleration"><b>3</b> Quadriaccélération</a></li></ol></li><li><a href="#quadrivecteur-donde"><b>D</b> Quadrivecteur d’onde</a><ol><li><a href="#ondes-planes-monochromatiques-et-vecteur-donde"><b>1</b> Ondes planes monochromatiques et vecteur d’onde</a></li><li><a href="#retour-sur-leffet-doppler"><b>2</b> Retour sur l’effet Doppler</a></li></ol></li></ol><p class="vue"><a href="quadrivecteurs.html">Une page par section</a></p></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="quadrivecteurs"></a><a id="x22-460004"></a><span class="num">4</span> Quadrivecteurs</h1>
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch4.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="quadrivecteurs1"><span class="num">A</span>   <a id="x23-47000A"></a>Quadrivecteurs</h2></summary>
+
+
+<p><span class="marge">Utilité du concept de vecteur en 3 dimensions</span>La notion de vecteur en trois dimensions est utile parce qu’elle
+permet d’exprimer des quantités et des relations entre ces quantités sans avoir à spécifier, ou même supposer, un
+système d’axes. Par exemple, pour écrire la définition <span class="m">\(\Lv = m\rv \pvec \vv \)</span> du moment cinétique, il n’est pas nécessaire de spécifier
+l’orientation des axes <span class="m">\(x,y,z\)</span>, car cette relation est valable quel que soit le choix des axes. Un même vecteur <span class="m">\(\Av \)</span> possède des
+composantes <span class="m">\((A_x,A_y,A_z)\)</span> différentes dans des systèmes d’axes différents. Par exemple, si deux systèmes d’axes diffèrent par
+une rotation d’angle <span class="m">\(\t \)</span> dans le plan <span class="m">\(xy\)</span>, alors la relation entre les composantes de <span class="m">\(\Av \)</span> dans les deux systèmes est donnée
+par </p><div class="equation"><a id="x23-47001r1"></a>\begin{equation} \matrixp {A'_x\\ A'_y\\ A'_z} = \matrixp {\cos \t &amp; \sin \t &amp; 0\\ -\sin \t &amp; \cos \t &amp; 0\\ 0&amp;0&amp; 1} \matrixp {A_x\\ A_y\\ A_z} ~~. \tag{4.1}\end{equation}</div>
+<p>Bref, un vecteur a une existence indépendante du système d’axes (ou de la base) utilisé, ce qui est utile du point de
+vue conceptuel, même si les calculs pratiques doivent la plupart du temps être effectués dans une base
+                                                                                         
+                                                                                         
+donnée.
+</p><p><span class="marge">Généralisation à 4 dimensions</span>En relativité, la notion de vecteur peut être avantageusement étendue à des
+quantités comportant quatre composantes et se transformant de la même manière que les coordonnées
+d’espace-temps quand on passe d’un référentiel à l’autre. Plus précisément, un <em>quadrivecteur </em>est une quantité
+représentée par quatre composantes <span class="m">\((A^0,A^1,A^2,A^3)\)</span>. La composante <span class="m">\(A^0\)</span> est appelée <em>composante temporelle</em>, alors que les trois autres
+sont les <em>composantes spatiales</em>. La valeur précise de ces composantes dépend du référentiel. Lorsqu’on passe d’un
+référentiel <span class="m">\(S\)</span> à un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span>, les composantes se transforment de la
+manière suivante : </p><div class="equation" id="eq-4-vec"><a id="x23-47002r2"></a>\begin{equation} A'^0 = \g (A^0-\b A^1)\qquad A'^1 = \g (A^1-\b A^0)\qquad A'^2=A^2 \qquad A'^3 = A^3  \tag{4.2}\end{equation}</div>
+<p>où <span class="m">\(\b =V/c\)</span> et <span class="m">\(\g =(1-\b ^2)^{-1/2}\)</span>. En fait, un ensemble de quatre quantités <span class="m">\(A^\mu \)</span> (<span class="m">\(\mu =0,1,2,3\)</span>) <em>doit </em>se transformer de cette manière pour mériter le nom de
+quadrivecteur. Les trois composantes spatiales sont parfois regroupées en un vecteur tridimensionnel dans la
+notation, de sorte qu’on écrit souvent un quadrivecteur comme <span class="m">\((A^0,\Av )\)</span>. Dans ces notes, nous allons utiliser une
+police de caractères gras-italique pour désigner un quadrivecteur par un seul symbole, par exemple
+<span class="m">\(\Aq \)</span>.
+</p><p><span class="marge">Quadrivecteur position</span>L’exemple fondamental de quadrivecteur est la «position», dans l’espace-temps, d’un
+évènement : </p><div class="equation"><a id="x23-47003r3"></a>\begin{equation} x^0 = ct \qquad x^1=x \qquad x^2 = y \qquad x^3 = z \tag{4.3}\end{equation}</div>
+<p>ou encore <span class="m">\(\xq = (ct,\rv )\)</span>. La transformation (<a href="#eq-4-vec">4.2</a>) dans ce cas coïncide avec la transformation de Lorentz (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>). Notez que le
+temps a été multiplié par <span class="m">\(c\)</span> dans la composante temporelle, de sorte que les quatre composantes du quadrivecteur
+ont les mêmes unités.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse16.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="invariants-et-temps-propre"><span class="num">B</span>   <a id="x24-48000B"></a>Invariants et temps propre</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="produit-scalaire-et-invariants"><span class="num">1</span>   <a id="x24-490001"></a>Produit scalaire et invariants</h4></summary>
+<p>Un <em>invariant </em>(ou encore <em>invariant de Lorentz</em>) est une expression qui a exactement la même valeur dans tous les
+référentiels. Étant donné un quadrivecteur <span class="m">\(\Aq \)</span>, on montre facilement que la quantité <span class="m">\((A^0)^2 - \Av ^2\)</span> est un invariant. En fait,
+étant donnés deux quadrivecteurs quelconques <span class="m">\(\Aq \)</span> et <span class="m">\(\Bq \)</span>, on peut définir un <em>produit scalaire </em>comme suit :
+</p><div class="equation"><a id="x24-49001r4"></a>\begin{equation} \boxEq {{\Aq \cdot \Bq } \equiv A^0 B^0 - \Av \cdot \Bv } \tag{4.4}\end{equation}</div>
+<p>Notez la différence cruciale d’avec le produit scalaire habituel : les composantes temporelles et spatiales
+apparaissent avec des signes opposés.
+</p><p>Montrons que ce produit scalaire est un invariant de Lorentz, c’est-à-dire que </p><div class="equation"><a id="x24-49002r5"></a>\begin{equation} \Aq ^2 = A^0 B^0 - \Av \cdot \Bv = A'^0 B'^0 - \Av '\cdot \Bv ' \tag{4.5}\end{equation}</div>
+<p>où les primes réfèrent aux composantes du quadrivecteur dans le référentiel <span class="m">\(S'\)</span>. Pour le démontrer, il suffit d’utiliser
+la transformation de Lorentz (<a href="#eq-4-vec">4.2</a>) : </p><div class="equation"><a id="x24-49003r6"></a>\begin{equation}\begin{split} A'^0 B'^0 - \Av '\cdot \Bv ' &amp;= \g ^2(A^0-\b A^1)(B^0-\b B^1) \\ &amp;\qquad - \g ^2(A^1-\b A^0)(B^1-\b B^0)-A^2 B^2-A^3B^3 \\ &amp;= A^0B^0 \g ^2(1-\b ^2) - A^1B^1 \g ^2(1-\b ^2)-A^2 B^2-A^3 B^3\\ &amp;= A^0B^0 - \Av \cdot \Bv \end{split}\tag{4.6}\end{equation}</div>
+<p>car <span class="m">\(\g ^2(1-\b ^2)=1\)</span>.
+</p><p>L’exemple le plus simple d’invariant est obtenu à partir du quadrivecteur position : </p><div class="equation"><a id="x24-49004r7"></a>\begin{equation} {\xq \cdot \xq } = c^2 t^2 - \rv ^2 \tag{4.7}\end{equation}</div>
+<p>Il s’agit de l’intervalle (<a href="Lorentz-B.html#eq-eq-intervalle">3.26</a>) discuté précédemment.
+</p>
+<figure class="cote" id="fig-4.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ligne_univers.svg" alt="Figure 4.1 – La ligne d’univers d’une particule (en rouge) est le trajet qu’elle suit dans l’espace-temps." loading="lazy" style="width:16.4em;aspect-ratio:523/569"><a id="x24-49005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 4.1 – </span><span class="content">La ligne d’univers d’une particule (en rouge) est le trajet qu’elle suit dans l’espace-temps.                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="ligne-dunivers-et-temps-propre"><span class="num">2</span>   <a id="x24-500002"></a>Ligne d’univers et temps propre</h4></summary>
+<p>Lorsqu’une particule matérielle se déplace, elle trace dans l’espace-temps une courbe qu’on appelle sa <em>ligne
+d’univers</em>, comme illustré à la figure <a href="#fig-4.1">4.1</a>. En tant que courbe, la ligne d’univers peut être décrite
+mathématiquement par des équations paramétriques. Par exemple, on peut utiliser le temps <span class="m">\(t\)</span> comme
+paramètre et définir un quadrivecteur position <span class="m">\(\xq (t) = (ct, \rv (t))\)</span> en fonction du temps. Cependant, comme toute courbe,
+celle-ci pourrait être paramétrée différemment, c’est-à-dire à l’aide d’une variable autre que le temps
+<span class="m">\(t\)</span>.
+</p><p><span class="marge">Définition du temps propre</span>En particulier, on pourrait définir cette courbe en fonction du <em>temps propre </em><span class="m">\(\tau \)</span> de la
+particule, c’est-à-dire le temps tel qu’il s’écoule dans le référentiel de la particule. Comme en général la
+particule est accélérée de manière quelconque, ce référentiel propre n’est pas inertiel. Cependant, on
+peut utiliser à chaque instant un référentiel inertiel <span class="m">\(S'(t)\)</span> qui coïncide instantanément avec celui de la
+particule au temps <span class="m">\(t\)</span>, dans lequel la particule a une vitesse nulle à cet instant. Considérons donc la
+4-position <span class="m">\(\xq (t)\)</span> de la particule au temps <span class="m">\(t\)</span>, et sa 4-position un temps infinitésimal <span class="m">\(\dr t\)</span> plus tard, soit <span class="m">\(\xq (t+\dr t)\)</span>. Ces deux
+évènements infiniment rapprochés le long de la ligne d’univers sont séparés par l’intervalle suivant :
+</p><div class="equation"><a id="x24-50001r8"></a>\begin{equation} \dr s^2 = \dr \xq ^2 = c^2(\dr t)^2 - \dr \rv ^2 = c^2\dr \tau ^2~~, \tag{4.8}\end{equation}</div>
+<p>où <span class="m">\(\dr \tau \)</span> est la différence de temps propre entre les deux évènements. Cette dernière égalité est évidente car dans le
+référentiel <span class="m">\(S'(t)\)</span>, <span class="m">\(\dr \rv '=0\)</span> (la particule est immobile) et de plus l’intervalle est un invariant.
+</p><p>La relation ci-dessus mène à une relation simple entre la différentielle de temps propre <span class="m">\(\dr \tau \)</span> et la différentiel de temps
+<span class="m">\(\dr t\)</span> : </p><div class="equation"><a id="x24-50002r9"></a>\begin{equation} \dr \tau ^2 = \dr t^2\left ( 1 - \frac 1{c^2}\pfrac {\dr \rv }{\dr t}^2 \right ) = \dr t^2\left ( 1 -\frac {\vv ^2}{c^2} \right ) \tag{4.9}\end{equation}</div>
+<p>ou encore, en prenant la racine carrée, </p><div class="equation" id="eq-eq-dtau"><a id="x24-50003r10"></a>\begin{equation} \boxEq {\dr \tau = \frac {\dr t}{\gamma }}~~. \tag{4.10}\end{equation}</div>
+<p>Un point crucial : on suppose ici que la ligne d’univers <span class="m">\(\xq (t)\)</span> est entièrement contenue dans le cône de lumière attaché
+à tout évènement <span class="m">\(\xq (t_0)\)</span> de long de la ligne, soit dans le future (<span class="m">\(t&gt;t_0\)</span>), soit dans le passé (<span class="m">\(t&lt;t_0\)</span>). Cela entraine que <span class="m">\(\xq (t)\)</span> et <span class="m">\(\xq (t+\dr t)\)</span> sont séparés
+par un intervalle positif, c’est-à-dire de genre temps : <span class="m">\(\dr \xq ^2&gt;0\)</span>. la vitesse de la particule est alors inférieure à <span class="m">\(c\)</span> à tout
+moment et le temps propre est bien défini (<span class="m">\(\gamma \)</span> est réel). <span class="marge"><span class="m">\(c\)</span> comme vitesse limite</span>De plus, si on suit la ligne
+d’univers dans le sens habituel des temps croissants (<span class="m">\(\dr t&gt;0\)</span>), le temps propre correspondant sera aussi
+positif par définition (<span class="m">\(\dr \tau &gt;0\)</span>). Dans le cas contraire, la ligne d’univers traverserait le cône de lumière à un
+moment donné, sa vitesse serait alors supérieure à <span class="m">\(c\)</span> et l’ordonnancement temporel des différents
+évènements le long de la ligne dépendrait du référentiel utilisé! Autrement dit, deux évènements <span class="m">\(\xq _1\)</span> et <span class="m">\(\xq _2\)</span>
+le long de la ligne, qui sont consécutifs dans un référentiel (<span class="m">\(t_2&gt;t_1\)</span>), pourraient apparaitre dans l’ordre
+inverse dans un autre référentiel (<span class="m">\(t'_1&gt;t'_2\)</span>). On ne pourrait alors pas concevoir un lien causal entre les deux.
+<span class="marge">Causalité</span>Pour que la notion de <em>causalité </em>ait un sens, il est donc crucial que la ligne d’univers d’une particule
+physique ait cette propriété d’être entièrement contenue dans le cône de lumière de chacun de ses
+points.
+</p><p><span class="marge">Temps propre fini</span>Si on considère maintenant la ligne d’univers sur un intervalle de temps fini, entre deux temps <span class="m">\(t_1\)</span>
+et <span class="m">\(t_2\)</span>, le temps propre total écoulé entre ces deux points est </p><div class="equation" id="eq-eq-tautotal"><a id="x24-50004r11"></a>\begin{equation} \tau = \int _{t_1}^{t_2} \dr t \sqrt {1-\vv (t)^2/c^2} ~~. \tag{4.11}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Nous allons appliquer cette formule dans l’exemple qui suit.
+</p>
+<figure class="cote" id="fig-4.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/jumeaux.svg" alt="Figure 4.2 – Lignes d’univers des jumeaux dans l’exemple 4.1." loading="lazy" style="width:22.0em;aspect-ratio:254.88/254.88"><a id="x24-50005r2"></a>
+
+<figcaption><span class="fig-num"> Figure 4.2 – </span><span class="content">Lignes d’univers des jumeaux dans l’exemple <a href="#x24-50007x1">4.1</a>.                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x24-50006r1"></a>
+<a id="x24-50007x1"></a>
+<p><span class="boite-num">Calcul 4.1</span> Paradoxe des jumeaux
+</p>
+</div>
+<p>Nous allons étudier ici le paradoxe des jumeaux de Langevin, décrit à la page <span class="renvoi-page"><a href="Lorentz-C.html#paradoxe-des-jumeaux">3.C</a></span> ci-haut. Les jumeaux sont
+désignés par A (pour Arthur) et B (pour Boris). Alors que A reste sur Terre, à <span class="m">\(x=0\)</span>, B part dans un vaisseau spatial
+et sa position est donnée par la fonction <span class="m">\(x(t) = \frac 12 \ell (1-\cos \om t)\)</span>, entre les temps <span class="m">\(t=0\)</span> et <span class="m">\(t=2\pi /\om \)</span>, moment auquel B revient sur Terre
+(<span class="m">\(x\)</span> et <span class="m">\(t\)</span> sont des coordonnées dans le référentiel inertiel lié à A). Appelons <span class="m">\(\tau _A\)</span> et <span class="m">\(\tau _B\)</span> les temps propres de
+A et de B pendant ce voyage. Les deux lignes d’univers (de A et de B) sont illustrées sur la figure
+<a href="#fig-4.2">4.2</a>.
+</p><p>Comment peut-on calculer <span class="m">\(\tau _A\)</span> et <span class="m">\(\tau _B\)</span>? Premièrement, comme A est au repos dans ce référentiel, son temps propre
+coïncide avec le temps-coordonnée <span class="m">\(t\)</span> et donc <span class="m">\(\tau _A = 2\pi /\om \)</span>. Pour calculer <span class="m">\(\tau _B\)</span>, il faut calculer la vitesse de B, soit <span class="m">\(v(t) = \frac 12\ell \om \sin \om t\)</span>. On remarque que
+la vitesse maximale le long de la ligne d’univers est <span class="m">\(v_{\rm max} = \om \ell /2\)</span>. En particulier, cette vitesse maximale doit être inférieure à <span class="m">\(c\)</span>,
+d’où on tire la contrainte <span class="m">\(\om \ell &lt; 2c\)</span>.
+</p><p>Ensuite, on utilise la relation </p><div class="equation"><a id="x24-50008r12"></a>\begin{equation} \dr \tau = \dr t\sqrt {1-\b ^2} = \dr t\sqrt {1 - \Frac {\om ^2\ell ^2\sin ^2\om t}{4c^2}} = \dr t\sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \tag{4.12}\end{equation}</div>
+
+<p>où <span class="m">\(\beta =v/c\)</span>. Le temps propre écoulé serait donc </p><div class="equation"><a id="x24-50009r13"></a>\begin{equation} \tau _B = \int _0^{\tau _A} \dr t\sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \tag{4.13}\end{equation}</div>
+
+<p>On remarque immédiatement que <span class="m">\(\tau _B &lt; \tau _A\)</span>, car l’intégrande est inférieur à 1 en tout point. Donc B va vieillir moins vite
+que A. L’intégrale ne peut malheureusement pas se faire à l’aide de fonctions élémentaires, mais on peut procéder
+à l’approximation du binôme si <span class="m">\(\b _{\rm max}\)</span> n’est pas trop grand : </p><div class="equation"><a id="x24-50010r14"></a>\begin{equation} \sqrt {1 - \b _{\rm max}^2\sin ^2\om t} \approx 1 - \hff \b _{\rm max}^2 \sin ^2\om t \tag{4.14}\end{equation}</div>
+
+<p>Comme la valeur moyenne de <span class="m">\(\sin ^2 x\)</span> est de <span class="m">\(\frac 12\)</span> dans une période, on trouve facilement, dans cette approximation,
+</p><div class="equation"><a id="x24-50011r15"></a>\begin{equation} \tau _B \approx \tau _A\left ( 1 - \b _{\rm max}^2/4\right ) \Quad \left (\b _{\rm max} \ll 1\right ) \tag{4.15}\end{equation}</div>
+
+<p>Pour pouvoir mesurer une différence d’âge de 1%, il faut que <span class="m">\(\b _{\rm max}^2/4 = 0,01\)</span>, donc que <span class="m">\(\b _{\rm max} = 0,2\)</span>, ce qui est considérable.
+</p>
+</div>
+<p><span class="marge">Temps propre en tant que caractéristique géométrique de la ligne d’univers</span>Le temps propre (<a href="#eq-eq-tautotal">4.11</a>) est en
+quelque sorte la «longueur» de la ligne d’univers. Pour une portion de ligne d’univers notée <span class="m">\(C\)</span>, le
+temps propres entre les deux évènements formant les extrémités de <span class="m">\(C\)</span> pourrait formellement s’écrire
+</p><div class="equation"><a id="x24-50012r16"></a>\begin{equation} \tau = \int _C \dr \tau ~~. \tag{4.16}\end{equation}</div>
+<p>Une ligne d’univers droite, c’est-à-dire celle qui n’est pas accélérée, maximise le temps propre écoulé. Tout autre
+ligne d’univers reliant les deux mêmes évènements a un temps propre moins élevé. C’est ce qui est démontré dans
+l’exemple <a href="#x24-50007x1">4.1</a> ci-dessus : si on se place dans le référentiel inertiel <span class="m">\(S\)</span> de la particule non accélérée, le temps propre de
+tout autre ligne d’univers contient un facteur <span class="m">\(\gamma ^{-1} &lt; 1\)</span> dans l’intégrande de (<a href="#eq-eq-tautotal">4.11</a>), ce qui rend le résultat nécessairement
+plus petit que le temps écoulé dans le référentiel <span class="m">\(S\)</span>. Ceci est l’inverse de la propriété correspondante
+                                                                                         
+                                                                                         
+pour la distance dans l’espace ordinaire, où la droite est la courbe de moindre longueur entre deux
+points.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse17.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="quadrivitesse-et-quadriacceleration"><span class="num">C</span>   <a id="x25-51000C"></a>Quadrivitesse et quadriaccélération</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="quadrivitesse"><span class="num">1</span>   <a id="x25-520001"></a>Quadrivitesse</h4></summary>
+<p>Au lieu de décrire une ligne d’univers en fonction du temps <span class="m">\(t\)</span> dans un référentiel donné, on pourrait utiliser le
+temps propre à cette ligne d’univers comme paramètre. C’est l’équivalent en géométrie analytique de décrire une
+courbe en fonction de la longueur de la courbe depuis un point de référence. La ligne d’univers serait alors définie
+par une fonction <span class="m">\(\xq (\tau )\)</span>.
+</p><p>On peut alors introduire un autre quadrivecteur qui caractérise la ligne d’univers d’une particule, la <em>quadrivitesse </em>:
+</p><div class="equation"><a id="x25-52001r17"></a>\begin{equation} {\uq } = \del {\xq }\tau = \left (c\del t\tau , \del \rv \tau \right ) ~~. \tag{4.17}\end{equation}</div>
+<p>Comme </p><div class="equation"><a id="x25-52002r18"></a>\begin{equation} \del \rv \tau = \del \rv t \del t\tau = \frac \vv {\sqrt {1-v^2/c^2}} \tag{4.18}\end{equation}</div>
+<p>les composantes de la quadrivitesse sont donc </p><div class="equation" id="eq-eq-4vitesse"><a id="x25-52003r19"></a>\begin{equation} \boxEq {{\uq } = \frac 1{\sqrt {1-v^2/c^2}}(c,v_x,v_y,v_z) = c\g (1,\b _x,\b _y,\b _z)} \tag{4.19}\end{equation}</div>
+<p>où on a trouvé pratique de définir le vecteur sans unités </p><div class="equation"><a id="x25-52004r20"></a>\begin{equation} \betav = \frac {\vv }c\Quad \g = \frac 1{\sqrt {1-\betav ^2}}. \tag{4.20}\end{equation}</div>
+<p>La quadrivitesse est un quadrivecteur, parce qu’elle est le quotient d’un quadrivecteur (<span class="m">\(\dr \xq \)</span>) par un invariant (<span class="m">\(\dr \tau \)</span>). Donc,
+les composantes de la vitesse se transforment d’un référentiel à l’autre par la transformation de Lorentz (<a href="#eq-4-vec">4.2</a>). À
+l’aide de la quadrivitesse on construit l’invariant suivant : </p><div class="equation"><a id="x25-52005r21"></a>\begin{equation} \uq \cdot \uq = \frac {c^2}{1-\b ^2}(1 - \betav ^2) = c^2 \tag{4.21}\end{equation}</div>
+<p>Il se trouve que cet invariant est trivial : il ne fait que réitérer l’invariance de la vitesse de la lumière. Par contre,
+comme <span class="m">\(\uq \cdot \uq &gt;0\)</span>, on dit que la quadrivitesse est un quadrivecteur de <em>genre temps</em>, par analogie avec un intervalle de même
+genre, correspondant à <span class="m">\(\xq \cdot \xq &gt;0\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="transformation-des-vitesses-a-laide-de-la-quadrivitesse"><span class="num">2</span>   <a id="x25-530002"></a>Transformation des vitesses à l’aide de la quadrivitesse</h4></summary>
+                                                                                         
+                                                                                         
+<p>Il est possible de retrouver la formule de transformation des vitesses (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) en appliquant la transformation de
+Lorentz (<a href="#eq-4-vec">4.2</a>) au quadrivecteur vitesse. En effet, soit <span class="m">\((u^0,u^1,0,0)\)</span> les composantes de la quadrivitesse dans un référentiel <span class="m">\(S\)</span>, et <span class="m">\((u^{0\prime },u^{1\prime },0,0)\)</span>
+les composantes de la même quadrivitesse dans un référentiel <span class="m">\(S'\)</span> (la particule se déplace dans la direction <span class="m">\(x\)</span>). Comme
+plusieurs vitesses interviennent dans les manipulations suivantes, on introduit la notation suivante :
+</p><div class="equation"><a id="x25-53001r22"></a>\begin{equation} \b _V = \frac Vc \Quad \g _V = \frac 1{\sqrt {1-\b _V^2}} \tag{4.22}\end{equation}</div>
+<p>pour distinguer les paramètres reliés à la vitesse relative des deux référentiels des paramètres liés à la particule
+observée (<span class="m">\(\b \)</span> et <span class="m">\(\g =1/\sqrt {1-\b ^2}\)</span>). Selon les règles de transformation (<a href="#eq-4-vec">4.2</a>), on trouve </p><div class="equation"><a id="x25-53002r23"></a>\begin{equation} u^{0\prime } = \g _V(u^0-\b _V u^1) \Quad u^{1\prime } = \g _V(u^1-\b _V u^0) \tag{4.23}\end{equation}</div>
+<p>Comme <span class="m">\(u^0 = c\g \)</span> et <span class="m">\(u^1=v\g \)</span>, ceci devient </p><div class="equation"><a id="x25-53003r24"></a>\begin{equation} u^{0\prime } = c\g \g _V(1-\b _V\b ) \Quad u^{1\prime } = \g \g _V(v-V) \tag{4.24}\end{equation}</div>
+<p>et donc la vitesse de la particule dans le référentiel <span class="m">\(S'\)</span> est </p><div class="equation"><a id="x25-53004r25"></a>\begin{equation} v' = c\frac {u^{1\prime }}{u^{0\prime }} = \frac {v-V}{1-\Frac {Vv}{c^2}} \tag{4.25}\end{equation}</div>
+<p>ce qui coïncide bien avec la première des équations (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>). La transformation des autres composantes se trouve de
+manière semblable.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="quadriacceleration"><span class="num">3</span>   <a id="x25-540003"></a>Quadriaccélération</h4></summary>
+<p>Suite à la définition de la quadrivitesse, on peut définir la <em>quadriaccélération </em>ainsi : </p><div class="equation"><a id="x25-54001r26"></a>\begin{equation} \aq = \del {\uq }\tau \tag{4.26}\end{equation}</div>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x25-54002r2"></a>
+<a id="x25-54003x2"></a>
+<p><span class="boite-num">Calcul 4.2</span> Calcul des composantes de la quadri-accélération
+</p>
+</div>
+<p>Calculons les composantes de ce quadrivecteur en fonction de <span class="m">\(\betav \)</span> et de l’accélération habituelle <span class="m">\(\av \)</span>. Remarquons
+d’abord la relation suivante, qui nous sera utile : </p><div class="equation" id="eq-eq-dgammadt"><a id="x25-54004r27"></a>\begin{equation} \del \g t = \del {}t\frac 1{\sqrt {1-\b ^2}} = \frac 12 (1-\b ^2)^{-3/2} \del {}t\betav ^2 =\g ^3\betav \cdot \dot \betav = \frac {\g ^3}c\betav \cdot \av \tag{4.27}\end{equation}</div>
+
+<p>Commençons ensuite par la composante temporelle : </p><div class="equation"><a id="x25-54005r28"></a>\begin{equation} a^0 = c \del \g \tau = c\del \g t \del t\tau = c \frac {\g ^3}c\betav \cdot \av \g = \g ^4 \betav \cdot \av \tag{4.28}\end{equation}</div>
+
+<p>Ensuite, pour la composante spatiale : </p><div class="equation"><a id="x25-54006r29"></a>\begin{equation} c\del {(\g \betav )}\tau = c\del \g \tau \betav + c\g \del \betav \tau = a^0\betav + c\g \del \betav t \del t\tau = a^0\betav + \g ^2 \av \tag{4.29}\end{equation}</div>
+
+<p>Il en résulte l’expression suivante : </p><div class="equation" id="eq-eq-4accel"><a id="x25-54007r30"></a>\begin{equation} \boxEq {\aq = \g ^4\left (\betav \cdot \av , \frac \av {\g ^2} + (\betav \cdot \av )\betav \right ) } \tag{4.30}\end{equation}</div>
+
+<p>Prenons garde à la notation : <span class="m">\(\av \)</span> est l’accélération ordinaire, et non la composante spatiale de la quadriaccélération,
+pour laquelle nous n’avons pas de symbole particulier.
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>À partir de la quadri-accélération, on peut construire certains invariants. Par exemple, </p><div class="equation"><a id="x25-54008r31"></a>\begin{equation} \uq \cdot \aq = \uq \cdot \del \uq \tau = \hf \del {}\tau (\uq \cdot \uq ) = 0 \tag{4.31}\end{equation}</div>
+<p>En utilisant les expressions explicites pour <span class="m">\(\uq \)</span> et <span class="m">\(\aq \)</span> en fonction des composantes temporelles et spatiales, la condition <span class="m">\(\uq \cdot \aq =0\)</span>
+ressort de manière triviale. Un autre invariant à considérer est <span class="m">\(\aq \cdot \aq \)</span>. On calcule que </p><div class="equation" id="eq-eq-quadriA"><a id="x25-54009r32"></a>\begin{equation} \boxEq {\aq \cdot \aq = -\g ^4\left (\av ^2 + \g ^2(\betav \cdot \av )^2\right )} \tag{4.32}\end{equation}</div>
+<p>Cette quantité est la même dans tous les référentiels, même si les valeurs de <span class="m">\(\betav \)</span> et de <span class="m">\(\av \)</span> changent. Voyons les détails du
+calcul : </p><div class="equation"><a id="x25-54010r33"></a>\begin{align} \aq ^2 &amp;= \g ^8\left [ (\betav \cdot \av )^2 - \left (\frac \av {\g ^2} + (\betav \cdot \av )\betav \right )^2 \right ] \notag \\ &amp;= \g ^8\left [ (\betav \cdot \av )^2 - \frac {\av ^2}{\g ^4} - (\betav \cdot \av )^2\betav ^2 - \frac 2{\g ^2}(\betav \cdot \av )^2 \right ] \notag \\ &amp;= \g ^8\left [ (\betav \cdot \av )^2 \left (1 - \beta ^2 - \frac 2{\g ^2}\right )- \frac {\av ^2}{\g ^4} \right ] \notag \\ &amp;= \g ^8\left [ -\frac 1{\g ^2}(\betav \cdot \av )^2 - \frac {\av ^2}{\g ^4} \right ] \notag \\ &amp;= - \g ^4\left (\g ^2(\betav \cdot \av )^2 + \av ^2 \right ) \tag{4.33}\end{align}</div>
+<p>En somme, la quadriaccélération est un quadrivecteur de <em>genre espace</em>, car <span class="m">\(\aq ^2 &lt; 0\)</span>.
+</p><p>Dans le cas où la vitesse est parallèle à l’accélération, <span class="m">\((\betav \cdot \av )^2=\betav ^2\av ^2\)</span> et cette expression devient </p><div class="equation"><a id="x25-54011r34"></a>\begin{equation} \aq ^2 = - \g ^4 \av ^2\left (\g ^2\betav ^2 + 1 \right ) = -\g ^6 \av ^2 \Quad (\av \|\betav )~~. \tag{4.34}\end{equation}</div>
+<p>Au contraire, dans le cas où la vitesse est perpendiculaire à l’accélération, on a plutôt ceci : </p><div class="equation"><a id="x25-54012r35"></a>\begin{equation} \aq ^2 = - \g ^4 \av ^2 \Quad (\av \bot \betav )~~. \tag{4.35}\end{equation}</div>
+<p><span class="marge">Accélération propre</span>Si on se place dans le référentiel instantané de la particule, sa vitesse étant alors nulle,
+l’invariant ci-dessus devient </p><div class="equation"><a id="x25-54013r36"></a>\begin{equation} \aq ^2 = -\av ^2 \Quad (\vv =0)~~. \tag{4.36}\end{equation}</div>
+<p>Ici <span class="m">\(\av \)</span> est l’accélération ressentie de l’objet dans son propre référentiel, ce qu’on appelle l’<em>accélération
+propre</em>.
+</p>
+<figure class="dessous" id="fig-4.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/accel_propre_jumeaux.svg" alt="Figure 4.3 – Accélération propre du voyageur de l’exemple 4.1 en fonction du temps, pour différentes valeurs de la vitesse maximale." loading="lazy" style="width:26.9em;aspect-ratio:311.76/198"><a id="x25-54014r3"></a>
+
+<figcaption><span class="fig-num"> Figure 4.3 – </span><span class="content">Accélération propre du voyageur de l’exemple <a href="#x24-50007x1">4.1</a> en fonction du temps, pour différentes valeurs de la vitesse maximale. </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x25-54015r3"></a>
+<a id="x25-54016x3"></a>
+<p><span class="boite-num">Calcul 4.3</span> Paradoxe des jumeaux (suite)
+</p>
+</div>
+<p>Posons-nous maintenant la question suivante : quelle est l’accélération propre du voyageur B dans l’exemple <a href="#x24-50007x1">4.1</a>?
+Autrement dit, quelle est l’accélération <span class="m">\(g\)</span> ressentie par B dans son propre référentiel? On voit que
+</p><div class="equation"><a id="x25-54017r37"></a>\begin{equation} a(t) = \ffrac 12\ell \om ^2\cos \om t = c\beta _{\rm max}\om \cos \om t \mtext {et} \beta (t) = \beta _{\rm max}\sin \om t \tag{4.37}\end{equation}</div>
+
+<p>Donc </p><div class="equation"><a id="x25-54018r38"></a>\begin{equation} \g ^2 = \frac 1{1-\beta ^2_{\rm max}\sin ^2\om t}~~. \tag{4.38}\end{equation}</div>
+
+<p>Comme la vitesse est parallèle à l’accélération dans ce cas, on trouve </p><div class="equation"><a id="x25-54019r39"></a>\begin{equation} g^2 = -\aq ^2 = \frac 1{(1-\beta ^2_{\rm max}\sin ^2\om t)^3} c^2\beta ^2_{\rm max}\om ^2\cos ^2\om t \tag{4.39}\end{equation}</div>
+
+<p>Cette accélération propre n’est pas constante (voir fig. <a href="#fig-4.3">4.3</a>). Quand la vitesse maximale est modérée, l’accélération
+propre est maximale au départ, à l’arrivée et au point le plus éloigné. Au contraire, quand la vitesse maximale est
+proche de <span class="m">\(c\)</span>, des effets relativistes font augmenter considérablement l’accélération propre juste avant qu’elle
+ne s’annule. Évidemment, la forme du mouvement <span class="m">\(x(t)\)</span> imposée dans cet exemple est arbitraire et ne
+constitue pas un mouvement naturellement attendu dans une quelconque technologie de voyage
+intersidéral.
+</p>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse18.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="quadrivecteur-donde"><span class="num">D</span>   <a id="x26-55000D"></a>Quadrivecteur d’onde</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="ondes-planes-monochromatiques-et-vecteur-donde"><span class="num">1</span>   <a id="x26-560001"></a>Ondes planes monochromatiques et vecteur d’onde</h4></summary>
+<p>Dans cette section nous nous intéressons aux ondes électromagnétiques, à la notion de vecteur d’onde et de
+quadrivecteur d’onde. Commençons par passer en revue certains concepts de base relatifs aux ondes. Désignons
+par <span class="m">\(\psi (\rv ,t)\)</span> l’amplitude de l’onde, qui dépend de la position et du temps; <span class="m">\(\psi \)</span> pourrait être, par exemple, une composante du
+champ électrique ou du champ magnétique de l’onde. <span class="marge">Onde monochromatique plane</span>Une onde est qualifiée de
+<em>monochromatique </em>si elle possède une fréquence bien définie, c’est-à-dire si elle oscille dans le temps de manière
+sinusoïdale. <span class="marge">Onde plane</span>De plus, l’onde est qualifiée de <em>plane </em>si elle possède une direction de propagation bien
+précise, qu’on peut désigner par un vecteur unitaire <span class="m">\(\nh \)</span>. Une onde monochromatique plane possède donc à la fois
+une fréquence <span class="m">\(\nu \)</span> précise, donc une longueur d’onde <span class="m">\(\la = c/\nu \)</span> précise, et une direction de propagation <span class="m">\(\nh \)</span> bien
+définie.
+</p><p><span class="marge">Vecteur d’onde</span>On appelle <em>vecteur d’onde </em>un vecteur <span class="m">\(\kv \)</span> qui pointe dans la direction de propagation de l’onde et dont
+la grandeur est inversement proportionnelle à la longueur d’onde <span class="m">\(\la \)</span> : </p><div class="equation"><a id="x26-56001r40"></a>\begin{equation} \kv = \frac {2\pi }\la \nh \Quad |\kv | = \frac {2\pi }\la ~~. \tag{4.40}\end{equation}</div>
+<p>En fonction de la fréquence <span class="m">\(\nu \)</span> et du vecteur d’onde <span class="m">\(\kv \)</span>, l’amplitude de l’onde a l’expression mathématique suivante :
+</p><div class="equation"><a id="x26-56002r41"></a>\begin{equation} \psi (\rv , t) = A\cos (\kv \cdot \rv -2\pi \nu t) = A\cos \left [2\pi (s/\la - \nu t)\right ] \Quad \kv \cdot \rv = \frac {2\pi s}{\la } \tag{4.41}\end{equation}</div>
+<p>où <span class="m">\(s\)</span> est la coordonnée le long de la direction de propagation de l’onde. Les surfaces à phase <span class="m">\(\phi \)</span> constante sont donc
+déterminées par l’équation </p><div class="equation"><a id="x26-56003r42"></a>\begin{equation} \phi = s/\la -\nu t = \nu (s/c - t)~~, \tag{4.42}\end{equation}</div>
+<p>ce qui entraine que la coordonnée <span class="m">\(s\)</span> du front d’onde est <span class="m">\(s = ct + s_0\)</span>, où <span class="m">\(s_0= c\phi /\nu \)</span>. Bref, les fronts d’onde se déplacent à la vitesse de
+phase <span class="m">\(c=\la \nu \)</span>.
+</p><p><span class="marge">Description complexe</span>On peut tirer profit de la formule d’Euler </p><div class="equation"><a id="x26-56004r43"></a>\begin{equation} \er ^{i\t } = \cos \t + i\sin \t \tag{4.43}\end{equation}</div>
+<p>pour exprimer l’amplitude de l’onde en fonction de nombres complexes : </p><div class="equation"><a id="x26-56005r44"></a>\begin{align} \psi (\rv , t) &amp;= \RE \left [ A \exp (i\kv \cdot \rv -2\pi i\nu t)\right ] \notag \\ &amp;= \RE \left [ A \exp (i\kv \cdot \rv -i\om t)\right ] \Quad (\om =2\pi \nu )\notag \\ &amp;= \RE \left [ |A| \exp (i\kv \cdot \rv -i\om t + i\phi _0)\right ] \notag \\ &amp;= |A|\cos (\kv \cdot \rv -\om t + \phi _0) \tag{4.44}\end{align}</div>
+<p>où <span class="m">\(\RE \)</span> désigne la partie réelle. De cette manière, une phase additionnelle <span class="m">\(\phi _0\)</span> peut être incorporée dans la constante <span class="m">\(A = |A|\er ^{i\phi _0}\)</span>.
+Nous avons aussi introduit la <em>fréquence angulaire </em><span class="m">\(\om = 2\pi \nu \)</span> (en radians/s). Notons que la grandeur du vecteur d’onde est
+reliée simplement à la fréquence angulaire : </p><div class="equation" id="eq-eq-omck"><a id="x26-56006r45"></a>\begin{equation} |\kv | = \frac {2\pi }{\la } = \frac {2\pi \nu }{c} = \frac \om c \mtext {ou encore} \om = c|\kv |~~. \tag{4.45}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Il arrive fréquemment que prendre la partie réelle soit une opération implicite, sous-entendue. Dans ce cas, on
+écrit l’expression de l’amplitude directement comme une exponentielle complexe : </p><div class="equation"><a id="x26-56007r46"></a>\begin{equation} \psi (\rv , t) = A \exp (i\kv \cdot \rv -i\om t)~~. \tag{4.46}\end{equation}</div>
+<p>Si seule la partie réelle nous intéresse, alors le signe de la phase (l’argument de l’exponentielle complexe) n’est pas
+important. <span class="marge">Convention sur le signe de la phase</span>Cela dit, une convention bien établie en physique prescrit la forme
+utilisée ci-dessus, c’est-à-dire que la phase est <span class="m">\(\kv \cdot \rv -\om t\)</span> et non son opposée. Autrement dit, le produit <span class="m">\(\om t\)</span> intervient avec un
+signe <span class="m">\(-\)</span> dans la phase et le produit <span class="m">\(\kv \cdot \rv \)</span> avec un signe <span class="m">\(+\)</span>. Dans le contexte de la mécanique quantique, l’amplitude de
+l’onde sera véritablement complexe (la partie réelle ne sera pas suffisante pour décrire l’onde) et cette convention
+de signe sera d’autant plus importante.
+</p><p><span class="marge">La phase de l’onde est un invariant de Lorentz</span>La phase de l’onde, soit l’argument de l’exponentielle complexe
+ci-dessus, a une réalité objective : ses effets sont visibles dans les expériences d’interférence et de diffraction (plus
+précisément, ce sont les différences de phase entre deux ondes qui sont observables). C’est donc une quantité qui
+ne doit pas changer d’un référentiel à un autre. Autrement dit, la phase de l’onde est un invariant de Lorentz. Ceci
+justifie l’introduction d’un nouveau quadrivecteur, dit <em>quadrivecteur d’onde </em>et noté <span class="m">\(\kq \)</span>, dont la composante
+temporelle est la fréquence angulaire <span class="m">\(\om \)</span> divisée par <span class="m">\(c\)</span>, alors que la partie spatiale est le vecteur d’onde <span class="m">\(\kv \)</span> :
+</p><div class="equation"><a id="x26-56008r47"></a>\begin{equation} \kq = \left ( \frac \om c~,~\kv \right )~~. \tag{4.47}\end{equation}</div>
+<p>En fonction de ce quadrivecteur, la phase de l’onde peut s’écrire comme le produit <span class="m">\(-\kq \cdot \xq \)</span> : </p><div class="equation"><a id="x26-56009r48"></a>\begin{equation} -\kq \cdot \xq = -\frac \om c ct + \kv \cdot \rv = -\om t + \kv \cdot \rv \tag{4.48}\end{equation}</div>
+<p>et l’amplitude de l’onde peut s’écrire </p><div class="equation"><a id="x26-56010r49"></a>\begin{equation} \psi (\rv ,t) = \RE \left [ A\er ^{-i\kq \cdot \xq } \right ]~~. \tag{4.49}\end{equation}</div>
+<p>Comment peut-on affirmer que l’ensemble <span class="m">\((\om /c,\kv )\)</span> forme effectivement un quadrivecteur? En invoquant le <em>théorème du
+quotient</em>, démontré ci-dessous.
+</p><p><span class="marge">Théorème du quotient</span>Étant donné un ensemble <span class="m">\(\Bq \) </span>de 4 quantités telles que <span class="m">\(\Aq \cdot \Bq \) </span>est un invariant de Lorentz, pour tout
+quadrivecteur <span class="m">\(\Aq \)</span>, alors <span class="m">\(\Bq \) </span>est aussi un quadrivecteur. Démontrons ce théorème dans le cas simple d’une transformation de
+Lorentz dans la direction <span class="m">\(x\)</span>. On suppose que <span class="m">\(\Aq \) </span>est un quadrivecteur qui vaut <span class="m">\((1, 0, 0, 0)\) </span>dans le référentiel <span class="m">\(S\)</span>, de sorte que dans un
+référentiel <span class="m">\(S'\) </span>ses composantes sont <span class="m">\((\g , -\b \g ,0,0)\)</span>. L’invariance de <span class="m">\(\Aq \cdot \Bq \) </span>signifie alors que </p><div class="equation"><a id="x26-56011r50"></a>\begin{equation} \Aq \cdot \Bq = B^0 = A^{0\prime } B^{0\prime } - A^{1\prime } B^{1\prime } = \g B^{0\prime } + \b \g B^{1\prime } \tag{4.50}\end{equation}</div>
+<p>De même, si on choisit <span class="m">\(\Aq =(0,-1,0,0)\) </span>dans <span class="m">\(S\)</span>, on a plutôt <span class="m">\(\Aq =(\b \g , -\g , 0, 0)\) </span>dans <span class="m">\(S'\) </span>et l’invariant est alors </p><div class="equation"><a id="x26-56012r51"></a>\begin{equation} \Aq \cdot \Bq = B^1 = A^{0\prime } B^{0\prime } - A^{1\prime } B^{1\prime } = \b \g B^{0\prime } + \g B^{1\prime } \tag{4.51}\end{equation}</div>
+<p>On peut donc, à l’aide des deux dernières équations, isoler <span class="m">\(B^{0\prime }\) </span>et <span class="m">\(B^{1\prime }\) </span>pour trouver </p><div class="equation"><a id="x26-56013r52"></a>\begin{equation} B^{0\prime } = \g B^0 - \b \g B^1 \Quad B^{1\prime } = -\b \g B^0 + \g B^1 \tag{4.52}\end{equation}</div>
+<p>ce qui est précisément la transformation de Lorentz pour les composantes de <span class="m">\(\Bq \)</span>. Donc <span class="m">\(\Bq \) </span>est un quadrivecteur.
+</p><p><span class="marge">Quadrivecteur de genre lumière</span>On note que </p><div class="equation"><a id="x26-56014r53"></a>\begin{equation} \kq \cdot \kq = \kq ^2 = \frac {\om ^2}{c^2} - \kv ^2 = 0 \tag{4.53}\end{equation}</div>
+<p>en vertu de la relation (<a href="#eq-eq-omck">4.45</a>). On dit alors que le quadrivecteur d’onde est de <em>genre lumière</em>, du moins en ce
+qui concerne les ondes électromagnétiques. Autrement dit, si on considère tous les quadrivecteurs
+d’onde possibles pour des ondes électromagnétiques, de toutes les fréquences et vecteurs d’onde
+possibles, ils forment un cône dans l’espace généré par les composantes <span class="m">\((\om /c,k_x,k_y,k_z)\)</span>, comme le cône de lumière dans
+l’espace-temps. Cette relation est bien sûr valable dans tous les référentiels, puisque <span class="m">\(\kq ^2\)</span> est un invariant de
+Lorentz.
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="retour-sur-leffet-doppler"><span class="num">2</span>   <a id="x26-570002"></a>Retour sur l’effet Doppler</h4></summary>
+<p>La notion de quadrivecteur d’onde nous permet de comprendre l’effet Doppler comme une conséquence de la
+transformation de Lorentz sur les quadrivecteurs. Lors du passage d’un référentiel <span class="m">\(S\)</span> à un référentiel <span class="m">\(S'\)</span> se déplaçant à
+une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span>, les composantes du quadrivecteur d’onde doivent naturellement se transformer selon
+la transformation de Lorentz habituelle : </p><div class="equation" id="eq-LorentzEM2"><a id="x26-57001r54"></a>\begin{equation} \begin{aligned} &amp;k_x' = \g (k_x-\beta \om /c)&amp;\Quad k_y'&amp;=k_y\\ &amp;\om ' = \g (\om -\beta ck_x) &amp; k_z'&amp;=k_z \end{aligned} \tag{4.54}\end{equation}</div>
+<p>Si on applique cette transformation à une onde électromagnétique, on doit appliquer la contrainte <span class="m">\(\om = c|\kv |\)</span>. Supposons
+que l’onde se propage dans la direction <span class="m">\(x\)</span>, qui est aussi la direction de la vitesse relative des deux référentiels : <span class="m">\(k_x=\pm k=\pm \om /c\)</span>, <span class="m">\(k_y=k_z=0\)</span>. On
+trouve alors </p><div class="equation"><a id="x26-57002r55"></a>\begin{equation} \om ' = \om \frac {1\mp \b }{\sqrt {1-\b ^2}} = \om \sqrt \frac {1\mp \b }{1\pm \b } \tag{4.55}\end{equation}</div>
+<p>Ceci coïncide avec la formule (<a href="Lorentz-E.html#eq-eq-Doppler3">3.52</a>) : si la source est au repos dans <span class="m">\(S\)</span> et que l’observateur est dans
+<span class="m">\(S'\)</span>, alors elle s’approche de l’observateur si <span class="m">\(k_x=-k\)</span> (signe inférieur) et s’éloigne de l’observateur si <span class="m">\(k_x=+k\)</span> (signe
+supérieur).
+</p><p><span class="marge">Effet Doppler transverse</span>L’effet Doppler transverse (<a href="Lorentz-E.html#eq-eq-DopplerTrans">3.56</a>) est aussi explicable de cette manière. Si l’onde se
+propage dans la direction <span class="m">\(y\)</span> dans <span class="m">\(S\)</span>, alors <span class="m">\(k_x=0\)</span> et <span class="m">\(\om ' = \g \om \)</span> (voir à cet effet le problème <a href="dynamique_relativiste-D.html#x31-66022x11">5.11</a>). Bref, l’effet Doppler qui se
+manifeste lorsqu’un observateur se déplace perpendiculairement à l’onde ne tient compte que de la
+dilatation du temps et affecte la fréquence de l’onde de la même manière que pour une horloge en
+mouvement.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un <em>quadrivecteur </em>est un ensemble de quatre quantités qui se transforment d’un référentiel à l’autre
+     exactement  comme  les  coordonnées  d’espace-temps (<a href="#eq-4-vec">4.2</a>).  Le  prototype  en  est  le  quadrivecteur
+     position <span class="m">\(\xq =(ct,\rv )\)</span>.
+     </li><li>Le  produit  scalaire  de  deux  quadrivecteurs,  défini  avec  un  signe  relatif  entre  la  composante
+     temporelle et les composantes spatiales, est un <em>invariant  </em>de Lorentz : sa valeur est la même dans
+     tous les référentiels. L’intervalle en est un cas particulier.
+     </li><li>Le <em>temps propre </em><span class="m">\(\tau \)</span> est le temps mesuré dans le référentiel de la particule; relié au temps du laboratoire
+     par <span class="m">\(\dr \tau =\dr t/\g \)</span>, il constitue le paramètre naturel de la <em>ligne d’univers </em>d’une particule.
+     </li><li>La <em>quadrivitesse</em> (<a href="#eq-eq-4vitesse">4.19</a>) est la dérivée du quadrivecteur position par rapport au temps propre; sa
+     norme  est  toujours  <span class="m">\(c\)</span>.  Sa  loi  de  transformation  redonne  immédiatement  l’addition  relativiste  des
+                                                                                         
+                                                                                         
+     vitesses.
+     </li><li>La <em>quadriaccélération</em> (<a href="#eq-eq-4accel">4.30</a>), obtenue à l’aide de (<a href="#eq-eq-dgammadt">4.27</a>), se réduit à l’accélération ordinaire dans le
+     référentiel propre de la particule; son invariant (<a href="#eq-eq-quadriA">4.32</a>) caractérise donc l’accélération propre.
+     </li><li>Une  onde  plane  monochromatique  est  caractérisée  par  un  <em>quadrivecteur  d’onde  </em><span class="m">\(\kq =(\om /c,\kv )\)</span>.  C’est  bien  un
+     quadrivecteur parce que la phase de l’onde est un invariant (théorème du quotient). Pour la lumière,
+     <span class="m">\(\om =c|\kv |\)</span> (<a href="#eq-eq-omck">4.45</a>) : le quadrivecteur est de genre lumière. Sa transformation (<a href="#eq-LorentzEM2">4.54</a>) redonne l’effet Doppler, y
+     compris l’effet Doppler transverse, qui n’a pas d’équivalent classique.</li></ol>
+</div>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x26-57009r1"></a>
+<a id="x26-57010x1"></a>
+<p><span class="boite-num">Problème 4.1</span> Ligne d’univers et cône de lumière
+</p>
+</div>
+<p>Considérons la ligne d’univers d’une particule et un évènement <span class="m">\(E\)</span> le long de cette ligne. Démontrez que la
+fraction de ligne d’univers associée aux temps ultérieurs à <span class="m">\(E\)</span> (<span class="m">\(t&gt;t_E\)</span>) est entièrement contenue dans le futur de
+<span class="m">\(E\)</span> (c’est-à-dire à l’intérieur du cône futur) et que la fraction de ligne d’univers associée aux temps
+antérieurs à <span class="m">\(E\)</span> (<span class="m">\(t&lt;t_E\)</span>) est entièrement contenue dans le passé de <span class="m">\(E\)</span> (c’est-à-dire à l’intérieur du cône passé).
+Autrement dit, une ligne d’univers ne peut pas franchir le cône de lumière associé à aucun de ses
+points.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\rv (t)\)</span> la position de la particule en fonction du temps, dans un référentiel inertiel donné, et <span class="m">\(E=(ct_E,\rv _E)\)</span> un évènement de sa
+ligne d’univers, avec <span class="m">\(\rv _E = \rv (t_E)\)</span>. Une particule physique se déplace toujours à une vitesse inférieure à celle de la lumière : <span class="m">\(|\vv (t)|&lt;c\)</span> à
+tout instant.
+</p><p>Considérons un évènement ultérieur de la ligne d’univers, au temps <span class="m">\(t&gt;t_E\)</span>. Le déplacement de la particule entre les
+deux évènements est </p><div class="equation">\begin{equation*} \rv (t)-\rv _E = \int _{t_E}^t\vv (t')\,\dr t' \quad \implies \quad |\rv (t)-\rv _E| \le \int _{t_E}^t|\vv (t')|\,\dr t' &lt; c\,(t-t_E) \end{equation*}</div>
+<p>(la norme d’une intégrale est inférieure ou égale à l’intégrale de la norme). L’intervalle entre les deux évènements
+est donc </p><div class="equation">\begin{equation*} s^2 = c^2(t-t_E)^2 - |\rv (t)-\rv _E|^2 &gt; 0 \end{equation*}</div>
+<p>Il est de genre temps, et comme <span class="m">\(t&gt;t_E\)</span>, l’évènement est à l’intérieur du cône futur de <span class="m">\(E\)</span>. Pour un évènement antérieur (<span class="m">\(t&lt;t_E\)</span>),
+le même raisonnement donne <span class="m">\(|\rv (t)-\rv _E| &lt; c\,(t_E-t)\)</span> : l’intervalle est encore de genre temps, et comme <span class="m">\(t&lt;t_E\)</span>, l’évènement est à l’intérieur du
+cône passé de <span class="m">\(E\)</span>.
+</p><p>Ce résultat ne dépend pas du référentiel : l’intervalle est invariant, et le signe de <span class="m">\(t-t_E\)</span> est le même dans tous les
+référentiels pour deux évènements séparés par un intervalle de genre temps (seul l’ordre temporel d’évènements
+séparés par un intervalle de genre espace peut être inversé). Une ligne d’univers ne peut donc pas sortir
+du cône de lumière de l’un de ses points : elle ne pénètre jamais dans l’<em>ailleurs </em>de ce point. Si elle
+le faisait, la particule aurait dû se déplacer plus vite que la lumière à un certain moment. Dans le
+cas limite d’un rayon lumineux (<span class="m">\(|\vv |=c\)</span>), l’inégalité devient une égalité : la ligne d’univers est sur le cône
+                                                                                         
+                                                                                         
+lui-même.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse19.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="Lorentz-complet.html">← 3. La transformation de Lorentz</a><a class="apres" href="dynamique_relativiste-complet.html">5. Dynamique relativiste →</a></nav>
+</main>
+</div>
+</body>
+</html>

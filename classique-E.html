@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.E Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a><ol><li><a href="classique-A.html"><b>A</b> Le paradigme newtonien</a><ol><li><a href="classique-A.html#lespace-et-le-temps-absolu"><b>1</b> L’espace et le temps absolu</a></li></ol></li><li><a href="classique-B.html"><b>B</b> Ondes et particules</a></li><li><a href="classique-C.html"><b>C</b> L’électromagnétisme</a></li><li><a href="classique-D.html"><b>D</b> La thermodynamique et la mécanique statistique</a></li><li><a aria-current="page" href="classique-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="classique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="classique.html">1. La physique classique</a></p>
+
+<h2 id="problemes"><span class="num">E</span>   <a id="x9-9000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x9-9001r1"></a>
+<a id="x9-9002x1"></a>
+<p><span class="boite-num">Problème 1.1</span> Constantes fondamentales et longueurs caractéristiques
+</p>
+</div>
+<p><span class="partie">A</span> Construisez une combinaison des constantes <span class="m">\(c\)</span>, <span class="m">\(\hbar \)</span> et <span class="m">\(e\)</span> (la charge élémentaire) qui n’a pas d’unités, c’est-à-dire un
+nombre pur. Selon les unités électromagnétiques utilisées, des constantes liées aux unités (<span class="m">\(\eps _0\)</span>, <span class="m">\(\mu _0\)</span>) pourraient aussi
+apparaitre.
+</p><p><span class="partie">B</span> À partir de la masse <span class="m">\(m\)</span> d’une particule, construisez une expression qui a les unités d’une longueur en utilisant les
+constantes <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span>.
+</p><p><span class="partie">C</span> Modifiez le résultat précédent pour obtenir une longueur non relativiste (où <span class="m">\(c\)</span> n’apparait pas) et une longueur
+classique (où <span class="m">\(\hbar \)</span> n’apparait pas). Cherchez dans la littérature (sur internet) une interprétation de ces longueurs
+caractéristiques.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La force de Coulomb entre deux charges élémentaires est <span class="m">\(e^2/(4\pi \eps _0r^2)\)</span>; la combinaison <span class="m">\(e^2/4\pi \eps _0\)</span> a donc les unités d’une énergie
+multipliée par une longueur (\(\mathrm {J}\,\mathrm {m}\)). Or <span class="m">\(\hbar c\)</span> a exactement les mêmes unités (\(\mathrm {J}\,\mathrm {s}\) multiplié par \(\mathrm {m}/\mathrm {s}\)). Le rapport des deux est donc
+un nombre pur : </p><div class="equation">\begin{equation*} \alpha = \frac {e^2}{4\pi \eps _0\hbar c} \approx \frac 1{137,036} \end{equation*}</div>
+<p>C’est la <em>constante de structure fine</em>, qui caractérise l’intensité de l’interaction électromagnétique. Dans le système
+gaussien, où la loi de Coulomb s’écrit sans le facteur <span class="m">\(4\pi \eps _0\)</span>, elle s’écrit simplement <span class="m">\(\alpha = e^2/\hbar c\)</span>. Toute puissance de <span class="m">\(\alpha \)</span> est aussi sans
+unités, mais <span class="m">\(\alpha \)</span> est la combinaison la plus simple.
+</p><p><span class="partie">B</span> La quantité <span class="m">\(mc\)</span> a les unités d’une quantité de mouvement, et <span class="m">\(\hbar \)</span> celles d’une quantité de mouvement multipliée par
+une longueur. Donc </p><div class="equation">\begin{equation*} \la _C = \frac {\hbar }{mc} \end{equation*}</div>
+<p>est une longueur. C’est la <em>longueur d’onde de Compton </em>(réduite) de la particule; pour l’électron, <span class="m">\(\la _C = {3{,}86\times 10^{-13}\,\mathrm{m}}\)</span> (la longueur
+d’onde de Compton proprement dite est <span class="m">\(h/mc = 2\pi \la _C = {2{,}43\times 10^{-12}\,\mathrm{m}}\)</span>). Interprétation : c’est l’échelle de longueur à laquelle les effets
+quantiques et relativistes se manifestent simultanément. Localiser une particule dans une région plus petite que <span class="m">\(\la _C\)</span>
+demande, selon le principe d’incertitude, une quantité de mouvement de l’ordre de <span class="m">\(mc\)</span>, donc une énergie suffisante
+pour créer des paires particule-antiparticule : la notion de particule individuelle localisée perd son sens. Cette
+longueur apparait aussi dans la diffusion Compton, où le déplacement en longueur d’onde du photon diffusé est de
+                                                                                         
+                                                                                         
+l’ordre de <span class="m">\(h/m_ec\)</span>.
+</p><p><span class="partie">C</span> On peut multiplier ou diviser <span class="m">\(\la _C\)</span> par la constante sans dimension <span class="m">\(\alpha \)</span> sans changer ses unités. </p>
+     <ul class="itemize1">
+     <li class="itemize">
+     <p>En divisant par <span class="m">\(\alpha \)</span>, on élimine <span class="m">\(c\)</span> : </p><div class="equation">\begin{equation*} \frac {\la _C}{\alpha } = \frac {\hbar }{mc}\,\frac {4\pi \eps _0\hbar c}{e^2} = \frac {4\pi \eps _0\hbar ^2}{me^2} = a_0 \end{equation*}</div>
+     <p>Pour l’électron, c’est le <em>rayon de Bohr </em><span class="m">\(a_0 = {0{,}529\,\mathrm{Å}}\)</span> : le rayon de l’orbite la plus basse de l’atome de Bohr, et l’échelle de
+     taille des atomes. Cette longueur est quantique (<span class="m">\(\hbar \)</span> y figure), mais non relativiste.
+     </p></li>
+     <li class="itemize">
+     <p>En multipliant par <span class="m">\(\alpha \)</span>, on élimine <span class="m">\(\hbar \)</span> : </p><div class="equation">\begin{equation*} \alpha \la _C = \frac {e^2}{4\pi \eps _0\hbar c}\,\frac {\hbar }{mc} = \frac {e^2}{4\pi \eps _0mc^2} = r_e \end{equation*}</div>
+     <p>Pour l’électron, c’est le <em>rayon classique de l’électron</em>, <span class="m">\(r_e = {2{,}82\times 10^{-15}\,\mathrm{m}}\)</span>. C’est le rayon qu’aurait une sphère de charge <span class="m">\(e\)</span> dont
+     l’énergie électrostatique serait de l’ordre de l’énergie de masse <span class="m">\(mc^2\)</span>. Il fixe aussi l’ordre de grandeur
+     de la section efficace de diffusion de la lumière par un électron libre (diffusion de Thomson,
+     <span class="m">\(\sigma _T = \frac {8\pi }3r_e^2\)</span>).</p></li></ul>
+<p>Les trois longueurs forment une hiérarchie : <span class="m">\(r_e = \alpha \la _C = \alpha ^2a_0\)</span>, chacune étant environ 137 fois plus petite que la suivante.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse5.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="classique-D.html">← La thermodynamique et la mécanique statistique</a><a class="apres" href="principe_relativite.html">2. Le principe de relativité →</a></nav>
+</main>
+</div>
+</body>
+</html>

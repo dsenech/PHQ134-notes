@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paquet d'ondes à travers une double barrière</title>
+<style>
+  body { margin: 0; background: #fff; color: #222; font: 16px/1.45 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 18px 20px 28px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p { margin: 4px 0; }
+  i, .m { font-family: "Latin Modern Math", "STIX Two Text", "Times New Roman", serif; font-size: 1.06em; }
+  .tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+  .legende { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: .92rem; }
+  .legende span::before { content: ""; display: inline-block; vertical-align: middle; margin-right: 8px; width: 28px; }
+  .l1::before { border-top: 2px solid #1f5fa8; }
+  .l2::before { border-top: 2px dashed #444; }
+  .legende .l3::before { width: 12px; height: 12px; border-radius: 50%; background: #2ca02c; }
+  .legende .l4::before { height: 12px; background: #2ca02c33; }
+  canvas { display: block; width: 100%; height: min(68vh, 660px); min-height: 460px; margin: 8px 0 12px; }
+  .reglages { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px 32px; }
+  label { display: flex; justify-content: space-between; gap: 12px; }
+  output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  input[type=range] { width: 100%; margin: 6px 0 0; accent-color: #1f5fa8; }
+  .boutons { display: flex; gap: 10px; align-items: end; }
+  button { font: inherit; padding: 6px 16px; border: 1px solid #999; border-radius: 6px; background: #f5f5f5; cursor: pointer; }
+  button:hover { background: #e8e8e8; }
+  .boutons { flex-wrap: wrap; }
+  #lecture { min-width: 6.5em; }
+  .note { margin-top: 16px; font-size: .88rem; color: #555; max-width: 85ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Paquet d'ondes à travers une double barrière</h1>
+  <div class="tete">
+    <p>Effet tunnel résonnant : <i>T(E)</i> = 1 à certaines énergies, même si <i>E</i> &lt; <i>V</i><sub>0</sub></p>
+    <p>Réflexion <i>R</i> = <output id="R"></output> &emsp; Transmission <i>T</i> = <output id="T"></output></p>
+  </div>
+  <div class="legende">
+    <span class="l1">Re <i>ψ(x,t)</i></span>
+    <span class="l2">enveloppe ±|<i>ψ(x,t)</i>|</span>
+    <span class="l3">particule classique de même énergie</span>
+  </div>
+  <canvas id="toile" role="img" aria-label="Animation du paquet d'ondes, agrandissement du puits et courbe de transmission"></canvas>
+  <div class="reglages">
+    <div>
+      <label for="energie"><span>Énergie moyenne</span><output id="vEnergie"></output></label>
+      <input type="range" id="energie" min="0.12" max="1.6" step="0.002" value="0.638">
+    </div>
+    <div>
+      <label for="sigma"><span>Largeur du paquet, <i>σ</i></span><output id="vSigma"></output></label>
+      <input type="range" id="sigma" min="6" max="28" step="0.2" value="25">
+    </div>
+    <div>
+      <label for="temps"><span>Temps</span><output id="vTemps"></output></label>
+      <input type="range" id="temps" min="0" max="1" step="0.001" value="0">
+    </div>
+    <div class="boutons">
+      <button id="lecture">Pause</button>
+      <button id="debut">Recommencer</button>
+    </div>
+    <div class="boutons" id="resonances"><span>Résonances :</span></div>
+  </div>
+  <p class="note">Le puits, de largeur <i>a</i>, sépare deux barrières de hauteur <i>V</i><sub>0</sub> et de largeur
+  <i>a</i>/4. Le paquet contient un éventail d'énergies d'autant plus large qu'il est étroit
+  (<i>σ</i> : écart-type initial de |<i>ψ</i>|²) ; seules les énergies situées dans un pic de <i>T(E)</i> traversent
+  facilement. À la résonance, l'onde s'accumule entre les barrières, puis s'en échappe graduellement.
+  La durée affichée est la même pour toutes les énergies : le temps physique est ajusté à la vitesse du paquet.</p>
+</main>
+
+<script>
+/* ---------- physique ----------
+   Superposition exacte (spectre gaussien) des états stationnaires. Pour chaque k, on part
+   de l'onde transmise exp(ikx) à droite et on propage (psi, psi') vers la gauche :
+     psi(-d)  = psi C - psi' S,   psi'(-d) = psi k2 S + psi' C,     k2 = 2(E - V)
+     C = cos(qd), S = sin(qd)/q  (cosh, sinh si k2 < 0).   Unités : hbar = m = V0 = 1. */
+const V0 = 1, A = 4, B = 1, X0 = -110;          // hauteur, puits, barrières, départ
+const BORDS = [A / 2 + B, A / 2, -A / 2, -A / 2 - B], POT = [V0, 0, V0];
+const XD = BORDS[0], XG = BORDS[3];
+const XM = 220, NX = 2001, XZ = 9, NZ = 241;    // fenêtre principale, agrandissement
+const NP = NX + NZ, NK = 600;
+const xs = new Float64Array(NP);
+for (let n = 0; n < NX; n++) xs[n] = -XM + 2 * XM * n / (NX - 1);
+for (let n = 0; n < NZ; n++) xs[NX + n] = -XZ + 2 * XZ * n / (NZ - 1);
+const mRe = new Float64Array(NP * NK), mIm = new Float64Array(NP * NK);
+const ks = new Float64Array(NK), poids = new Float64Array(NK), Tk = new Float64Array(NK);
+const pRe = new Float64Array(NP), pIm = new Float64Array(NP);
+const phRe = new Float64Array(NK), phIm = new Float64Array(NK);
+let E, k0, PT, TMAX, zmax;
+
+function CS(k2, d) {
+  const q = Math.sqrt(Math.abs(k2));
+  if (q < 1e-6) return [1, d];
+  return k2 > 0 ? [Math.cos(q * d), Math.sin(q * d) / q] : [Math.cosh(q * d), Math.sinh(q * d) / q];
+}
+// [Re psi, Im psi, Re psi', Im psi'] au bord droit de chaque région, puis au bord gauche ;
+// amplitudes incidente et réfléchie correspondantes
+function resoudre(k) {
+  const c = Math.cos(k * XD), s = Math.sin(k * XD);
+  const v = [[c, s, -k * s, k * c]];
+  for (let i = 0; i < 3; i++) {
+    const k2 = k * k - 2 * POT[i], [C, S] = CS(k2, BORDS[i] - BORDS[i + 1]), [a, b, e, f] = v[i];
+    v.push([a * C - e * S, b * C - f * S, a * k2 * S + e * C, b * k2 * S + f * C]);
+  }
+  const [a, b, e, f] = v[3], C = Math.cos(k * XG), S = Math.sin(k * XG);
+  const ir = (a + f / k) / 2, ii = (b - e / k) / 2, rr = (a - f / k) / 2, ri = (b + e / k) / 2;
+  return { v, inc: [ir * C + ii * S, ii * C - ir * S], ref: [rr * C - ri * S, ri * C + rr * S] };
+}
+function transmission(e) {
+  const { inc } = resoudre(Math.sqrt(2 * e));
+  return 1 / (inc[0] ** 2 + inc[1] ** 2);
+}
+
+function preparer(energie, sigma) {
+  E = energie * V0;
+  const s = 1 / (2 * sigma);                    // écart-type en k
+  k0 = Math.sqrt(2 * E - s * s);                // de sorte que <k²>/2 = E
+  TMAX = 2 * Math.abs(X0) / k0;
+  const k1 = Math.max(1e-3, k0 - 4 / sigma), k2 = k0 + 4 / sigma;
+  let sg = 0, sp = 0;
+  for (let j = 0; j < NK; j++) {
+    ks[j] = k1 + (k2 - k1) * j / (NK - 1);
+    const g = Math.exp(-(((ks[j] - k0) * sigma) ** 2));
+    poids[j] = g; sg += g; sp += g * g;
+  }
+  PT = 0;
+  for (let j = 0; j < NK; j++) {
+    const k = ks[j], { v, inc, ref } = resoudre(k), n2 = inc[0] ** 2 + inc[1] ** 2;
+    // facteur exp(-ik x0)/inc, pour que l'onde incidente soit centrée en x0, de maximum 1
+    const c = Math.cos(k * X0) * poids[j] / sg, d = -Math.sin(k * X0) * poids[j] / sg;
+    const fr = (c * inc[0] + d * inc[1]) / n2, fi = (d * inc[0] - c * inc[1]) / n2;
+    Tk[j] = 1 / n2; PT += poids[j] ** 2 / sp / n2;
+    for (let n = 0; n < NP; n++) {
+      const x = xs[n];
+      let a, b;
+      if (x >= XD) { a = Math.cos(k * x); b = Math.sin(k * x); }
+      else if (x < XG) {
+        const C = Math.cos(k * x), S = Math.sin(k * x);
+        a = (inc[0] + ref[0]) * C + (ref[1] - inc[1]) * S;
+        b = (inc[1] + ref[1]) * C + (inc[0] - ref[0]) * S;
+      } else {
+        const i = x >= BORDS[1] ? 0 : x >= BORDS[2] ? 1 : 2, w = v[i];
+        const [C, S] = CS(k * k - 2 * POT[i], BORDS[i] - x);
+        a = w[0] * C - w[2] * S; b = w[1] * C - w[3] * S;
+      }
+      mRe[n * NK + j] = a * fr - b * fi; mIm[n * NK + j] = a * fi + b * fr;
+    }
+  }
+  zmax = 4;                                     // échelle verticale de l'agrandissement
+  for (let i = 10; i < 40; i++) {
+    evoluer(TMAX * i / 40, NX);
+    for (let n = NX; n < NP; n++) zmax = Math.max(zmax, pRe[n] ** 2 + pIm[n] ** 2);
+  }
+}
+
+function evoluer(t, debut = 0) {                // psi(x,t), normalisée au maximum initial
+  for (let j = 0; j < NK; j++) {
+    const w = ks[j] * ks[j] / 2 * t;
+    phRe[j] = Math.cos(w); phIm[j] = -Math.sin(w);
+  }
+  for (let n = debut, l = debut * NK; n < NP; n++) {
+    let a = 0, b = 0;
+    for (let j = 0; j < NK; j++, l++) {
+      a += mRe[l] * phRe[j] - mIm[l] * phIm[j];
+      b += mRe[l] * phIm[j] + mIm[l] * phRe[j];
+    }
+    pRe[n] = a; pIm[n] = b;
+  }
+}
+
+function classique(t) {                         // rebondit si E < V0, ralentit sur les barrières sinon
+  let x = X0 + k0 * t;
+  if (x <= XG) return x;
+  if (E < V0) return 2 * XG - x;
+  let reste = (x - XG) / k0;
+  const v2 = Math.sqrt(2 * (E - V0)) + 1e-9;
+  x = XG;
+  for (const [l, v] of [[B, v2], [A, k0], [B, v2]]) {
+    const dt = Math.min(reste, l / v);
+    x += v * dt; reste -= dt;
+  }
+  return x + k0 * reste;
+}
+
+const EMAX = 2 * V0, NE = 2001, courbe = [], RES = [];
+for (let i = 1; i <= NE; i++) { const e = EMAX * i / NE; courbe.push([e, transmission(e)]); }
+for (let i = 1; i < NE - 1; i++)
+  if (courbe[i][1] > courbe[i - 1][1] && courbe[i][1] >= courbe[i + 1][1]) RES.push(courbe[i][0]);
+/* ---------- fin physique ---------- */
+
+const $ = id => document.getElementById(id);
+const toile = $("toile"), ctx = toile.getContext("2d");
+const BLEU = "#1f5fa8", VERT = "#2ca02c", VERTF = "#1d7a1d", MARCHE = "#d9c9a8";
+const SERIF = '"Latin Modern Math", "STIX Two Text", "Times New Roman", serif';
+const nb = (v, d) => v.toLocaleString("fr-CA", { minimumFractionDigits: d, maximumFractionDigits: d });
+const DUREE = 14;                               // secondes pour un passage complet
+let avance = 0;                                 // fraction du passage, de 0 à 1
+let enMarche = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+let modesPerimes = true, aDessiner = true, dernier = null;
+
+function trait(pts, couleur, ep, tirets = []) {
+  ctx.beginPath();
+  pts.forEach(([a, b], i) => i ? ctx.lineTo(a, b) : ctx.moveTo(a, b));
+  ctx.strokeStyle = couleur; ctx.lineWidth = ep; ctx.setLineDash(tirets); ctx.stroke();
+  ctx.setLineDash([]);
+}
+function aire(pts, y0, couleur) {
+  ctx.beginPath(); ctx.moveTo(pts[0][0], y0);
+  for (const [a, b] of pts) ctx.lineTo(a, b);
+  ctx.lineTo(pts[pts.length - 1][0], y0); ctx.fillStyle = couleur; ctx.fill();
+}
+function texte(s, x, y, couleur = "#222", align = "left", police = "13px system-ui, sans-serif") {
+  ctx.font = police; ctx.fillStyle = couleur; ctx.textAlign = align; ctx.textBaseline = "middle";
+  ctx.fillText(s, x, y);
+}
+const MATH = `italic 16px ${SERIF}`;
+
+function dessiner(t) {
+  const L = toile.clientWidth, Hh = toile.clientHeight, dpr = window.devicePixelRatio || 1;
+  if (toile.width !== Math.round(L * dpr) || toile.height !== Math.round(Hh * dpr)) {
+    toile.width = Math.round(L * dpr); toile.height = Math.round(Hh * dpr);
+  }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, L, Hh);
+
+  // --- fonction d'onde ---
+  const h1 = Hh * 0.58, ym = 1.05 * Math.sqrt(zmax);
+  const X = x => (x + XM) / (2 * XM) * L, Y = y => h1 / 2 * (1 - y / ym);
+  ctx.fillStyle = "#b39a63";
+  for (const g of [XG, A / 2]) ctx.fillRect(X(g), 0, Math.max(1.5, X(g + B) - X(g)), h1);
+  trait([[0, Y(0)], [L, Y(0)]], "#ccc", 1);
+  const haut = [], bas = [], re = [];
+  for (let n = 0; n < NX; n++) {
+    const px = X(xs[n]), a = Math.hypot(pRe[n], pIm[n]);
+    haut.push([px, Y(a)]); bas.push([px, Y(-a)]); re.push([px, Y(pRe[n])]);
+  }
+  trait(re, BLEU, 1.4);
+  trait(haut, "#444", 1.2, [5, 3]); trait(bas, "#444", 1.2, [5, 3]);
+  ctx.beginPath(); ctx.arc(X(classique(t)), Y(-0.9 * ym), 7, 0, 7); ctx.fillStyle = VERT; ctx.fill();
+
+  // --- agrandissement : potentiel et densité de probabilité ---
+  const y1 = h1 + 46, y0 = Hh - 24, h = y0 - y1;
+  const g1 = 26, d1 = L * 0.46 - 14, M = 1.12 * Math.max(V0, E);
+  const U = x => g1 + (x + XZ) / (2 * XZ) * (d1 - g1), W = e => y0 - e / M * h, D = p => y0 - p / (1.12 * zmax) * h;
+  ctx.fillStyle = MARCHE;
+  for (const g of [XG, A / 2]) ctx.fillRect(U(g), W(V0), U(g + B) - U(g), y0 - W(V0));
+  trait([[g1, W(0)], [U(XG), W(0)], [U(XG), W(V0)], [U(-A / 2), W(V0)], [U(-A / 2), W(0)], [U(A / 2), W(0)],
+         [U(A / 2), W(V0)], [U(XD), W(V0)], [U(XD), W(0)], [d1, W(0)]], "#000", 1.6);
+  trait([[g1, W(E)], [d1, W(E)]], VERT, 1.4, [2, 3]);
+  texte("⟨E⟩", g1 + 2, W(E) - 11, VERTF, "left", MATH);
+  texte("V₀", g1 - 4, W(V0), "#000", "right", MATH);
+  const dens = [];
+  for (let n = NX; n < NP; n++) dens.push([U(xs[n]), D(pRe[n] ** 2 + pIm[n] ** 2)]);
+  trait(dens, BLEU, 2.2);
+  const pas = zmax > 12 ? 5 : zmax > 5 ? 2 : 1;
+  trait([[d1, y1], [d1, y0]], BLEU, 1);
+  for (let p = 0; p <= 1.12 * zmax; p += pas) {
+    trait([[d1, D(p)], [d1 + 4, D(p)]], BLEU, 1); texte(p, d1 + 7, D(p), BLEU, "left", "12px system-ui, sans-serif");
+  }
+  texte("Agrandissement : V(x) et |ψ(x,t)|²", (g1 + d1) / 2, h1 + 26, "#222", "center");
+
+  // --- transmission et spectre ---
+  const g2 = L * 0.56, d2 = L - 12, P = e => g2 + e / EMAX * (d2 - g2), Q = v => y0 - v / 1.05 * h;
+  const inc = [], tr = [];
+  for (let j = 0; j < NK; j++) {
+    const e = ks[j] ** 2 / 2, v = poids[j] ** 2;
+    if (e > EMAX) break;
+    inc.push([P(e), Q(v)]); tr.push([P(e), Q(v * Tk[j])]);
+  }
+  aire(inc, y0, VERT + "44"); aire(tr, y0, BLEU + "88");
+  trait(courbe.map(([e, v]) => [P(e), Q(v)]), "#000", 1.6);
+  trait([[g2, y1], [g2, y0], [d2, y0]], "#444", 1);
+  for (const v of [0, 0.5, 1]) texte(nb(v, 1), g2 - 6, Q(v), "#444", "right", "12px system-ui, sans-serif");
+  for (const v of [0, 0.5, 1, 1.5, 2]) {
+    trait([[P(v), y0], [P(v), y0 + 4]], "#444", 1);
+    texte(nb(v, 1), P(v), y0 + 13, "#444", "center", "12px system-ui, sans-serif");
+  }
+  texte("E/V₀", (P(1.5) + P(2)) / 2, y0 + 12, "#000", "center", MATH);
+  const c2 = (g2 + d2) / 2, etroit = L < 760, yl = h1 + 26;
+  const items = [["T(E)", "#000", 50], [etroit ? "incident" : "spectre incident", VERTF, etroit ? 62 : 118],
+                 [etroit ? "transmis" : "spectre transmis", BLEU, 110]];
+  let xl = c2 - (etroit ? 85 : 140);
+  for (const [s, c, l] of items) { texte(s, xl, yl, c); xl += l; }
+}
+
+function boucle(ms) {
+  const dt = dernier === null ? 0 : Math.min(0.1, (ms - dernier) / 1000);
+  dernier = ms;
+  if (enMarche) {
+    avance += dt / DUREE;
+    if (avance > 1) avance = 0;
+    $("temps").value = avance;
+    aDessiner = true;
+  }
+  if (modesPerimes) {
+    const e = +$("energie").value, sigma = +$("sigma").value;
+    preparer(e, sigma);
+    $("vEnergie").textContent = `⟨E⟩ = ${nb(e, 3)} V₀`;
+    $("vSigma").textContent = `${nb(sigma / A, 2)} a`;
+    $("R").textContent = nb(1 - PT, 3); $("T").textContent = nb(PT, 3);
+    modesPerimes = false; aDessiner = true;
+  }
+  if (aDessiner) {
+    evoluer(avance * TMAX); dessiner(avance * TMAX);
+    $("vTemps").textContent = `${nb(avance * DUREE, 1)} s`;
+    aDessiner = false;
+  }
+  requestAnimationFrame(boucle);
+}
+function lecture(v) { enMarche = v; $("lecture").textContent = v ? "Pause" : "Lecture"; }
+
+for (const e of RES) {
+  if (e > +$("energie").max) continue;
+  const b = document.createElement("button");
+  b.textContent = nb(e / V0, 3);
+  b.onclick = () => { $("energie").value = e / V0; modesPerimes = true; };
+  $("resonances").append(b);
+}
+$("energie").oninput = $("sigma").oninput = () => { modesPerimes = true; };
+$("temps").oninput = e => { lecture(false); avance = +e.target.value; aDessiner = true; };
+$("lecture").onclick = () => lecture(!enMarche);
+$("debut").onclick = () => { avance = 0; $("temps").value = 0; aDessiner = true; lecture(true); };
+window.addEventListener("resize", () => { aDessiner = true; });
+lecture(enMarche);
+requestAnimationFrame(boucle);
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitesse de phase et vitesse de groupe d'une onde de matière</title>
+<style>
+  body { margin: 0; background: #fff; color: #222; font: 16px/1.45 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 18px 20px 28px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p { margin: 4px 0; }
+  i { font-family: "Latin Modern Math", "STIX Two Text", "Times New Roman", serif; font-size: 1.06em; }
+  .tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+  .legende { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: .92rem; }
+  .legende span::before { content: ""; display: inline-block; vertical-align: middle; margin-right: 8px; width: 28px; }
+  .l1::before { border-top: 2px solid #1f5fa8; }
+  .l2::before { border-top: 2px dashed #444; }
+  .legende .l3::before { width: 12px; height: 12px; border-radius: 50%; background: #d62728; }
+  .legende .l4::before { width: 3px; height: 18px; background: #2ca02c; }
+  .legende .l5::before { width: 4px; height: 18px; background: orange; }
+  canvas { display: block; width: 100%; height: min(55vh, 480px); min-height: 280px; margin: 8px 0 12px; }
+  .reglages { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px 32px; }
+  label { display: flex; justify-content: space-between; gap: 12px; }
+  output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  input[type=range] { width: 100%; margin: 6px 0 0; accent-color: #1f5fa8; }
+  .boutons { display: flex; gap: 10px; align-items: end; }
+  button { font: inherit; padding: 6px 16px; border: 1px solid #999; border-radius: 6px; background: #f5f5f5; cursor: pointer; }
+  button:hover { background: #e8e8e8; }
+  #lecture { min-width: 6.5em; }
+  .note { margin-top: 16px; font-size: .88rem; color: #555; max-width: 85ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Onde de matière d'une particule de masse <i>m</i></h1>
+  <div class="tete">
+    <p>Dispersion : <i>ω² = k²c² + m²c⁴/ħ²</i></p>
+    <p><i>v<sub>p</sub> = ω/k</i> = <output id="vp"></output> <i>c</i> &emsp;
+       <i>v<sub>g</sub> = dω/dk</i> = <output id="vg"></output> <i>c</i> &emsp;
+       <i>v<sub>p</sub>v<sub>g</sub> = c²</i></p>
+  </div>
+  <div class="legende">
+    <span class="l1">Re <i>ψ(x,t)</i></span>
+    <span class="l2">enveloppe ±|<i>ψ(x,t)</i>|</span>
+    <span class="l3">crête de phase : <i>v<sub>p</sub></i></span>
+    <span class="l4">centre du paquet : <i>v<sub>g</sub></i></span>
+    <span class="l5">référence : vitesse <i>c</i></span>
+  </div>
+  <canvas id="toile" role="img" aria-label="Animation d'un paquet d'ondes : les crêtes avancent plus vite que l'enveloppe"></canvas>
+  <div class="reglages">
+    <div>
+      <label for="sigma"><span>Largeur du paquet, <i>σ</i></span><output id="vSigma"></output></label>
+      <input type="range" id="sigma" min="4" max="22" step="0.1" value="14">
+    </div>
+    <div>
+      <label for="temps"><span>Temps</span><output id="vTemps"></output></label>
+      <input type="range" id="temps" min="0" max="1" step="0.001" value="0">
+    </div>
+    <div class="boutons">
+      <button id="lecture">Pause</button>
+      <button id="debut">Recommencer</button>
+    </div>
+  </div>
+  <p class="note"><i>σ</i> est l'écart-type initial de |<i>ψ</i>|², et <i>λ</i><sub>0</sub> = 2π/<i>k</i><sub>0</sub>
+  la longueur d'onde centrale. Les vitesses affichées sont évaluées à <i>k</i><sub>0</sub>. Un paquet plus étroit
+  contient un plus large éventail de vecteurs d'onde et s'étale plus vite. Loin du centre, les crêtes
+  d'un paquet étalé n'ont plus exactement la vitesse <i>v<sub>p</sub></i>(<i>k</i><sub>0</sub>), car la longueur
+  d'onde y diffère de <i>λ</i><sub>0</sub>.</p>
+</main>
+
+<script>
+/* ---------- physique ----------
+   Superposition exacte de Fourier, spectre gaussien centré en K0.
+   Unités : longueurs en hbar/(mc), c = 1. */
+const omega = k => Math.sqrt(k * k + 1);
+const K0 = 0.75, W0 = omega(K0), VP = W0 / K0, VG = K0 / W0;   // VG = 0,6
+const LARG = 200, X0 = 58, TMAX = 138;          // fenêtre 0 < x < LARG
+const NX = 2001, DX = LARG / (NX - 1), NK = 200, DEUXPI = 2 * Math.PI;
+const pRe = new Float64Array(NX), pIm = new Float64Array(NX), env = new Float64Array(NX);
+
+function evoluer(t, sigma) {                    // psi(x,t), normalisée au maximum initial
+  pRe.fill(0); pIm.fill(0);
+  let somme = 0;
+  for (let j = 0; j < NK; j++) {
+    const u = -3 + 6 * j / (NK - 1), k = K0 + u / sigma, g = Math.exp(-u * u);
+    somme += g;
+    const ph = -k * X0 - omega(k) * t;
+    let a = g * Math.cos(ph), b = g * Math.sin(ph);
+    const c = Math.cos(k * DX), s = Math.sin(k * DX);
+    for (let n = 0; n < NX; n++) {
+      pRe[n] += a; pIm[n] += b;
+      const v = a * c - b * s; b = a * s + b * c; a = v;
+    }
+  }
+  for (let n = 0; n < NX; n++) {
+    pRe[n] /= somme; pIm[n] /= somme; env[n] = Math.hypot(pRe[n], pIm[n]);
+  }
+}
+
+/* Crêtes de phase : points où arg(psi) = 2 pi m (Re psi y touche l'enveloppe), une sur N.
+   La phase est déroulée depuis le centre du paquet, où elle est voisine de K0(x-X0) - W0 t,
+   ce qui donne à chaque crête un numéro m qui ne change pas au cours du temps. */
+function cretes(t, N) {
+  const nc = Math.round((X0 + VG * t) / DX), seuil = 0.08 * Math.max(...env), pts = [];
+  const arg = n => Math.atan2(pIm[n], pRe[n]);
+  const pres = (a, ref) => a + DEUXPI * Math.round((ref - a) / DEUXPI);
+  const phi0 = pres(arg(nc), K0 * (nc * DX - X0) - W0 * t);
+  for (const pas of [1, -1]) {
+    let p = phi0;
+    for (let n = nc + pas; n >= 0 && n < NX && env[n] > seuil; n += pas) {
+      const q = pres(arg(n), p), P = DEUXPI * N;
+      const m = Math.floor(Math.max(p, q) / P);
+      if (m !== Math.floor(Math.min(p, q) / P)) {
+        const f = (m * P - p) / (q - p);        // interpolation entre n-pas et n
+        pts.push([(n - pas + f * pas) * DX, env[n - pas] + f * (env[n] - env[n - pas])]);
+      }
+      p = q;
+    }
+  }
+  return pts;
+}
+/* ---------- fin physique ---------- */
+
+const $ = id => document.getElementById(id);
+const toile = $("toile"), ctx = toile.getContext("2d");
+const BLEU = "#1f5fa8", ROUGE = "#d62728", VERT = "#2ca02c";
+const nb = (v, d) => v.toLocaleString("fr-CA", { minimumFractionDigits: d, maximumFractionDigits: d });
+const DUREE = 10;                               // secondes pour un passage complet
+let temps = 0, enMarche = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+let aDessiner = true, dernier = null;
+
+function trait(pts, couleur, ep, tirets = []) {
+  ctx.beginPath();
+  pts.forEach(([a, b], i) => i ? ctx.lineTo(a, b) : ctx.moveTo(a, b));
+  ctx.strokeStyle = couleur; ctx.lineWidth = ep; ctx.setLineDash(tirets); ctx.stroke();
+  ctx.setLineDash([]);
+}
+
+function dessiner(sigma) {
+  const L = toile.clientWidth, H = toile.clientHeight, dpr = window.devicePixelRatio || 1;
+  if (toile.width !== Math.round(L * dpr) || toile.height !== Math.round(H * dpr)) {
+    toile.width = Math.round(L * dpr); toile.height = Math.round(H * dpr);
+  }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, L, H);
+  const X = x => x / LARG * L, Y = y => H / 2 - y / 1.25 * H / 2;
+
+  trait([[0, Y(0)], [L, Y(0)]], "#ccc", 1);
+  const xc = X(X0 + VG * temps);                // centre du paquet
+  trait([[xc, 12], [xc, H]], VERT, 2.2);
+  ctx.beginPath(); ctx.moveTo(xc - 8, 1); ctx.lineTo(xc + 8, 1); ctx.lineTo(xc, 15);
+  ctx.fillStyle = VERT; ctx.fill();
+
+  const haut = [], bas = [], re = [];
+  for (let n = 0; n < NX; n++) {
+    const px = X(n * DX);
+    haut.push([px, Y(env[n])]); bas.push([px, Y(-env[n])]); re.push([px, Y(pRe[n])]);
+  }
+  trait(haut, "#444", 1.3, [6, 4]); trait(bas, "#444", 1.3, [6, 4]);
+  trait(re, BLEU, 1.9);
+
+  const xl = X(X0 + temps);                     // référence lumineuse
+  trait([[xl, Y(0) - 14], [xl, Y(0) + 14]], "orange", 4);
+
+  ctx.fillStyle = ROUGE;
+  for (const [x, y] of cretes(temps, sigma < 8 ? 3 : 5)) {
+    ctx.beginPath(); ctx.arc(X(x), Y(y), 6.5, 0, 7); ctx.fill();
+  }
+}
+
+function boucle(ms) {
+  const dt = dernier === null ? 0 : Math.min(0.1, (ms - dernier) / 1000);
+  dernier = ms;
+  if (enMarche) {
+    temps += dt * TMAX / DUREE;
+    if (temps > TMAX) temps = 0;
+    $("temps").value = temps / TMAX;
+    aDessiner = true;
+  }
+  if (aDessiner) {
+    const sigma = +$("sigma").value;
+    evoluer(temps, sigma); dessiner(sigma);
+    $("vSigma").textContent = `${nb(sigma * K0 / DEUXPI, 2)} λ₀`;
+    $("vTemps").textContent = `${nb(temps / TMAX * DUREE, 1)} s`;
+    aDessiner = false;
+  }
+  requestAnimationFrame(boucle);
+}
+function lecture(v) { enMarche = v; $("lecture").textContent = v ? "Pause" : "Lecture"; }
+
+$("vp").textContent = nb(VP, 2); $("vg").textContent = nb(VG, 2);
+$("sigma").oninput = () => { aDessiner = true; };
+$("temps").oninput = e => { lecture(false); temps = e.target.value * TMAX; aDessiner = true; };
+$("lecture").onclick = () => lecture(!enMarche);
+$("debut").onclick = () => { temps = 0; $("temps").value = 0; aDessiner = true; lecture(true); };
+window.addEventListener("resize", () => { aDessiner = true; });
+lecture(enMarche);
+requestAnimationFrame(boucle);
+</script>
+</body>
+</html>

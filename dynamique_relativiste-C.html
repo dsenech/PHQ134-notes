@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.C Collisions relativistes et équivalence masse-énergie – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a><ol><li><a href="dynamique_relativiste-A.html"><b>A</b> Quantité de mouvement et énergie</a><ol><li><a href="dynamique_relativiste-A.html#quadrivecteur-energieimpulsion"><b>1</b> Quadrivecteur énergie-impulsion</a></li><li><a href="dynamique_relativiste-A.html#travail-et-energie"><b>2</b> Travail et énergie</a></li><li><a href="dynamique_relativiste-A.html#particules-de-masse-nulle"><b>3</b> Particules de masse nulle</a></li></ol></li><li><a href="dynamique_relativiste-B.html"><b>B</b> Force et quadriforce</a><ol><li><a href="dynamique_relativiste-B.html#quadriforce"><b>1</b> Quadriforce</a></li></ol></li><li><a aria-current="page" href="dynamique_relativiste-C.html"><b>C</b> Collisions relativistes et équivalence masse-énergie</a></li><li><a href="dynamique_relativiste-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="dynamique_relativiste-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="dynamique_relativiste.html">5. Dynamique relativiste</a></p>
+
+<h2 id="collisions-relativistes-et-equivalence-masseenergie"><span class="num">C</span>   <a id="x30-65000C"></a>Collisions relativistes et équivalence masse-énergie</h2>
+<p>Tant et aussi longtemps qu’on ne considère que des problèmes de dynamique simples (force agissant sur une
+particule) ou des collisions élastiques, l’énergie au repos d’une particule (<span class="m">\(E=mc^2\)</span>) n’est d’aucune conséquence. On peut à
+juste titre la considérer comme une simple constante d’intégration.
+</p><p>Einstein a eu l’intuition de considérer ce terme comme une véritable énergie physique, c’est-à-dire susceptible de
+se transformer en d’autres formes. Autrement dit, la masse, ou l’inertie, est une forme d’énergie qui peut, lors de
+processus de collision inélastiques, se transformer en énergie cinétique ou vice-versa. Dans ce contexte, une
+collision inélastique est un processus où les particules sont altérées lors de la collision, c’est-à-dire une véritable
+<em>réaction</em>, où les produits diffèrent des réactifs.
+</p><p>L’analyse des processus de collision est grandement simplifiée lorsqu’on les étudie dans le référentiel du <em>centre
+d’impulsion</em>, le référentiel où la quantité de mouvement totale des particules est nulle. Dans ce référentiel, toute
+l’énergie cinétique des réactifs est disponible pour être convertie en masse. Si <span class="m">\(\Pv =P_x\xh \)</span> désigne la quantité de mouvement
+totale des réactifs dans un référentiel donné, et <span class="m">\(E\)</span> l’énergie totale correspondante (incluant l’énergie de masse),
+alors le référentiel du centre d’impulsion, <span class="m">\(S'\)</span>, se déplace à une vitesse <span class="m">\(\Vv =V\xh =\b _V c\xh \)</span> par rapport au référentiel de départ, et la
+composante en <span class="m">\(x\)</span> de l’impulsion totale dans ce référentiel est, d’après la transformation de Lorentz,
+</p><div class="equation"><a id="x30-65001r28"></a>\begin{equation} P'_x = \g _V(P_x -\b _V E/c) = 0 \implies \b _V = \frac {cP_x}{E} \tag{5.28}\end{equation}</div>
+<p>et donc l’énergie <span class="m">\(E'\)</span> dans ce référentiel est </p><div class="equation"><a id="x30-65002r29"></a>\begin{equation} E' = \g _V(E -c\b _V P_x) = \g _V E(1-\b _V^2) = \frac E{\g _V} \tag{5.29}\end{equation}</div>
+<p>ou encore : </p><div class="equation"><a id="x30-65003r30"></a>\begin{equation} \boxEq {E = \frac {E'}{\sqrt {1-V^2/c^2}}} \tag{5.30}\end{equation}</div>
+<p>Il s’agit ici d’une version relativiste du théorème de König, où <span class="m">\(E'\)</span> est l’<em>énergie interne </em>du système, c’est-à-dire
+l’énergie du système dans le référentiel où la quantité de mouvement est nulle. Si on considère le système comme
+un tout, on pourrait affirmer que <span class="m">\(E'/c^2\)</span> est la masse <span class="m">\(M\)</span> du système, alors que <span class="m">\(V\)</span> est sa vitesse; on retrouve alors la formule
+de l’énergie d’une particule ponctuelle : <span class="m">\(E = Mc^2/\sqrt {1-V^2/c^2}\)</span>.
+</p><p>Une formulation équivalente de cette relation, encore plus simple, relie l’énergie <span class="m">\(E\)</span> et l’impulsion <span class="m">\(\Pv \)</span> du système
+à l’énergie interne <span class="m">\(E'\)</span> en utilisant la propriété d’invariance de la combinaison <span class="m">\(E^2-P^2c^2\)</span>. Dans le référentiel
+du centre d’impulsion, cette quantité devient simplement <span class="m">\(E'^2\)</span>, car <span class="m">\(P'=0\)</span> dans ce cas. On peut donc écrire
+</p><div class="equation"><a id="x30-65004r31"></a>\begin{equation} E^2 - P^2c^2 = E'^2 \mtext {ou} E = \sqrt {E'^2 + P^2c^2} \tag{5.31}\end{equation}</div>
+<p>En mécanique non relativiste, l’énergie interne n’est pas conservée lors d’une collision inélastique. On devrait
+plutôt dire qu’elle peut se convertir en chaleur ou en énergie potentielle. Le point de vue relativiste est différent :
+l’énergie interne est toujours conservée, même lors de processus inélastiques, mais sa forme précise peut
+                                                                                         
+                                                                                         
+changer : elle peut être en partie cinétique, potentielle, inertielle, etc. (on ne fait pas toujours la distinction entre
+ces différentes formes). L’important est que les produits d’une collision inélastique n’ont pas nécessairement les
+mêmes masses que les réactifs. L’énergie cinétique interne peut se convertir en masse et vice-versa. La loi de
+conservation de la masse, énoncée par Lavoisier, ne tient plus; elle fait dorénavant partie de la loi de conservation
+de l’énergie.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x30-65005r2"></a>
+<a id="x30-65006x2"></a>
+<p><span class="boite-num">Calcul 5.2</span> Processus de collision inélastique
+</p>
+</div>
+<p>Par exemple, considérons une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(\eps \)</span> qui entre en collision avec une autre particule de
+même masse, initialement au repos. Cherchons quelle doit être la valeur minimale de <span class="m">\(\eps \)</span> pour que la collision puisse
+entrainer la création d’une paire particule-antiparticule de masses <span class="m">\(m'\)</span>, sans que les deux particules initiales soient
+annihilées.
+</p><p>La manière la plus simple de résoudre ce problème est d’utiliser le concept de <em>masse invariante</em>. La masse
+invariante <span class="m">\(M\)</span> d’un système de <span class="m">\(N\)</span> particules dont les quadrivecteurs impulsion sont notés <span class="m">\(\pq _1\)</span>, <span class="m">\(\pq _2\)</span>, ..., <span class="m">\(\pq _N\)</span> est définie par
+l’invariant </p><div class="equation"><a id="x30-65007r32"></a>\begin{equation} M^2c^2 = (\pq _1+\pq _2+\cdots +\pq _N)\cdot (\pq _1+\pq _2+\cdots +\pq _N) \tag{5.32}\end{equation}</div>
+
+<p>Si, par exemple, ces <span class="m">\(N\)</span> particules sont le fruit de la désintégration d’une seule particule initiale, alors le
+quadrivecteur impulsion de cette particule initiale est précisément la somme <span class="m">\(\pq = \pq _1+\pq _2+\cdots +\pq _N\)</span> (par conservation de l’énergie et de
+la quantité de mouvement) et alors la masse invariante est précisément la masse de cette particule, en vertu de la
+relation (<a href="dynamique_relativiste-A.html#eq-Pinvariant">5.12</a>) : <span class="m">\(\pq \cdot \pq = M^2c^2\)</span>. La masse invariante permet précisément d’identifier, à l’aide des énergies et impulsions des
+produits d’une désintégration, la masse de la particule instable, indépendamment du référentiel
+utilisé.
+</p><p>Dans le cas qui nous occupe, nous avons un processus de création de paire de particules respectant la
+conservation de l’énergie et de la quantité de mouvement : </p><div class="equation"><a id="x30-65008r33"></a>\begin{equation} \pq _1 + \pq _2 = \pq _3 + \pq _4 + \pq _5 + \pq _6 \tag{5.33}\end{equation}</div>
+
+<p>où les quadrivecteurs impulsions associés aux deux particules initiales (la cible et le projectile avant la collision)
+apparaissent à gauche, et les quadrivecteurs impulsions associés aux quatre particules finales (la cible et le
+projectile après la collision et la nouvelle paire de particules) apparaissent à droite. Évaluons la masse invariante
+associée à chaque membre de cette égalité. Plaçons-nous dans le référentiel du laboratoire pour évaluer <span class="m">\((\pq _1+\pq _2)\cdot (\pq _1+\pq _2)\)</span>.
+Dans ce référentiel, <span class="m">\(\pq _1 = (\eps /c,p)\)</span> (le projectile a une quantité de mouvement <span class="m">\(p\)</span>) et <span class="m">\(\pq _2 = (mc,0)\)</span> (la cible est au repos). Donc
+</p><div class="equation"><a id="x30-65009r34"></a>\begin{equation}\begin{split} (\pq _1+\pq _2)\cdot (\pq _1+\pq _2) &amp;= (\eps /c+mc)^2 -p^2 = \eps ^2/c^2 + 2m\eps + m^2c^2 - p^2 \\ &amp;= 2m\eps + 2m^2c^2 = 2m(\eps +mc^2) \end{split}\tag{5.34}\end{equation}</div>
+
+<p>Plaçons-nous ensuite dans le référentiel du centre d’impulsion pour évaluer la masse invariante associée à <span class="m">\(\pq _3+\pq _4+\pq _5+\pq _6\)</span> et
+supposons en outre que nous sommes au seuil de la réaction, c’est-à-dire que l’énergie du projectile est tout juste
+suffisante pour créer la paire, sans qu’aucune énergie cinétique ne soit donnée à aucune des quatre particules.
+Dans ce cas, <span class="m">\(\pq _3=\pq _4=(mc,0)\)</span> et <span class="m">\(\pq _5=\pq _6=(m'c,0)\)</span>. Donc la masse invariante <span class="m">\(M\)</span> est telle que </p><div class="equation"><a id="x30-65010r35"></a>\begin{equation} M^2c^2 = (2mc+2m'c,0)\cdot (2mc+2m'c,0) = 4(m+m')^2c^2 \tag{5.35}\end{equation}</div>
+
+<p>et doit être identique à celle calculée dans le référentiel du laboratoire, soit </p><div class="equation"><a id="x30-65011r36"></a>\begin{equation} 2m(\eps +mc^2) = 4(m+m')^2c^2 \implies \eps = 2\left (1+\frac {m'}{m}\right )^2 mc^2 - mc^2 \tag{5.36}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>Cette valeur de <span class="m">\(\eps \)</span> est donc l’énergie de seuil du projectile dans le référentiel du laboratoire. On note qu’elle croit
+comme le carré de l’énergie de repos des nouvelles particules créées, ce qui implique que la combinaison cible <span class="m">\(+\)</span>
+projectile n’est pas la plus économique pour produire des particules nouvelles : il est plus sage de se
+placer d’emblée dans le référentiel du centre d’impulsion et d’utiliser un collisionneur, c’est-à-dire un
+système où deux projectiles de quantités de mouvement égales et opposées sont lancés l’un contre
+l’autre.
+</p><p>Notons que dans le cas particulier où <span class="m">\(m'=m\)</span>, la formule ci-dessus pour l’énergie de seuil se réduit à </p><div class="equation"><a id="x30-65012r37"></a>\begin{equation} \eps = 7mc^2 = \frac {mc^2}{\sqrt {1-\b ^2}} \tag{5.37}\end{equation}</div>
+
+<p>ce qui correspond à une vitesse de </p><div class="equation"><a id="x30-65013r38"></a>\begin{equation} \b =\sqrt {1-\frac 1{\g ^2}} \approx 1-\frac 1{2\g ^2} = 1-\frac 1{2\cdot 7^2} = 0,990 \tag{5.38}\end{equation}</div>
+
+</div>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>La quantité de mouvement newtonienne <span class="m">\(\pv =m\vv \)</span> est incompatible avec la relativité : sa conservation dans
+     un référentiel n’entrainerait pas sa conservation dans un autre. Il faut la remplacer par (<a href="dynamique_relativiste-A.html#eq-pRel">5.1</a>), qu’on
+     obtient en dérivant la position par rapport au temps propre plutôt qu’au temps du laboratoire.
+     </li><li>L’énergie d’une particule libre est alors donnée par (<a href="dynamique_relativiste-A.html#eq-eq-enerRel1">5.2</a>) : elle ne s’annule pas au repos, mais tend
+     vers l’<em>énergie de masse </em><span class="m">\(mc^2\)</span>. L’énergie cinétique est <span class="m">\(K=E-mc^2\)</span> et redonne <span class="m">\(\hf mv^2\)</span> à basse vitesse.
+     </li><li>L’énergie  et  la  quantité  de  mouvement  forment  ensemble  un  quadrivecteur  <span class="m">\(\pq =m\uq \)</span>,  qui  se  transforme
+     selon (<a href="dynamique_relativiste-A.html#eq-LorentzEM">5.10</a>). Sa conservation dans un référentiel entraine donc sa conservation dans tous les autres.
+     Son invariant (<a href="dynamique_relativiste-A.html#eq-Pinvariant">5.12</a>) fournit la relation (<a href="dynamique_relativiste-A.html#eq-eq-enerMom">5.11</a>) entre énergie, impulsion et masse.
+     </li><li>Une particule de masse nulle est possible : elle obéit alors à <span class="m">\(E=|\pv |c\)</span> et se déplace nécessairement à la vitesse
+     <span class="m">\(c\)</span>. C’est le cas du photon.
+     </li><li>L’équation du mouvement devient (<a href="dynamique_relativiste-B.html#eq-eqmouvRel">5.18</a>). La force n’est plus parallèle à l’accélération (<a href="dynamique_relativiste-B.html#eq-eq-forcerel">5.19</a>) : la
+     réponse d’une particule dépend de l’angle entre la force appliquée et sa vitesse.
+     </li><li>Dans les collisions relativistes, c’est le quadrivecteur énergie-impulsion total qui est conservé. La
+     masse, elle, n’est plus additive : la différence de masse entre l’état initial et l’état final se retrouve en
+     énergie cinétique. C’est l’<em>équivalence masse-énergie</em>, qui rend possibles la création et l’annihilation
+     de particules.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse22.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="dynamique_relativiste-B.html">← Force et quadriforce</a><a class="apres" href="dynamique_relativiste-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

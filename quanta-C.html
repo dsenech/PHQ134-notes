@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.C La chaleur spécifique des solides – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a><ol><li><a href="quanta-A.html"><b>A</b> Le rayonnement du corps noir</a></li><li><a href="quanta-B.html"><b>B</b> L’effet photoélectrique</a></li><li><a aria-current="page" href="quanta-C.html"><b>C</b> La chaleur spécifique des solides</a></li><li><a href="quanta-D.html"><b>D</b> Annexes : démonstrations</a><ol><li><a href="quanta-D.html#denombrement-des-vecteurs-donde"><b>1</b> Dénombrement des vecteurs d’onde</a></li><li><a href="quanta-D.html#relation-entre-luminance-et-densite-denergie"><b>2</b> Relation entre luminance et densité d’énergie</a></li><li><a href="quanta-D.html#le-theoreme-dequipartition"><b>3</b> Le théorème d’équipartition</a></li><li><a href="quanta-D.html#demonstration-de-la-loi-de-planck"><b>4</b> Démonstration de la loi de Planck</a></li></ol></li><li><a href="quanta-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quanta-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quanta.html">6. Premières manifestations des quanta</a></p>
+
+<h2 id="la-chaleur-specifique-des-solides"><span class="num">C</span>   <a id="x35-71000C"></a>La chaleur spécifique des solides</h2>
+<p>L’un des développements qui contribua le plus à convaincre la communauté scientifique de la validité
+du concept de quantum d’énergie autour du premier congrès Solvay de 1911 est l’explication par
+Einstein (1907) de la chaleur spécifique des corps solides. Nous expliquons de quoi il s’agit dans cette
+section.
+</p><p><span class="marge">Loi de Dulong et Petit</span>La chaleur spécifique molaire d’un corps à pression fixe, notée <span class="m">\(C_p\)</span>, est la quantité de
+chaleur nécessaire pour augmenter la température du corps de 1 degré, par mole de substance. En
+1819, les physiciens Pierre Louis <span class="nom">Dulong </span>et Alexis Thérèse <span class="nom">Petit </span>ont mesuré la chaleur spécifique
+molaire de plusieurs substances solides (principalement des éléments) et ont trouvé qu’elles étaient
+essentiellement identiques et indépendantes de la température, à environ \(25\) \(\mathrm {J}/\mathrm {K}\,\mathrm {mol}\). En fonction de la constante des
+gaz parfaits <span class="m">\(R\)</span>, cela s’exprime comme <span class="m">\(C_p = 3R\)</span>, pour tous les matériaux solides étudiés. Comme <span class="m">\(R=N_0k_B\)</span>, où <span class="m">\(N_0\)</span> est le
+nombre d’Avogadro et <span class="m">\(k_B\)</span> la constante de Boltzmann, la chaleur spécifique par atome est donc égale à
+<span class="m">\(3k_B\)</span>.
+</p><p><span class="marge">Modèle d’Einstein</span>Cette universalité de <span class="m">\(C_p\)</span> a pu être expliquée par le principe d’équipartition de l’énergie, ce que
+nous allons maintenant démontrer. On suppose premièrement que chaque atome du solide est inséré dans un
+cristal régulier et qu’il est lié aux atomes voisins par des forces qui se compensent exactement à la position
+d’équilibre de l’atome. Si l’atome dévie de sa position d’équilibre dans l’une des trois directions possibles (<span class="m">\(x\)</span>, <span class="m">\(y\)</span> ou <span class="m">\(z\)</span>),
+                                                                                         
+                                                                                         
+on suppose qu’il est rappelé vers sa position d’équilibre par une force proportionnelle à son déplacement,
+exactement comme si l’atome était fixé à sa position par un ressort. Bref, l’atome se comporte comme un
+oscillateur harmonique en trois dimensions. Si on note <span class="m">\(x,y,z\)</span> les composantes du déplacement de l’atome par rapport à
+l’équilibre, et <span class="m">\(v_{x,y,z}\)</span> les composantes de sa vitesse, l’énergie associée au mouvement de l’atome par rapport à l’équilibre
+est </p><div class="equation" id="eq-eq-oscillateur3D"><a id="x35-71001r26"></a>\begin{equation} E = \hf m(v_x^2 + v_y^2 + v_z^2) + \hf m\om ^2 (x^2+y^2+z^2) \tag{6.26}\end{equation}</div>
+<p>où <span class="m">\(k=m\om ^2\)</span> est la constante du ressort et <span class="m">\(\om \)</span> la fréquence naturelle d’oscillation de l’atome par rapport à sa position
+d’équilibre. Ce modèle très simple porte le nom de <em>modèle d’Einstein</em>.
+</p><p>Le principe d’équipartition stipule que l’énergie moyenne d’un oscillateur est égale à <span class="m">\(k_BT\)</span>. Plus précisément, il stipule
+que la valeur moyenne d’une contribution à l’énergie qui est quadratique en fonction de la variable associée (<span class="m">\(x\)</span>) ou
+de sa dérivée (<span class="m">\(v_x\)</span>) est de <span class="m">\(\hff k_B T\)</span>. Un oscillateur simple en une dimension comporte un terme d’énergie cinétique (<span class="m">\(\hff mv_x^2\)</span>) et un
+terme d’énergie potentielle (<span class="m">\(\hff kx^2\)</span>), tous deux quadratiques, ce qui donne une moyenne totale de <span class="m">\(k_BT\)</span>. Dans le cas d’un
+oscillateur en trois dimensions, le total est de 6 termes quadratiques, éq. (<a href="#eq-eq-oscillateur3D">6.26</a>), et donc l’énergie moyenne est de <span class="m">\(E = 3k_BT\)</span>.
+La chaleur spécifique par atome est alors la dérivée de l’énergie par rapport à la température, soit <span class="m">\(3k_B\)</span>, ce qui
+constitue la loi de Dulong et Petit.
+</p><p><span class="marge">Loi d’Einstein</span>Ce résultat est parfaitement classique. Or la loi de Dulong et Petit est de moins en moins adéquate
+quand la température diminue. À l’approche du zéro absolu, la chaleur spécifique tend même vers zéro. Ce
+comportement était tout-à-fait mystérieux jusqu’à ce qu’Einstein l’explique en 1907 en utilisant la loi de
+Planck.<span class="footnote-mark"><a href="#fn7x9" id="fn7x9-bk"><sup class="textsuperscript">7</sup></a></span><a id="x35-71002f7"></a>
+En effet, selon la loi de Planck, un oscillateur de fréquence <span class="m">\(\omega =2\pi \nu \)</span> à une température <span class="m">\(T\)</span> a une énergie moyenne donnée par
+l’éq. (<a href="quanta-A.html#eq-eq-preuvePlanck1">6.9</a>) : </p><div class="equation"><a id="x35-71004r27"></a>\begin{equation} \langle E\rangle = 3\frac {h\nu }{\er ^{h\nu /k_BT}-1} ~~. \tag{6.27}\end{equation}</div>
+<p>(nous avons ajouté le facteur 3 approprié ici). La dérivée par rapport à la température donne donc une chaleur
+spécifique molaire de </p><div class="equation" id="eq-eq-EinsteinCp"><a id="x35-71005r28"></a>\begin{equation} C_p = 3N_0\pdel {}T\langle E\rangle = 3N_0\frac {(h\nu )^2}{k_BT^2}\frac {\er ^{h\nu /k_BT}}{(\er ^{h\nu /k_BT}-1)^2} ~~. \tag{6.28}\end{equation}</div>
+<p>On constate que cette valeur chute à zéro quand <span class="m">\(T\to 0\)</span> (voir fig. <a href="#fig-6.7">6.7</a>), alors qu’elle tend vers le résultat classique <span class="m">\(C_p = 3N_0 k_B = 3R\)</span> à
+température élevée. Cette expression constitue la loi d’Einstein pour la chaleur spécifique. La fréquence
+caractéristique du modèle est souvent exprimée sous forme d’une température caractéristique <span class="m">\(T_E=h\nu /k_B\)</span>. Ce travail
+d’Einstein démontra que la notion de quantum d’énergie s’applique aussi à la matière et pas seulement à la
+lumière.
+</p><p><span class="marge">Modèle de Debye</span>À très basse température, l’expression (<a href="#eq-eq-EinsteinCp">6.28</a>) s’annule très rapidement (exponentiellement), et ce
+détail n’est pas conforme aux observations. La cause de ce comportement est l’hypothèse trop simple que tous les
+oscillateurs ont la même fréquence <span class="m">\(\nu \)</span>. En réalité, les atomes sont liés les uns aux autres pour donner naissances à
+des modes vibratoires couvrant un continuum de fréquences, dont certaines sont très petites. Ce sont les ondes
+sonores dans le matériau. En 1912, le physico-chimiste Peter <span class="nom">Debye </span>(1884/1966) raffina la loi d’Einstein en
+introduisant un modèle un peu moins cru des vibrations des atomes pour tenir compte de cela. Le modèle de
+Debye applique quand même la loi de Planck, mais à un continuum de fréquences possibles, ce qui mène à
+un comportement de la chaleur spécifique en <span class="m">\(T^3\)</span> à très basse température, ce qui est plus conforme à
+l’observation.
+</p><p>En réalité, chaque matériau possède un spectre de vibrations propre, ce qui fait qu’il n’y a pas de loi universelle de
+la chaleur spécifique pour tous les domaines de température. Cependant, à très basse température, les modes
+vibratoires sont plus proches du modèle continu de Debye et le comportement observé est généralement en
+<span class="m">\(T^3\)</span>.
+</p>
+                                                                                         
+                                                                                         
+<figure class="cote" id="fig-6.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/chaleur_specifique.svg" alt="Figure 6.7 – Chaleur spécifique molaire d’un solide selon (i) la loi de Dulong et Petit, (ii) le modèle quantique d’Einstein et (iii) le modèle de Debye. La température caractéristique des deux modèles, \(T_E\) et \(T_D\), sont de \(150\) \(\mathrm {K}\) pour les besoins du graphique." loading="lazy" style="width:27.3em;aspect-ratio:311.76/198"><a id="x35-71006r7"></a>
+
+<figcaption><span class="fig-num"> Figure 6.7 – </span><span class="content">Chaleur spécifique molaire d’un solide selon (i) la loi de Dulong et Petit, (ii) le modèle quantique d’Einstein et (iii) le modèle
+ de Debye. La température caractéristique des deux modèles, <span class="m">\(T_E\) </span>et <span class="m">\(T_D\)</span>, sont de \(150\) \(\mathrm {K}\) pour les besoins du graphique.                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x35-71003xC"></a><span class="note-num"><a href="#fn7x9-bk" id="fn7x9">7.</a></span>A. Einstein, <em>Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme</em>, Annalen der Physik, <strong>327</strong>(1), 180–190
+(1907).</p></aside> 
+                                                                                     </div> 
+<a id="tailtse26.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quanta-B.html">← L’effet photoélectrique</a><a class="apres" href="quanta-D.html">Annexes : démonstrations →</a></nav>
+</main>
+</div>
+</body>
+</html>

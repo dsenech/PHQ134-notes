@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.F Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a><ol><li><a href="fission_fusion-A.html"><b>A</b> Fission induite</a><ol><li><a href="fission_fusion-A.html#fission-spontanee"><b>1</b> Fission spontanée</a></li><li><a href="fission_fusion-A.html#fission-induite1"><b>2</b> Fission induite</a></li><li><a href="fission_fusion-A.html#reaction-en-chaine"><b>3</b> Réaction en chaine</a></li></ol></li><li><a href="fission_fusion-B.html"><b>B</b> Les réacteurs nucléaires</a><ol><li><a href="fission_fusion-B.html#stabilite-du-reacteur"><b>1</b> Stabilité du réacteur</a></li><li><a href="fission_fusion-B.html#reacteurs-naturels"><b>2</b> Réacteurs naturels</a></li></ol></li><li><a href="fission_fusion-C.html"><b>C</b> Les surgénérateurs</a><ol><li><a href="fission_fusion-C.html#les-surgenerateurs-au-thorium"><b>1</b> Les surgénérateurs au thorium</a></li></ol></li><li><a href="fission_fusion-D.html"><b>D</b> La nucléosynthèse</a><ol><li><a href="fission_fusion-D.html#nucleosynthese-primordiale"><b>1</b> Nucléosynthèse primordiale</a></li><li><a href="fission_fusion-D.html#le-cycle-du-proton"><b>2</b> Le cycle du proton</a></li><li><a href="fission_fusion-D.html#les-reactions-catalytiques"><b>3</b> Les réactions catalytiques</a></li><li><a href="fission_fusion-D.html#combustion-de-lhelium"><b>4</b> Combustion de l’hélium</a></li><li><a href="fission_fusion-D.html#combustion-du-carbone-et-de-loxygene"><b>5</b> Combustion du carbone et de l’oxygène</a></li><li><a href="fission_fusion-D.html#combustion-du-silicium-et-audela"><b>6</b> Combustion du silicium et au-delà</a></li></ol></li><li><a href="fission_fusion-E.html"><b>E</b> La fusion nucléaire sur Terre</a></li><li><a aria-current="page" href="fission_fusion-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="fission_fusion-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="fission_fusion.html">12. Fission et fusion</a></p>
+
+<h2 id="problemes10"><span class="num">F</span>   <a id="x76-200000F"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200001r1"></a>
+<a id="x76-200002x1"></a>
+<p><span class="boite-num">Problème 12.1</span> Recul des noyaux dans un modérateur
+</p>
+</div>
+<p>Démontrez que la fraction d’énergie cinétique perdue par le neutron lorsqu’il entre en collision élastique avec un
+noyau de nombre de masse <span class="m">\(A\)</span> au repos est en moyenne <span class="m">\(2A/(1+A)^2\)</span>. Supposez que, dans le référentiel du centre de masse du
+système, la section différentielle de diffusion du neutron est isotrope. Indice : Étudiez la collision dans le
+référentiel du centre de masse; exprimez le cosinus de l’angle de diffusion <span class="m">\(\t \)</span> dans ce référentiel en fonction des
+quantités de mouvement du neutron avant et après la collision et exprimez ces dernières quantités en
+fonction des quantités correspondantes dans le référentiel du laboratoire, dans lequel le noyau est au
+repos.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span> les quantités de mouvement du neutron avant et après la collision, dans le référentiel du laboratoire, et <span class="m">\(\pv _1'\)</span>, <span class="m">\(\pv _2'\)</span>
+les quantités correspondantes dans le référentiel du centre de masse. La correspondance entre les deux est
+</p><div class="equation">\[ \pv _a' = \pv _a - m\Vv \]</div>
+<p>où <span class="m">\(\Vv \)</span> est la vitesse du centre de masse, donnée par </p><div class="equation">\[ \Vv = \frac {m}{m+M}\vv _1 = \frac 1{m+M}\pv _1 \]</div>
+<p>où <span class="m">\(m\)</span> est la masse du neutron et <span class="m">\(M\)</span> celle du noyau (<span class="m">\(M/m = A\)</span>). Donc </p><div class="equation">\[ \pv '_1 = \pv _1 -\frac {m}{m+M}\pv _1 = \frac {M}{m+M} \pv _1 = \frac {A}{1+A}\pv _1 \]</div>
+<p>et </p><div class="equation">\[ \pv '_2 = \pv _2 - \frac {m}{m+M}\pv _1 = \pv _2 - \frac 1{1+A}\pv _1 \]</div>
+<p>Dans le référentiel du centre de masse, la grandeur de la quantité de mouvement est la même avant et
+après la collision. Seule la direction change, et l’angle de diffusion <span class="m">\(\t \)</span> se trouve par le produit scalaire <span class="m">\(\pv '_1\cdot \pv '_2\)</span> :
+</p><div class="equation">\[ \pv '_1\cdot \pv '_2 = |\pv '_1|^2 \cos \t \]</div>
+<p>L’énergie cinétique du neutron après la collision, dans le référentiel du laboratoire, est </p><div class="equation">\begin{align*} K_2 &amp;= \frac 1{2m}\pv _2^2 \\ &amp;= \frac 1{2m} \left (\pv '_2 + \frac 1{1+A}\pv _1\right )^2 \\ &amp;= \frac 1{2m} \left ((\pv '_2)^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2{1+A}\pv '_2\cdot \pv _1\right ) \notag \\ &amp;= \frac 1{2m} \left ((\pv '_1)^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2A\pv '_2\cdot \pv '_1\right ) \\ &amp;= \frac 1{2m} \left (\pfrac {A}{1+A}^2\pv _1^2 + \pfrac 1{1+A}^2\pv _1^2 + \frac 2A\cos \t |\pv _1'|^2\right ) \\ &amp;= \frac {\pv _1^2}{2m} \left (\pfrac {A}{1+A}^2 + \pfrac 1{1+A}^2 + \frac {2A}{(1+A)^2}\cos \t \right ) \\ &amp;= \frac {1+A^2}{(1+A)^2}K_1 + \frac {2A}{(1+A)^2}K_1\cos \t \end{align*}</div>
+<p>Comme la section différentielle est isotrope dans le référentiel du centre de masse, la valeur moyenne <span class="m">\(\L \cos \t \R \)</span> s’annule :
+</p><div class="equation">\[ \L \cos \t \R = \frac 1{4\pi }\int \dr \p \dr \cos \t \;\cos \t = \hf \int _{-1}^1\dr z \,z = 0 \]</div>
+<p>Il s’agit d’une valeur moyennée sur les angles solides, ce qui équivaut ici à une moyenne sur tous les paramètres
+d’impact possibles du neutron sur la cible. On trouve donc, en moyenne </p><div class="equation">\[ K_2 = \frac {1+A^2}{(1+A)^2}K_1 \]</div>
+                                                                                         
+                                                                                         
+<p>et donc la perte relative d’énergie cinétique lors de la collision est </p><div class="equation">\[ \frac {K_1-K_2}{K_1} = 1 - \frac {1+A^2}{(1+A)^2} = \frac {2A}{(1+A)^2} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200003r2"></a>
+<a id="x76-200004x2"></a>
+<p><span class="boite-num">Problème 12.2</span> Flux et détection des neutrinos
+</p>
+</div>
+<p>La chaine de réactions de fusion qui se produisent au cœur du Soleil peut se résumer par la réaction nette
+</p><div class="equation"><a id="x76-200005r14"></a>\begin{equation} {\rm 4p + 2e^- \to \iso 42{He}} + 2\nu _e + {26{,}72\,\mathrm{MeV}} \tag{12.15}\end{equation}</div>
+
+<p>La luminosité du Soleil est de <span class="m">\({3{,}83\times 10^{26}\,\mathrm{W}}\)</span>. On suppose que 2% de l’énergie émise par le Soleil est indétectable (c’est-à-dire
+sous forme de neutrinos).
+</p><p><span class="partie">A</span> D’après ces données, quel devrait être le flux de neutrinos sur Terre (en nombre de neutrinos par seconde par <span class="m">\({\mathrm{m^2}}\)</span>)?
+La distance Terre-Soleil est de <span class="m">\({1{,}49\times 10^{11}\,\mathrm{m}}\)</span>.
+</p><p><span class="partie">B</span> Un détecteur de neutrinos en opération en 1968 était formé de <span class="m">\({600\,\mathrm{tonnes}}\)</span> de <span class="m">\(\rm C_2Cl_4\)</span> (perchloréthylène, le solvant utilisé dans
+l’industrie du nettoyage à sec). Le chlore naturel est composé à 24,24% de \(\ce {^{37}_{17}Cl}\), et les
+neutrinos participent à la réaction </p><div class="equation" id="eq-ClAr"><a id="x76-200006r15"></a>\begin{equation} \iso {37}{17}{Cl} + \nu _e \to {\rm e}^- + \iso {37}{18}{Ar} \tag{12.16}\end{equation}</div>
+
+<p>Cependant, le seuil de cette réaction est de <span class="m">\({0{,}814\,\mathrm{MeV}}\)</span> et la vaste majorité des neutrinos solaires (ceux de la réaction <span class="m">\(p+p\)</span>,
+d’énergie inférieure à <span class="m">\({0{,}42\,\mathrm{MeV}}\)</span>) ne peuvent convenir. Nous supposerons que les seuls neutrinos contribuant de manière
+importante proviennent de la désintégration </p><div class="equation" id="eq-BBe"><a id="x76-200007r16"></a>\begin{equation} \iso 85B \to \iso 84{Be^*} + e^+ + \nu _e + {14{,}02\,\mathrm{MeV}} \tag{12.17}\end{equation}</div>
+
+<p>et le nombre de neutrinos produits par cette désintégration représente un dix-millième (<span class="m">\(10^{-4}\)</span>) du nombre total de
+neutrinos émis par le Soleil. La section efficace de la réaction (<a href="#eq-ClAr">12.16</a>) (moyennée sur les énergies possibles du
+neutrino provenant de la désintégration (<a href="#eq-BBe">12.17</a>)) est de <span class="m">\({1\times 10^{-46}\,\mathrm{m^2}}\)</span>. À combien de réactions comme celle-ci doit-on s’attendre
+par jour, dans le détecteur en question?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La puissance du Soleil est <span class="m">\({3{,}83\times 10^{26}\,\mathrm{W}} = {2{,}39\times 10^{45}\,\mathrm{eV\,s^{-1}}}\)</span>. En divisant par la surface d’une sphère dont le rayon est la distance Terre-Soleil, on
+trouve le flux de puissance en provenance du Soleil : <span class="m">\({8{,}57\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}}\)</span>. Cette valeur doit être ajustée pour tenir compte de la
+puissance qui s’échappe via les neutrinos, en multipliant par 1,02 : <span class="m">\({8{,}74\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}}\)</span>. On sait par ailleurs que 2 neutrinos sont
+produits pour chaque <span class="m">\({26{,}72\,\mathrm{MeV}}\)</span> d’énergie venant de la réaction de fusion, et donc le flux de neutrinos est
+</p><div class="equation"><a id="x76-200008r32"></a>\begin{equation} {2\over {26{,}72\,\mathrm{MeV}}}{8{,}74\times 10^{21}\,\mathrm{eV\,m^{-2}\,s^{-1}}} = {6{,}54\times 10^{14}\,\mathrm{m^{-2}\,s^{-1}}} \tag{S.34}\end{equation}</div>
+
+<p><span class="partie">B</span> Le <span class="m">\(\rm C_2Cl_4\)</span> a une masse molaire de <span class="m">\({166\,\mathrm{g}}\)</span>. <span class="m">\({600\,\mathrm{tonnes}}\)</span> (<span class="m">\(={6\times 10^{8}\,\mathrm{g}}\)</span>) contiennent donc <span class="m">\(2,18\ala {30}\)</span> molécules, soit <span class="m">\(2,11\ala {30}\)</span> atomes de \(\ce {^{37}_{17}Cl}\). La
+section efficace de la réaction est de <span class="m">\({1{,}0\times 10^{-46}\,\mathrm{m^2}}\)</span>, et le flux de neutrinos ayant la bonne énergie est <span class="m">\(1,0\ala {-4}\)</span> fois le flux total, soit <span class="m">\({6{,}54\times 10^{10}\,\mathrm{m^{-2}\,s^{-1}}}\)</span>. Le
+nombre de réactions par unité de temps est donc </p><div class="equation"><a id="x76-200009r33"></a>\begin{equation} {6{,}54\times 10^{10}\,\mathrm{m^{-2}\,s^{-1}}} \times {1\times 10^{-46}\,\mathrm{m^2}} \times 2,11\ala {30} ={1{,}4\times 10^{-5}\,\mathrm{s^{-1}}} = {1{,}2\,\mathrm{jour^{-1}}} \tag{S.35}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200010r3"></a>
+<a id="x76-200011x3"></a>
+<p><span class="boite-num">Problème 12.3</span> Défaut de masse de la Tsar Bomba
+</p>
+</div>
+<p>Quel défaut de masse (en kg) fut libéré lors de l’explosion de la plus puissante bombe H de l’histoire (Tsar Bomba),
+qui avait une puissance de \(50\) \(\mathrm {Mt}\) de TNT? Chaque gramme de TNT dégage \(4184\) \(\mathrm {J}\) d’énergie.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Une mégatonne de TNT correspond à <span class="m">\(10^{12}\)</span> grammes. L’énergie libérée par l’explosion est donc </p><div class="equation">\begin{equation*} E = 50\ala {12}\times {4184\,\mathrm{J}} = {2{,}09\times 10^{17}\,\mathrm{J}} \end{equation*}</div>
+<p>D’après la relation d’Einstein, le défaut de masse correspondant est </p><div class="equation">\begin{equation*} \Delta m = \frac {E}{c^2} = \frac {{2{,}09\times 10^{17}\,\mathrm{J}}}{({3{,}00\times 10^{8}\,\mathrm{m/s}})^2} = {2{,}33\,\mathrm{kg}} \end{equation*}</div>
+<p>Il s’agit de la diminution de la masse totale du système (noyaux, électrons et rayonnement confinés) entre l’état
+initial et l’état final; l’énergie correspondante est emportée sous forme d’énergie cinétique des produits et de
+rayonnement.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200012r4"></a>
+<a id="x76-200013x4"></a>
+<p><span class="boite-num">Problème 12.4</span> Énergie de fission du plutonium
+</p>
+</div>
+<p>Calculez l’énergie libérée par la réaction de fission induite suivante, d’après la formule semi-empirique des
+masses : </p><div class="equation"><a id="x76-200014r17"></a>\begin{equation} n + \iso {239}{94}{Pu} \to \iso {95}{40}{Zr} + \iso {142}{54}{Xe} + 3n \tag{12.18}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p>Le nombre de nucléons est conservé (<span class="m">\(1+239 = 95+142+3\)</span>) et les neutrons libres ont une énergie de liaison nulle. L’énergie libérée (la
+valeur <span class="m">\(Q\)</span> de la réaction) est donc la différence entre l’énergie de liaison des produits et celle du noyau initial :
+</p><div class="equation">\begin{equation*} Q = B(95,40) + B(142,54) - B(239,94) \end{equation*}</div>
+<p>Calculons chaque énergie de liaison à l’aide de la formule de Bethe-Weizsäcker (<a href="noyaux-C.html#eq-eq-BW">10.25</a>) et des paramètres (<a href="noyaux-C.html#eq-BWparam">10.26</a>) :
+</p>
+<div class="center">
+
+<div class="tabular"> <table><tr><td> noyau                                       </td><td>    <span class="m">\(a_vA\)</span>    </td><td>   <span class="m">\(a_sA^{2/3}\)</span>   </td><td>   <span class="m">\(a_cZ^2/A^{1/3}\)</span>   </td><td>   <span class="m">\(a_a(A-2Z)^2/A\)</span>   </td><td>  <span class="m">\(\delta \)</span>  </td><td>   <span class="m">\(B\)</span> (\(\mathrm {MeV}\))      </td>
+</tr><tr><td> \(\ce {^{95}_{40}Zr}\)  </td><td> 1478,2  </td><td> 358,7  </td><td> 244,4  </td><td>  55,1   </td><td>  0    </td><td>  819,9   </td>
+</tr><tr><td> \(\ce {^{142}_{54}Xe}\) </td><td> 2209,5  </td><td> 469,0  </td><td> 389,6  </td><td> 189,6  </td><td> 1,0  </td><td> 1162,4  </td>
+</tr><tr><td> \(\ce {^{239}_{94}Pu}\) </td><td> 3718,8  </td><td> 663,6  </td><td> 992,4  </td><td> 253,4  </td><td>  0    </td><td> 1809,5  </td>
+</tr></table>                                                                                         </div></div>
+<p>(\(\ce {^{95}_{40}Zr}\) a un nombre impair de nucléons, d’où <span class="m">\(\delta =0\)</span>; \(\ce {^{142}_{54}Xe}\) est pair-pair,
+d’où <span class="m">\(\delta =12/\sqrt {142}={1{,}0\,\mathrm{MeV}}\)</span>; \(\ce {^{239}_{94}Pu}\) a <span class="m">\(A\)</span> impair, d’où <span class="m">\(\delta =0\)</span>.) On trouve donc </p><div class="equation">\begin{equation*} Q = 819,9 + 1162,4 - 1809,5 \approx {173\,\mathrm{MeV}} \end{equation*}</div>
+<p>Ce résultat est comparable à l’énergie typique d’une fission, soit environ \(200\) \(\mathrm {MeV}\). L’essentiel de l’énergie provient de la
+diminution de la répulsion coulombienne : le terme de Coulomb passe de \(992\) \(\mathrm {MeV}\) à <span class="m">\(244+390 = {634\,\mathrm{MeV}}\)</span>, alors que le terme de surface
+n’augmente que d’environ \(164\) \(\mathrm {MeV}\).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-200015r5"></a>
+<a id="x76-200016x5"></a>
+<p><span class="boite-num">Problème 12.5</span> Réserves de deutérium des océans
+</p>
+</div>
+<p>La consommation mondiale annuelle d’énergie est d’environ \(25\,000\) \(\mathrm {TWh}\). Supposons qu’on puisse un jour contrôler la fusion,
+en particulier qu’on réussisse à domestiquer la réaction suivante : </p><div class="equation"><a id="x76-200017r18"></a>\begin{equation} d + d \to t + p + {4{,}03\,\mathrm{MeV}}~~. \tag{12.19}\end{equation}</div>
+
+<p>Sachant que les océans couvrent les deux tiers de la surface de la Terre, avec une profondeur moyenne de \(3\) \(\mathrm {km}\), et que
+l’abondance relative du deutérium sur l’hydrogène ordinaire est de <span class="m">\(0,015\%\)</span>, pour combien d’années pourrait-on assurer
+les besoins énergétiques du monde? Supposez que la consommation est constante et que la fusion est utilisée dans
+une machine thermique avec une efficacité de <span class="m">\(33\%\)</span>. Le rayon de la Terre est de \(6380\) \(\mathrm {km}\). La densité de l’eau peut être prise
+comme <span class="m">\({1\,\mathrm{g/cm^3}}\)</span>. Bien sûr, la valeur de sa masse molaire est utile.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="volume-et-masse-deau"> <a id="x76-201000"></a><strong>Volume et masse d’eau.</strong></span>
+Les océans couvrent les deux tiers de la surface <span class="m">\(4\pi R^2\)</span> de la Terre, sur une profondeur moyenne <span class="m">\(h={3\,\mathrm{km}}\)</span> : </p><div class="equation">\begin{equation*} V = \frac 23\times 4\pi R^2 h = \frac 23\times 4\pi \,({6{,}38\times 10^{6}\,\mathrm{m}})^2\times {3000\,\mathrm{m}} = {1{,}023\times 10^{18}\,\mathrm{m^3}} \end{equation*}</div>
+<p>ce qui correspond à une masse d’eau de \(1\mathord {,}023\times 10^{21}\) \(\mathrm {kg}\), soit \(1\mathord {,}023\times 10^{24}\) \(\mathrm {g}\).
+
+</p>
+<p><span class="paragraphHead" id="nombre-de-noyaux-de-deuterium"> <a id="x76-202000"></a><strong>Nombre de noyaux de deutérium.</strong></span>
+                                                                                         
+                                                                                         
+La masse molaire de l’eau étant de \(18\mathord {,}0\) \(\mathrm {g}/\mathrm {mol}\), le nombre de molécules d’eau est </p><div class="equation">\begin{equation*} N_{\rm H_2O} = \frac {{1{,}023\times 10^{24}\,\mathrm{g}}}{{18{,}0\,\mathrm{g/mol}}}\times 6,022\ala {23} = 3,42\ala {46} \end{equation*}</div>
+<p>Chaque molécule contient deux atomes d’hydrogène, d’où <span class="m">\(N_{\rm H} = 6,84\ala {46}\)</span> et un nombre de deutérons </p><div class="equation">\begin{equation*} N_d = 1,5\ala {-4}\times N_{\rm H} = 1,03\ala {43} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="reserve-denergie"> <a id="x76-203000"></a><strong>Réserve d’énergie.</strong></span>
+Chaque réaction consomme deux deutérons et libère \(4\mathord {,}03\) \(\mathrm {MeV}\). L’énergie disponible est donc </p><div class="equation">\begin{equation*} E = \frac {N_d}2\times {4{,}03\,\mathrm{MeV}} = {2{,}07\times 10^{43}\,\mathrm{MeV}} = {3{,}31\times 10^{30}\,\mathrm{J}} = {9{,}20\times 10^{26}\,\mathrm{Wh}} \end{equation*}</div>
+<p>Avec une efficacité de 33%, l’énergie utile est de \(3\mathord {,}04\times 10^{26}\) \(\mathrm {Wh}\), et la durée de la réserve est </p><div class="equation">\begin{equation*} \frac {{3{,}04\times 10^{26}\,\mathrm{Wh}}}{{2{,}5\times 10^{16}\,\mathrm{Wh/an}}} \approx 1,2\ala {10}\ \text {ans} \end{equation*}</div>
+<p>soit environ douze milliards d’années, près de trois fois l’âge de la Terre. Même si on utilisait seulement une
+infime fraction des océans, la réserve serait pratiquement inépuisable à l’échelle humaine.
+
+</p>
+<p><span class="paragraphHead" id="remarque"> <a id="x76-204000"></a><strong>Remarque.</strong></span>
+Une erreur fréquente consiste à prendre un nombre d’atomes d’hydrogène égal au nombre de molécules d’eau (<span class="m">\(3,42\ala {46}\)</span>),
+c’est-à-dire à oublier le facteur 2 dû aux deux atomes d’hydrogène par molécule; on trouverait alors une durée
+deux fois plus courte (<span class="m">\(6\ala 9\)</span> années). La conclusion qualitative reste évidemment la même.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204001r6"></a>
+<a id="x76-204002x6"></a>
+<p><span class="boite-num">Problème 12.6</span> Fusion deutérium-tritium
+</p>
+</div>
+<p>La réaction de fusion visée par les réacteurs comme ITER est </p><div class="equation">\[ d + t \to \alpha + n \]</div>
+<p>Les énergies de liaison sont <span class="m">\(B(d)={2{,}22\,\mathrm{MeV}}\)</span>, <span class="m">\(B(t)={8{,}48\,\mathrm{MeV}}\)</span> et <span class="m">\(B(\alpha )={28{,}30\,\mathrm{MeV}}\)</span>.
+</p><p><span class="partie">A</span> Exprimez l’énergie <span class="m">\(Q\)</span> libérée par cette réaction en fonction des énergies de liaison et calculez-la.
+</p><p><span class="partie">B</span> En négligeant la quantité de mouvement initiale, exprimez la fraction de cette énergie emportée par le neutron
+en fonction du rapport des masses <span class="m">\(m_\alpha /m_n\)</span>. Que vaut-elle approximativement? Pourquoi est-ce important pour la
+conception d’un réacteur?
+</p><p><span class="partie">C</span> Exprimez la hauteur <span class="m">\(V_B\)</span> de la barrière de Coulomb entre le deutéron et le triton, en supposant qu’ils doivent se
+toucher, et estimez-la (utilisez <span class="m">\(2^{1/3}\approx 1,26\)</span> et <span class="m">\(3^{1/3}\approx 1,44\)</span>). Estimez l’ordre de grandeur de la température à laquelle l’énergie cinétique
+moyenne <span class="m">\(\frac 32k_BT\)</span> serait égale à cette barrière.
+</p><p><span class="partie">D</span> Les plasmas de fusion fonctionnent à environ <span class="m">\({1{,}5\times 10^{8}\,\mathrm{K}}\)</span>. Expliquez pourquoi la fusion est néanmoins possible à cette
+température.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La masse d’un noyau est <span class="m">\(M = Zm_p + Nm_n - B/c^2\)</span>. Le nombre total de protons et de neutrons est le même de part et d’autre de la
+réaction, et le neutron libre a une énergie de liaison nulle. Dans l’expression <span class="m">\(Q = [M(d)+M(t)-M(\alpha )-m_n]c^2\)</span>, les masses des protons et des
+neutrons se compensent et il reste </p><div class="equation">\[ \boxed {Q = B(\alpha ) - B(d) - B(t)} = 28,30 - 2,22 - 8,48 = \boxed {{17{,}6\,\mathrm{MeV}}} \]</div>
+<p><span class="partie">B</span> La quantité de mouvement initiale étant négligeable, les deux produits ont des quantités de mouvement égales
+et opposées : <span class="m">\(|\pv _\alpha | = |\pv _n| = p\)</span>. Comme <span class="m">\(Q\ll mc^2\)</span>, on peut utiliser <span class="m">\(T=p^2/2m\)</span>, de sorte que </p><div class="equation">\[ \frac {T_n}{T_\alpha } = \frac {m_\alpha }{m_n} \quad \Rightarrow \quad \boxed {\frac {T_n}{Q} = \frac {T_n}{T_n+T_\alpha } = \frac {m_\alpha }{m_\alpha +m_n} = \frac {m_\alpha /m_n}{1+m_\alpha /m_n} \approx \frac 45} \]</div>
+<p>car <span class="m">\(m_\alpha \approx 4m_n\)</span>. Le neutron emporte donc environ 80% de l’énergie, soit <span class="m">\(T_n\approx {14\,\mathrm{MeV}}\)</span>, contre <span class="m">\(T_\alpha \approx {3{,}5\,\mathrm{MeV}}\)</span>.
+</p><p>Comme il est électriquement neutre, le neutron n’est pas confiné par le champ magnétique et s’échappe du
+plasma : seule l’énergie de la particule <span class="m">\(\alpha \)</span> sert à maintenir le plasma chaud. L’énergie des neutrons doit être
+récupérée sous forme de chaleur dans une couverture entourant le plasma, qui sert aussi à produire le tritium (par
+la réaction <span class="m">\(n + \iso 63{Li}\to t + \alpha \)</span>). Enfin, ces neutrons très énergétiques endommagent les matériaux de la paroi et les rendent
+radioactifs.
+</p><p><span class="partie">C</span> Avec <span class="m">\(R = r_0A^{1/3}\)</span> (<span class="m">\(r_0\approx {1{,}2\,\mathrm{fm}}\)</span>), la distance entre les centres des deux noyaux qui se touchent est <span class="m">\(r_0(2^{1/3}+3^{1/3})\)</span>, et l’énergie potentielle électrique (<span class="m">\(Z_1=Z_2=1\)</span>)
+est </p><div class="equation">\[ \boxed {V_B = \frac {e^2/4\pi \eps _0}{r_0\left (2^{1/3}+3^{1/3}\right )}} \approx \frac {{1{,}44\,\mathrm{MeV\,fm}}}{{1{,}2\,\mathrm{fm}}\times 2,7} \approx \frac {{1{,}44\,\mathrm{MeV\,fm}}}{{3{,}2\,\mathrm{fm}}} \approx \boxed {{0{,}45\,\mathrm{MeV}}} \]</div>
+<p>La température pour laquelle <span class="m">\(\frac 32k_BT = V_B\)</span> est </p><div class="equation">\[ T = \frac {2V_B}{3k_B} \approx \frac {{0{,}9\times 10^{6}\,\mathrm{eV}}}{3\times {8{,}6\times 10^{-5}\,\mathrm{eV/K}}} \approx \frac {{0{,}9\times 10^{6}\,\mathrm{}}}{{2{,}6\times 10^{-4}\,\mathrm{}}}{\mathrm{K}} \sim \boxed {{3\times 10^{9}\,\mathrm{K}}} \]</div>
+<p><span class="partie">D</span> À <span class="m">\({1{,}5\times 10^{8}\,\mathrm{K}}\)</span>, <span class="m">\(k_BT\approx {8{,}6\times 10^{-5}\,\mathrm{eV/K}}\times {1{,}5\times 10^{8}\,\mathrm{K}}\approx {13\,\mathrm{keV}}\)</span> : l’énergie cinétique moyenne (<span class="m">\(\sim {20\,\mathrm{keV}}\)</span>) est environ 20 fois plus petite que la barrière. La fusion est néanmoins
+possible pour deux raisons, qui agissent ensemble :
+     </p><ol><li>L’<em>effet tunnel </em>: les noyaux n’ont pas besoin de franchir la barrière par-dessus. Ils peuvent la traverser
+     avec une probabilité qui augmente très rapidement avec l’énergie, et qui est appréciable pour des
+     noyaux légers de faible charge (<span class="m">\(Z_1Z_2=1\)</span>).
+     </li><li>La  <em>distribution  de  Maxwell-Boltzmann  </em>:  <span class="m">\(\frac 32k_BT\)</span>  n’est  qu’une  moyenne,  et  une  fraction  des  noyaux
+     (décroissant comme <span class="m">\(\er ^{-E/k_BT}\)</span>) a une énergie plusieurs fois supérieure.</li></ol>
+<p>Le produit de ces deux facteurs (l’un croissant, l’autre décroissant avec l’énergie) est maximal à quelques dizaines
+de keV : ce sont ces noyaux qui fusionnent. Le très grand nombre de noyaux dans le plasma compense la faible
+probabilité de fusion par collision.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204005r7"></a>
+<a id="x76-204006x7"></a>
+<p><span class="boite-num">Problème 12.7</span> Toxicité du plutonium
+</p>
+</div>
+<p>Un journaliste à l’<em>International Herald Tribune </em>écrivait en 1996 que \(200\) \(\mathrm {g}\) de plutonium pouvait tuer tous les humains
+sur Terre. Lors du transport d’un échantillon de \(50\) \(\mathrm {g}\) de plutonium au Canada en 2000, plusieurs médias se
+sont dits inquiets pour la sécurité des habitants du pays en cas d’accident de transport. Le \(\ce
+{^{239}_{94}Pu}\) est un émetteur <span class="m">\(\alpha \)</span> avec une période de <span class="m">\({24\,100\,\mathrm{ans}}\)</span>; la particule <span class="m">\(\alpha \)</span> est émise avec une énergie cinétique de
+\(5\mathord {,}157\) \(\mathrm {MeV}\).
+                                                                                         
+                                                                                         
+</p><p><span class="partie">A</span> Une source de \(200\) \(\mathrm {g}\) de plutonium émettrait quelle énergie sous forme de rayonnement <span class="m">\(\alpha \)</span> pendant un an, en
+joules?
+</p><p><span class="partie">B</span> Pourquoi n’est-ce pas un problème pour une personne vivant à proximité?
+</p><p><span class="partie">C</span> Quelle masse ingérée (disons injectée) de \(\ce {^{239}_{94}Pu}\) relâcherait dans le corps une dose
+mortelle de \(4\) \(\mathrm {Sv}\) en une journée?
+</p><p><span class="partie">D</span> Répétez la partie précédente, cette fois pour le \(\ce {^{210}_{84}Po}\), qui émet un <span class="m">\(\alpha \)</span> de <span class="m">\({5{,}41\,\mathrm{MeV}}\)</span> avec une période
+de <span class="m">\({138\,\mathrm{j}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La constante de désintégration du \(\ce {^{239}_{94}Pu}\) est </p><div class="equation">\begin{equation*} \Gamma = \frac {\ln 2}{T_{1/2}} = \frac {0,693}{24100\times {3{,}156\times 10^{7}\,\mathrm{s}}} = {9{,}11\times 10^{-13}\,\mathrm{s^{-1}}} \end{equation*}</div>
+<p>et le nombre de noyaux dans \(200\) \(\mathrm {g}\) est <span class="m">\(N = (200/239)\times 6,022\ala {23} = 5,04\ala {23}\)</span>. L’activité est donc </p><div class="equation">\begin{equation*} I = \Gamma N = {4{,}59\times 10^{11}\,\mathrm{Bq}} \end{equation*}</div>
+<p>Comme la période est très longue, cette activité est constante sur un an. L’énergie émise sous forme de particules <span class="m">\(\alpha \)</span>
+pendant un an est </p><div class="equation">\begin{equation*} E = I\times {3{,}156\times 10^{7}\,\mathrm{s}}\times {5{,}157\,\mathrm{MeV}}\times {1{,}602\times 10^{-13}\,\mathrm{J/MeV}} = {1{,}2\times 10^{7}\,\mathrm{J}} \end{equation*}</div>
+<p>soit l’équivalent d’environ trois kilogrammes de TNT, répartis sur toute une année (une puissance moyenne
+d’environ \(0\mathord {,}4\) \(\mathrm {W}\)).
+</p><p><span class="partie">B</span> Les particules <span class="m">\(\alpha \)</span> de quelques \(\mathrm {MeV}\) ont un très faible pouvoir de pénétration : elles sont arrêtées par quelques
+centimètres d’air, par une feuille de papier ou par la couche superficielle (morte) de la peau. Une
+source externe de plutonium ne cause donc pratiquement aucune dose aux personnes à proximité,
+d’autant plus que le plutonium transporté est enfermé dans un contenant. Le danger n’existe que si
+le plutonium est inhalé ou ingéré : les particules <span class="m">\(\alpha \)</span> déposent alors toute leur énergie dans les tissus
+environnants.
+</p><p><span class="partie">C</span> La dose efficace est reliée à la dose absorbée <span class="m">\(D\)</span> (énergie déposée par unité de masse) par <span class="m">\(E=w_Rw_TD\)</span>, avec <span class="m">\(w_R=20\)</span> pour les particules
+<span class="m">\(\alpha \)</span>. Considérons une irradiation uniforme du corps entier (<span class="m">\(w_T=1\)</span> au total) d’une personne de \(70\) \(\mathrm {kg}\). Une dose de \(4\) \(\mathrm {Sv}\) correspond
+alors à une dose absorbée de \(0\mathord {,}2\) \(\mathrm {Gy}\), soit une énergie de \(14\) \(\mathrm {J}\) déposée en une journée. Chaque becquerel dépose <span class="m">\({86\,400\,\mathrm{s}}\times {5{,}157\,\mathrm{MeV}} = {7{,}14\times 10^{-8}\,\mathrm{J}}\)</span> par jour. Il
+faut donc une activité de </p><div class="equation">\begin{equation*} I = \frac {{14\,\mathrm{J}}}{{7{,}14\times 10^{-8}\,\mathrm{J}}} = {1{,}96\times 10^{8}\,\mathrm{Bq}} \quad \implies \quad N = \frac I\Gamma = 2,15\ala {20} \end{equation*}</div>
+<p>ce qui correspond à une masse </p><div class="equation">\begin{equation*} m = \frac {N}{N_A}\times {239\,\mathrm{g/mol}} \approx {85\,\mathrm{mg}} \end{equation*}</div>
+<p>En réalité, le plutonium ingéré ou injecté ne se répartit pas uniformément : il se concentre surtout dans les
+os et le foie, où la dose locale est beaucoup plus élevée. Si on suppose que l’énergie est déposée
+dans environ \(1\) \(\mathrm {kg}\) de tissu (énergie requise de \(0\mathord {,}2\) \(\mathrm {J}\) par jour), la masse nécessaire est 70 fois plus petite :
+</p><div class="equation">\begin{equation*} m \approx {1{,}2\,\mathrm{mg}} \end{equation*}</div>
+<p>Ce résultat correspond donc à une dose déposée dans un kilogramme de tissu. Dans les deux cas, on est très loin
+de l’affirmation selon laquelle \(200\) \(\mathrm {g}\) pourraient tuer toute l’humanité (soit \(25\) \(\mathrm {ng}\) par personne) : même si chaque
+personne ingérait sa part, cette quantité serait des dizaines de milliers de fois inférieure à la dose
+mortelle.
+</p><p><span class="partie">D</span> Pour le \(\ce {^{210}_{84}Po}\), la constante de désintégration est <span class="m">\(\Gamma = \ln 2/({138\,\mathrm{j}}) = {5{,}81\times 10^{-8}\,\mathrm{s^{-1}}}\)</span>, environ 64000 fois plus grande que
+celle du \(\ce {^{239}_{94}Pu}\). La décroissance pendant une journée est négligeable (<span class="m">\(1\,\mathrm {j}\ll {138\,\mathrm{j}}\)</span>). Avec la même
+hypothèse (énergie de \(0\mathord {,}2\) \(\mathrm {J}\) déposée en une journée, soit \(4\) \(\mathrm {Sv}\) dans \(1\) \(\mathrm {kg}\) de tissu), chaque becquerel dépose <span class="m">\({86\,400\,\mathrm{s}}\times {5{,}41\,\mathrm{MeV}} = {7{,}49\times 10^{-8}\,\mathrm{J}}\)</span> par jour, d’où
+</p><div class="equation">\begin{equation*} I = {2{,}67\times 10^{6}\,\mathrm{Bq}} \quad \implies \quad N = \frac I\Gamma = 4,59\ala {13} \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p>ce qui correspond à une masse </p><div class="equation">\begin{equation*} m = \frac {N}{N_A}\times {210\,\mathrm{g/mol}} = {1{,}6\times 10^{-8}\,\mathrm{g}} \approx {0{,}016\,\mathrm{\mu  \gram}} \end{equation*}</div>
+<p>(ou \(1\mathord {,}1\) \(\mathrm {\mu g}\) pour une irradiation uniforme du corps entier). On peut aussi obtenir ce résultat directement à
+partir de la partie précédente : la masse requise est proportionnelle à <span class="m">\(M/(\Gamma E_\alpha )\)</span>, où <span class="m">\(M\)</span> est la masse molaire. Donc
+</p><div class="equation">\begin{equation*} m_{\rm Po} = {1{,}2\,\mathrm{mg}}\times \frac {138}{24100\times 365,25}\times \frac {5,157}{5,41}\times \frac {210}{239} = {0{,}016\,\mathrm{\mu  \gram}} \end{equation*}</div>
+<p>(il ne faut pas oublier le dernier facteur, le rapport des masses molaires, sans lequel on trouverait <span class="m">\(1,82\ala {-2}\,\mu \)</span>g). Le
+polonium 210 est donc des dizaines de milliers de fois plus toxique que le plutonium, en raison de
+sa période beaucoup plus courte : c’est le poison qui a servi à assassiner Alexandre Litvinenko en
+2006.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-204007r8"></a>
+<a id="x76-204008x8"></a>
+<p><span class="boite-num">Problème 12.8</span> Propriétés d’un neutron thermique
+</p>
+</div>
+<p>Pour un neutron thermique moyen (<span class="m">\({300\,\mathrm{K}}\)</span>), calculez (i) l’énergie cinétique en eV, (ii) la vitesse , (iii) la longueur d’onde
+de de Broglie. Supposez simplement que l’énergie cinétique du neutron respecte la condition d’équipartition :
+<span class="m">\(E_{\rm cin.}=\frac 32 k_BT\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="i-energie-cinetique"> <a id="x76-205000"></a><strong>(i) Énergie cinétique.</strong></span>
+Selon la condition d’équipartition proposée, </p><div class="equation">\begin{equation*} E_{\rm cin.} = \frac 32k_BT = \frac 32\times {8{,}617\times 10^{-5}\,\mathrm{eV/K}}\times {300\,\mathrm{K}} = {0{,}0388\,\mathrm{eV}} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="ii-vitesse"> <a id="x76-206000"></a><strong>(ii) Vitesse.</strong></span>
+Le neutron est non relativiste (<span class="m">\(E_{\rm cin.}\ll mc^2 = {939{,}6\,\mathrm{MeV}}\)</span>), donc </p><div class="equation">\begin{equation*} v = c\sqrt {\frac {2E_{\rm cin.}}{mc^2}} = c\sqrt {\frac {2\times {0{,}0388\,\mathrm{eV}}}{{939{,}6\times 10^{6}\,\mathrm{eV}}}} = 9,09\ala {-6}c = {2720\,\mathrm{m/s}} \end{equation*}</div>
+
+<p><span class="paragraphHead" id="iii-longueur-donde-de-de-broglie"> <a id="x76-207000"></a><strong>(iii) Longueur d’onde de de Broglie.</strong></span>
+</p>
+<div class="equation">\begin{equation*} \la = \frac hp = \frac {2\pi \hbar c}{mc^2\,(v/c)} = \frac {2\pi \times {197{,}3\,\mathrm{MeV\,fm}}}{{939{,}6\,\mathrm{MeV}}\times 9,09\ala {-6}} = {1{,}45\times 10^{5}\,\mathrm{fm}} = {0{,}145\,\mathrm{nm}} \end{equation*}</div>
+Cette longueur d’onde est comparable aux distances interatomiques dans les solides, ce qui permet d’utiliser les
+neutrons thermiques pour étudier la structure des cristaux par diffraction.
+                                                                                         
+                                                                                         
+
+<p><span class="paragraphHead" id="remarque1"> <a id="x76-208000"></a><strong>Remarque.</strong></span>
+En physique des réacteurs, on utilise plutôt la convention selon laquelle un neutron thermique a l’énergie <span class="m">\(k_BT\)</span> (et non
+<span class="m">\(\frac 32k_BT\)</span>), soit la vitesse la plus probable de la distribution de Maxwell-Boltzmann (\(2200\) \(\mathrm {m}/\mathrm {s}\) environ à température ambiante).
+Avec cette convention, on trouve <span class="m">\(E={0{,}0259\,\mathrm{eV}}\)</span>, <span class="m">\(v={2224\,\mathrm{m/s}}\)</span> et <span class="m">\(\la = {0{,}178\,\mathrm{nm}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x76-208001r9"></a>
+<a id="x76-208002x9"></a>
+<p><span class="boite-num">Problème 12.9</span> Efficacité de la bombe Fat Man
+</p>
+</div>
+<p>La première bombe au plutonium, <em>Fat man</em>, a dégagé <span class="m">\({21\,\mathrm{kt}}\)</span> de TNT équivalent (soit <span class="m">\({88\,\mathrm{TJ}}\)</span>) et contenait <span class="m">\({6{,}2\,\mathrm{kg}}\)</span> de plutonium. En
+supposant que chaque fission génère en moyenne \(207\) \(\mathrm {MeV}\), quelle était l’efficacité de la bombe, c’est-à-dire quel
+pourcentage des noyaux de plutonium ont fissionné?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le nombre de noyaux de plutonium dans la bombe est </p><div class="equation">\begin{equation*} N = \frac {{6200\,\mathrm{g}}}{{239\,\mathrm{g/mol}}}\times 6,022\ala {23} = 1,56\ala {25} \end{equation*}</div>
+<p>Si tous ces noyaux fissionnaient, l’énergie libérée serait </p><div class="equation">\begin{equation*} E_{\rm max} = N\times {207\,\mathrm{MeV}} = {3{,}23\times 10^{27}\,\mathrm{MeV}} = {5{,}18\times 10^{14}\,\mathrm{J}} = {518\,\mathrm{TJ}} \end{equation*}</div>
+<p>L’énergie effectivement libérée étant de \(88\) \(\mathrm {TJ}\), la fraction des noyaux qui ont fissionné est </p><div class="equation">\begin{equation*} \frac {{88\,\mathrm{TJ}}}{{518\,\mathrm{TJ}}} \approx 0,17 = 17\% \end{equation*}</div>
+<p>La plus grande partie du plutonium a été dispersée par l’explosion avant d’avoir pu fissionner : dès que la réaction
+en chaine commence à libérer son énergie, le cœur se dilate et devient sous-critique.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse61.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="fission_fusion-E.html">← La fusion nucléaire sur Terre</a><a class="apres" href="instruments.html">13. Accélérateurs et détecteurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

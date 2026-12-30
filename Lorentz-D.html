@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.D Transformation des vitesses – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a><ol><li><a href="Lorentz-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="Lorentz-B.html"><b>B</b> Espace-temps et intervalle</a><ol><li><a href="Lorentz-B.html#espacetemps"><b>1</b> Espace-temps</a></li><li><a href="Lorentz-B.html#rapidite"><b>2</b> Rapidité</a></li><li><a href="Lorentz-B.html#intervalle"><b>3</b> Intervalle</a></li></ol></li><li><a href="Lorentz-C.html"><b>C</b> Contraction des longueurs et dilatation du temps</a><ol><li><a href="Lorentz-C.html#contraction-des-longueurs"><b>1</b> Contraction des longueurs</a></li><li><a href="Lorentz-C.html#dilatation-du-temps"><b>2</b> Dilatation du temps</a></li><li><a href="Lorentz-C.html#paradoxe-des-jumeaux"><b>3</b> Paradoxe des jumeaux</a></li></ol></li><li><a aria-current="page" href="Lorentz-D.html"><b>D</b> Transformation des vitesses</a></li><li><a href="Lorentz-E.html"><b>E</b> Effet Doppler</a><ol><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-source-en-mouvement"><b>1</b> Effet Doppler non relativiste : source en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-observateur-en-mouvement"><b>2</b> Effet Doppler non relativiste : observateur en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-relativiste"><b>3</b> Effet Doppler relativiste</a></li><li><a href="Lorentz-E.html#effet-doppler-transverse"><b>4</b> Effet Doppler transverse</a></li></ol></li><li><a href="Lorentz-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="Lorentz-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Lorentz.html">3. La transformation de Lorentz</a></p>
+
+<h2 id="transformation-des-vitesses"><span class="num">D</span>   <a id="x19-37000D"></a>Transformation des vitesses</h2>
+<p>Voyons maintenant comment la vitesse d’une particule se transforme d’un référentiel à un autre. Il s’agit de
+procéder un peu comme nous l’avons fait dans l’éq. (<a href="principe_relativite-A.html#eq-eq-galilee2">2.2</a>), cette fois avec une transformation différente. Dans un
+intervalle de temps <span class="m">\(\dr t'\)</span>, la particule effectue un déplacement infinitésimal <span class="m">\(\dr \rv '\)</span> et la transformation de Lorentz s’applique
+à ces différentielles de temps et d’espace : </p><div class="equation"><a id="x19-37001r41"></a>\begin{equation} \dr x' = \g (\dr x-V \dr t) \quad ,\quad \dr t'=\g (\dr t-V \dr x/c^2) \quad ,\quad \dr y'=\dr y \quad ,\quad \dr z'=\dr z \tag{3.41}\end{equation}</div>
+<p>Les composantes de la vitesse <span class="m">\(\vv '\)</span> dans <span class="m">\(S'\)</span> sont donc </p><div class="equation" id="eq-eq-transfoVit"><a id="x19-37002r42"></a>\begin{equation}\begin{split} v'_x &amp;= \del {x'}{t'} = \frac {\g (\dr x-V \dr t)}{\g (\dr t-V \dr x/c^2)} = \frac {\dr x/\dr t-V}{1-(V/c^2)(\dr x/\dr t)} = \frac {v_x-V}{1-Vv_x/c^2} \\ v'_y &amp;= \frac {\dr y'}{\dr t'} = \frac {\dr y}{\g (\dr t-V \dr x/c^2)} = \frac 1\g \frac {\dr y/\dr t}{1-(V/c^2)(\dr x/\dr t)} = \frac 1\g \frac {v_y}{1-Vv_x/c^2} \\ v'_z &amp;= \frac 1\g \frac {v_z}{1-Vv_x/c^2} \end{split}\tag{3.42}\end{equation}</div>
+<p>Ces transformations coïncident avec la transformation (<a href="principe_relativite-A.html#eq-eq-galilee2">2.2</a>) dans la limite <span class="m">\(c\to \infty \)</span>.
+</p><p>La transformation (<a href="#eq-eq-transfoVit">3.42</a>) nous permet de constater qu’une particule ne peut jamais aller plus vite que la lumière,
+autrement dit, que <span class="m">\(c\)</span> est la <em>vitesse limite</em>.
+</p>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x19-37003r3"></a>
+<a id="x19-37004x3"></a>
+<p><span class="boite-num">Calcul 3.3</span> Collisionneur
+</p>
+</div>
+<p>Un <em>collisionneur </em>est un type d’accélérateur de particules dans lequel deux faisceaux de particules de charges
+opposées se rencontrent face à face à des vitesses proches de la vitesse de la lumière. Supposons qu’un électron se
+dirige vers la gauche à une vitesse <span class="m">\(u\)</span> et qu’il rencontre un positron se dirigeant vers la droite à la même vitesse.
+Quelle est la vitesse de l’électron par rapport au positron? Plaçons-nous dans le référentiel <span class="m">\(S'\)</span> du positron et
+utilisons la relation (<a href="#eq-eq-transfoVit">3.42</a>) avec <span class="m">\(V=u\)</span> et <span class="m">\(v_x=-u\)</span> (<span class="m">\(\vv \)</span> est la vitesse de l’électron). Alors la vitesse de l’électron par rapport au
+positron est </p><div class="equation"><a id="x19-37005r43"></a>\begin{equation} v'_x = -\frac {2u}{1+u^2/c^2} \Quad |v'_x| &lt; c \tag{3.43}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>Par exemple, si <span class="m">\(u=0,99c\;\)</span>, alors <span class="m">\(|v'_x|=0,99995c\)</span>. Dans la limite <span class="m">\(u\to c\)</span>, on trouve <span class="m">\(|v'_x|\to c\)</span>.
+</p>
+</div>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x19-37006r4"></a>
+<a id="x19-37007x4"></a>
+<p><span class="boite-num">Calcul 3.4</span> Aberration des étoiles
+</p>
+</div>
+<p>Revenons au cas de l’aberration des étoiles. Dans un référentiel <span class="m">\(S\)</span>, un faisceau lumineux se dirige dans la direction <span class="m">\(\yh \)</span>.
+Sa vitesse est donc <span class="m">\(\vv =c\yh \)</span>. Dans un référentiel <span class="m">\(S'\)</span> se déplaçant par rapport au premier à une vitesse <span class="m">\(V\xh \)</span>, les composantes de la
+vitesse de ce faisceau lumineux sont </p><div class="equation"><a id="x19-37008r44"></a>\begin{equation} \begin{cases} v'_x &amp;= -V \\ v'_y &amp;= \Frac c\g \end{cases} \implies \qquad \vv '^2 = (v'_x)^2 + (v'_y)^2 = V^2 + c^2(1-V^2/c^2)= c^2 \tag{3.44}\end{equation}</div>
+
+<p>Donc la grandeur de la vitesse du faisceau est encore <span class="m">\(c\)</span> (évidemment, car c’est la condition qui a mené à la
+transformation de Lorentz) et la tangente de l’angle d’aberration est </p><div class="equation"><a id="x19-37009r45"></a>\begin{equation} \tan \alpha = \frac {v'_x}{v'_y} = -\frac Vc \frac 1{\sqrt {1-V^2/c^2}} \approx -\frac Vc\qquad (V\ll c) \tag{3.45}\end{equation}</div>
+
+<p>(le signe de la tangente ne fait que refléter la direction de la vitesse <span class="m">\(\Vv \)</span> et notre convention sur le signe des
+angles).
+</p>
+</div>
+<p>La rapidité <span class="m">\(\eta \)</span> d’une particule de vitesse <span class="m">\(v\)</span> est bien sûr définie comme <span class="m">\(v/c=\tanh \eta \)</span>. Si <span class="m">\(\eta _R\)</span> est la rapidité associée à la vitesse relative
+des deux référentiels et <span class="m">\(\eta '\)</span> la rapidité de la particule dans <span class="m">\(S'\)</span>, alors la transformation des vitesses dans le cas <span class="m">\(v_y=v_z=0\)</span> s’écrit
+</p><div class="equation"><a id="x19-37010r46"></a>\begin{equation} \eta ' = \eta -\eta _R \tag{3.46}\end{equation}</div>
+<p>Ceci provient de la loi d’addition des tangentes hyperboliques : </p><div class="equation"><a id="x19-37011r47"></a>\begin{equation} \tanh (a+b) = \frac {\tanh a + \tanh b}{1 + \tanh a\;\tanh b} \tag{3.47}\end{equation}</div>
+
+<a id="tailtse13.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Lorentz-C.html">← Contraction des longueurs et dilatation du temps</a><a class="apres" href="Lorentz-E.html">Effet Doppler →</a></nav>
+</main>
+</div>
+</body>
+</html>

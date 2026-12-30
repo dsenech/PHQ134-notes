@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.A Taille des noyaux – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a><ol><li><a aria-current="page" href="noyaux-A.html"><b>A</b> Taille des noyaux</a><ol><li><a href="noyaux-A.html#facteur-de-forme"><b>1</b> Facteur de forme</a></li></ol></li><li><a href="noyaux-B.html"><b>B</b> Composition des noyaux : le neutron</a><ol><li><a href="noyaux-B.html#le-numero-atomique"><b>1</b> Le numéro atomique</a></li><li><a href="noyaux-B.html#les-isotopes"><b>2</b> Les isotopes</a></li><li><a href="noyaux-B.html#le-proton"><b>3</b> Le proton</a></li><li><a href="noyaux-B.html#le-neutron"><b>4</b> Le neutron</a></li><li><a href="noyaux-B.html#linteraction-nucleaire-forte"><b>5</b> L’interaction nucléaire forte</a></li><li><a href="noyaux-B.html#terminologie"><b>6</b> Terminologie</a></li></ol></li><li><a href="noyaux-C.html"><b>C</b> Masses des noyaux</a><ol><li><a href="noyaux-C.html#les-noyaux-stables"><b>1</b> Les noyaux stables</a></li><li><a href="noyaux-C.html#energie-de-liaison"><b>2</b> Énergie de liaison</a></li><li><a href="noyaux-C.html#termes-de-volume-et-de-surface"><b>3</b> Termes de volume et de surface</a></li><li><a href="noyaux-C.html#terme-de-coulomb"><b>4</b> Terme de Coulomb</a></li><li><a href="noyaux-C.html#terme-dasymetrie"><b>5</b> Terme d’asymétrie</a></li><li><a href="noyaux-C.html#terme-dappariement"><b>6</b> Terme d’appariement</a></li><li><a href="noyaux-C.html#modele-en-couches-et-ile-de-stabilite"><b>7</b> Modèle en couches et île de stabilité</a></li></ol></li><li><a href="noyaux-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="noyaux-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="noyaux.html">10. Le noyau atomique</a></p>
+
+<h2 id="taille-des-noyaux"><span class="num">A</span>   <a id="x58-141000A"></a>Taille des noyaux</h2>
+<p>La section différentielle de Rutherford (<a href="atome-B.html#eq-eq-Rutherford">7.11</a>) rendait parfaitement compte des statistiques de diffusion obtenues
+par Rutherford, Geiger et Marsden en 1911. À ce stade donc, rien n’indiquait que le noyau n’était pas
+ponctuel.
+</p><p>Des expériences de diffusion furent plus tard effectuées à l’aide d’électrons d’énergie beaucoup plus élevée, donc
+de longueurs d’ondes beaucoup plus petites. La longueur d’onde des électrons étant alors beaucoup plus petite que
+celle des particules alpha utilisées dans l’expérience de Geiger-Marsden, des structures spatiales de
+taille comparable à cette longueur d’onde pouvaient être résolues. La section différentielle observée
+alors n’est plus compatible avec une cible ponctuelle, mais plutôt avec une distribution de charge
+nucléaire étendue. Voyons comment la section différentielle de Rutherford doit être modifiée en
+conséquence.
+</p>
+<figure class="cote" id="fig-10.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Mott.svg" alt="Figure 10.1 – Section différentielle de Mott en fonction de \(\cos \t \) pour trois valeurs du rapport \(T/m\). La section différentielle de Rutherford est illustrée par les courbes discontinues." loading="lazy" style="width:25.2em;aspect-ratio:292.393/217.871"><a id="x58-141001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 10.1 – </span><span class="content">Section différentielle de Mott en fonction de <span class="m">\(\cos \t \) </span>pour trois valeurs du rapport <span class="m">\(T/m\)</span>. La section différentielle de Rutherford est
+ illustrée par les courbes discontinues.                                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Premièrement, la grande énergie des électrons utilisés comme projectiles rend nécessaire l’emploi d’une version
+relativiste de la formule de Rutherford, que nous ne démontrerons pas ici. Il s’agit de la <em>formule de Mott</em>, donnée
+simplement par </p><div class="equation" id="eq-eq-Mott"><a id="x58-141002r1"></a>\begin{equation} \del \s \Om \Bigg \vert _{\rm Mott.} = \del \s \Om \Bigg \vert _{\rm Ruth.} \left (1-\b ^2 \sin ^2\frac \t 2\right ) \tag{10.1}\end{equation}</div>
+<p>où <span class="m">\(\t \)</span> est l’angle de diffusion et <span class="m">\(\b \)</span> la vitesse de l’électron (en rapport à celle de la lumière). L’effet relativiste
+est une diminution de la rétrodiffusion (<span class="m">\(\theta \sim \pi \)</span>) et une augmentation de la diffusion vers l’avant (<span class="m">\(\theta \sim 0\)</span>). Voir
+figure <a href="#fig-10.1">10.1</a>.
+</p>
+<figure class="cote" id="fig-10.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/transfertq.svg" alt="Figure 10.2 – Un projectile de quantité de mouvement \(\pv \) incident sur une cible reçoit un transfert de quantité de mouvement \(\qv \) et ressort de la collision avec une impulsion \(\pv &#x27;=\pv +\qv \)." loading="lazy" style="width:17.5em;aspect-ratio:203.029/86.436"><a id="x58-141003r2"></a>
+
+<figcaption><span class="fig-num"> Figure 10.2 – </span><span class="content">Un projectile de quantité de mouvement <span class="m">\(\pv \) </span>incident sur une cible reçoit un transfert de quantité de mouvement <span class="m">\(\qv \) </span>et ressort
+ de la collision avec une impulsion <span class="m">\(\pv '=\pv +\qv \)</span>.                                                                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="facteur-de-forme"><span class="num">1</span>   <a id="x58-1420001"></a>Facteur de forme</h4></summary>
+<p>Deuxièmement, l’effet d’une charge non ponctuelle est représenté par un autre facteur multiplicatif, appelé
+<em>facteur de forme</em>. Supposons à cet effet qu’une charge ponctuelle (comme l’électron, <span class="m">\(e_1=-e\)</span>) soit diffusée sur une charge <span class="m">\(e_2=Ze\)</span>
+caractérisée par une distribution de probabilité <span class="m">\(\rho (\rv )\)</span>, telle que </p><div class="equation"><a id="x58-142001r2"></a>\begin{equation} \int \dr ^3r\,\rho (\rv ) = 1 \tag{10.2}\end{equation}</div>
+<p>Le potentiel électrostatique créé par cette distribution est </p><div class="equation" id="eq-facforme1"><a id="x58-142002r3"></a>\begin{equation} V(\rv ) = -\frac {Ze^2}{4\pi \eps _0}\int \dr ^3r'\,\frac {\rho (\rv ')}{|\rv -\rv '|}  \tag{10.3}\end{equation}</div>
+<p>car un élément de volume <span class="m">\(\dr ^3r'\)</span> situé à <span class="m">\(\rv '\)</span> contient une charge <span class="m">\(\dr q = Ze\rho (\rv ')\dr ^3r'\)</span> et cause une énergie potentielle <span class="m">\(-e\dr q/4\pi \eps _0|\rv -\rv '|\)</span>. On peut montrer que
+l’effet d’une telle distribution de charge sur la section différentielle de diffusion est la présence d’un facteur
+multiplicatif <span class="m">\(\tilde \rho (\qv )\)</span> qui dépend du transfert de quantité de mouvement <span class="m">\(\qv \)</span> : </p><div class="equation"><a id="x58-142003r4"></a>\begin{equation} \del \s \Om = \del \s \Om \Bigg \vert _{\rm ponc.} |\tilde \rho (\qv )|^2 \tag{10.4}\end{equation}</div>
+<p>où <span class="m">\(|\tilde \rho (\qv )|^2\)</span> est appelé <em>facteur de forme</em>, et contient l’information relative à la forme du noyau. On montre en fait que <span class="m">\(\tilde \rho (\qv )\)</span> est la
+transformée de Fourier en trois dimensions de la densité <span class="m">\(\rho (\rv )\)</span>.
+</p><p>Le transfert de quantité de mouvement <span class="m">\(\qv \)</span> (fig. <a href="#fig-10.2">10.2</a>) est relié à l’angle de diffusion <span class="m">\(\t \)</span> de manière simple. Si <span class="m">\(\pv \)</span> et <span class="m">\(\pv '\)</span>
+sont les quantités de mouvement du projectile avant et après la collision, alors <span class="m">\(\qv \)</span> est défini ainsi : <span class="m">\(\qv =\pv '-\pv \)</span>. En
+supposant que l’énergie cinétique du projectile est conservée (collision élastique), alors <span class="m">\(|\pv '| = |\pv |\)</span> et donc
+</p><div class="equation"><a id="x58-142004r5"></a>\begin{equation} \qv ^2 = (\pv '-\pv )^2 = (\pv ')^2 + \pv ^2 -2\pv '\cdot \pv = \pv ^2(2-2\cos \t ) = 4\pv ^2\sin ^2\frac \t 2 \tag{10.5}\end{equation}</div>
+<p>où <span class="m">\(\t \)</span> est l’angle entre <span class="m">\(\pv '\)</span> et <span class="m">\(\pv \)</span>. Si l’angle <span class="m">\(\t \)</span> est petit, alors en première approximation <span class="m">\(\sin (\t /2)\approx \t /2\)</span> et </p><div class="equation"><a id="x58-142005r6"></a>\begin{equation} |\qv | \approx |\pv |\t \Quad (\t \ll 1) \tag{10.6}\end{equation}</div>
+<figure class="cote" id="fig-10.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/spheredure.svg" alt="Figure 10.3 – Facteur de forme associé au modèle de la sphère dure, en échelle logarithmique. Notons l’annulation quasi périodique, conséquence de la forte oscillation présente dans \(\tilde \rho (q)\), attribuable à la discontinuité dans \(\rho (r)\)." loading="lazy" style="width:24.6em;aspect-ratio:307.411/217.041"><a id="x58-142006r3"></a>
+
+<figcaption><span class="fig-num"> Figure 10.3 – </span><span class="content">Facteur de forme associé au modèle de la sphère dure, en échelle logarithmique. Notons l’annulation quasi périodique,
+ conséquence de la forte oscillation présente dans <span class="m">\(\tilde \rho (q)\)</span>, attribuable à la discontinuité dans <span class="m">\(\rho (r)\)</span>.                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Considérons, comme exemple, une distribution de charge uniforme (et normalisée) à l’intérieur d’une sphère de
+rayon <span class="m">\(a\)</span> : </p><div class="equation"><a id="x58-142007r7"></a>\begin{equation} \rho (\rv ) = \left \{ \begin{aligned} &amp;\left (\ffrac 43\pi a^3\right )^{-1} &amp; (r&lt;a) \\ &amp;0 &amp; (r&gt;a) \end{aligned} \right . \tag{10.7}\end{equation}</div>
+<p>On peut montrer alors que </p><div class="equation"><a id="x58-142008r8"></a>\begin{equation} \tilde \rho (\qv ) = 3\frac {\sin x -x\cos x}{x^3} \Quad (x=qa) \tag{10.8}\end{equation}</div>
+<p>Le facteur de forme associé est illustré à la figure <a href="#fig-10.3">10.3</a>. Il comporte de fortes oscillations en fonction de <span class="m">\(q\)</span>, en raison
+de la discontinuité dans la densité à <span class="m">\(r=a\)</span>. Ce facteur de forme coïncide en fait avec le patron de diffraction de
+Fraunhofer causé par un obstacle sphérique. Les expériences de diffusion d’électrons à haute énergie sur des
+noyaux constituent en fait une version extrême de microscopie électronique, qui permet d’observer directement
+les noyaux atomiques.
+</p>
+<figure class="cote" id="fig-10.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/form_factor.svg" alt="Figure 10.4 – Facteur de forme associé à la diffusion d’électrons de \({450\,\mathrm{MeV}}\) sur des noyaux de \(\ce {^{58}_{28}Ni}\). Les points (avec barres d’erreur) sont les résultats expérimentaux. La courbe pleine est le facteur de forme théorique associé au modèle de densité illustré à droite, proche du modèle de Saxon-Woods. Notons que le facteur de forme a été mesuré sur 11 ordres de grandeur! Tiré de Sick et al., Phys. Rev. Lett. 35, 910 (1975)." loading="lazy" style="width:30.0em;aspect-ratio:2665/1747"><a id="x58-142009r4"></a>
+
+<figcaption><span class="fig-num"> Figure 10.4 – </span><span class="content">Facteur de forme associé à la diffusion d’électrons de <span class="m">\({450\,\mathrm{MeV}}\) </span>sur des noyaux de \(\ce {^{58}_{28}Ni}\). Les points
+ (avec barres d’erreur) sont les résultats expérimentaux. La courbe pleine est le facteur de forme théorique associé au modèle de densité
+ illustré à droite, proche du modèle de Saxon-Woods. Notons que le facteur de forme a été mesuré sur 11 ordres de grandeur! Tiré de
+ Sick et al., Phys. Rev. Lett. <em>35</em>, 910 (1975).                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Une forme plus réaliste de la densité nucléaire comporterait une transition plus douce entre les régions de densité
+nulle et celles de densité non nulle. Un modèle phénoménologique simple utilise la forme dite de <em>Saxon-Woods </em>:
+</p><div class="equation"><a id="x58-142010r9"></a>\begin{equation} \rho (\rv ) = \frac {\rho _0}{1 + \er ^{(r-a)/d}} \tag{10.9}\end{equation}</div>
+<p>où <span class="m">\(a\)</span> est encore le rayon de la distribution, mais où la surface est floue, caractérisée par une épaisseur <span class="m">\(d\)</span>. La figure
+<a href="#fig-10.4">10.4</a> illustre (i) le facteur de forme obtenu expérimentalement de la diffusion d’électrons de haute énergie (<span class="m">\({450\,\mathrm{MeV}}\)</span>) sur
+des noyaux de \(\ce {^{58}_{28}Ni}\) et (ii) le facteur de forme théorique associé à un modèle proche de
+celui de Saxon-Woods (à droite sur la figure). Ceci démontre l’utilité réelle des expériences de diffusion dans la
+détermination de la dimension des noyaux. Il se trouve que la taille des noyaux est assez bien représentée par la
+valeur </p><div class="equation" id="eq-eq-rayon_noyau"><a id="x58-142011r10"></a>\begin{equation} a = (1,18 A^{1/3} -0,48)\,{\mathrm{fm}} \Quad d = {0{,}55\,\mathrm{fm}}  \tag{10.10}\end{equation}</div>
+<p><em>Le fait capital qui ressort de cette étude est que la densité nucléaire est à peu près constante. </em>En effet, le rayon du
+noyau se comporte comme la racine cubique du nombre de masse, sauf pour une correction qui est de moins en
+moins importante au fur et à mesure que <span class="m">\(A\)</span> augmente.
+</p><p>La section géométrique d’un gros noyau (ex. \(\ce {^{238}_{92}U}\)), d’après la formule ci-dessus, est <span class="m">\(\pi (1,18\times 238^{1/3} -0,48)^2\,{\mathrm{fm^2}} = {147\,\mathrm{fm^2}}\)</span>. On a
+défini une unité de surface particulière, le <em>barn </em>(symbole b) comme <span class="m">\(10^{-28}\)</span>m<span class="m">\(^2 = {100\,\mathrm{fm^2}}\)</span>. Cette unité correspond à peu près à la
+section géométrique d’un gros noyau et est souvent utilisée en physique nucléaire et physique des
+particules.<span class="footnote-mark"><a href="#fn1x15" id="fn1x15-bk"><sup class="textsuperscript">1</sup></a></span><a id="x58-142012f1"></a>
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x58-142013x1"></a><span class="note-num"><a href="#fn1x15-bk" id="fn1x15">1.</a></span>L’origine du nom remonte à la deuxième guerre mondiale. En plaisantant, les physiciens américains de l’époque référaient à la section
+efficace de l’uranium comme étant «aussi grande qu’une grange» («as big as a barn»). On a alors choisi ce nom pour
+masquer le sujet de recherches secrètes lors de conversations ou communications à risque d’être espionnées. Le nom est
+resté.</p></aside> 
+                                                                                      </div> 
+<a id="tailtse45.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="noyaux.html">← 10. Le noyau atomique</a><a class="apres" href="noyaux-B.html">Composition des noyaux : le neutron →</a></nav>
+</main>
+</div>
+</body>
+</html>

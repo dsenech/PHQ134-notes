@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.C L’atome d’hydrogène – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a><ol><li><a href="ondulatoire-A.html"><b>A</b> L’hypothèse de de Broglie</a><ol><li><a href="ondulatoire-A.html#les-ondes-de-matiere"><b>1</b> Les ondes de matière</a></li><li><a href="ondulatoire-A.html#explication-de-la-regle-de-bohr"><b>2</b> Explication de la règle de Bohr</a></li><li><a href="ondulatoire-A.html#leffet-compton"><b>3</b> L’effet Compton</a></li><li><a href="ondulatoire-A.html#la-diffraction-des-electrons"><b>4</b> La diffraction des électrons</a></li></ol></li><li><a href="ondulatoire-B.html"><b>B</b> L’équation de Schrödinger</a><ol><li><a href="ondulatoire-B.html#lequation-donde"><b>1</b> L’équation d’onde</a></li><li><a href="ondulatoire-B.html#solution-de-dalembert"><b>2</b> Solution de d’Alembert</a></li><li><a href="ondulatoire-B.html#lequation-de-kleingordon"><b>3</b> L’équation de Klein-Gordon</a></li><li><a href="ondulatoire-B.html#equation-de-schrodinger"><b>4</b> Équation de Schrödinger</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-infini"><b>5</b> Exemple : le puits de potentiel infini</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini"><b>6</b> Exemple : le puits de potentiel fini</a></li><li><a href="ondulatoire-B.html#barriere-de-potentiel-et-effet-tunnel"><b>7</b> Barrière de potentiel et effet tunnel</a></li></ol></li><li><a aria-current="page" href="ondulatoire-C.html"><b>C</b> L’atome d’hydrogène</a></li><li><a href="ondulatoire-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="ondulatoire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="ondulatoire.html">8. La mécanique ondulatoire</a></p>
+
+<h2 id="latome-dhydrogene"><span class="num">C</span>   <a id="x48-115000C"></a>L’atome d’hydrogène</h2>
+<p>Schrödinger appliqua l’équation d’onde (<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>) au problème d’un électron en orbite autour d’un noyau de charge <span class="m">\(Ze\)</span>.
+L’équation devient alors </p><div class="equation" id="eq-eq-Schrödinger_hydro"><a id="x48-115001r77"></a>\begin{equation} -\frac {\hbar ^2}{2m}\lap \psi - \frac {Ze^2}{4\pi \eps _0 r}\psi = E\psi \tag{8.77}\end{equation}</div>
+<p>Comme il s’agit d’une équation aux dérivées partielles en dimension 3, la solution est passablement
+plus compliquée que pour un problème unidimensionnel comme ceux résolus plus haut. La solution
+détaillée sera réservée aux cours plus avancés. Par contre, nous allons en donner la forme, sans
+preuve.
+</p>
+<figure class="dessous" id="fig-8.12"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/harmoniques_spheriques.svg" alt="Figure 8.12 – Représentation polaire de la norme au carré des premiers harmoniques sphériques, en fonction de \(\t \). Ce sont toutes des figures de révolution, car \(|\Ylm \ell m|^2\) est indépendant de \(\p \)." loading="lazy" style="width:23.3em;aspect-ratio:270.5/424.62"><a id="x48-115002r12"></a>
+
+<figcaption><span class="fig-num"> Figure 8.12 – </span><span class="content">Représentation polaire de la norme au carré des premiers harmoniques sphériques, en fonction de <span class="m">\(\t \)</span>. Ce sont toutes des
+ figures de révolution, car <span class="m">\(|\Ylm \ell m|^2\) </span>est indépendant de <span class="m">\(\p \)</span>.                                                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-8.13"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/harmoniques_spheriques_noeuds.svg" alt="Figure 8.13 – Autre représentation des harmoniques sphériques. Cette fois ce sont les lignes de nœuds qui sont représentées, c’est-à-dire les lignes sur la sphère où la partie réelle des harmoniques sphériques s’annule. La partie réelle est positive dans les zones marquées d’un \(+\) et négative dans les zones marquées d’un \(-\)." loading="lazy" style="width:32.9em;aspect-ratio:403.971/574.137"><a id="x48-115003r13"></a>
+
+<figcaption><span class="fig-num"> Figure 8.13 – </span><span class="content">Autre représentation des harmoniques sphériques. Cette fois ce sont les lignes de nœuds qui sont représentées, c’est-à-dire
+ les lignes sur la sphère où la partie réelle des harmoniques sphériques s’annule. La partie réelle est positive dans les zones marquées
+ d’un <span class="m">\(+\) </span>et négative dans les zones marquées d’un <span class="m">\(-\)</span>.                                                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-8.14"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Rnl.svg" alt="Figure 8.14 – Densités de probabilité \(|r R_{n,\ell }|^2\) associées aux premières fonctions radiales \(R_{n,\ell }(r)\). Notez le facteur de \(r^2\) supplémentaire qui a été ajouté, en raison de la forme de l’élément de volume en coordonnées sphériques : \(r^2\sin \t \dr r\dr \t \dr \p \). \(|r R_{n,\ell }|^2\dr r\) est alors la probabilité relative qu’un électron soit présent entre \(r\) et \(r+\dr r\), pour une direction \((\t ,\p )\) donnée. Les fonctions sont exprimées en fonction de \(x=r/a_0\), c’est-à-dire en multiples du rayon de Bohr." loading="lazy" style="width:25.1em;aspect-ratio:237.604/114.463"><a id="x48-115004r14"></a>
+
+<figcaption><span class="fig-num"> Figure 8.14 – </span><span class="content">Densités de probabilité <span class="m">\(|r R_{n,\ell }|^2\) </span>associées aux premières fonctions radiales <span class="m">\(R_{n,\ell }(r)\)</span>. Notez le facteur de <span class="m">\(r^2\) </span>supplémentaire qui a été ajouté,
+ en raison de la forme de l’élément de volume en coordonnées sphériques : <span class="m">\(r^2\sin \t \dr r\dr \t \dr \p \)</span>. <span class="m">\(|r R_{n,\ell }|^2\dr r\) </span>est alors la probabilité relative qu’un électron soit présent
+ entre <span class="m">\(r\) </span>et <span class="m">\(r+\dr r\)</span>, pour une direction <span class="m">\((\t ,\p )\) </span>donnée. Les fonctions sont exprimées en fonction de <span class="m">\(x=r/a_0\)</span>, c’est-à-dire en multiples du rayon de Bohr.      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Une solution à l’équation (<a href="#eq-eq-Schrödinger_hydro">8.77</a>) est caractérisée par trois entiers <span class="m">\((n,l,m)\)</span>, ou <em>nombres quantiques</em>, dont le domaine de
+variation est le suivant : </p><div class="equation"><a id="x48-115005r78"></a>\begin{equation} n = 1,~2,~3,~4,\dots \Quad \ell = 0,~1,~2,\dots , n-1 \Quad m = -l,~-l+1, \dots ,~l-1,~l \tag{8.78}\end{equation}</div>
+<p>Ce sont les mêmes nombres quantiques que dans la théorie de Bohr-Sommerfeld : le <em>nombre quantique principal </em><span class="m">\(n\)</span>,
+le <em>nombre quantique orbital </em><span class="m">\(\ell \)</span> et le <em>nombre quantique magnétique </em><span class="m">\(m\)</span>. La fonction d’onde <span class="m">\(\psi _{n,\ell ,m}\)</span> se factorise ainsi en
+coordonnées sphériques : </p><div class="equation"><a id="x48-115006r79"></a>\begin{equation} \psi _{n,\ell ,m}(r,\t ,\p ) = R_{n,l}(r) \Ylm \ell m(\t ,\p )~~. \tag{8.79}\end{equation}</div>
+<p>Le premier facteur est la <em>partie radiale </em>: </p><div class="equation" id="eq-eq-Rnl"><a id="x48-115007r80"></a>\begin{equation} R_{n,\ell }(r) = \sqrt {\pfrac 2{na_0}^3\frac {(n-\ell -1)!}{2n(n+\ell )!}} \er ^{-x/n}\pfrac {2x}{n}^\ell L^{2\ell +1}_{n-\ell -1}(2x/n) \qquad x\equiv \frac r{a_0} \tag{8.80}\end{equation}</div>
+<p>où <span class="m">\(L^\alpha _m(z)\)</span> est le polynôme de Laguerre généralisé de degré <span class="m">\(m\)</span>, dont la définition est </p><div class="equation"><a id="x48-115008r81"></a>\begin{equation} L^\alpha _m(z) = \frac {z^{-\alpha }\er ^z}{m!}\del {^m}{z^m}\left ( \er ^{-z} z^{m+\alpha } \right )~. \tag{8.81}\end{equation}</div>
+<p>Les possibilités les plus simples sont illustrées à la fig. <a href="#fig-8.14">8.14</a>. Notez les <span class="m">\(n-\ell -1\)</span> nœuds qui apparaissent à certaines valeurs
+de <span class="m">\(r\)</span>.
+</p><p>Le deuxième facteur, la <em>partie angulaire</em>, est constitué des <em>harmoniques sphériques </em>dont l’expression est
+</p><div class="equation"><a id="x48-115009r82"></a>\begin{equation} \Ylm \ell m(\t ,\p ) = \frac {(-1)^{\ell +m}}{2^\ell \ell !}\sqrt {\frac {2\ell +1}{4\pi }\frac {(\ell -m)!}{(\ell +m)!}} \er ^{im\p } \sin ^m\t \del {^{\ell +m}}{(\cos \t )^{\ell +m}}\sin ^{2\ell }\t \tag{8.82}\end{equation}</div>
+<p>Les harmoniques sphériques peuvent être représentés graphiquement de diverses manières. À la figure <a href="#fig-8.12">8.12</a> on
+représente le carré <span class="m">\(|\Ylm \ell m|^2\)</span> dans un graphique polaire en fonction de <span class="m">\(\t \)</span> pour une valeur fixe de <span class="m">\(\p \)</span>. À la figure <a href="#fig-8.13">8.13</a> on
+représente plutôt les nœuds des harmoniques sphériques (en fait, de leur partie réelle) sur la sphère, donc en
+fonction de <span class="m">\(\t \)</span> et de <span class="m">\(\p \)</span>.
+</p><p>Enfin, les niveaux d’énergie associés <span class="m">\(E_n\)</span> ne dépendent que de <span class="m">\(n\)</span> et coïncident avec ceux trouvés par Bohr :
+</p><div class="equation"><a id="x48-115010r83"></a>\begin{equation} E_n = \frac {E_1}{n^2} \Quad E_1 = -\frac {m}{2\hbar ^2}\pfrac {e^2}{4\pi \epsilon _0}^2 = {-13{,}6\,\mathrm{eV}} \tag{8.83}\end{equation}</div>
+<p>Les solutions les plus simples sont données explicitement dans l’encadré ci-bas.
+</p>
+<div class="boite encadre"><div class="boite-titre">
+<p>Les premières fonctions propres de l’atome d’hydrogène
+</p>
+</div>
+<div class="equation" id="eq-eq-H100"><a id="x48-115011r84"></a>\begin{equation} \psi _{1,0,0}(r,\t ,\p ) = \frac 1{\sqrt {\pi a_0^3}} \er ^{-r/a_0} \tag{8.84}\end{equation}</div>
+
+<div class="equation" id="eq-eq-H200"><a id="x48-115012r85"></a>\begin{equation} \psi _{2,0,0}(r,\t ,\p ) = \frac 1{4\sqrt {2\pi a_0^3}}\er ^{-r/2a_0} \left (2-\frac {r}{a_0}\right ) \tag{8.85}\end{equation}</div>
+
+<div class="equation" id="eq-eq-H210"><a id="x48-115013r86"></a>\begin{equation} \psi _{2,1,0}(r,\t ,\p ) = \frac 1{4a_0\sqrt {2\pi a_0^3}}\er ^{-r/2a_0} r\cos \t \tag{8.86}\end{equation}</div>
+
+<div class="equation"><a id="x48-115014r87"></a>\begin{equation} \psi _{2,1,1}(r,\t ,\p ) = \psi _{2,1,-1}^*(r,\t ,\p ) = \frac 1{8a_0\sqrt {\pi a_0^3}}\er ^{-r/2a_0} \er ^{i\p } r\sin \t \tag{8.87}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+</div>
+<p>Les techniques mathématiques qui permettent la solution de l’équation de Schrödinger en trois dimensions sont
+les mêmes qui peuvent être appliquées à l’équation d’onde habituelle (<a href="ondulatoire-B.html#eq-eq-dAlembert3D">8.27</a>) et n’ont rien de spécifique à la
+physique quantique. Par exemple, si on étudiait les vibrations d’un ballon sphérique, c’est-à-dire les oscillations de
+sa surface, on trouverait les mêmes harmoniques sphériques que pour l’atome d’hydrogène. Les modes
+d’oscillation de la surface du ballon seraient précisément donnés par les fonctions <span class="m">\(\Ylm \ell m(\t ,\p )\)</span> et les nœuds des vibrations
+seraient ceux illustrés à la figure <a href="#fig-8.13">8.13</a>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>De Broglie (1924) associe une onde à toute particule : la relation (<a href="ondulatoire-A.html#eq-eq-deBroglie">8.1</a>) étend aux quadrivecteurs
+     impulsion et onde la relation <span class="m">\(E=h\nu \)</span> du photon. La relation relativiste (<a href="ondulatoire-A.html#eq-eq-dispersionrel">8.2</a>) devient alors une relation de
+     dispersion : la vitesse de phase de l’onde de matière dépasse <span class="m">\(c\)</span>, mais sa vitesse de groupe coïncide
+     avec la vitesse de la particule. La condition de quantification de Bohr s’interprète comme la condition
+     pour qu’un nombre entier de longueurs d’onde tienne sur l’orbite.
+     </li><li>L’effet Compton confirme le caractère corpusculaire du rayonnement : la longueur d’onde diffusée
+     dépend  de  l’angle (<a href="ondulatoire-A.html#eq-eq-compton_theta">8.9</a>)  par  l’intermédiaire  de  la  longueur  d’onde  de  Compton (<a href="ondulatoire-A.html#eq-eq-compton_longueur">8.10</a>),  ce  qui  est
+     inexplicable en électromagnétisme classique. La diffraction des électrons par un cristal (Davisson et
+     Germer) confirme l’autre volet de la dualité.
+     </li><li>L’équation d’onde classique (<a href="ondulatoire-B.html#eq-eq-dAlembert3D">8.27</a>) admet comme solutions les ondes planes (<a href="ondulatoire-B.html#eq-eq-ondecos2">8.28</a>), avec la relation
+     de dispersion (<a href="ondulatoire-B.html#eq-eq-dispersion1">8.33</a>) : ces ondes sont non dispersives. Comme la relation de dispersion des ondes de
+     matière (<a href="ondulatoire-A.html#eq-eq-dispersionrel">8.2</a>) est différente, l’équation qui les gouverne doit l’être aussi.
+     </li><li>La  relation  relativiste  mène  à  l’équation  de  <em>Klein-Gordon</em>,  qui  ne  décrit  pas  correctement  la
+     structure  fine  de  l’atome  d’hydrogène.  En  prenant  plutôt  la  limite  non  relativiste,  Schrödinger
+     obtient l’équation dépendante du temps (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) et, pour un état d’énergie déterminée, l’équation
+     indépendante du temps (<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>).
+     </li><li>Le <em>puits infini</em> (<a href="ondulatoire-B.html#eq-eq-Schrödinger_puits">8.47</a>) illustre le mécanisme de la quantification : les conditions aux limites ne laissent
+     subsister qu’un ensemble discret de solutions et d’énergies <span class="m">\(E_n\propto n^2\)</span>.
+     </li><li>Dans le <em>puits fini</em>, la continuité de <span class="m">\(\psi \)</span> et de sa dérivée aux discontinuités du potentiel, combinée à
+     la parité des solutions, conduit aux équations transcendantes (<a href="ondulatoire-B.html#eq-eq-puits_fini_eq_pair">8.66</a>) et (<a href="ondulatoire-B.html#eq-eq-puits_fini_eq_impair">8.69</a>). Il existe toujours au
+     moins un état lié, et la fonction d’onde déborde dans la région classiquement interdite.
+     </li><li>L’<em>effet tunnel </em>– la traversée d’une barrière de potentiel par une particule d’énergie insuffisante –
+     découle de ce débordement et n’a pas d’équivalent classique. Le coefficient de transmission diminue
+     rapidement avec la hauteur et la largeur de la barrière. Le microscope à effet tunnel en est une
+     application directe.
+                                                                                         
+                                                                                         
+     </li><li>Appliquée à l’atome d’hydrogène (<a href="#eq-eq-Schrödinger_hydro">8.77</a>), l’équation de Schrödinger redonne exactement les niveaux
+     de Bohr, mais avec des fonctions d’onde caractérisées par trois nombres quantiques <span class="m">\((n,\ell ,m)\)</span>, dont la partie
+     radiale est (<a href="#eq-eq-Rnl">8.80</a>) et la partie angulaire un harmonique sphérique. L’état fondamental (<a href="#eq-eq-H100">8.84</a>) est une
+     distribution étendue et non une orbite.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse37.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="ondulatoire-B.html">← L’équation de Schrödinger</a><a class="apres" href="ondulatoire-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.F Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a aria-current="page" href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="problemes7"><span class="num">F</span>   <a id="x56-139000F"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139001r1"></a>
+<a id="x56-139002x1"></a>
+<p><span class="boite-num">Problème 9.1</span> Espace des fonctions à carré intégrable
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez que si deux fonctions <span class="m">\(f(\rv )\)</span> et <span class="m">\(g(\rv )\)</span> sont à carré intégrable, alors leur somme <span class="m">\(f+g\)</span> l’est aussi.
+</p><p><span class="partie">B</span> Dans les mêmes conditions, démontrez que le produit scalaire <span class="m">\(\braket fg\)</span> est fini.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Il s’agit de démontrer que l’intégrale <span class="m">\(\int |f+g|^2\dr ^3r\)</span> est finie si <span class="m">\(\int |f|^2\dr ^3r\)</span> et <span class="m">\(\int |g|^2\dr ^3r\)</span> le sont. Pour cela, il suffit de majorer <span class="m">\(|f+g|^2\)</span> en chaque point par
+une combinaison de <span class="m">\(|f|^2\)</span> et <span class="m">\(|g|^2\)</span>.
+</p><p>Pour deux nombres complexes <span class="m">\(a\)</span> et <span class="m">\(b\)</span> quelconques, on a </p><div class="equation">\begin{equation*} |a+b|^2 = (a+b)^*(a+b) = |a|^2 + |b|^2 + a^*b + ab^* \mtext {et} |a-b|^2 = |a|^2 + |b|^2 - a^*b - ab^* \end{equation*}</div>
+<p>En additionnant ces deux relations, on trouve l’identité </p><div class="equation">\begin{equation*} |a+b|^2 + |a-b|^2 = 2|a|^2 + 2|b|^2 \end{equation*}</div>
+<p>Comme <span class="m">\(|a-b|^2\geq 0\)</span>, on en déduit l’inégalité </p><div class="equation">\begin{equation*} |a+b|^2 \leq 2|a|^2 + 2|b|^2 \end{equation*}</div>
+<p>En appliquant cette inégalité en chaque point <span class="m">\(\rv \)</span>, avec <span class="m">\(a=f(\rv )\)</span> et <span class="m">\(b=g(\rv )\)</span>, puis en intégrant sur tout l’espace, on obtient
+</p><div class="equation">\begin{equation*} \int |f(\rv )+g(\rv )|^2\dr ^3r \leq 2\int |f(\rv )|^2\dr ^3r + 2\int |g(\rv )|^2\dr ^3r &lt; \infty \end{equation*}</div>
+<p>puisque les deux intégrales du membre de droite sont finies par hypothèse. L’intégrale de <span class="m">\(|f+g|^2\)</span>, dont l’intégrande est
+positif, est donc finie : la fonction <span class="m">\(f+g\)</span> est à carré intégrable.
+</p><p>Comme il est évident que le produit <span class="m">\(\la f\)</span> d’une fonction à carré intégrable par une constante complexe <span class="m">\(\la \)</span> est aussi à
+carré intégrable (<span class="m">\(\int |\la f|^2\dr ^3r = |\la |^2\int |f|^2\dr ^3r\)</span>), on conclut que toute combinaison linéaire de fonctions à carré intégrable est à carré
+intégrable : ces fonctions forment un espace vectoriel. C’est ce qui permet d’appliquer le principe de superposition
+aux fonctions d’onde.
+</p><p><span class="partie">B</span> Le produit scalaire est défini par </p><div class="equation">\begin{equation*} \braket fg = \int f^*(\rv )g(\rv )\dr ^3r \end{equation*}</div>
+<p>Le module d’une intégrale est inférieur ou égal à l’intégrale du module de l’intégrande : </p><div class="equation">\begin{equation*} \big |\braket fg\big | \leq \int |f(\rv )|\,|g(\rv )|\dr ^3r \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p>Il suffit donc de démontrer que cette dernière intégrale est finie. Pour deux nombres complexes <span class="m">\(a\)</span> et <span class="m">\(b\)</span> quelconques,
+on a <span class="m">\((|a|-|b|)^2\geq 0\)</span>, c’est-à-dire </p><div class="equation">\begin{equation*} |a|\,|b| \leq \hf \left (|a|^2 + |b|^2\right ) \end{equation*}</div>
+<p>En appliquant cette inégalité en chaque point, avec <span class="m">\(a=f(\rv )\)</span> et <span class="m">\(b=g(\rv )\)</span>, puis en intégrant, on obtient </p><div class="equation">\begin{equation*} \big |\braket fg\big | \leq \int |f(\rv )|\,|g(\rv )|\dr ^3r \leq \hf \int |f(\rv )|^2\dr ^3r + \hf \int |g(\rv )|^2\dr ^3r &lt; \infty \end{equation*}</div>
+<p>L’intégrale définissant <span class="m">\(\braket fg\)</span> est donc absolument convergente, et le produit scalaire est fini.
+</p><p><em>Remarque  : </em>on peut aussi obtenir ce résultat directement à partir de la partie précédente, grâce à l’<em>identité de
+polarisation </em></p><div class="equation">\begin{equation*} \braket fg = \frac 14\left (\Vert f+g\Vert ^2 - \Vert f-g\Vert ^2 - i\Vert f+ig\Vert ^2 + i\Vert f-ig\Vert ^2\right ) \mtext {où} \Vert h\Vert ^2 = \int |h(\rv )|^2\dr ^3r \end{equation*}</div>
+<p>(qu’on vérifie en développant chaque terme comme à la partie précédente). Comme <span class="m">\(f\pm g\)</span> et <span class="m">\(f\pm ig\)</span> sont à carré intégrable
+d’après la partie précédente, chacun des quatre termes est fini. Une borne plus fine est donnée par l’inégalité de
+Cauchy-Schwarz, <span class="m">\(\big |\braket fg\big |\leq \Vert f\Vert \,\Vert g\Vert \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139003r2"></a>
+<a id="x56-139004x2"></a>
+<p><span class="boite-num">Problème 9.2</span> Orthogonalité des fonctions d’onde en trois dimensions
+</p>
+</div>
+<p>Généralisez la preuve de l’orthogonalité des fonctions d’onde (éq. (<a href="quantique-C.html#eq-eq-ortho1">9.57</a>) et suivantes) au cas tridimensionnel.
+Indice : La meilleure option est d’utiliser le théorème de la divergence en calcul vectoriel, sachant que le laplacien
+est la divergence du gradient.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\psi _n(\rv )\)</span> et <span class="m">\(\psi _m(\rv )\)</span> deux solutions de l’équation de Schrödinger indépendante du temps (<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>), avec des énergies différentes <span class="m">\(E_n\ne E_m\)</span> :
+</p><div class="equation">\begin{equation*} -\frac {\hbar ^2}{2m}\lap \psi _n + V(\rv )\psi _n = E_n\psi _n \qquad -\frac {\hbar ^2}{2m}\lap \psi _m^* + V(\rv )\psi _m^* = E_m\psi _m^* \end{equation*}</div>
+<p>(la deuxième équation est le complexe conjugué de l’équation pour <span class="m">\(\psi _m\)</span>; le potentiel <span class="m">\(V\)</span> et les énergies sont
+réels). Multiplions la première par <span class="m">\(\psi _m^*\)</span>, la deuxième par <span class="m">\(\psi _n\)</span>, soustrayons et intégrons sur un volume <span class="m">\(\mathcal V\)</span> :
+</p><div class="equation">\begin{equation*} -\frac {\hbar ^2}{2m}\int _{\mathcal V}\dr ^3r\left (\psi _m^*\lap \psi _n - \psi _n\lap \psi _m^*\right ) = (E_n-E_m)\int _{\mathcal V}\dr ^3r\;\psi _m^*\psi _n \end{equation*}</div>
+<p>Les termes contenant <span class="m">\(V\)</span> se sont annulés. Le laplacien est la divergence du gradient, et on vérifie facilement que
+</p><div class="equation">\begin{equation*} \diver \left (\psi _m^*\grad \psi _n - \psi _n\grad \psi _m^*\right ) = \grad \psi _m^*\cdot \grad \psi _n + \psi _m^*\lap \psi _n - \grad \psi _n\cdot \grad \psi _m^* - \psi _n\lap \psi _m^* = \psi _m^*\lap \psi _n - \psi _n\lap \psi _m^* \end{equation*}</div>
+<p>C’est l’analogue tridimensionnel de la double intégration par parties. Le théorème de la divergence transforme
+alors l’intégrale de volume du membre de gauche en une intégrale sur la surface <span class="m">\(S\)</span> qui délimite <span class="m">\(\mathcal V\)</span> :
+</p><div class="equation">\begin{equation*} \int _{\mathcal V}\dr ^3r\left (\psi _m^*\lap \psi _n - \psi _n\lap \psi _m^*\right ) = \oint _S \dr \av \cdot \left (\psi _m^*\grad \psi _n - \psi _n\grad \psi _m^*\right ) \end{equation*}</div>
+<p>Prenons pour <span class="m">\(\mathcal V\)</span> tout l’espace, c’est-à-dire une sphère dont on fait tendre le rayon vers l’infini. Pour des états liés, les
+fonctions d’onde et leurs gradients s’annulent assez rapidement à l’infini (c’est d’ailleurs ce qui les rend
+normalisables), et l’intégrale de surface tend vers zéro. Dans le cas d’un puits infini, les fonctions d’onde
+s’annulent sur la paroi du puits, et on prend pour <span class="m">\(S\)</span> cette paroi : l’intégrale de surface est encore nulle. Il reste donc
+</p><div class="equation">\begin{equation*} (E_n-E_m)\int \dr ^3r\;\psi _m^*(\rv )\psi _n(\rv ) = 0 \quad \implies \quad \braket {\psi _m}{\psi _n} = \int \dr ^3r\;\psi _m^*(\rv )\psi _n(\rv ) = 0 \qquad (E_n\ne E_m) \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p>Les fonctions d’onde associées à des énergies différentes sont donc orthogonales, en trois dimensions comme en
+une.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139005r3"></a>
+<a id="x56-139006x3"></a>
+<p><span class="boite-num">Problème 9.3</span> Évolution temporelle d’une superposition d’états
+</p>
+</div>
+<p>Démontrez que la forme (<a href="quantique-C.html#eq-eq-evol_chi">9.67</a>) est une solution à l’équation de Schrödinger dépendante du temps (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>), étant
+donné que les fonctions de base <span class="m">\(\p _n(x)\)</span> sont des solutions à l’équation de Schrödinger indépendante du temps
+(<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Par hypothèse, chaque fonction de base satisfait à l’équation de Schrödinger indépendante du temps :
+</p><div class="equation">\begin{equation*} -\frac {\hbar ^2}{2m}\del {^2\p _n}{x^2} + V(x)\p _n = E_n\p _n \end{equation*}</div>
+<p>Calculons séparément les deux membres de l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) pour la fonction (<a href="quantique-C.html#eq-eq-evol_chi">9.67</a>), <span class="m">\(\psi (x,t) = \sum _n \psi _n\p _n(x)\er ^{-iE_nt/\hbar }\)</span>, où les
+coefficients <span class="m">\(\psi _n\)</span> sont des constantes. La dérivée par rapport au temps n’agit que sur les exponentielles :
+</p><div class="equation">\begin{equation*} i\hbar \pdel \psi t = \sum _n \psi _n\p _n(x)\,i\hbar \left (-\frac {iE_n}{\hbar }\right )\er ^{-iE_nt/\hbar } = \sum _n E_n\psi _n\p _n(x)\er ^{-iE_nt/\hbar } \end{equation*}</div>
+<p>Les dérivées par rapport à <span class="m">\(x\)</span> n’agissent que sur les fonctions <span class="m">\(\p _n(x)\)</span> : </p><div class="equation">\begin{equation*} -\frac {\hbar ^2}{2m}\pdel {^2\psi }{x^2} + V(x)\psi = \sum _n\psi _n\left [-\frac {\hbar ^2}{2m}\del {^2\p _n}{x^2} + V(x)\p _n\right ]\er ^{-iE_nt/\hbar } = \sum _n E_n\psi _n\p _n(x)\er ^{-iE_nt/\hbar } \end{equation*}</div>
+<p>Les deux membres sont égaux : la fonction (<a href="quantique-C.html#eq-eq-evol_chi">9.67</a>) est bien une solution de l’équation de Schrödinger dépendante
+du temps. L’argument repose sur la linéarité de l’équation de Schrödinger : chaque terme de la somme est une
+solution (une onde stationnaire de fréquence <span class="m">\(E_n/\hbar \)</span>), donc toute combinaison linéaire de ces termes en est une aussi.
+(On suppose implicitement qu’on peut dériver la série terme à terme.)
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139007r4"></a>
+<a id="x56-139008x4"></a>
+<p><span class="boite-num">Problème 9.4</span> Évolution temporelle en trois dimensions
+</p>
+</div>
+<p>Démontrez que la fonction d’onde (<a href="quantique-A.html#eq-eq-etatNS">9.9</a>) est bel et bien une solution à l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>), étant donné
+que les fonctions de base <span class="m">\(\psi _n(\rv )\)</span> sont des solutions à l’équation de Schrödinger indépendante du temps
+(<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>).
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p>Le calcul est le même qu’en une dimension, le laplacien remplaçant la dérivée seconde. Par hypothèse, <span class="m">\(-\frac {\hbar ^2}{2m}\lap \psi _n + V(\rv )\psi _n = E_n\psi _n\)</span> pour
+chaque <span class="m">\(n\)</span>. Pour la fonction (<a href="quantique-A.html#eq-eq-etatNS">9.9</a>), <span class="m">\(\psi (\rv ,t) = \sum _n a_n\psi _n(\rv )\er ^{-iE_nt/\hbar }\)</span>, on a d’une part </p><div class="equation">\begin{equation*} i\hbar \pdel \psi t = \sum _n a_n\psi _n(\rv )\,i\hbar \left (-\frac {iE_n}{\hbar }\right )\er ^{-iE_nt/\hbar } = \sum _n a_nE_n\psi _n(\rv )\er ^{-iE_nt/\hbar } \end{equation*}</div>
+<p>et d’autre part, puisque le laplacien n’agit que sur les variables spatiales, </p><div class="equation">\begin{equation*} -\frac {\hbar ^2}{2m}\lap \psi + V(\rv )\psi = \sum _n a_n\left [-\frac {\hbar ^2}{2m}\lap \psi _n + V(\rv )\psi _n\right ]\er ^{-iE_nt/\hbar } = \sum _n a_nE_n\psi _n(\rv )\er ^{-iE_nt/\hbar } \end{equation*}</div>
+<p>Les deux membres de l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) coïncident : la fonction (<a href="quantique-A.html#eq-eq-etatNS">9.9</a>) en est bien une solution, quels
+que soient les coefficients <span class="m">\(a_n\)</span>. De plus, à <span class="m">\(t=0\)</span> elle se réduit à <span class="m">\(\sum _n a_n\psi _n(\rv ) = \psi (\rv ,0)\)</span> : c’est donc la solution qui correspond à la condition initiale
+donnée.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139009r5"></a>
+<a id="x56-139010x5"></a>
+<p><span class="boite-num">Problème 9.5</span> Train d’onde tronqué
+</p>
+</div>
+<p>Au lieu de considérer un train d’onde à enveloppe gaussienne, considérons plutôt une onde sinusoïdale coupée
+brutalement en dehors de l’intervalle <span class="m">\([-a,a]\)</span> : </p><div class="equation"><a id="x56-139011r108"></a>\begin{equation} \psi (x) = \begin{cases} A\er ^{ik_0x} &amp; (-a&lt;x&lt;a) \\ 0 &amp; \mtext {autrement} \end{cases} \tag{9.108}\end{equation}</div>
+
+<p><span class="partie">A</span> Calculez l’incertitude <span class="m">\(\Delta x\)</span> associée à cette fonction d’onde (cela nécessite de calculer <span class="m">\(A\)</span> au préalable).
+</p><p><span class="partie">B</span> Calculez la transformée de Fourier <span class="m">\(\psit (k)\)</span> de <span class="m">\(\psi (x)\)</span>.
+</p><p><span class="partie">C</span> Que vaut l’incertitude <span class="m">\(\Delta k\)</span> telle que définie habituellement dans ce cas? À partir de la forme de <span class="m">\(|\psit (k)|^2\)</span> (faites un
+graphique), proposez une autre définition possible de <span class="m">\(\Delta k\)</span> qui représente bien la largeur de la distribution
+<span class="m">\(|\psit (k)|^2\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La condition de normalisation est </p><div class="equation"><a id="x56-139012r6"></a>\begin{equation} 1 = A^2 \int _{-a}^a \dr x\; 1 = 2aA^2 \implies A = \frac 1{\sqrt {2a}} \tag{S.8}\end{equation}</div>
+
+<p>Ensuite, <span class="m">\(\L x\R = 0\)</span> par symétrie et donc </p><div class="equation"><a id="x56-139013r7"></a>\begin{equation} \var (x) = \L x^2\R = A^2\int _{-a}^a \dr x\; x^2 = A^2\frac 23 a^3 = \frac 13 a^2\implies \Delta x = \frac {a}{\sqrt 3} \tag{S.9}\end{equation}</div>
+
+<p><span class="partie">B</span> </p><div class="equation"><a id="x56-139014r8"></a>\begin{equation} \psit (k) = A \int _{-a}^a \dr x\; \er ^{i(k_0-k)x} = \frac A{i(k_0-k)}\left ( \er ^{i(k_0-k)a} - \er ^{-i(k_0-k)a}\right ) = \frac {2A}{(k_0-k)}\sin (k_0-k)a = \sqrt {2a}\frac {\sin (k_0-k)a}{(k_0-k)a} \tag{S.10}\end{equation}</div>
+
+<p><span class="partie">C</span> La variance associée à <span class="m">\(|\psit (k)|^2\)</span> est infinie : </p><div class="equation"><a id="x56-139015r9"></a>\begin{equation} \L (k-k_0)^2\R = \int _{-\infty }^\infty \frac {\dr k}{2\pi }\; (k-k_0)^2 |\psit (k)|^2 = \frac 2a \int _{-\infty }^\infty \frac {\dr k}{2\pi }\; \sin ^2(k_0-k)a \to \infty \tag{S.11}\end{equation}</div>
+
+<p>Cela ne contredit pas la relation d’incertitude, qui ne donne qu’une borne inférieure : <span class="m">\(\Delta x\Delta k \geq 1/2\)</span>. Une autre manière de
+définir la «largeur» de <span class="m">\(|\psit (k)|^2\)</span> dans ce cas est de l’identifier à la distance entre les deux premiers zéros de la distribution.
+                                                                                         
+                                                                                         
+Celle-ci s’annule à <span class="m">\(k-k_0 = \pm \pi /a\)</span>, ce qui donne une largeur <span class="m">\(\Delta k = 2\pi /a\)</span>. Cette largeur varie en raison inverse de <span class="m">\(a\)</span>, alors que <span class="m">\(\Delta x\)</span> est
+proportionnel à <span class="m">\(a\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139016r6"></a>
+<a id="x56-139017x6"></a>
+<p><span class="boite-num">Problème 9.6</span> Train d’onde exponentiel
+</p>
+</div>
+<p>Une particule en une dimension est décrite par la fonction d’onde </p><div class="equation">\[ \psi (x) = A\,\er ^{-|x|/a} \]</div>
+<p>où <span class="m">\(a\)</span> est une constante positive. On donne </p><div class="equation">\[ \int _{-\infty }^\infty \frac {\dr u}{(1+u^2)^2} = \int _{-\infty }^\infty \frac {u^2\,\dr u}{(1+u^2)^2} = \frac \pi 2 \qquad \qquad \int _0^\infty u^2\er ^{-u}\dr u = 2 \]</div>
+<p><span class="partie">A</span> Déterminez la constante <span class="m">\(A\)</span> et calculez l’incertitude <span class="m">\(\Delta x\)</span>.
+</p><p><span class="partie">B</span> Calculez la transformée de Fourier <span class="m">\(\psit (k)\)</span> de cette fonction d’onde.
+</p><p><span class="partie">C</span> Calculez l’incertitude <span class="m">\(\Delta k\)</span> et vérifiez que le principe d’incertitude est respecté.
+</p><p><span class="partie">D</span> Sans calcul, quelle forme de fonction d’onde donnerait la plus petite valeur possible du produit
+<span class="m">\(\Delta x\Delta k\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ 1 = 2A^2\int _0^\infty \er ^{-2x/a}\dr x = A^2a \qquad \Rightarrow \qquad \boxed {A=\frac 1{\sqrt a}} \]</div>
+<p>Par symétrie, <span class="m">\(\langle x\rangle =0\)</span>, et avec <span class="m">\(u=2x/a\)</span> : </p><div class="equation">\[ \langle x^2\rangle = \frac 2a\int _0^\infty x^2\er ^{-2x/a}\dr x = \frac 2a\,\frac {a^3}8\int _0^\infty u^2\er ^{-u}\dr u = \frac {a^2}2 \qquad \Rightarrow \qquad \boxed {\Delta x = \frac a{\sqrt 2}} \]</div>
+<p><span class="partie">B</span> </p><div class="equation">\[ \psit (k) = A\int _0^\infty \er ^{-x(1/a+ik)}\dr x + A\int _{-\infty }^0\er ^{x(1/a-ik)}\dr x = A\left [\frac 1{1/a+ik}+\frac 1{1/a-ik}\right ] = \frac {2A/a}{1/a^2+k^2} \]</div>
+<div class="equation">\[ \boxed {\psit (k) = \frac {2Aa}{1+k^2a^2}} \]</div>
+<p>Une fonction étroite en <span class="m">\(x\)</span> (petit <span class="m">\(a\)</span>) donne une fonction large en <span class="m">\(k\)</span> (largeur <span class="m">\(\sim 1/a\)</span>).
+</p><p><span class="partie">C</span> La densité de probabilité en <span class="m">\(k\)</span> est proportionnelle à <span class="m">\(|\psit (k)|^2\propto (1+k^2a^2)^{-2}\)</span>, une fonction paire, donc <span class="m">\(\langle k\rangle =0\)</span>. Avec <span class="m">\(u=ka\)</span> : </p><div class="equation">\[ \langle k^2\rangle = \frac {\int k^2(1+k^2a^2)^{-2}\dr k}{\int (1+k^2a^2)^{-2}\dr k} = \frac 1{a^2}\,\frac {\pi /2}{\pi /2} = \frac 1{a^2} \qquad \Rightarrow \qquad \boxed {\Delta k = \frac 1a} \]</div>
+<p>Donc </p><div class="equation">\[ \boxed {\Delta x\Delta k = \frac 1{\sqrt 2}\approx 0,71 \;&gt;\; \hf } \]</div>
+<p>et, comme <span class="m">\(p=\hbar k\)</span>, <span class="m">\(\Delta x\Delta p = \hbar /\sqrt 2&gt;\hbar /2\)</span> : le principe d’incertitude est respecté.
+</p><p><span class="partie">D</span> Une gaussienne, <span class="m">\(\psi (x)\propto \er ^{-x^2/4\s ^2}\)</span>, pour laquelle <span class="m">\(\Delta x\Delta k=\hf \)</span> exactement (sa transformée de Fourier est aussi une gaussienne).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139018r7"></a>
+<a id="x56-139019x7"></a>
+<p><span class="boite-num">Problème 9.7</span> Rayon de l’atome d’hydrogène par le principe d’incertitude
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>Nous avons vu que, du point de vue classique, l’énergie cinétique <span class="m">\(K\)</span> d’un électron en orbite circulaire autour d’un
+proton est égale à <span class="m">\(-\hf V\)</span>, où <span class="m">\(V\)</span> est son énergie potentielle.
+</p><p>Appliquons le principe d’incertitude à un calcul très approximatif du rayon de l’atome d’hydrogène. Supposons
+que la relation <span class="m">\(K=-V/2\)</span> est applicable et que la vitesse de l’électron est reliée au rayon de l’orbite par le principe
+d’incertitude : <span class="m">\(mvr=\hbar \)</span>. Quel serait alors le rayon de l’atome?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>En posant <span class="m">\(mvr=\hbar \)</span>, on trouve </p><div class="equation">\[ \hf mv^2 = \frac {\hbar ^2}{2mr^2} = \frac k{2r} \implies r = \frac {\hbar ^2}{mk} = \frac {4\pi \eps _0 \hbar ^2}{me^2} = a_0 \]</div>
+<p>soit le rayon de Bohr.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139020r8"></a>
+<a id="x56-139021x8"></a>
+<p><span class="boite-num">Problème 9.8</span> Principe d’incertitude et puits fini
+</p>
+</div>
+<p><span class="partie">A</span> Considérons un puits de potentiel fini, comme celui considéré à la section <a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini">8.B.6</a>. Il est tentant
+d’appliquer le principe d’incertitude à ce problème et d’en déduire une valeur caractéristique de l’énergie
+totale de la particule, en supposant que la particule est confinée à un espace de largeur <span class="m">\(2a\)</span>. À l’aide de ce
+raisonnement, quelle serait la profondeur minimale du puits afin qu’au moins un état quantique lié au puits
+existe?
+</p><p><span class="partie">B</span> On sait cependant que le puits fini possède un état lié pour une valeur arbitrairement petite de <span class="m">\(V_0\)</span> (il n’y a pas de
+profondeur minimale du puits). D’où vient l’erreur de notre raisonnement en <span class="partie">A</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La somme de l’énergie cinétique de la particule dans le puits et de son énergie potentielle doit être négative si la
+particule doit demeurer liée au puits. Pour un puits de largeur <span class="m">\(2a\)</span>, la quantité de mouvement tirée du principe
+d’incertitude est <span class="m">\(p \approx \hbar /2a\)</span> et l’énergie cinétique correspondante est </p><div class="equation">\[ \frac {p^2}{2m} = \frac {\hbar ^2}{8a^2m} \]</div>
+<p>La condition à respecter est donc </p><div class="equation">\[ \frac {\hbar ^2}{8a^2m} &lt; V_0 \]</div>
+<p><span class="partie">B</span> L’erreur est de supposer que la particule est confinée à une largeur <span class="m">\(2a\)</span>. Moins le puits est profond, plus la fonction
+d’onde de l’état fondamental est étalée à l’extérieur du puits et donc le confinement dans une largeur <span class="m">\(2a\)</span> est une très
+mauvaise approximation dans la limite des petites valeurs de <span class="m">\(V_0\)</span>.
+</p>
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139022r9"></a>
+<a id="x56-139023x9"></a>
+<p><span class="boite-num">Problème 9.9</span> Oscillateur harmonique et principe d’incertitude
+</p>
+</div>
+<p>Une particule de masse <span class="m">\(m\)</span> se déplace dans le potentiel <span class="m">\(V(x)=\hf m\om ^2x^2\)</span>. L’état fondamental est décrit par la fonction d’onde <span class="m">\(\psi _0(x)=A\exp (-\alpha x^2)\)</span>, avec <span class="m">\(\alpha = m\om /2\hbar \)</span>.
+On donne les intégrales suivantes (<span class="m">\(a&gt;0\)</span>) : </p><div class="equation">\[ \int _{-\infty }^\infty \dr x\;\er ^{-ax^2} = \sqrt {\frac \pi a} \Quad \int _{-\infty }^\infty \dr x\;x^2\er ^{-ax^2} = \frac {\sqrt {\pi }}{2a^{3/2}} \]</div>
+<p><span class="partie">A</span> Déterminez la constante de normalisation <span class="m">\(A\)</span>.
+</p><p><span class="partie">B</span> Calculez les incertitudes <span class="m">\(\Delta x\)</span> et <span class="m">\(\Delta p\)</span> dans cet état. Indice : <span class="m">\(\langle p^2\rangle = \hbar ^2\int \dr x\,|\psi _0'(x)|^2\)</span>. Vérifiez que le principe d’incertitude est respecté. Qu’a de
+particulier cet état?
+</p><p><span class="partie">C</span> Sans connaitre la fonction d’onde, on peut estimer l’énergie de l’état fondamental en supposant que <span class="m">\(p\sim \Delta p\)</span> et <span class="m">\(x\sim \Delta x\)</span>, avec <span class="m">\(\Delta x\Delta p = \hbar /2\)</span>.
+Écrivez l’énergie totale en fonction de <span class="m">\(\Delta x\)</span> seulement, puis minimisez-la. Comparez le résultat à l’énergie exacte de
+l’état fondamental.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La normalisation impose, avec <span class="m">\(a=2\alpha \)</span>, </p><div class="equation">\[ 1 = A^2\int _{-\infty }^\infty \er ^{-2\alpha x^2}\dr x = A^2\sqrt {\frac {\pi }{2\alpha }} \qquad \Rightarrow \qquad \boxed {A = \left (\frac {2\alpha }{\pi }\right )^{1/4} = \left (\frac {m\om }{\pi \hbar }\right )^{1/4}} \]</div>
+<p><span class="partie">B</span> La densité <span class="m">\(|\psi _0|^2\)</span> est paire, donc <span class="m">\(\langle x\rangle =0\)</span>; de même <span class="m">\(\langle p\rangle = 0\)</span> (la fonction d’onde est réelle). </p><div class="equation">\[ \langle x^2\rangle = A^2\int x^2\er ^{-2\alpha x^2}\dr x = \sqrt {\frac {2\alpha }\pi }\,\frac {\sqrt \pi }{2(2\alpha )^{3/2}} = \frac 1{4\alpha } \qquad \Rightarrow \qquad \boxed {\Delta x = \frac 1{2\sqrt \alpha } = \sqrt {\frac {\hbar }{2m\om }}} \]</div>
+<p>Comme <span class="m">\(\psi _0' = -2\alpha x\psi _0\)</span>, </p><div class="equation">\[ \langle p^2\rangle = \hbar ^2\int |\psi _0'|^2\dr x = 4\alpha ^2\hbar ^2\langle x^2\rangle = \hbar ^2\alpha \qquad \Rightarrow \qquad \boxed {\Delta p = \hbar \sqrt \alpha = \sqrt {\frac {m\om \hbar }2}} \]</div>
+<p>Donc <span class="m">\(\Delta x\Delta p = \hbar /2\)</span> : le principe d’incertitude est respecté, et à la limite. L’état fondamental de l’oscillateur (une gaussienne) est
+un état d’incertitude <em>minimale</em>.
+</p><p><span class="partie">C</span> Avec <span class="m">\(\Delta p = \hbar /2\Delta x\)</span> : </p><div class="equation">\[ E(\Delta x) = \frac {\Delta p^2}{2m} + \hf m\om ^2\Delta x^2 = \frac {\hbar ^2}{8m\Delta x^2} + \hf m\om ^2\Delta x^2 \]</div>
+<p>Le premier terme (énergie cinétique) augmente quand on confine la particule, le second (énergie potentielle)
+diminue : il y a un compromis. </p><div class="equation">\[ \del E{(\Delta x^2)} = -\frac {\hbar ^2}{8m\Delta x^4} + \hf m\om ^2 = 0 \quad \Rightarrow \quad \Delta x^2 = \frac {\hbar }{2m\om } \quad \Rightarrow \quad \boxed {E_{\rm min} = \frac {\hbar \om }4 + \frac {\hbar \om }4 = \hf \hbar \om } \]</div>
+<p>C’est exactement l’énergie de l’état fondamental, ce qui n’est pas un hasard : l’état fondamental est précisément
+un état d’incertitude minimale (partie B), avec la valeur de <span class="m">\(\Delta x\)</span> trouvée ici.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139024r10"></a>
+<a id="x56-139025x10"></a>
+<p><span class="boite-num">Problème 9.10</span> Probabilités de position dans le puits infini
+</p>
+</div>
+                                                                                         
+                                                                                         
+<p><span class="partie">A</span> Une particule dans un puits infini est dans l’état fondamental du puits. Calculez la probabilité de trouver cette
+particule dans chacun des trois tiers du puits : <span class="m">\(0&lt;x&lt;L/3\)</span>, <span class="m">\(L/3&lt;x&lt;2L/3\)</span> et <span class="m">\(2L/3&lt;x&lt;L\)</span>.
+</p><p><span class="partie">B</span> Refaites le calcul pour le premier état excité.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La probabilité est l’intégrale de <span class="m">\(|\psi |^2\)</span> sur le domaine considéré, si la fonction d’onde est normalisée. La fonction
+d’onde normalisée de l’état fondamental est </p><div class="equation">\[ \psi (x) = \sqrt {\Frac 2L}\sin \frac {\pi x}{L} \]</div>
+<p>donc </p><div class="equation">\[ |\psi (x)|^2 = \Frac 2L\sin ^2\frac {\pi x}{L} \]</div>
+<p>La probabilité de trouver la particule dans l’intervalle <span class="m">\([a,b]\)</span> est </p><div class="equation">\[ \Frac 2L \int _a^b \dr x\; \sin ^2\frac {\pi x}{L} = \Frac 1L \int _a^b \dr x\; \left (1-\cos \frac {2\pi x}{L}\right ) = \Frac {b-a}L - \Frac 1{2\pi } \left (\sin \frac {2\pi b}{L} - \sin \frac {2\pi a}{L}\right ) \]</div>
+<p>Dans le premier tiers, comme dans le dernier, cela donne </p><div class="equation">\[ \frac 13 - \Frac 1{2\pi } \left [\sin \frac {2\pi }{3} - 0\right ] = \frac 13 - \Frac {\sqrt 3}{4\pi } \]</div>
+<p>alors que dans le tiers du milieu, la probabilité est </p><div class="equation">\[ \frac 13 - \Frac 1{2\pi } \left (\sin \frac {4\pi }{3} - \sin \frac {2\pi }{3}\right ) = \frac 13 + \Frac {\sqrt 3}{2\pi } \]</div>
+<p>La probabilité totale est bel et bien l’unité. La particule se trouve avec une plus grande probabilité dans le tiers du
+milieu.
+</p><p><span class="partie">B</span> La fonction d’onde normalisée du premier état excité est </p><div class="equation">\[ \psi (x) = \sqrt {\Frac 2L}\sin \frac {2\pi x}{L} \]</div>
+<p>donc </p><div class="equation">\[ |\psi (x)|^2 = \Frac 2L\sin ^2\frac {2\pi x}{L} \]</div>
+<p>La probabilité de trouver la particule dans l’intervalle <span class="m">\([a,b]\)</span> est </p><div class="equation">\[ \Frac 2L \int _a^b \dr x\; \sin ^2\frac {2\pi x}{L} = \Frac 1L \int _a^b \dr x\; \left (1-\cos \frac {4\pi x}{L}\right ) = \Frac {b-a}L - \Frac 1{4\pi } \left (\sin \frac {4\pi b}{L} - \sin \frac {4\pi a}{L}\right ) \]</div>
+<p>Dans le premier tiers, comme dans le dernier, cela donne </p><div class="equation">\[ \frac 13 - \Frac 1{4\pi } \left [\sin \frac {4\pi }{3} - 0\right ] = \frac 13 + \Frac {\sqrt 3}{8\pi } \]</div>
+<p>alors que dans le tiers du milieu, la probabilité est </p><div class="equation">\[ \frac 13 - \Frac 1{4\pi } \left (\sin \frac {8\pi }{3} - \sin \frac {4\pi }{3}\right ) = \frac 13 - \Frac {\sqrt 3}{4\pi } \]</div>
+<p>La probabilité totale est bel et bien l’unité. La particule se trouve avec une moins grande probabilité dans le tiers
+du milieu.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139026r11"></a>
+<a id="x56-139027x11"></a>
+<p><span class="boite-num">Problème 9.11</span> Effondrement de la fonction d’onde dans un puits
+</p>
+</div>
+<p>Revenons au puits de potentiel infini. Supposons qu’on dispose d’un appareil de mesure capable de
+déterminer si la particule est dans la moitié gauche ou droite du puits. Si la particule est préalablement
+dans son état fondamental (l’état d’énergie minimum) et qu’une mesure indique que la particule est
+dans la moitié gauche du puits, quelle est la fonction d’onde de la particule immédiatement après la
+mesure?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Avant la mesure, la particule est dans l’état fondamental du puits de largeur <span class="m">\(L\)</span> : </p><div class="equation">\begin{equation*} \psi _1(x) = \sqrt {\Frac 2L}\sin \frac {\pi x}{L} \qquad (0&lt;x&lt;L) \end{equation*}</div>
+<p>La mesure indique que la particule se trouve dans la moitié gauche du puits. Selon le postulat de la mesure
+(effondrement, ou réduction, de la fonction d’onde), la fonction d’onde immédiatement après la mesure est la
+projection de l’ancienne sur le sous-ensemble des états compatibles avec le résultat obtenu : elle garde la même
+forme là où la particule peut se trouver (<span class="m">\(x&lt;L/2\)</span>), et s’annule ailleurs. Il faut ensuite la renormaliser. La probabilité que la
+mesure donne ce résultat est </p><div class="equation">\begin{equation*} P_{\rm gauche} = \int _0^{L/2}\dr x\;|\psi _1(x)|^2 = \frac 2L\int _0^{L/2}\dr x\;\sin ^2\frac {\pi x}L = \frac 2L\cdot \frac L4 = \frac 12 \end{equation*}</div>
+<p>comme on s’y attend par symétrie. La fonction d’onde après la mesure est donc </p><div class="equation">\begin{equation*} \psi (x) = \frac {\psi _1(x)}{\sqrt {P_{\rm gauche}}} = \begin{cases} \Frac {2}{\sqrt L}\sin \Frac {\pi x}L &amp; 0&lt;x&lt;L/2 \\[6pt] 0 &amp; L/2&lt;x&lt;L \end{cases} \end{equation*}</div>
+<p>et on vérifie que <span class="m">\(\int _0^{L/2}\dr x\;(4/L)\sin ^2(\pi x/L) = 1\)</span>.
+</p><p>Remarquons que cette nouvelle fonction d’onde n’est plus un état stationnaire du puits : c’est une superposition de
+plusieurs états <span class="m">\(\psi _n\)</span> (problème <a href="#x56-139029x12">9.12</a>), et elle évoluera ensuite dans le temps selon l’éq. (<a href="quantique-C.html#eq-eq-evol_chi">9.67</a>).
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139028r12"></a>
+<a id="x56-139029x12"></a>
+<p><span class="boite-num">Problème 9.12</span> Mesure grossière de la position dans un puits
+</p>
+</div>
+<p>La position d’une particule dans un puits de potentiel infini de largeur <span class="m">\(L\)</span> est mesurée par un appareil très imprécis
+qui peut déterminer si la particule est située dans la moitié droite ou gauche du puits. Au temps <span class="m">\(t=0\)</span>, cet appareil
+détermine que la particule est située dans la moitié gauche du puits et donne à la fonction d’onde de la particule la
+forme suivante (non normalisée) : </p><div class="equation"><a id="x56-139030r109"></a>\begin{equation} \psi (x) = \begin{cases} \sin \Frac {\pi x}{L}\Quad &amp; 0 &lt; x &lt; \Frac L2 \\[4pt] 0 &amp; x \geq \Frac L2 \end{cases} \tag{9.109}\end{equation}</div>
+
+<p><span class="partie">A</span> Par quelle constante doit-on multiplier cette fonction d’onde pour qu’elle soit normalisée?
+</p><p><span class="partie">B</span> Si on mesure ensuite l’énergie de la particule, quelles sont les valeurs possibles du résultat et leurs probabilités?
+Quelles sont les 4 premières valeurs numériques non nulles?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ \int _0^L \dr x\;|\psi (x)|^2 = \int _0^{L/2} \dr x\;\sin ^2\Frac {\pi x}L = \frac L4\]</div>
+<p>Donc on doit multiplier la fonction donnée par <span class="m">\(\sqrt {4/L}\)</span>.
+</p><p><span class="partie">B</span> Les solutions normalisées à l’équation de Schrödinger indépendante du temps sont </p><div class="equation">\[ \psi _n(x) = \sqrt {\Frac 2L} \sin \Frac {n\pi x}L \]</div>
+<p>La probabilité que la particule se retrouve dans l’état n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(n\)</span> est </p><div class="equation">\[ P_n = |\L \psi _n|\psi \R |^2 \]</div>
+<p>où </p><div class="equation">\begin{align*} \L \psi _n|\psi \R &amp;= \frac {2\sqrt 2}L \int _0^{L/2} \dr x\;\sin \Frac {\pi x}L \sin \Frac {n\pi x}L \\ &amp;= \frac {2\sqrt 2}L \int _0^{L/2} \dr x\;\frac 12 \left [ \cos \Frac {(1-n)\pi x}L - \cos \Frac {(1+n)\pi x}L \right ] \\ &amp;= \frac {2\sqrt 2}L \frac 12 \left [ \Frac L{(1-n)\pi }\sin \Frac {(1-n)\pi x}L - \Frac L{(1+n)\pi }\sin \Frac {(1+n)\pi x}L \right ]^{L/2}_0\\ &amp;= \frac {\sqrt 2}L \left [ \Frac L{(1-n)\pi }\sin \Frac {(1-n)\pi }2 - \Frac L{(1+n)\pi }\sin \Frac {(1+n)\pi }2 \right ]\\ \end{align*}</div>
+<p>Ce calcul ne vaut que si <span class="m">\(n&gt;1\)</span>. Si <span class="m">\(n=1\)</span>, on trouve plutôt </p><div class="equation">\[ \L \psi _1|\psi \R = \frac {2\sqrt 2}L \int _0^{L/2} \dr x\;\sin ^2\Frac {\pi x}L = \frac 1{\sqrt 2} \]</div>
+                                                                                         
+                                                                                         
+<p>Revenons au cas <span class="m">\(n&gt;1\)</span>. Puisque </p><div class="equation">\[ \sin \Frac {m\pi }2 = \begin{cases} (-1)^{(m-1)/2} &amp; \mtext {$m$ impair}\\ 0 &amp; \mtext {$m$ pair} \end{cases} \]</div>
+<p>on constate que <span class="m">\(\L \psi _n|\psi \R \)</span> est nul si <span class="m">\(n\)</span> est impair, alors que si <span class="m">\(n\)</span> est pair, on trouve </p><div class="equation">\[ \L \psi _n|\psi \R = -\sqrt 2 (-1)^{n/2} \left [ -\Frac 1{(1-n)\pi } + \Frac 1{(1+n)\pi } \right ] = \Frac {\sqrt 2}{\pi } (-1)^{n/2+1} \Frac {2n}{n^2-1}~~. \]</div>
+<p>La probabilité de trouver une énergie <span class="m">\(E_n\)</span> est donc </p><div class="equation">\[ P_n = \begin{cases} \Frac 12 &amp; (n=1) \\[8pt] \Frac {2}{\pi ^2}\Frac {4n^2}{(n^2-1)^2} &amp; (n=2,4,6,\dots ) \\[8pt] 0 &amp; (n=3,5,7,\dots ) \end{cases} \]</div>
+<p>Les 4 premières valeurs non nulles sont : </p><div class="equation">\[ P_1 = 0,5\qquad P_2 = 0,3602531\qquad P_4=0,0576405\qquad P_6=0,02382082 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139031r13"></a>
+<a id="x56-139032x13"></a>
+<p><span class="boite-num">Problème 9.13</span> Valeurs moyennes et incertitudes dans le puits infini
+</p>
+</div>
+<p>Revenons (encore) au problème du puits de potentiel infini.
+</p><p><span class="partie">A</span> Au lieu de considérer que le puits s’étend de <span class="m">\(x=0\)</span> à <span class="m">\(x=L\)</span>, supposons, comme dans le cas du puits fini, qu’il s’étend de <span class="m">\(x=-a\)</span> à <span class="m">\(x=a\)</span>
+(donc <span class="m">\(L=2a\)</span>). Cela nous permet de distinguer les solutions paires des solutions impaires. Écrivez les solutions (<a href="quantique-C.html#eq-eq-psi_puits">9.64</a>) en
+fonction de cette nouvelle définition de <span class="m">\(x\)</span> et de la largeur du puits.
+</p><p><span class="partie">B</span> À l’aide de ces nouvelles expressions de <span class="m">\(\psi _n(x)\)</span>, calculez la valeur moyenne <span class="m">\(\L x\R \)</span> et l’incertitude <span class="m">\(\Delta x\)</span> pour une
+particule dans l’état défini par <span class="m">\(\psi _n(x)\)</span>. Vous pouvez demander l’aide d’un logiciel de calcul symbolique ou de
+l’IA pour calculer les intégrales dans le calcul de <span class="m">\(\Delta x\)</span>. Les calculs reliés à ces intégrales ne seront pas
+évalués.
+</p><p><span class="partie">C</span> Une particule se trouve dans l’état défini par la fonction d’onde suivante à <span class="m">\(t=0\)</span> : </p><div class="equation"><a id="x56-139033r110"></a>\begin{equation} \psi (x) = \frac 1{\sqrt 2}(\psi _1(x) + \psi _2(x))~~. \tag{9.110}\end{equation}</div>
+
+<p>Calculez la valeur moyenne de la position dans cet état. Encore une fois, l’aide de l’IA est permise.
+</p><p><span class="partie">D</span> Toujours dans cet état, calculez la valeur moyenne et l’incertitude en énergie.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On doit remplacer <span class="m">\(x\)</span> par <span class="m">\(x+a\)</span> et <span class="m">\(L\)</span> par <span class="m">\(2a\)</span>. On trouve alors </p><div class="equation">\[ \psi _n(x) = \frac 1{\sqrt a} \sin \frac {n\pi (x+a)}{2a} = \frac 1{\sqrt a} \sin \left (\frac {n\pi x}{2a} +n\frac \pi 2\right )~~. \]</div>
+<p>Comme <span class="m">\(\sin (\t +n\pi /2)\)</span> vaut <span class="m">\(\pm \cos \t \)</span> si <span class="m">\(n\)</span> est impair et <span class="m">\(\pm \sin \t \)</span> si <span class="m">\(n\)</span> est pair, et que le signe global de la fonction d’onde n’est pas important, on peut
+choisir </p><div class="equation">\[ \psi _n(x) = \begin{cases} \Frac 1{\sqrt a} \cos \Frac {n\pi x}{2a} &amp; \mtext {$n$ impair} \\[8pt] \Frac 1{\sqrt a} \sin \Frac {n\pi x}{2a} &amp; \mtext {$n$ pair} \end{cases} \]</div>
+<p><span class="partie">B</span> Rappelons que </p><div class="equation">\[ \L x\R = \int _{-a}^a\dr x\; x\psi ^2_n(x) \qquad \L x^2\R = \int _{-a}^a\dr x\; x^2\psi ^2_n(x) \]</div>
+<p>Comme <span class="m">\(\psi _n^2(x)\)</span>, dans tous les cas, est une fonction paire, la valeur moyenne <span class="m">\(\L x\R \)</span> s’annule, car la fonction <span class="m">\(x\)</span> est impaire et on
+intègre sur un intervalle symétrique de <span class="m">\(x=-a\)</span> à <span class="m">\(x=a\)</span>. Calculons maintenant <span class="m">\(\L x^2\R \)</span> : </p><div class="equation">\begin{align*} \L x^2\R &amp;= \frac 1a \int _{-a}^a\dr x\; x^2\cos ^2\frac {n\pi x}{2a} \\ &amp;= \frac 1{2a} \int _{-a}^a\dr x\; x^2\left [ 1 + \cos \frac {n\pi x}{a}\right ] \\ &amp;= \frac 1{2a} [\ffrac 13 x^3]^a_{-a} + \frac 1{2a} \int _{-a}^a\dr x\; x^2\cos \frac {n\pi x}{a} \\ &amp;= \frac 13 a^2 + \frac 1{2n\pi } \left [x^2\sin \frac {n\pi x}{a}\right ]^a_{-a} - \frac 1{n\pi } \int _{-a}^a\dr x\; x\sin \frac {n\pi x}{a} \\ &amp;= \frac 13 a^2 + \frac a{(n\pi )^2} \left [ x\cos \frac {n\pi x}{a}\right ]^a_{-a} - \frac a{(n\pi )^2}\int _{-a}^a\dr x\;\cos \frac {n\pi x}{a} \\ &amp;= \frac 13 a^2 + \frac {2a^2}{(n\pi )^2}\cos n\pi \\ &amp;= \frac 13 a^2 - \frac {2a^2}{(n\pi )^2} = a^2\left (\frac 13 - \frac 2{n^2\pi ^2} \right ) \end{align*}</div>
+<p>où on a utilisé <span class="m">\(\cos n\pi =-1\)</span> (<span class="m">\(n\)</span> impair). Pour <span class="m">\(n\)</span> pair, on remplace <span class="m">\(\cos ^2\)</span> par <span class="m">\(\sin ^2\frac {n\pi x}{2a} = \hf [1-\cos \frac {n\pi x}{a}]\)</span> : le signe du deuxième terme change, mais <span class="m">\(\cos n\pi =+1\)</span>, et le résultat est
+le même. Donc </p><div class="equation">\[ \Delta x^2 = a^2\left (\frac 13 - \frac 2{n^2\pi ^2} \right ) \mtext {et} \Delta x = a \sqrt {\left (\frac 13 - \frac 2{n^2\pi ^2} \right )} \]</div>
+<p><span class="partie">C</span> Dans ce cas, </p><div class="equation">\[ |\psi (x)|^2 = \frac 1{2a} \left ( \cos ^2\frac {\pi x}{2a} + \sin ^2\frac {\pi x}{a} + 2 \cos \frac {\pi x}{2a}\sin \frac {\pi x}{a} \right ) \]</div>
+<p>Les deux premiers termes sont pairs, donc ne contribuent pas à la valeur moyenne. Le dernier est impair et
+                                                                                         
+                                                                                         
+contribue : </p><div class="equation">\begin{align*} \L x\R &amp;= \frac 1{a} \int _{-a}^a \dr x\; x \cos \frac {\pi x}{2a}\sin \frac {\pi x}{a}\\ &amp;= \frac 2{a} \int _0^a \dr x\; x \cos \frac {\pi x}{2a}\sin \frac {\pi x}{a} \\ &amp;= \frac 1{a} \int _0^a \dr x\; x \left [ \sin \frac {3\pi x}{2a} + \sin \frac {\pi x}{2a}\right ] \\ &amp;= \frac 1{a} a \left [ -\frac {2a}{3\pi }\cos \frac {3\pi }{2} - \frac {2a}{\pi }\cos \frac {\pi }{2}\right ] - \frac 1{a} \int _0^a \dr x\; \left [ -\frac {2a}{3\pi }\cos \frac {3\pi x}{2a} - \frac {2a}{\pi }\cos \frac {\pi x}{2a}\right ] \\ &amp;= 0 - \frac 1{a} \left [ -\pfrac {2a}{3\pi }^2\sin \frac {3\pi }{2} - \pfrac {2a}{\pi }^2\sin \frac {\pi }{2}\right ] \\ &amp;= a \left [-\pfrac {2}{3\pi }^2 + \pfrac {2}{\pi }^2\right ] \\ &amp;= a \pfrac {2}{\pi }^2 \frac 89 \end{align*}</div>
+<p><span class="partie">D</span> L’énergie est <span class="m">\(E_1\)</span> avec une probabilité <span class="m">\(\hf \)</span> et <span class="m">\(E_2=4E_1\)</span> avec une probabilité <span class="m">\(\hf \)</span>. Donc </p><div class="equation">\[ \L E\R = \hf E_1 + \hf 4E_1 = \frac 52 E_1 \]</div>
+<p>et </p><div class="equation">\[ \L E^2\R = \hf E^2_1 + \hf 16E^2_1 = \frac {17}{2} E_1^2 \]</div>
+<p>donc </p><div class="equation">\[ \Delta E^2 = \L E^2\R - \L E\R ^2 = \frac {17}{2} E_1^2 - \frac {25}4 E^2_1 = \frac {9}4 E^2_1 \mtext {et} \Delta E = \frac 32 E_1 \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139034r14"></a>
+<a id="x56-139035x14"></a>
+<p><span class="boite-num">Problème 9.14</span> Décomposition d’une fonction d’onde parabolique
+</p>
+</div>
+<p>Une particule est dans un puits de potentiel infini de largeur <span class="m">\(L\)</span> (<span class="m">\(0&lt;x&lt;L\)</span>). À <span class="m">\(t=0\)</span>, sa fonction d’onde est <span class="m">\(\psi (x)=Ax(L-x)\)</span>. Les états propres sont <span class="m">\(\psi _n(x)=\sqrt {2/L}\sin (n\pi x/L)\)</span>,
+d’énergies <span class="m">\(E_n = n^2\pi ^2\hbar ^2/(2mL^2)\)</span>. On donne </p><div class="equation">\[ \int _0^\pi \dr u\;u(\pi -u)\sin (nu) = \frac {2}{n^3}\left [1-(-1)^n\right ] \qquad \qquad \pi ^2\approx 9,87 \qquad \pi ^6\approx 961 \]</div>
+<p><span class="partie">A</span> Déterminez la constante de normalisation <span class="m">\(A\)</span>.
+</p><p><span class="partie">B</span> Calculez les coefficients <span class="m">\(a_n\)</span> du développement <span class="m">\(\psi (x)=\sum _n a_n\psi _n(x)\)</span>. Pourquoi les coefficients pairs sont-ils nuls?
+</p><p><span class="partie">C</span> Exprimez la probabilité qu’une mesure de l’énergie donne <span class="m">\(E_1\)</span>, puis <span class="m">\(E_3\)</span>, et estimez-les.
+</p><p><span class="partie">D</span> Calculez directement la valeur moyenne de l’énergie, <span class="m">\(\langle E\rangle = \frac {\hbar ^2}{2m}\int _0^L\dr x\,|\psi '(x)|^2\)</span>, et exprimez le rapport <span class="m">\(\langle E\rangle /E_1\)</span>. Ce résultat est-il compatible avec
+la partie C?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ \int _0^L x^2(L-x)^2\dr x = \int _0^L(L^2x^2-2Lx^3+x^4)\dr x = L^5\left (\frac 13-\frac 12+\frac 15\right ) = \frac {L^5}{30} \qquad \Rightarrow \qquad \boxed {A=\sqrt {\frac {30}{L^5}}} \]</div>
+<p><span class="partie">B</span> Les <span class="m">\(\psi _n\)</span> étant orthonormées, <span class="m">\(a_n = \int _0^L\psi _n(x)\psi (x)\dr x\)</span>. Avec <span class="m">\(u=\pi x/L\)</span> : </p><div class="equation">\[ a_n = \sqrt {\frac 2L}\,A\int _0^Lx(L-x)\sin \frac {n\pi x}L\dr x = \sqrt {\frac 2L}\sqrt {\frac {30}{L^5}}\,\frac {L^3}{\pi ^3}\int _0^\pi u(\pi -u)\sin (nu)\dr u = \frac {\sqrt {60}}{\pi ^3}\,\frac 2{n^3}\left [1-(-1)^n\right ] \]</div>
+<div class="equation">\[ \boxed {a_n = \frac {8\sqrt {15}}{n^3\pi ^3}\quad (n\text { impair}) \qquad a_n=0\quad (n\text { pair})} \]</div>
+<p>La fonction <span class="m">\(\psi \)</span> est symétrique par rapport au centre du puits (<span class="m">\(x\to L-x\)</span>), alors que les <span class="m">\(\psi _n\)</span> avec <span class="m">\(n\)</span> pair y sont antisymétriques : leur
+produit scalaire avec <span class="m">\(\psi \)</span> est nul.
+</p><p><span class="partie">C</span> </p><div class="equation">\[ P(E_1) = |a_1|^2 = \frac {960}{\pi ^6} \approx \frac {960}{961} \approx \boxed {0,999} \qquad P(E_3) = \frac {|a_1|^2}{3^6} = \frac {0,999}{729} \approx \boxed {{1{,}4\times 10^{-3}\,\mathrm{}}} \]</div>
+<p>La parabole ressemble beaucoup à la demi-sinusoïde de l’état fondamental.
+</p><p><span class="partie">D </span><span class="m">\(\psi '(x) = A(L-2x)\)</span>, d’où </p><div class="equation">\[ \langle E\rangle = \frac {\hbar ^2}{2m}A^2\int _0^L(L-2x)^2\dr x = \frac {\hbar ^2}{2m}\,\frac {30}{L^5}\,\frac {L^3}3 = \frac {5\hbar ^2}{mL^2} \qquad \Rightarrow \qquad \boxed {\frac {\langle E\rangle }{E_1} = \frac {10}{\pi ^2} \approx 1,013} \]</div>
+<p>L’énergie moyenne est légèrement supérieure à <span class="m">\(E_1\)</span>, ce qui est compatible avec la partie C : <span class="m">\(\langle E\rangle = \sum _n|a_n|^2E_n\)</span>, et les faibles
+contributions des états <span class="m">\(n\geq 3\)</span>, d’énergies <span class="m">\(9E_1, 25E_1,\dots \)</span>, ajoutent environ 1%.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139036r15"></a>
+                                                                                         
+                                                                                         
+<a id="x56-139037x15"></a>
+<p><span class="boite-num">Problème 9.15</span> Diffraction par une fente et principe d’incertitude
+</p>
+</div>
+<p>Un faisceau de particules de vecteur d’onde bien défini <span class="m">\(\kv = k\xh \)</span> frappe un écran dans le plan <span class="m">\(yz\)</span> dans lequel une fente a été
+pratiquée. Cette fente a une largeur <span class="m">\(a\)</span> dans la direction <span class="m">\(y\)</span>. Un patron de diffraction apparait alors sur un autre écran
+parallèle au premier, mais plus éloigné. À partir du principe d’incertitude appliqué aux composantes en <span class="m">\(y\)</span> de la
+position et du vecteur d’onde, déterminez approximativement la largeur angulaire <span class="m">\(\theta \)</span> du maximum du patron
+de diffraction, mesurée à partir de la fente jusqu’au deuxième écran. Vous pouvez supposer que
+<span class="m">\(ka\gg 1\)</span>.
+</p>
+</div>
+<figure class="cote" id="fig-9.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diffraction_incertitude.svg" alt="Figure 9.8 – Prob. 9.15" loading="lazy" style="width:16.4em;aspect-ratio:339.83/207.871"><a id="x56-139038r8"></a>
+
+<figcaption><span class="fig-num"> Figure 9.8 – </span><span class="content">Prob. <a href="#x56-139037x15">9.15</a>                                                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<details class="solution"><summary>Solution</summary>
+<p>Avant de frapper le premier écran, la composante en <span class="m">\(y\)</span> du vecteur d’onde est nulle, donc la position <span class="m">\(y\)</span> est non définie
+(<span class="m">\(\Delta y\to \infty \)</span>). Une fois la fente passée, la position est définie sur une largeur <span class="m">\(a\)</span> (<span class="m">\(\Delta y = a\)</span>) donc <span class="m">\(\Delta k_y\sim 1/a\)</span>. En supposant que <span class="m">\(k_x\gg k_y\)</span> (car <span class="m">\(ka\gg 1\)</span>), l’angle
+caractéristique du patron de diffraction devrait être <span class="m">\(\t \sim \Delta k_y/k = (ka)^{-1}\)</span>.
+</p>
+</details>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139039r16"></a>
+<a id="x56-139040x16"></a>
+<p><span class="boite-num">Problème 9.16</span> Deux fermions identiques en une dimension
+</p>
+</div>
+<p><span class="partie">A</span> Deux fermions identiques se déplacent en dimension 1 avec des nombres d’onde <span class="m">\(k_1\)</span> et <span class="m">\(k_2\)</span>, respectivement. Écrivez, à
+une constante multiplicative près, la fonction d’onde de ce système en fonction des coordonnées <span class="m">\(x_1\)</span> et <span class="m">\(x_2\)</span> des
+deux particules, en tenant compte de l’antisymétrie de la fonction d’onde lors de l’échange des deux
+particules.
+</p><p><span class="partie">B</span> Montrez que la probabilité relative <span class="m">\(P(x_1,x_2)\)</span> de trouver les deux particules en <span class="m">\(x_1\)</span> et <span class="m">\(x_2\)</span> est proportionnelle à
+</p><div class="equation"><a id="x56-139041r111"></a>\begin{equation} \sin ^2\left [\hf (k_1-k_2)(x_1-x_2)\right ] \tag{9.111}\end{equation}</div>
+
+<p><span class="partie">C</span> Exprimez la fonction d’onde trouvée en <span class="partie">A</span> en fonction de la coordonnée relative <span class="m">\(x=x_1-x_2\)</span> et de la position du centre de
+masse <span class="m">\(X=(x_1+x_2)/2\)</span>. Interprétez la partie qui dépend de <span class="m">\(X\)</span>.
+</p><p><span class="partie">D</span> Comment ces résultats changent-ils si les deux particules sont des bosons au lieu d’être des fermions?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\begin{equation*} \psi (x_1,x_2) = \er ^{ik_1 x_1}\er ^{ik_2 x_2} - \er ^{ik_1 x_2}\er ^{ik_2 x_1} \end{equation*}</div>
+<p><span class="partie">B</span> </p><div class="equation">\begin{align*} P(x_1,x_2) &amp;\propto |\psi (x_1,x_2)|^2 = 1 + 1 - 2\cos \left [(k_1-k_2)(x_1-x_2)\right ] \\ &amp;= 4\sin ^2\left [\hf (k_1-k_2)(x_1-x_2)\right ] \end{align*}</div>
+<p><span class="partie">C</span> On doit utiliser la relation inverse : </p><div class="equation">\begin{equation*} x_1 = X + \hff x \Quad x_2 = X - \hff x \end{equation*}</div>
+<p>Alors on voit sans peine que </p><div class="equation">\begin{equation*} \psi (x_1,x_2) = 2i\er ^{i(k_1+k_2)X}\sin \left [\hf (k_1-k_2)x\right ] \end{equation*}</div>
+<p>La partie qui dépend de <span class="m">\(X\)</span> décrit un objet de quantité de mouvement <span class="m">\(\hbar (k_1+k_2)\)</span> situé au centre de masse <span class="m">\(X\)</span>, donc le système
+considéré comme un tout. La partie qui dépend de <span class="m">\(x\)</span> décrit la structure interne de ce système de deux particules. La
+densité de probabilité est indépendante de <span class="m">\(X\)</span>.
+</p><p><span class="partie">D</span> Pour des bosons, le signe relatif des deux termes est positif : </p><div class="equation">\begin{equation*} \psi (x_1,x_2) = \er ^{ik_1 x_1}\er ^{ik_2 x_2} + \er ^{ik_1 x_2}\er ^{ik_2 x_1} \end{equation*}</div>
+<p>ce qui mène à </p><div class="equation">\begin{align*} P(x_1,x_2) &amp;\propto |\psi (x_1,x_2)|^2 = 1 + 1 + 2\cos \left [(k_1-k_2)(x_1-x_2)\right ] \\ &amp;= 4\cos ^2\left [\hf (k_1-k_2)(x_1-x_2)\right ] \end{align*}</div>
+<p>On voit que les deux bosons ont une probabilité maximale d’être au même endroit, contrairement aux fermions
+qui ont une probabilité nulle d’être au même endroit.
+                                                                                         
+                                                                                         
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139042r17"></a>
+<a id="x56-139043x17"></a>
+<p><span class="boite-num">Problème 9.17</span> Deux particules identiques dans un puits infini
+</p>
+</div>
+<p>Deux particules identiques, sans interaction mutuelle, sont placées dans un puits de potentiel infini
+unidimensionnel de largeur <span class="m">\(L\)</span> (<span class="m">\(0&lt;x&lt;L\)</span>). On note <span class="m">\(\psi _n(x)=\sqrt {2/L}\sin (n\pi x/L)\)</span> les états à une particule et <span class="m">\(E_n = n^2E_1\)</span> les énergies correspondantes.
+</p><p><span class="partie">A</span> Quelle est l’énergie de l’état fondamental du système à deux particules si ces dernières sont (i) des bosons sans
+spin, (ii) des fermions sans spin, (iii) des fermions de spin <span class="m">\(\hf \)</span>? Justifiez.
+</p><p><span class="partie">B</span> Écrivez la fonction d’onde <span class="m">\(\psi (x_1,x_2)\)</span> de l’état fondamental dans le cas (ii), ainsi que la fonction d’onde de deux bosons
+occupant les états <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span>. Que vaut la densité de probabilité des fermions lorsque <span class="m">\(x_1=x_2\)</span>?
+</p><p><span class="partie">C</span> Pour chacun des deux états de la partie B, exprimez la probabilité que les deux particules se trouvent toutes les
+deux dans la moitié gauche du puits (<span class="m">\(0&lt;x_1&lt;L/2\)</span> et <span class="m">\(0&lt;x_2&lt;L/2\)</span>), puis estimez-la (<span class="m">\(\pi ^2\approx 10\)</span>). Comparez au cas de deux particules discernables dans
+l’état <span class="m">\(\psi _1(x_1)\psi _2(x_2)\)</span>. Indice : <span class="m">\(\int _0^{L/2}\dr x\,\psi _1(x)\psi _2(x) = 4/3\pi \)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+     </p><ol><li>Des bosons peuvent occuper le même état : les deux sont dans <span class="m">\(\psi _1\)</span>, et <span class="m">\(E=\boxed {2E_1}\)</span>.
+     </li><li>Le principe de Pauli interdit à deux fermions identiques (sans spin) d’occuper le même état : l’un est
+     dans <span class="m">\(\psi _1\)</span>, l’autre dans <span class="m">\(\psi _2\)</span>, et <span class="m">\(E=E_1+E_2=\boxed {5E_1}\)</span>.
+     </li><li>Deux fermions de spin <span class="m">\(\hf \)</span> peuvent occuper le même état orbital <span class="m">\(\psi _1\)</span> s’ils ont des spins opposés (état
+     singulet de spin, antisymétrique) : <span class="m">\(E=\boxed {2E_1}\)</span>.</li></ol>
+<p><span class="partie">B</span> La fonction d’onde doit être symétrique (bosons) ou antisymétrique (fermions) lors de l’échange <span class="m">\(x_1\leftrightarrow x_2\)</span> :
+</p><div class="equation">\[ \boxed {\psi _\pm (x_1,x_2) = \frac 1{\sqrt 2}\left [\psi _1(x_1)\psi _2(x_2)\pm \psi _2(x_1)\psi _1(x_2)\right ]} \]</div>
+<p>avec le signe <span class="m">\(+\)</span> pour les bosons et <span class="m">\(-\)</span> pour les fermions (cas (ii)). Pour <span class="m">\(x_1=x_2=x\)</span>, <span class="m">\(\psi _-(x,x) = \frac 1{\sqrt 2}[\psi _1(x)\psi _2(x)-\psi _2(x)\psi _1(x)]=0\)</span> : la densité de probabilité de trouver les deux
+fermions au même endroit est nulle.
+</p><p><span class="partie">C</span> Notons <span class="m">\(p_n = \int _0^{L/2}|\psi _n|^2\dr x\)</span> et <span class="m">\(c = \int _0^{L/2}\psi _1\psi _2\dr x = 4/3\pi \)</span>. Par symétrie de <span class="m">\(|\psi _n|^2\)</span> par rapport au centre, <span class="m">\(p_1=p_2=\hf \)</span>. En développant le carré : </p><div class="equation">\[ P_\pm = \frac 12\int _0^{L/2}\!\!\int _0^{L/2}\left |\psi _1(x_1)\psi _2(x_2)\pm \psi _2(x_1)\psi _1(x_2)\right |^2\dr x_1\dr x_2 = \frac 12\left [p_1p_2+p_2p_1\pm 2c^2\right ] = p_1p_2\pm c^2 \]</div>
+<div class="equation">\[ \boxed {P_\pm = \frac 14\pm \frac {16}{9\pi ^2}} \approx 0,25\pm \frac {16}{90}\approx 0,25\pm 0,18 \]</div>
+<p>Soit <span class="m">\(P_+\approx 0,43\)</span> pour les bosons, <span class="m">\(P_-\approx 0,07\)</span> pour les fermions, et <span class="m">\(P=p_1p_2=0,25\)</span> pour des particules discernables. Les bosons ont tendance à se
+regrouper, les fermions à s’éviter, en raison de la seule symétrie de la fonction d’onde (les particules
+n’interagissent pas).
+</p>
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139044r18"></a>
+<a id="x56-139045x18"></a>
+<p><span class="boite-num">Problème 9.18</span> N fermions dans un puits infini
+</p>
+</div>
+<p>On place <span class="m">\(N\)</span> fermions dans un puits infini de largeur <span class="m">\(L\)</span>.
+</p><p><span class="partie">A</span> Obtenez une expression de l’énergie totale de ce système dans son état fondamental, en fonction
+de <span class="m">\(N\)</span>. Vous aurez besoin de l’expression pour la somme des <span class="m">\(N\)</span> premiers entiers au carré, qui se trouve
+facilement.
+</p><p><span class="partie">B</span> Imaginons que la largeur <span class="m">\(L\)</span> du puits soit ajustable, c’est-à-dire qu’une des extrémités du puits soit mobile et
+qu’elle constitue un degré de liberté supplémentaire modifiable par un agent externe. Quelle serait alors la force
+exercée par les électrons occupant le puits sur cette extrémité mobile?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Les niveaux d’énergie d’une particule de masse <span class="m">\(m\)</span> dans un puits infini de largeur <span class="m">\(L\)</span> sont </p><div class="equation">\begin{equation*} \eps _n = n^2\eps _0 \Quad \eps _0 = \frac {\hbar ^2\pi ^2}{2mL^2} \qquad (n=1,2,3,\dots ) \end{equation*}</div>
+<p>Les fermions obéissent au principe de Pauli : deux fermions identiques ne peuvent occuper le même état
+quantique. En supposant (comme le fait l’énoncé) qu’un seul fermion peut occuper chaque niveau, l’état
+fondamental du système s’obtient en remplissant les <span class="m">\(N\)</span> niveaux les plus bas, de <span class="m">\(n=1\)</span> à <span class="m">\(n=N\)</span>. L’énergie totale est alors
+</p><div class="equation">\begin{equation*} E_0 = \eps _0\sum _{n=1}^N n^2 = \frac 16N(N+1)(2N+1)\,\eps _0 = \frac {N(N+1)(2N+1)}{6}\frac {\hbar ^2\pi ^2}{2mL^2} \end{equation*}</div>
+<p>Pour <span class="m">\(N\)</span> grand, <span class="m">\(E_0\approx \frac 13N^3\eps _0\)</span> : l’énergie par particule croit comme <span class="m">\(N^2\)</span>, alors qu’elle serait constante (<span class="m">\(\eps _0\)</span>) pour des bosons, qui pourraient
+tous occuper le niveau fondamental.
+</p><p><em>Remarque sur le spin. </em>Des fermions de spin <span class="m">\(\frac 12\)</span>, comme les électrons, possèdent deux états de spin pour chaque
+niveau <span class="m">\(n\)</span> : chaque niveau peut donc accueillir deux fermions. Pour <span class="m">\(N\)</span> pair, on remplit alors les <span class="m">\(N/2\)</span> premiers niveaux, d’où
+</p><div class="equation">\begin{equation*} E_0 = 2\eps _0\sum _{n=1}^{N/2} n^2 = \frac {N(N+1)(N+2)}{12}\,\eps _0 \approx \frac {N^3}{12}\eps _0 \end{equation*}</div>
+<p>Ceci ne change pas la conclusion de la partie suivante, puisque dans les deux cas <span class="m">\(E_0\propto L^{-2}\)</span>.
+</p><p><span class="partie">B</span> L’énergie totale ne dépend de <span class="m">\(L\)</span> que par le facteur <span class="m">\(\eps _0\propto L^{-2}\)</span> : <span class="m">\(E_0(L) = C/L^2\)</span>, où <span class="m">\(C\)</span> ne dépend que de <span class="m">\(N\)</span> et de <span class="m">\(m\)</span>. Si l’extrémité mobile est
+déplacée lentement, le système reste dans son état fondamental, et la variation de son énergie est égale au travail
+reçu. La force exercée par les fermions sur la paroi mobile est donc </p><div class="equation">\begin{equation*} F = -\del {E_0}L = \frac {2C}{L^3} = \frac {2E_0}L \end{equation*}</div>
+<p>Cette force est positive : elle tend à repousser la paroi et à agrandir le puits, ce qui diminue l’énergie du système.
+C’est l’analogue unidimensionnel d’une pression, d’origine purement quantique (principe d’incertitude et principe
+de Pauli) : la <em>pression de dégénérescence</em>, qui empêche par exemple l’effondrement des naines blanches et des
+étoiles à neutrons.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<a id="x56-139046r19"></a>
+<a id="x56-139047x19"></a>
+<p><span class="boite-num">Problème 9.19</span> Particules identiques dans un puits infini
+</p>
+</div>
+<p>Toutes les parties de ce problème ont rapport à des particules indiscernables situées dans un puits
+unidimensionnel infini de largeur <span class="m">\(L\)</span>. Les solutions à l’équation de Schrödinger indépendante du temps sont notées <span class="m">\(\psi _n(x)\)</span>,
+associées à des énergies <span class="m">\(E_n\)</span>.
+</p><p><span class="partie">A</span> Quelle est la fonction d’onde <span class="m">\(\psi (x_1\Ups ,x_2\Ups )\)</span> de l’état de plus basse énergie dans lequel deux fermions ont un spin
+<em>up </em>?
+</p><p><span class="partie">B</span> Dans cet état, quelle est la probabilité que l’une des deux particules ait une énergie <span class="m">\(E_1\)</span>? quelle est la probabilité
+que les deux particules soient ensemble à la position <span class="m">\(x\)</span>?
+</p><p><span class="partie">C</span> Quelle est la fonction d’onde <span class="m">\(\psi (x_1\Ups ,x_2\Dn )\)</span> de l’état de plus basse énergie dans lequel le premier fermion a un spin <em>up</em> et le
+deuxième un spin <em>down </em>? Quelle est la densité de probabilité qu’un électron de spin <em>up</em> soit situé à la position
+<span class="m">\(x\)</span>?
+</p><p><span class="partie">D</span> Quelle serait la fonction d’onde de l’état fondamental comportant 4 bosons (sans spin) dans le
+puits?
+</p><p><span class="partie">E</span> Enfin, quelle serait la fonction d’onde de l’état de plus basse énergie à 4 fermions, dont les deux premiers ont un
+spin <em>up</em> et les deux derniers un spin <em>down </em>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\begin{equation*} \psi (x_1\Ups , x_2\Ups ) = \frac 1{\sqrt 2}\left [ \psi _1(x_1)\psi _2(x_2) - \psi _1(x_2)\psi _2(x_1) \right ] \end{equation*}</div>
+<p><span class="partie">B</span> Si on mesure l’énergie individuelle de chacun des fermions, on obtiendra certainement <span class="m">\(E_1\)</span> pour l’un et <span class="m">\(E_2\)</span> pour
+l’autre : la probabilité qu’un des deux fermions ait l’énergie <span class="m">\(E_1\)</span> est donc 1. En revanche, la probabilité qu’un fermion
+donné (par exemple celui de coordonnée <span class="m">\(x_1\)</span>) ait l’énergie <span class="m">\(E_1\)</span> est <span class="m">\(\hf \)</span>; si on mesure cette énergie et qu’on obtient
+effectivement <span class="m">\(E_1\)</span>, alors l’autre fermion a certainement une énergie <span class="m">\(E_2\)</span>. Ensuite, la densité de probabilité que les deux
+fermions soient à la position <span class="m">\(x\)</span> est </p><div class="equation">\begin{equation*} |\psi (x\Ups ,x\Ups )|^2 = 0 \end{equation*}</div>
+<p>Le principe de Pauli agit donc comme une espèce de force répulsive entre fermions identiques, qui leur interdit
+d’être au même endroit. Cette force est à l’origine de la <em>pression de dégénérescence </em>qui stabilise les étoiles de faible
+masse (naines blanches) en fin de vie.
+</p><p><span class="partie">C</span> </p><div class="equation">\begin{equation*} \psi (x_1\Ups , x_2\Dn ) = \psi _1(x_1)\psi _1(x_2) \end{equation*}</div>
+<p>La densité de probabilité conjointe qu’un électron de spin <em>up</em> soit situé à la position <span class="m">\(x\)</span> et l’autre électron à la
+position <span class="m">\(x'\)</span> est </p><div class="equation">\begin{equation*} P(x,x') = |\psi (x\Ups , x'\Dn )|^2 = |\psi _1(x)\psi _1(x')|^2 = |\psi _1(x)|^2\;|\psi _1(x')|^2 \end{equation*}</div>
+<p>Si on intègre sur toutes les valeurs possibles de <span class="m">\(x'\)</span>, on trouve la densité de probabilité que l’électron de spin <em>up</em> soit
+à <span class="m">\(x\)</span> : </p><div class="equation">\begin{equation*} P(x) = \int _0^L \dr x'\; P(x,x') = |\psi _1(x)|^2 \int _0^L \dr x'\; |\psi _1(x')|^2 = |\psi _1(x)|^2 = \frac 2L \sin ^2\frac {\pi x}L \end{equation*}</div>
+<p>car les fonctions d’onde sont normalisées.
+</p><p><span class="partie">D</span> </p><div class="equation">\begin{equation*} \psi (x_1,x_2,x_3,x_4) = \psi _1(x_1)\psi _1(x_2)\psi _1(x_3)\psi _1(x_4) \end{equation*}</div>
+                                                                                         
+                                                                                         
+<p><span class="partie">E</span> </p><div class="equation">\begin{align*} \psi (x_1\Ups ,x_2\Ups ,x_3\Dn ,x_4\Dn ) &amp;\propto \phantom {-} \begin{vmatrix} \psi _1(x_1) &amp; \psi _1(x_2) &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \psi _1(x_3) &amp; \psi _1(x_4) \\ \psi _2(x_1) &amp; \psi _2(x_2) &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \psi _2(x_3) &amp; \psi _2(x_4) \end{vmatrix} \\ &amp;= -\begin{vmatrix} \psi _1(x_1) &amp; \psi _1(x_2) &amp; 0 &amp; 0 \\ \psi _2(x_1) &amp; \psi _2(x_2) &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; \psi _1(x_3) &amp; \psi _1(x_4) \\ 0 &amp; 0 &amp; \psi _2(x_3) &amp; \psi _2(x_4) \end{vmatrix} \\ &amp;= -\left [ \psi _1(x_1)\psi _2(x_2) - \psi _2(x_1)\psi _1(x_2)\right ] \left [ \psi _1(x_3)\psi _2(x_4) - \psi _2(x_3)\psi _1(x_4)\right ] \end{align*}</div>
+<p>Cette fonction n’est pas normalisée. Il faut la multiplier par <span class="m">\(\hf \)</span> pour qu’elle le soit, car l’expression comporte 4
+monômes lorsqu’on la développe.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139048r20"></a>
+<a id="x56-139049x20"></a>
+<p><span class="boite-num">Problème 9.20</span> Pression de dégénérescence d’un gaz de fermions
+</p>
+</div>
+<p>Un gaz de <span class="m">\(N\)</span> fermions identiques de spin <span class="m">\(\hf \)</span> et de masse <span class="m">\(m\)</span> est enfermé dans un récipient sphérique de rayon <span class="m">\(R\)</span> et de
+volume <span class="m">\(\vol =\frac 43\pi R^3\)</span>. Les fermions n’interagissent pas entre eux (gaz parfait) et ne sont soumis à aucune force, sauf celle
+exercée par la paroi du récipient, qui est parfaitement réfléchissante. Le gaz est dans son état fondamental
+(température nulle) et on suppose que les particules sont non relativistes. On note <span class="m">\(E\)</span> l’énergie totale (purement
+cinétique) du gaz.
+</p><p>On admettra que, lorsque <span class="m">\(N\)</span> est grand, le nombre d’états à une particule (sans compter le spin) dont le vecteur
+d’onde <span class="m">\(\kv \)</span> se trouve dans un élément de volume <span class="m">\(\dr ^3k\)</span> de l’espace des vecteurs d’onde est </p><div class="equation">\begin{equation*} \frac {\vol }{(2\pi )^3}\,\dr ^3k \end{equation*}</div>
+<p>quelle que soit la forme du récipient. L’énergie d’une particule de vecteur d’onde <span class="m">\(\kv \)</span> est <span class="m">\(\hbar ^2k^2/2m\)</span>.
+</p><p><span class="partie">A</span> Dans l’état fondamental, les fermions occupent tous les états dont le nombre d’onde <span class="m">\(k\)</span> est inférieur à une valeur
+maximale <span class="m">\(k_F\)</span>, appelée <em>nombre d’onde de Fermi</em>. Exprimez <span class="m">\(k_F\)</span> et l’<em>énergie de Fermi </em><span class="m">\(E_F=\hbar ^2k_F^2/2m\)</span> en fonction de la densité
+<span class="m">\(n=N/\vol \)</span>.
+</p><p><span class="partie">B</span> Montrez que l’énergie totale du gaz est <span class="m">\(E=\frac 35NE_F\)</span>, et exprimez-la en fonction de <span class="m">\(N\)</span>, <span class="m">\(\vol \)</span> et <span class="m">\(m\)</span>.
+</p><p><span class="partie">C</span> Supposons que le rayon de la sphère augmente très lentement d’une quantité <span class="m">\(\dr R\)</span>, de sorte que le gaz demeure dans
+son état fondamental. En égalant le travail effectué par le gaz sur la paroi à la diminution de son énergie, montrez
+que la pression exercée par le gaz sur la paroi est </p><div class="equation">\begin{equation*} P = \frac 23\frac {E}{\vol } \end{equation*}</div>
+<p>Exprimez ensuite <span class="m">\(P\)</span> en fonction de <span class="m">\(N\)</span>, <span class="m">\(\vol \)</span> et <span class="m">\(m\)</span>. Cette pression, qui existe même à température nulle, est la
+<em>pression de dégénérescence</em>. Quelle est la valeur de l’exposant <span class="m">\(\gamma \)</span> tel que <span class="m">\(P\vol ^\gamma \)</span> est constant lors d’une telle
+transformation?
+</p><p><span class="partie">D</span> Retrouvez le résultat précédent par un argument cinétique : considérez une particule (traitée classiquement) de
+quantité de mouvement <span class="m">\(p\)</span> et de vitesse <span class="m">\(v\)</span> qui rebondit de manière élastique sur la paroi intérieure de la sphère, en
+frappant la paroi selon un angle <span class="m">\(\theta \)</span> par rapport à la normale. Calculez la force moyenne qu’elle exerce sur la paroi et
+montrez que celle-ci ne dépend pas de <span class="m">\(\theta \)</span>. Déduisez-en la pression exercée par l’ensemble des particules en fonction
+de <span class="m">\(E\)</span> et <span class="m">\(\vol \)</span>.
+</p><p><span class="partie">E</span> Les électrons de conduction du cuivre peuvent être considérés, en première approximation, comme un gaz de
+fermions libres de densité <span class="m">\(n=8{,}47\times 10^{28}\,\mathrm {m}^{-3}\)</span>. Calculez l’énergie de Fermi (en eV), la vitesse de Fermi <span class="m">\(v_F=\hbar k_F/m\)</span> et la pression de
+dégénérescence de ce gaz. L’hypothèse non relativiste est-elle justifiée? Comparez la pression obtenue à la
+pression atmosphérique.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Les états occupés forment, dans l’espace des vecteurs d’onde, une sphère de rayon <span class="m">\(k_F\)</span> (la <em>sphère de Fermi</em>), de
+volume <span class="m">\(\frac 43\pi k_F^3\)</span>. Chaque état de vecteur d’onde peut accueillir deux fermions de spins opposés, en vertu du principe de
+Pauli. Le nombre de particules est donc </p><div class="equation">\begin{equation*} N = 2\times \frac {\vol }{(2\pi )^3}\times \frac 43\pi k_F^3 = \frac {\vol k_F^3}{3\pi ^2} \end{equation*}</div>
+<p>d’où </p><div class="equation">\begin{equation*} k_F = \left (3\pi ^2 n\right )^{1/3} \Quad E_F = \frac {\hbar ^2k_F^2}{2m} = \frac {\hbar ^2}{2m}\left (3\pi ^2 n\right )^{2/3} \Quad n=\frac {N}{\vol } \end{equation*}</div>
+<p>L’énergie de Fermi ne dépend que de la densité, et non de <span class="m">\(N\)</span> ou de <span class="m">\(\vol \)</span> séparément.
+</p><p><span class="partie">B</span> L’énergie totale est la somme des énergies de tous les états occupés. Comme <span class="m">\(N\)</span> est grand, cette somme peut être
+remplacée par une intégrale sur la sphère de Fermi, en coordonnées sphériques (<span class="m">\(\dr ^3k = 4\pi k^2\dr k\)</span>) : </p><div class="equation">\begin{equation*} E = 2\frac {\vol }{(2\pi )^3}\int _0^{k_F} 4\pi k^2\,\dr k\;\frac {\hbar ^2k^2}{2m} = \frac {\vol }{\pi ^2}\frac {\hbar ^2}{2m}\frac {k_F^5}{5} \end{equation*}</div>
+<p>En utilisant <span class="m">\(\vol k_F^3 = 3\pi ^2N\)</span>, on trouve </p><div class="equation">\begin{equation*} E = \frac 35 N\frac {\hbar ^2k_F^2}{2m} = \frac 35 NE_F \end{equation*}</div>
+<p>L’énergie moyenne par particule est donc <span class="m">\(\frac 35E_F\)</span>. En fonction de <span class="m">\(N\)</span>, <span class="m">\(\vol \)</span> et <span class="m">\(m\)</span> : </p><div class="equation">\begin{equation*} E = \frac {3\hbar ^2}{10m}\left (3\pi ^2\right )^{2/3}\frac {N^{5/3}}{\vol ^{2/3}} \end{equation*}</div>
+<p><span class="partie">C</span> Lorsque le rayon augmente de <span class="m">\(\dr R\)</span>, chaque élément de surface <span class="m">\(\dr A\)</span> de la paroi se déplace de <span class="m">\(\dr R\)</span> vers l’extérieur et la force
+qu’exerce le gaz sur cet élément, <span class="m">\(P\,\dr A\)</span>, effectue un travail <span class="m">\(P\,\dr A\,\dr R\)</span>. Le travail total effectué par le gaz est donc
+</p><div class="equation">\begin{equation*} \dr W = P\,4\pi R^2\,\dr R = P\,\dr \vol \end{equation*}</div>
+<p>Comme le gaz demeure dans son état fondamental et qu’il n’échange pas de chaleur, ce travail est fait aux dépens
+de son énergie : <span class="m">\(\dr W = -\dr E\)</span>. Donc </p><div class="equation">\begin{equation*} P = -\del {E}{\vol } \end{equation*}</div>
+<p>Or, à <span class="m">\(N\)</span> fixe, <span class="m">\(E\propto \vol ^{-2/3}\)</span>, d’où <span class="m">\(\displaystyle \del {E}{\vol } = -\frac 23\frac {E}{\vol }\)</span> et </p><div class="equation">\begin{equation*} P = \frac 23\frac {E}{\vol } = \frac 25 nE_F = \frac {\hbar ^2}{5m}\left (3\pi ^2\right )^{2/3}\left (\frac {N}{\vol }\right )^{5/3} \end{equation*}</div>
+<p>La pression est positive : le gaz pousse sur la paroi. Elle croit comme <span class="m">\(n^{5/3}\)</span> et est inversement proportionnelle à la
+masse des fermions; c’est pourquoi la pression de dégénérescence des électrons est beaucoup plus
+importante que celle des noyaux, à densité égale. Cette pression ne provient pas de l’agitation thermique,
+mais du principe de Pauli : comprimer le gaz force les fermions à occuper des états de plus grande
+énergie.
+</p><p>Comme <span class="m">\(P\propto \vol ^{-5/3}\)</span> à <span class="m">\(N\)</span> fixe, on a <span class="m">\(P\vol ^{5/3}=\)</span> constante, soit <span class="m">\(\gamma =\frac 53\)</span>. C’est le même exposant que pour la détente adiabatique d’un gaz parfait
+monoatomique classique, ce qui n’est pas une coïncidence : dans les deux cas, la pression est reliée à l’énergie
+cinétique par <span class="m">\(P=\frac 23E/\vol \)</span> (voir la partie suivante).
+</p><p><span class="partie">D</span> Considérons une particule de quantité de mouvement <span class="m">\(p\)</span> qui frappe la paroi avec un angle <span class="m">\(\theta \)</span> par rapport à la
+normale (le rayon de la sphère). La collision étant élastique, seule la composante normale de la quantité de
+mouvement est inversée; la quantité de mouvement transférée à la paroi est donc <span class="m">\(2p\cos \theta \)</span>. Après la collision, la particule
+repart avec le même angle <span class="m">\(\theta \)</span> par rapport à la normale et parcourt une corde de la sphère. Par symétrie, elle frappera
+de nouveau la paroi avec le même angle <span class="m">\(\theta \)</span>, après avoir parcouru une corde de longueur <span class="m">\(2R\cos \theta \)</span> (corde vue depuis le centre
+sous un angle <span class="m">\(\pi -2\theta \)</span>). Le temps entre deux collisions est donc <span class="m">\(2R\cos \theta /v\)</span>, et la force moyenne exercée sur la paroi est
+</p><div class="equation">\begin{equation*} \bar F = \frac {2p\cos \theta }{2R\cos \theta /v} = \frac {pv}{R} \end{equation*}</div>
+<p>L’angle <span class="m">\(\theta \)</span> s’élimine : les collisions rasantes transfèrent peu de quantité de mouvement, mais sont plus fréquentes, et
+les deux effets se compensent exactement. Cette force est répartie (en moyenne) uniformément sur la surface <span class="m">\(4\pi R^2\)</span> de
+la sphère, puisque toutes les directions sont équivalentes. En sommant sur toutes les particules, on trouve la
+pression </p><div class="equation">\begin{equation*} P = \frac {1}{4\pi R^2}\sum _i\frac {p_iv_i}{R} = \frac {1}{3\vol }\sum _i p_iv_i \end{equation*}</div>
+<p>Pour une particule non relativiste, <span class="m">\(pv = mv^2 = 2\times \frac 12mv^2\)</span>, soit le double de son énergie cinétique. Donc <span class="m">\(\sum _i p_iv_i = 2E\)</span> et </p><div class="equation">\begin{equation*} P = \frac 23\frac {E}{\vol } \end{equation*}</div>
+<p>ce qui coïncide avec le résultat de la partie précédente. Notons que ce raisonnement n’utilise pas la
+statistique de Fermi-Dirac : la relation <span class="m">\(P=\frac 23E/\vol \)</span> est valable pour tout gaz parfait non relativiste, classique ou
+quantique. Ce qui est propre au gaz de fermions, c’est que <span class="m">\(E\)</span> ne s’annule pas à température nulle, mais vaut
+<span class="m">\(\frac 35NE_F\)</span>.
+                                                                                         
+                                                                                         
+</p><p>(Pour des particules ultrarelativistes, on aurait plutôt <span class="m">\(pv\approx pc = \)</span> énergie, d’où <span class="m">\(P=\frac 13E/\vol \)</span>, comme pour un gaz de photons.)
+</p><p><span class="partie">E</span> Le nombre d’onde de Fermi est </p><div class="equation">\begin{equation*} k_F = \left (3\pi ^2\times 8{,}47\times 10^{28}\,\mathrm {m}^{-3}\right )^{1/3} = 1{,}36\times 10^{10}\,\mathrm {m}^{-1} \end{equation*}</div>
+<p>d’où </p><div class="equation">\begin{equation*} E_F = \frac {\hbar ^2k_F^2}{2m} = \frac {(1{,}055\times 10^{-34}\,\mathrm {J\,s})^2(1{,}36\times 10^{10}\,\mathrm {m}^{-1})^2}{2\times 9{,}11\times 10^{-31}\,\mathrm {kg}} = 1{,}13\times 10^{-18}\,\mathrm {J} = 7{,}0\,\mathrm {eV} \end{equation*}</div>
+<p>La vitesse de Fermi est </p><div class="equation">\begin{equation*} v_F = \frac {\hbar k_F}{m} = 1{,}57\times 10^6\,\mathrm {m/s} \approx 0{,}005\,c \end{equation*}</div>
+<p>De manière équivalente, <span class="m">\(E_F = 7\,\mathrm {eV}\ll mc^2 = 511\,\mathrm {keV}\)</span> : l’approximation non relativiste est amplement justifiée. Enfin, la pression de
+dégénérescence est </p><div class="equation">\begin{equation*} P = \frac 25 nE_F = \frac 25\times 8{,}47\times 10^{28}\,\mathrm {m}^{-3}\times 1{,}13\times 10^{-18}\,\mathrm {J} = 3{,}8\times 10^{10}\,\mathrm {Pa} \end{equation*}</div>
+<p>soit environ <span class="m">\(3{,}8\times 10^5\)</span> fois la pression atmosphérique (<span class="m">\(1{,}013\times 10^5\,\mathrm {Pa}\)</span>). Cette énorme pression n’a pas pour effet de faire exploser le métal,
+car elle est compensée par l’attraction électrostatique entre les électrons et les ions positifs du réseau cristallin.
+C’est néanmoins elle qui s’oppose à la compression du métal et qui est en bonne partie responsable de sa
+rigidité.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139050r21"></a>
+<a id="x56-139051x21"></a>
+<p><span class="boite-num">Problème 9.21</span> Stabilité d’une naine blanche
+</p>
+</div>
+<p>Une naine blanche est le résidu d’une étoile de masse modeste qui a épuisé son combustible nucléaire. Elle est
+essentiellement constituée de noyaux de carbone et d’oxygène entièrement ionisés, et d’électrons. Comme aucune
+réaction nucléaire n’y produit plus d’énergie, ce n’est pas la pression thermique qui empêche l’étoile de
+s’effondrer sous l’effet de sa propre gravité, mais la pression de dégénérescence des électrons, étudiée au
+problème <a href="#x56-139049x20">9.20</a>.
+</p><p>On modélise la naine blanche comme une sphère homogène de masse <span class="m">\(M\)</span> et de rayon <span class="m">\(R\)</span>. On néglige la contribution des
+noyaux à l’énergie cinétique (et à la pression), de même que l’énergie électrostatique; les électrons
+sont traités comme un gaz de fermions libres à température nulle, uniformément réparti dans le
+volume <span class="m">\(\vol =\frac 43\pi R^3\)</span> de l’étoile. On admettra que l’énergie potentielle gravitationnelle d’une sphère homogène est
+</p><div class="equation">\begin{equation*} U = -\frac 35\frac {GM^2}{R} \end{equation*}</div>
+<p><span class="partie">A</span> Pour le carbone <span class="m">\(^{12}\)</span>C et l’oxygène <span class="m">\(^{16}\)</span>O, le nombre de protons est égal au nombre de neutrons. En négligeant la masse
+des électrons et la différence de masse entre proton et neutron, montrez que le nombre d’électrons de l’étoile est
+<span class="m">\(N = M/2m_p\)</span>.
+</p><p><span class="partie">B</span> En supposant les électrons non relativistes, utilisez les résultats du problème <a href="#x56-139049x20">9.20</a> pour montrer
+que l’énergie cinétique totale des électrons s’écrit <span class="m">\(K = A/R^2\)</span>, et exprimez la constante <span class="m">\(A\)</span> en fonction de <span class="m">\(N\)</span>, <span class="m">\(m_e\)</span> et
+<span class="m">\(\hbar \)</span>.
+</p><p><span class="partie">C</span> L’état d’équilibre de l’étoile est celui qui minimise son énergie totale <span class="m">\(E(R) = K + U\)</span>. Trouvez le rayon d’équilibre <span class="m">\(R_0\)</span> et
+montrez qu’il varie comme <span class="m">\(M^{-1/3}\)</span>. Montrez que cet équilibre est stable. Que vaut le rapport <span class="m">\(K/U\)</span> à l’équilibre?
+Montrez enfin que la condition d’équilibre <span class="m">\(\dr E/\dr R=0\)</span> revient à dire que le travail effectué par la pression de
+dégénérescence lors d’une petite expansion de l’étoile compense exactement la variation de l’énergie
+gravitationnelle.
+</p><p><span class="partie">D</span> Calculez <span class="m">\(R_0\)</span> pour une naine blanche d’une masse solaire (<span class="m">\(M_\odot = 1{,}99\times 10^{30}\,\)</span>kg) et comparez au rayon de la Terre (<span class="m">\(6371\,\)</span>km). Calculez la
+                                                                                         
+                                                                                         
+masse volumique moyenne de l’étoile, ainsi que l’énergie de Fermi des électrons. Comparez la quantité de
+mouvement de Fermi <span class="m">\(p_F = \hbar k_F\)</span> à <span class="m">\(m_ec\)</span>. L’hypothèse non relativiste est-elle justifiée?
+</p><p><span class="partie">E</span> Comme le rayon diminue lorsque la masse augmente, les électrons deviennent relativistes dans les naines
+blanches les plus massives. Considérons la limite ultrarelativiste, où l’énergie d’un électron de vecteur d’onde <span class="m">\(\kv \)</span> est <span class="m">\(\hbar ck\)</span>.
+Montrez que l’énergie cinétique totale des électrons est alors <span class="m">\(K = \frac 34N\hbar ck_F\)</span>, et qu’elle varie comme <span class="m">\(1/R\)</span>. Montrez que, dans cette
+limite, il n’existe pas de rayon d’équilibre stable. Qu’arrive-t-il à l’étoile selon que sa masse est inférieure ou
+supérieure à une valeur critique <span class="m">\(M_\mathrm {Ch}\)</span> (la <em>masse de Chandrasekhar</em>)? Calculez <span class="m">\(M_\mathrm {Ch}\)</span> dans le cadre de ce modèle et exprimez-la
+en masses solaires.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Un atome neutre de numéro atomique <span class="m">\(Z\)</span> et de nombre de masse <span class="m">\(A\)</span> fournit <span class="m">\(Z\)</span> électrons pour une masse
+d’environ <span class="m">\(Am_p\)</span>. Pour <span class="m">\(^{12}\)</span>C et <span class="m">\(^{16}\)</span>O, <span class="m">\(Z=A/2\)</span> : il y a donc un électron pour deux nucléons, et le nombre d’électrons est
+</p><div class="equation">\begin{equation*} N = \frac {Z}{A}\frac {M}{m_p} = \frac {M}{2m_p} \end{equation*}</div>
+<p>Pour <span class="m">\(M=M_\odot \)</span>, cela donne <span class="m">\(N = 5{,}9\times 10^{56}\)</span> électrons.
+</p><p><span class="partie">B</span> D’après le problème précédent, l’énergie cinétique totale d’un gaz de <span class="m">\(N\)</span> fermions de spin <span class="m">\(\hf \)</span> dans un volume <span class="m">\(\vol \)</span> est
+</p><div class="equation">\begin{equation*} K = \frac 35NE_F = \frac {3\hbar ^2}{10m_e}\left (3\pi ^2\right )^{2/3}\frac {N^{5/3}}{\vol ^{2/3}} \end{equation*}</div>
+<p>Avec <span class="m">\(\vol = \frac 43\pi R^3\)</span>, on a <span class="m">\(3\pi ^2/\vol = 9\pi /(4R^3)\)</span> et donc </p><div class="equation">\begin{equation*} K = \frac {A}{R^2} \Quad A = \frac {3\hbar ^2}{10m_e}\left (\frac {9\pi }{4}\right )^{2/3}N^{5/3} \end{equation*}</div>
+<p><span class="partie">C</span> L’énergie totale est </p><div class="equation">\begin{equation*} E(R) = \frac {A}{R^2} - \frac {B}{R} \Quad B = \frac 35GM^2 \end{equation*}</div>
+<p>Le terme cinétique, positif, domine à petit <span class="m">\(R\)</span> et empêche l’effondrement; le terme gravitationnel, négatif, domine à
+grand <span class="m">\(R\)</span> et empêche l’expansion. On cherche le minimum : </p><div class="equation">\begin{equation*} \del {E}{R} = -\frac {2A}{R^3} + \frac {B}{R^2} = 0 \implies R_0 = \frac {2A}{B} = \frac {\hbar ^2}{Gm_eM^2}\left (\frac {9\pi }{4}\right )^{2/3}N^{5/3} \end{equation*}</div>
+<p>En substituant <span class="m">\(N=M/2m_p\)</span> : </p><div class="equation">\begin{equation*} R_0 = \left (\frac {9\pi }{4}\right )^{2/3}\frac {\hbar ^2}{2^{5/3}\,G\,m_e\,m_p^{5/3}}\;M^{-1/3} \end{equation*}</div>
+<p>Le rayon <em>diminue </em>lorsque la masse augmente (<span class="m">\(MR_0^3\)</span> est constant) : une naine blanche plus massive est plus petite,
+contrairement à une planète ou à une étoile ordinaire. C’est que la gravité croit comme <span class="m">\(M^2\)</span>, alors que la pression de
+dégénérescence, à rayon fixe, ne croit que comme <span class="m">\(N^{5/3}\propto M^{5/3}\)</span>; il faut donc comprimer davantage les électrons pour soutenir
+une masse plus grande.
+</p><p><em>Stabilité. </em>La dérivée seconde au point d’équilibre est </p><div class="equation">\begin{equation*} \left .\frac {\dr ^2E}{\dr R^2}\right |_{R_0} = \frac {6A}{R_0^4} - \frac {2B}{R_0^3} = \frac {1}{R_0^3}\left (\frac {6A}{R_0}-2B\right ) = \frac {1}{R_0^3}(3B-2B) = \frac {B}{R_0^3} &gt; 0 \end{equation*}</div>
+<p>Il s’agit donc d’un minimum, et l’équilibre est stable : si l’étoile est légèrement comprimée, l’énergie cinétique des
+électrons (en <span class="m">\(R^{-2}\)</span>) augmente plus vite que l’énergie gravitationnelle (en <span class="m">\(R^{-1}\)</span>) ne diminue, et l’étoile reprend son rayon
+d’équilibre.
+</p><p><em>Rapport </em><span class="m">\(K/U\)</span><em>. </em>À l’équilibre, <span class="m">\(K = A/R_0^2 = B/(2R_0)\)</span> alors que <span class="m">\(U=-B/R_0\)</span>. Donc <span class="m">\(K/U = -\frac 12\)</span>, ou <span class="m">\(2K+U=0\)</span>, ce qui est l’expression du théorème du viriel pour un système lié par
+une force en <span class="m">\(1/r^2\)</span>.
+</p><p><em>Interprétation en fonction de la pression. </em>Lors d’une expansion <span class="m">\(\dr R\)</span>, le gaz d’électrons effectue un travail <span class="m">\(P\,\dr \vol = P\,4\pi R^2\dr R\)</span> et son énergie
+cinétique diminue d’autant : <span class="m">\(\dr K = -P\,\dr \vol \)</span> (c’est la relation <span class="m">\(P=-\dr K/\dr \vol \)</span> du problème précédent). La condition <span class="m">\(\dr E/\dr R = 0\)</span> s’écrit donc
+</p><div class="equation">\begin{equation*} P\,4\pi R^2 = \del {U}{R} = \frac 35\frac {GM^2}{R^2} \end{equation*}</div>
+<p>Le membre de gauche est le travail (par unité de <span class="m">\(\dr R\)</span>) fourni par la pression de dégénérescence, le membre de droite
+est le travail (par unité de <span class="m">\(\dr R\)</span>) qu’il faut fournir contre la gravité pour dilater l’étoile. À l’équilibre, les deux se
+compensent. On peut vérifier que ceci est cohérent avec <span class="m">\(P = \frac 23K/\vol \)</span> et <span class="m">\(K=-U/2\)</span> : <span class="m">\(P\,4\pi R^2 = \frac 23\frac {K}{\vol }\,4\pi R^2 = \frac {2K}{R} = -\frac {U}{R} = \frac 35\frac {GM^2}{R^2}\)</span>.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">D</span> Pour <span class="m">\(M=M_\odot \)</span>, on trouve numériquement </p><div class="equation">\begin{equation*} R_0 \approx 7{,}2\times 10^{6}\,\mathrm {m} = 7200\,\mathrm {km} \approx 1{,}1\,R_\oplus \end{equation*}</div>
+<p>Une étoile de la masse du Soleil est comprimée à la taille de la Terre! À titre de comparaison, Sirius B, la naine
+blanche la plus proche, a une masse d’environ <span class="m">\(1{,}0\,M_\odot \)</span> et un rayon de l’ordre de <span class="m">\(6000\,\)</span>km : le modèle donne le bon ordre de
+grandeur.
+</p><p>La masse volumique moyenne est </p><div class="equation">\begin{equation*} \rho = \frac {M}{\frac 43\pi R_0^3} \approx 1{,}3\times 10^{9}\,\mathrm {kg/m^3} \end{equation*}</div>
+<p>soit plus d’une tonne par centimètre cube. La densité d’électrons est <span class="m">\(n=N/\vol \approx 3{,}9\times 10^{35}\,\mathrm {m}^{-3}\)</span>, environ <span class="m">\(5\times 10^6\)</span> fois celle des électrons de
+conduction du cuivre. On en tire </p><div class="equation">\begin{equation*} k_F = (3\pi ^2n)^{1/3} \approx 2{,}25\times 10^{12}\,\mathrm {m}^{-1} \Quad E_F = \frac {\hbar ^2k_F^2}{2m_e} \approx 190\,\mathrm {keV} \end{equation*}</div>
+<p>et </p><div class="equation">\begin{equation*} \frac {p_F}{m_ec} = \frac {\hbar k_F}{m_ec} \approx 0{,}87 \end{equation*}</div>
+<p>La quantité de mouvement de Fermi est comparable à <span class="m">\(m_ec\)</span> : les électrons les plus énergétiques ont une vitesse de
+l’ordre de <span class="m">\(0{,}66\,c\)</span> et l’énergie de Fermi n’est pas petite devant <span class="m">\(m_ec^2=511\,\)</span>keV. L’hypothèse non relativiste n’est donc que
+marginalement justifiée pour une masse solaire, et elle l’est de moins en moins à mesure que <span class="m">\(M\)</span> augmente (car
+<span class="m">\(p_F\propto n^{1/3}\propto M^{1/3}/R_0 \propto M^{2/3}\)</span>).
+</p><p><em>Remarque. </em>La pression de dégénérescence des électrons est d’environ <span class="m">\(P=\frac 25nE_F \approx 5\times 10^{21}\,\)</span>Pa. La pression thermique des noyaux de
+carbone, à une température interne typique de <span class="m">\(10^7\,\)</span>K, serait <span class="m">\(n_\mathrm {C}k_BT\approx (n/6)k_BT\approx 10^{19}\,\)</span>Pa, plusieurs centaines de fois plus petite, ce qui justifie de
+la négliger.
+</p><p><span class="partie">E</span> Dans la limite ultrarelativiste, l’énergie totale des électrons est </p><div class="equation">\begin{equation*} K = 2\frac {\vol }{(2\pi )^3}\int _0^{k_F}4\pi k^2\,\dr k\;\hbar ck = \frac {\vol \hbar ck_F^4}{4\pi ^2} \end{equation*}</div>
+<p>En utilisant <span class="m">\(\vol k_F^3 = 3\pi ^2N\)</span> (relation qui ne dépend pas de la relation entre énergie et vecteur d’onde), on obtient
+</p><div class="equation">\begin{equation*} K = \frac 34N\hbar ck_F \Quad k_F = \left (\frac {9\pi N}{4}\right )^{1/3}\frac 1R \implies K = \frac {A'}{R} \Quad A' = \frac 34\hbar c\left (\frac {9\pi }{4}\right )^{1/3}N^{4/3} \end{equation*}</div>
+<p>L’énergie cinétique varie maintenant comme <span class="m">\(1/R\)</span>, tout comme l’énergie gravitationnelle, et l’énergie totale est
+</p><div class="equation">\begin{equation*} E(R) = \frac {A'-B}{R} \end{equation*}</div>
+<p>Cette fonction est monotone et n’a pas de minimum : il n’y a pas de rayon d’équilibre stable. </p>
+     <ul class="itemize1">
+     <li class="itemize">Si <span class="m">\(A'&gt;B\)</span>, <span class="m">\(E\)</span> diminue lorsque <span class="m">\(R\)</span> augmente : l’étoile tend à se dilater. Ce faisant, la densité diminue, les électrons
+     deviennent moins relativistes, et l’énergie cinétique reprend un comportement en <span class="m">\(R^{-2}\)</span>. L’étoile trouve
+     alors un équilibre stable comme à la partie c.
+     </li>
+     <li class="itemize">Si <span class="m">\(A'&lt;B\)</span>, <span class="m">\(E\)</span> diminue lorsque <span class="m">\(R\)</span> diminue, sans borne inférieure : la pression de dégénérescence ne peut plus
+     résister à la gravité et l’étoile s’effondre.</li></ul>
+<p>Comme <span class="m">\(A'\propto M^{4/3}\)</span> alors que <span class="m">\(B\propto M^2\)</span>, la gravité l’emporte au-dessus d’une masse critique, définie par <span class="m">\(A'=B\)</span> : </p><div class="equation">\begin{equation*} \frac 34\hbar c\left (\frac {9\pi }{4}\right )^{1/3}\left (\frac {M}{2m_p}\right )^{4/3} = \frac 35GM^2 \implies M_\mathrm {Ch} = \left (\frac 54\right )^{3/2}\left (\frac {9\pi }{4}\right )^{1/2}\left (\frac {\hbar c}{G}\right )^{3/2}\frac {1}{(2m_p)^2} \end{equation*}</div>
+<p>Numériquement, </p><div class="equation">\begin{equation*} M_\mathrm {Ch} \approx 3{,}4\times 10^{30}\,\mathrm {kg} \approx 1{,}7\,M_\odot \end{equation*}</div>
+<p>Le calcul exact, qui tient compte de la variation de la densité avec la distance au centre (une étoile n’est pas
+homogène), donne <span class="m">\(M_\mathrm {Ch}\approx 1{,}4\,M_\odot \)</span> (Chandrasekhar, 1931). Notre modèle simple donne donc le bon ordre de grandeur, et surtout
+la bonne dépendance en fonction des constantes fondamentales : <span class="m">\(M_\mathrm {Ch}\propto (\hbar c/G)^{3/2}/m_p^2\)</span>, une combinaison de mécanique quantique (<span class="m">\(\hbar \)</span>), de
+relativité (<span class="m">\(c\)</span>) et de gravitation (<span class="m">\(G\)</span>). Notons que <span class="m">\(M_\mathrm {Ch}\)</span> ne dépend pas de la masse de l’électron : dans la limite ultrarelativiste,
+l’énergie <span class="m">\(\hbar ck\)</span> ne dépend pas de <span class="m">\(m_e\)</span>.
+</p><p>Aucune naine blanche plus massive que <span class="m">\(M_\mathrm {Ch}\)</span> n’a été observée. Au-delà de cette masse, l’effondrement se poursuit
+jusqu’à ce que les électrons soient capturés par les protons (<span class="m">\(e^-+p\to n+\nu _e\)</span>), et l’étoile devient une étoile à neutrons, soutenue
+                                                                                         
+                                                                                         
+cette fois par la pression de dégénérescence des neutrons (ou, si elle est encore plus massive, un trou
+noir).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x56-139052r22"></a>
+<a id="x56-139053x22"></a>
+<p><span class="boite-num">Problème 9.22</span> Densité d’énergie du vide
+</p>
+</div>
+<p><span class="partie">A</span> Calculez de manière approximative la densité d’énergie associée à la mer de Dirac des électrons. Supposez pour
+cela que les vecteurs d’ondes admettent un module maximum égal à l’inverse de la longueur de Planck. Exprimez
+votre résultat en <span class="m">\({\mathrm{kWh/m^3}}\)</span>. Indice : vous devez utiliser la relation (<a href="quanta-D.html#eq-eq-k_décompte">6.33</a>); de plus, la masse de l’électron est vraiment
+négligeable en comparaison de la masse de Planck.
+</p><p><span class="partie">B</span> Refaites l’exercice, cette fois pour calculer la charge électrique par unité de volume associée à la mer de Dirac
+des électrons.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Chaque état occupé dans la mer de Dirac contribue une énergie <span class="m">\(-\sqrt {\pv ^2c^2+m^2c^4}\)</span>. Comme il y a deux polarisations de spin par
+valeur de <span class="m">\(\pv \)</span>, on doit calculer </p><div class="equation">\begin{equation*} E_0 = -2\sum _\pv \sqrt {\pv ^2c^2+m^2c^4} = -2\sum _\kv \sqrt {\hbar ^2\kv ^2c^2+m^2c^4} = -2\vol \int \frac {\dr ^3 k}{(2\pi )^3} \sqrt {\hbar ^2\kv ^2c^2+m^2c^4} \end{equation*}</div>
+<p>On passe en coordonnées sphériques dans l’espace des vecteurs d’onde et on intègre de <span class="m">\(k=0\)</span> à <span class="m">\(k_P = 1/\ell _P\)</span>, où <span class="m">\(\ell _P = \sqrt {\Frac {\hbar G}{c^3}} = {1{,}616\times 10^{-35}\,\mathrm{m}}\)</span> :
+</p><div class="equation">\begin{equation*} \frac {E_0}\vol = -2\frac {4\pi }{(2\pi )^3} \int _0^{k_P} \dr k\; k^2\sqrt {\hbar ^2 k^2c^2+m^2c^4} \end{equation*}</div>
+<p>Les deux seules échelles de grandeur dans cette expression sont la masse <span class="m">\(m\)</span> de l’électron et la masse de Planck <span class="m">\(m_P\)</span>. On
+peut négliger la masse de l’électron ici, car ce sont les états ultra-relativistes qui vont dominer l’intégrale :
+</p><div class="equation">\begin{align*} \frac {E_0}\vol &amp;= -2\frac {4\pi }{(2\pi )^3} \int _0^{k_P}\dr k\; k^2 \hbar kc \\ &amp;= -\frac {\hbar c}{\pi ^2} \int _0^{k_P} \dr k\; k^3 \\ &amp;= -\frac {\hbar c}{4\pi ^2} k_P^4 \\ &amp;= -\frac {\hbar c}{4\pi ^2} \pfrac {c^3}{\hbar G}^2 = -\frac {c^7}{4\pi ^2 \hbar G^2} = {-1{,}17\times 10^{112}\,\mathrm{J/m^3}} = {-3{,}3\times 10^{105}\,\mathrm{kWh/m^3}} \end{align*}</div>
+<p><span class="partie">B</span> Le calcul est très semblable, sauf qu’on ne fait que compter les états d’énergie négative : </p><div class="equation">\begin{equation*} Q_0 = -2e\sum _\pv 1 = -2e\sum _\kv 1 = -2e\vol \int \frac {\dr ^3 k}{(2\pi )^3} \end{equation*}</div>
+<p>On passe en coordonnées sphériques : </p><div class="equation">\begin{equation*} \frac {Q_0}\vol = -2e\frac {4\pi }{(2\pi )^3} \int _0^{k_P} \dr k\; k^2 = -\frac {e}{3\pi ^2} k_P^3 = -\frac {e}{3\pi ^2} \frac 1{\ell _P^3} \end{equation*}</div>
+<p>En multiples de la charge élémentaire, cela représente environ <span class="m">\({8{,}0\times 10^{102}\,\mathrm{m^{-3}}}\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse44.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantique-E.html">← L’équation de Dirac</a><a class="apres" href="noyaux.html">10. Le noyau atomique →</a></nav>
+</main>
+</div>
+</body>
+</html>

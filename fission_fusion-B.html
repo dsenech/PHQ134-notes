@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.B Les réacteurs nucléaires – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a><ol><li><a href="fission_fusion-A.html"><b>A</b> Fission induite</a><ol><li><a href="fission_fusion-A.html#fission-spontanee"><b>1</b> Fission spontanée</a></li><li><a href="fission_fusion-A.html#fission-induite1"><b>2</b> Fission induite</a></li><li><a href="fission_fusion-A.html#reaction-en-chaine"><b>3</b> Réaction en chaine</a></li></ol></li><li><a aria-current="page" href="fission_fusion-B.html"><b>B</b> Les réacteurs nucléaires</a><ol><li><a href="fission_fusion-B.html#stabilite-du-reacteur"><b>1</b> Stabilité du réacteur</a></li><li><a href="fission_fusion-B.html#reacteurs-naturels"><b>2</b> Réacteurs naturels</a></li></ol></li><li><a href="fission_fusion-C.html"><b>C</b> Les surgénérateurs</a><ol><li><a href="fission_fusion-C.html#les-surgenerateurs-au-thorium"><b>1</b> Les surgénérateurs au thorium</a></li></ol></li><li><a href="fission_fusion-D.html"><b>D</b> La nucléosynthèse</a><ol><li><a href="fission_fusion-D.html#nucleosynthese-primordiale"><b>1</b> Nucléosynthèse primordiale</a></li><li><a href="fission_fusion-D.html#le-cycle-du-proton"><b>2</b> Le cycle du proton</a></li><li><a href="fission_fusion-D.html#les-reactions-catalytiques"><b>3</b> Les réactions catalytiques</a></li><li><a href="fission_fusion-D.html#combustion-de-lhelium"><b>4</b> Combustion de l’hélium</a></li><li><a href="fission_fusion-D.html#combustion-du-carbone-et-de-loxygene"><b>5</b> Combustion du carbone et de l’oxygène</a></li><li><a href="fission_fusion-D.html#combustion-du-silicium-et-audela"><b>6</b> Combustion du silicium et au-delà</a></li></ol></li><li><a href="fission_fusion-E.html"><b>E</b> La fusion nucléaire sur Terre</a></li><li><a href="fission_fusion-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="fission_fusion-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="fission_fusion.html">12. Fission et fusion</a></p>
+
+<h2 id="les-reacteurs-nucleaires"><span class="num">B</span>   <a id="x72-187000B"></a>Les réacteurs nucléaires</h2>
+<p>Un réacteur nucléaire est un dispositif de conversion d’énergie nucléaire en chaleur, basé sur une réaction en
+chaine contrôlée. Il s’agit en fait d’une machine thermique, qui alimente une turbine à gaz, sauf pour le fait que la
+source de chaleur est une réaction de fission contrôlée plutôt qu’une réaction de combustion ordinaire. La fission
+d’un noyau de \(\ce {^{235}_{92}U}\) peut produire environ <span class="m">\({200\,\mathrm{MeV}}\)</span> d’énergie cinétique pour les produits, soit
+environ <span class="m">\(10^7\)</span> fois ce que produit, par molécule, une réaction chimique typique. Plus précisément, un gramme de
+matière fissile produit <span class="m">\(\rm 7\ala {10}\,J\)</span>, alors qu’un gramme de charbon produit, par combustion, <span class="m">\(\rm 3,3\ala {4}\,J\)</span>. On distingue les éléments
+suivants d’un réacteur :
+     </p><ol><li>Le combustible : il contient un matériau fissile, mais en faible pourcentage. Par exemple : l’uranium
+     naturel (0,7% de \(\ce {^{235}_{92}U}\)), l’uranium enrichi (jusqu’à 3%) ou même un mélange
+     contenant du plutonium et du \(\ce {^{233}_{92}U}\) issu du thorium (voir plus bas).
+     </li><li>Le modérateur : du graphite, de l’eau lourde, ou même de l’eau ordinaire.
+     </li><li>Le caloporteur : le fluide qui circule au sein du réacteur pour en évacuer la chaleur. Dans la plupart
+     des cas, ce fluide circule dans un circuit primaire, et un échange thermique a lieu avec un autre
+     fluide (de l’eau, typiquement) qui circule dans un circuit secondaire et qui est transformé en vapeur
+     au contact de l’échangeur de chaleur. C’est cette vapeur qui alimente la turbine à gaz qui fournit
+     le travail mécanique et génère la puissance électrique. Certains types de réacteurs ne comportent
+     qu’un circuit : c’est le caloporteur qui alimente directement la turbine dans ce cas. Le gaz est alors
+     recyclé : condensé et re-circulé dans le réacteur.
+     </li><li>Le contrôleur : le matériau qui sert à contrôler la criticité de la réaction en chaine. Typiquement des
+     barres de cadmium ou de bore qu’on peut mécaniquement introduire dans le réacteur afin d’absorber
+     des neutrons.
+     </li><li>Le réflecteur : les parois du réacteur doivent le plus possible réfléchir des neutrons vers l’intérieur
+     du réacteur, au lieu de les absorber, ou les laisser fuir. Les matériaux les plus utilisés sont le graphite
+     et le béryllium.</li></ol>
+<p>De plus, comme un réacteur est une machine thermique, son fonctionnement requiert un réservoir chaud (le
+réacteur lui-même) et un réservoir froid, fourni par un circuit de refroidissement alimenté typiquement par un
+cours d’eau situé à proximité.
+</p><p>Il existe plusieurs technologies nucléaires ou <em>filières</em>, qui diffèrent notamment par le type de combustible utilisé, le
+                                                                                         
+                                                                                         
+modérateur et le caloporteur. Le tableau <a href="#tab-12.1">12.1</a> résume les caractéristiques principales de chacune des filières. Elles
+ont chacune leurs avantages et inconvénients, à la fois techniques et économiques. Les réacteurs fonctionnant à
+l’uranium naturel ont l’avantage de diminuer les couts en combustible, mais aussi de contourner les difficiles
+technologies d’enrichissement de l’uranium (avantage notable pour les pays qui n’ont pas accès à
+ces technologies). Par contre, la filière CANDU, la seule encore en fonction qui utilise l’uranium
+naturel, requiert de l’eau lourde comme modérateur et caloporteur, et la séparation isotopique de
+l’hydrogène, même si elle est moins couteuse que celle de l’uranium, est tout de même dispendieuse.
+L’utilisation de l’eau lourde (plutôt que l’eau ordinaire) comme caloporteur dans le CANDU est nécessaire,
+car la plus faible concentration en matière fissile demande un caloporteur qui absorbe très peu les
+neutrons.
+</p><p>La filière la plus répandue dans le monde est celle du réacteur à eau sous pression (REP) qui forme le
+gros de la puissance nucléaire française et une bonne partie de la puissance américaine. La France
+est le pays où la fraction de la puissance électrique d’origine nucléaire est la plus élevée (environ
+70%).
+</p>
+<figure class="dessous" id="fig-12.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Centrale_nucleaire_REP.png" alt="Figure 12.5 – Schéma de fonctionnement global d’une centrale nucléaire de type REP. [source: wikimedia.]" loading="lazy" style="width:32.7em;aspect-ratio:1865/1331"><a id="x72-187006r5"></a>
+
+<figcaption><span class="fig-num"> Figure 12.5 – </span><span class="content">Schéma de fonctionnement global d’une centrale nucléaire de type REP.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Centrale_nucléaire_REP.png">wikimedia</a>.]</span>                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-12.1"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 12.1 – </span><span class="content">Liste abrégée des principales filières nucléaires.                                                </span></figcaption>
+<div class="center">
+
+<div class="tabular"> <table><tr><td> <strong>Filière       </strong></td><td> <strong>combustible                                                                                   </strong></td><td> <strong>modérateur   </strong></td><td> <strong>caloporteur          </strong></td><td> <p><strong>remarque</strong>                                                </p></td>
+</tr><tr><td>
+ UNGG         </td><td> U naturel                                                                                          </td><td> graphite           </td><td> gaz                          </td><td> <p>Royaume-Uni,    France.    Abandonné
+   depuis 1969.                                              </p></td>
+</tr><tr><td>
+ eau lourde   </td><td> U naturel                                                                                          </td><td> <span class="m">\(\rm D_2O\)</span>            </td><td> <span class="m">\(\rm D_2O\)</span>sous pression        </td><td> <p>CANDU        (CANada        Deutérium
+   Uranium)                                                  </p></td>
+</tr><tr><td>
+ REP             </td><td> U enrichi 3%                                                                                     </td><td> eau                  </td><td> eau sous pression   </td><td> <p>France,   USA.   50%   de   la   puissance
+   mondiale installée.                                   </p></td>
+</tr><tr><td> BWR           </td><td> U enrichi                                                                                          </td><td> eau                  </td><td> eau &amp; vapeur         </td><td> <p>USA, Suède, Allemagne, Japon                </p></td>
+</tr><tr><td> HTR            </td><td> U enrichi + thorium                                                                        </td><td> graphite           </td><td> hélium (1 circuit)   </td><td> <p>expérimental (USA, Allemagne)              </p></td>
+</tr><tr><td> RBMK         </td><td> U enrichi 1,8%                                                                                  </td><td> graphite           </td><td> eau (1 circuit)         </td><td> <p>45% de l’ex URSS, dont Tchernobyl         </p></td>
+</tr><tr><td> AHWR        </td><td> \(\ce {ThO2}\), \(\ce {PuO2}\), \(\ce {^{233}UO2}\) </td><td> <span class="m">\(\rm D_2O\)</span>+ carbone       </td><td> eau sous pression   </td><td> <p>Inde (expérimental)                                  </p></td>
+</tr></table>                                                                                                             </div></div>
+</figure>
+</div>
+<p>La première centrale nucléaire reliée au réseau électrique fut inaugurée en 1954 à Obninsk en Union
+soviétique; elle ne produisait que <span class="m">\({5\,\mathrm{MW}}\)</span>. Elle fut suivie de Calder Hall (<span class="m">\({50\,\mathrm{MW}}\)</span>, Sellafield, Royaume-Uni, 1956)
+et de Shippingport (<span class="m">\({60\,\mathrm{MW}}\)</span>, Pennsylvanie, 1957). Le premier réacteur CANDU fut en opération de 1962 à
+1987.
+</p><p>Un réacteur CANDU développe typiquement une puissance de <span class="m">\({800\,\mathrm{MW}}\)</span>; les nouveaux CANDU ACR-1000 seront plutôt de
+<span class="m">\({1300\,\mathrm{MW}}\)</span>. Les réacteurs REP plus récents (ex. Flamanville, en France, ou Taishan, en Chine) développent autour de
+<span class="m">\({1700\,\mathrm{MW}}\)</span>.<span class="footnote-mark"><a href="#fn1x17" id="fn1x17-bk"><sup class="textsuperscript">1</sup></a></span><a id="x72-187008f1"></a>.
+</p><p>Outre la production d’électricité, les réacteurs nucléaires sont aussi utilisés pour la propulsion de sous-marins et
+de navires. Le premier sous-marin à propulsion nucléaire fut le USS Nautilus (1954); de tels sous-marins sont
+opérés par les États-Unis, la Russie, la France, le Royaume-Uni, la Chine et l’Inde. Plusieurs accidents graves
+impliquant des sous-marins nucléaires russes et américains ont été rapportés. Le premier navire de surface à
+propulsion nucléaire fut le brise-glace soviétique <em>Lénine </em>en 1957. Les États-Unis et la France opèrent également
+des porte-avions nucléaires.
+
+</p>
+<details class="sous-section" open><summary><h4 id="stabilite-du-reacteur"><span class="num">1</span>   <a id="x72-1880001"></a>Stabilité du réacteur</h4></summary>
+<p>Un réacteur nucléaire doit être conçu de sorte que le facteur de multiplication <span class="m">\(k\)</span> soit contrôlable et stable. Les
+barres de contrôle en cadmium ou en bore sont essentielles, mais insuffisantes : l’insertion mécanique requiert un
+temps de l’ordre de la seconde, alors que l’échelle de temps caractéristique de la réaction en chaine est de
+l’ordre de la milliseconde. Une réaction surcritique par 1% seulement (<span class="m">\(k=1,01\)</span>) pourrait doubler d’intensité
+en <span class="m">\({30\,\mathrm{ms}}\)</span> et la situation serait catastrophique.<span class="marge">Émission retardée de neutrons</span>La situation est sauvée par
+l’émission retardée de neutrons : parmi les produits de la fission, plusieurs sont des émetteurs bêta
+avec des vies moyennes de plusieurs secondes, et les produits secondaires de ces émetteurs peuvent
+émettre des neutrons. Ces neutrons contribuent au bilan général des neutrons, mais ont un effet
+                                                                                         
+                                                                                         
+temporisateur en raison du temps caractéristique plus long qui gouverne leur émission. Ces neutrons
+retardés représentent 0,7% des neutrons dans un réacteur à l’uranium, mais permettent de garder le
+réacteur sous contrôle si <span class="m">\(k\)</span> n’excède pas l’unité de plus d’un millième, environ. D’autre part, il faut
+concevoir le réacteur de manière à ce que le gradient de <span class="m">\(k\)</span> en température soit négatif (<span class="m">\(\dr k/\dr T &lt; 0\)</span>), de sorte
+qu’un emballement du réacteur provoque une diminution de <span class="m">\(k\)</span>. La filière RBMK, dont le réacteur de
+Tchernobyl, avait au contraire un <span class="m">\(\dr k/\dr T\)</span> positif; mais la situation a semble-t-il été corrigée après l’accident de
+1986.
+</p>
+<figure class="cote" id="fig-12.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Oklo.svg" alt="Figure 12.6 – Représentation schématique de la géologie du site d’Oklo (Gabon). (1) zones de réacteurs naturels; (2) Grès; (3) couche de minerai d’uranium; (4) granit. [source: wikimedia.]" loading="lazy" style="width:16.4em;aspect-ratio:1512/841"><a id="x72-188001r6"></a>
+
+<figcaption><span class="fig-num"> Figure 12.6 – </span><span class="content">Représentation schématique de la géologie du site d’Oklo (Gabon). (1) zones de réacteurs naturels; (2) Grès; (3) couche
+ de minerai d’uranium; (4) granit.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg">wikimedia</a>.]</span>                                                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="reacteurs-naturels"><span class="num">2</span>   <a id="x72-1890002"></a>Réacteurs naturels</h4></summary>
+<p>En 1972, une analyse de la composition isotopique de l’uranium provenant de la mine d’Oklo au Gabon a révélé
+une concentration isotopique de \(\ce {^{235}_{}U}\) de seulement 0,60% au lieu du 0,72% habituel. Cette
+découverte a déclenché une étude qui a conclu à l’existence de réacteurs nucléaires naturels, qui auraient été en
+opération il y a 1,7 milliard d’années, à une époque où la concentration de \(\ce {^{235}_{}U}\) dans
+l’uranium naturel était de 3,1%. Comme la période de \(\ce {^{235}_{}U}\) est plus courte que celle de \(\ce
+{^{238}_{}U}\), le rapport de concentration <span class="m">\(\iso {235}{}U/\iso {238}{}U\)</span> diminue au cours du temps, donc était plus élevé à une époque
+reculée. Or une concentration de 3,1% est suffisante pour qu’un réacteur <em>naturel </em>soit opérationnel avec un
+modérateur à l’eau ordinaire. L’eau souterraine pénétrant dans les fissures des formations uranifères servait de
+modérateur. Les filons de minerai d’uranium naturel servaient de combustible. La température augmentant
+avec l’activité du réacteur (quelques centaines de degrés <span class="m">\(^\circ \rm C\)</span>), le modérateur pouvait être partiellement
+évaporé, ce qui entrainait une baisse de la réactivité, qui était suivie d’un retour de l’eau souterraine,
+suivi d’une augmentation de l’activité, et ainsi de suite : le réacteur était donc en fonctionnement
+cyclique.
+</p><p>La résultante de ce cycle fut une consommation partielle du \(\ce {^{235}_{}U}\) dans le gisement, d’où sa
+concentration réduite à 0,60% de celle de l’uranium naturel. On estime que, dans ce gisement, environ 5 tonnes de
+\(\ce {^{235}_{}U}\) furent consommées de la sorte, correspondant à un défaut de masse de
+\(4\mathord {,}6\) \(\mathrm {kg}\).
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x72-187009xB"></a><span class="note-num"><a href="#fn1x17-bk" id="fn1x17">1.</a></span>Par comparaison, la centrale hydro-électrique Robert-Bourassa (ex LG2) au Québec a une puissance de <span class="m">\({5616\,\mathrm{MW}}\)</span></p></aside> 
+                </div> 
+<a id="tailtse57.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="fission_fusion-A.html">← Fission induite</a><a class="apres" href="fission_fusion-C.html">Les surgénérateurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

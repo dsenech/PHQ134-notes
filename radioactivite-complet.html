@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11. La radioactivité – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a><ol><li><a href="#processus-de-desintegration"><b>A</b> Processus de désintégration</a><ol><li><a href="#loi-exponentielle-de-desintegration"><b>1</b> Loi exponentielle de désintégration</a></li><li><a href="#equilibre-seculaire"><b>2</b> Équilibre séculaire</a></li></ol></li><li><a href="#emission-gamma"><b>B</b> Émission gamma</a></li><li><a href="#emission-beta"><b>C</b> Émission bêta</a><ol><li><a href="#le-neutrino"><b>1</b> Le neutrino</a></li><li><a href="#processus-croises"><b>2</b> Processus croisés</a></li><li><a href="#bilan-energetique-de-lemission-beta"><b>3</b> Bilan énergétique de l’émission bêta</a></li><li><a href="#stabilite-des-nucleides-par-emission-beta"><b>4</b> Stabilité des nucléides par émission bêta</a></li></ol></li><li><a href="#emission-alpha"><b>D</b> Émission alpha</a><ol><li><a href="#sequences-demission-alpha-et-beta"><b>1</b> Séquences d’émission alpha et bêta</a></li><li><a href="#mecanisme-de-lemission-alpha"><b>2</b> Mécanisme de l’émission alpha</a></li></ol></li><li><a href="#sources-radioactives-communes"><b>E</b> Sources radioactives communes</a><ol><li><a href="#cobalt-60"><b>1</b> Cobalt 60</a></li><li><a href="#cesium-137"><b>2</b> Césium 137</a></li><li><a href="#iode-131"><b>3</b> Iode 131</a></li><li><a href="#polonium-210"><b>4</b> Polonium 210</a></li><li><a href="#carbone-14"><b>5</b> Carbone 14</a></li></ol></li><li><a href="#elements-de-radioprotection"><b>F</b> Éléments de radioprotection</a></li><li><a href="#problemes9"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="radioactivite.html">Une page par section</a></p></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="la-radioactivite1"></a><a id="x62-15900011"></a><span class="num">11</span> La radioactivité</h1>
+
+
+
+<p>On sait depuis le tout début du XXe siècle que les substances radioactives émettent trois types de
+particules (ou rayons, comme on les appelait à l’époque) : alpha, bêta et gamma. Les rayons alpha sont
+des noyaux d’hélium (\(\ce {^{4}_{2}He}\)), les rayons bêta sont des électrons et les rayons
+gamma sont des photons de haute énergie. Ces trois types de rayonnement sont associés à trois
+types de désintégrations très différents, impliquant trois interactions fondamentales distinctes, et
+seront rapidement décrits dans ce chapitre. Nous allons toutefois débuter par une discussion de la
+loi exponentielle de désintégration, en particulier en rapport avec les chaines de désintégrations
+successives.
+
+</p>
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch11.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="processus-de-desintegration"><span class="num">A</span>   <a id="x63-160000A"></a>Processus de désintégration</h2></summary>
+
+
+<p>Lors d’un processus de désintégration, un noyau (ou une particule) instable se fragmente en produits bien
+déterminés, comportant souvent deux, parfois trois particules. Ce processus est, du point de vue de la mécanique
+quantique, une transition d’un état initial instable (ou métastable) vers un état final de même énergie, ce dernier
+comportant plus d’une particule, chacune d’entre elles ayant évidemment une énergie inférieure à celle de l’état
+initial. Par exemple, le processus par lequel un atome d’hydrogène dans son premier état excité retombe vers son
+état fondamental en émettant un photon peut être vu comme un processus de désintégration. Dans ce cas, une
+particule nouvelle – un photon – est créée lors du processus; cette particule n’existait pas au préalable.
+Par contre, l’énergie totale est conservée, car l’énergie du photon compense exactement la perte
+d’énergie de l’atome. La désintégration peut aussi être une dissociation de fragments préexistants
+qui, d’une certaine manière, étaient liés dans un minimum local d’un potentiel attractif. Les deux
+fragments, par effet tunnel, peuvent traverser la barrière de potentiel qui les confine avec une certaine
+probabilité par unité de temps. La désintégration alpha appartient à cette dernière catégorie, alors
+que les désintégrations bêta et gamma impliquent la création de particules qui n’existaient pas au
+préalable.
+
+</p>
+<details class="sous-section" open><summary><h4 id="loi-exponentielle-de-desintegration"><span class="num">1</span>   <a id="x63-1610001"></a>Loi exponentielle de désintégration</h4></summary>
+<p>Dans les deux cas, le processus se produit avec une certaine probabilité par unité de temps, appelée <em>taux de
+désintégration </em>ou <em>taux de transition </em>et souvent noté <span class="m">\(\Gamma \)</span>. Une probabilité constante de transition par unité de temps
+mène directement à une loi exponentielle de désintégration : Si <span class="m">\(N(t)\)</span> représente la population de particules se
+désintégrant à un instant <span class="m">\(t\)</span>, alors le nombre de désintégrations ayant lieu entre les temps <span class="m">\(t\)</span> et <span class="m">\(t+\dr t\)</span> est <span class="m">\(N(t)\Gamma \dr t\)</span>. Donc on trouve
+l’équation différentielle suivante : </p><div class="equation"><a id="x63-161001r1"></a>\begin{equation} N(t+\dr t) = N(t) - \Gamma N \dr t \implies \del N t = -\Gamma N \tag{11.1}\end{equation}</div>
+<p>dont la solution est la loi exponentielle </p><div class="equation" id="eq-eq-loi_expo"><a id="x63-161002r2"></a>\begin{equation} N(t) = N(0) \er ^{-\Gamma t}  \tag{11.2}\end{equation}</div>
+<p>où <span class="m">\(N(0)\)</span> est le nombre de particules au temps <span class="m">\(t=0\)</span>.
+</p><p>Quelques définitions :
+     </p><dl class="description"><dt class="description"><a id="x63-161003x1"></a>
+<strong>vie moyenne</strong> </dt><dd class="description">
+                                                                                         
+                                                                                         
+     <p><span class="m">\(\tau =1/\Gamma \)</span>. Durée moyenne de la vie d’une particule.
+     </p></dd><dt class="description"><a id="x63-161004x1"></a>
+<strong>Demi-vie </strong>ou <strong>période</strong> </dt><dd class="description">
+     <p><span class="m">\(t_{1/2} = \tau \ln 2\)</span>, temps au bout duquel la moitié de la population initiale s’est désintégrée.</p></dd></dl>
+<p>Remarques :
+     </p><ol><li>La loi exponentielle est statistique. Il s’agit de probabilités. Lorsque la population de particules n’est
+     pas très grande, les fluctuations peuvent être importantes. Si on s’attend en moyenne à un
+     nombre <span class="m">\(\la \)</span> de désintégrations dans une certaine période de temps, la probabilité d’observer <span class="m">\(k\)</span>
+     désintégrations dans cette période est donnée par une loi de probabilité appelée <em>loi de Poisson </em>:
+     <div class="equation" id="eq-eq-Poisson"><a id="x63-161006r3"></a>\begin{equation} P_k = \frac {\la ^k}{k!}\er ^{-\la }~~. \tag{11.3}\end{equation}</div>
+
+     <p>À l’aide du développement en série de Taylor de la fonction exponentielle, on vérifie immédiatement que
+     cette distribution est normalisée : <span class="m">\(\sum _{k=0}^\infty P_k = 1\)</span>. De plus on montre que sa moyenne est effectivement <span class="m">\(\la \)</span> et que sa variance
+     est aussi <span class="m">\(\la \)</span>, de sorte que son écart-type est <span class="m">\(\sqrt \la \)</span>. Plus <span class="m">\(\la \)</span> est grand, plus l’écart-type est petit par rapport à
+     la moyenne. Cette distribution, introduite par Simon-Denis <span class="nom">Poisson </span>en 1837, décrit tous les
+     phénomènes constitués d’évènements indépendants se produisant à des moments aléatoires. Elle
+     s’applique aussi bien à la physique subatomique qu’à la criminologie (la motivation initiale de
+     Poisson).
+     </p></li><li>L’<em>activité </em><span class="m">\(I\)</span> (ou intensité) d’une source radioactive est définie simplement comme le nombre de
+     désintégrations par unité de temps. Dans le cas d’un échantillon ne contenant qu’une espèce de particule
+     instable, <span class="m">\(I=\Gamma N=-\dr N/\dr t\)</span>. L’activité se mesure fondamentalement en secondes inverses : un <em>Becquerel </em>(Bq) est l’activité
+     d’une source qui produit une désintégration par seconde. Un <em>Curie </em>(Ci) est l’activité d’un gramme de radium
+     pur, soit <span class="m">\(3,7\ala {10}\,\)</span>Bq.
+     </li><li>La loi exponentielle suppose qu’aucun processus de régénération n’existe. En général, un noyau instable est
+     lui-même le fruit de la désintégration d’un autre noyau. Les équations de population d’espèces sont dans ce
+     cas plus complexes, mais impliquent toujours des fonctions exponentielles. Par exemple, si un noyau 1 se
+     désintègre en un noyau 2 avec un taux <span class="m">\(\Gamma _1\)</span>, et que le noyau 2 se désintègre en autre chose avec un taux <span class="m">\(\Gamma _2\)</span>, les
+     populations <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> des deux espèces seraient régies par les équations différentielles suivantes :
+     <div class="equation"><a id="x63-161009r4"></a>\begin{equation}\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 -\del {N_1}t = -\Gamma _2 N_2 +\Gamma _1 N_1 \end{aligned}\tag{11.4}\end{equation}</div>
+
+     <p>et des modèles plus complexes sont possibles.
+     </p></li><li>La loi exponentielle est étroitement liée à l’existence du continuum d’états finaux possibles. Les fragments
+     émis lors du processus peuvent l’être dans un continuum de directions différentes. Il y a donc pratiquement
+     une infinité d’états finaux possibles, chacun étant caractérisé par une densité de probabilité de se
+     manifester effectivement lors d’une désintégration donnée. S’il n’y avait qu’un seul état final de même
+     énergie que l’état initial, il n’y aurait pas décroissance exponentielle de l’état initial, mais plutôt une
+     oscillation entre les deux états. Au contraire, le processus de désintégration est irréversible : la
+     probabilité que les fragments se reforment pour redonner l’état initial est à toutes fins pratiques
+     nulle.
+     </li><li>Une particule ou noyau instable peut avoir plusieurs modes de désintégration, c’est-à-dire plusieurs types
+                                                                                         
+                                                                                         
+     de produits. Dans ce cas, chaque mode est caractérisé par son propre taux de désintégration. Par exemple, si
+     deux modes sont possibles, deux taux (<span class="m">\(\Gamma _1\)</span> et <span class="m">\(\Gamma _2\)</span>) existent et le taux total de désintégration en est la somme : <span class="m">\(\Gamma =\Gamma _1+\Gamma _2\)</span>.
+     Dans un intervalle de temps donné, le rapport des nombres <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> de désintégrations des deux types est
+     <span class="m">\(N_1/N_2 = \Gamma _1/\Gamma _2\)</span>.</li></ol>
+
+</details><details class="sous-section" open><summary><h4 id="equilibre-seculaire"><span class="num">2</span>   <a id="x63-1620002"></a>Équilibre séculaire</h4></summary>
+<p>Les processus de désintégration sont rarement isolés, mais s’insèrent dans des séquences de désintégrations
+successives. C’est le cas notamment de trois séquences d’émissions alpha décrites plus bas à la figure <a href="#fig-11.5">11.5</a>. Dans
+ces cas précis, la première période de la séquence est beaucoup plus longue que les suivantes, ce qui mène au
+phénomène d’équilibre séculaire que nous allons maintenant décrire.
+</p><p>Supposons donc qu’une série de nucléides, qu’on numérotera de 1 jusqu’à M, se désintègrent les uns vers les
+autres comme suit : </p><div class="equation">\[ 1 ~\stackrel {\Gamma _1}{\longrightarrow }~ 2 ~\stackrel {\Gamma _2}{\longrightarrow }~ 3 ~\stackrel {\Gamma _3}{\longrightarrow }~ \cdots ~\stackrel {\Gamma _{M-1}}{\longrightarrow }~ M \]</div>
+<p>où les taux de désintégration sont notés <span class="m">\(\Gamma _1,\Gamma _2,\dots ,\Gamma _M\)</span>. Les populations des différents nucléides dans un échantillon naturel
+sont notées <span class="m">\(N_1,N_2,\dots ,N_M\)</span>. Nous allons voir comment ces populations sont reliées entre elles dans le cas où la première
+désintégration est beaucoup plus lente que les autres (<span class="m">\(\Gamma _1\ll \Gamma _i\)</span>, <span class="m">\(i=2,3,\dots \)</span>).
+</p><p>Les populations des différents nucléides sont gouvernées par le système suivant d’équations différentielles :
+</p><div class="equation"><a id="x63-162001r5"></a>\begin{equation}\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 + \Gamma _1 N_1 \\ \del {N_3}t &amp;= -\Gamma _3 N_3 + \Gamma _2 N_2 \\ \cdots \end{aligned}\tag{11.5}\end{equation}</div>
+<p>On peut représenter ce système en notation matricielle, comme suit : </p><div class="equation"><a id="x63-162002r6"></a>\begin{equation} \del \Nv t = \Wv \Nv \mtext {où} \Nv = \matrixp {N_1\cr N_2\cr N_3\cr \vdots \cr } \mtext {et} \Wv = \matrixp {-\Gamma _1 &amp; 0 &amp; 0 &amp; 0 &amp; \cdots \cr \Gamma _1 &amp; -\Gamma _2 &amp; 0 &amp; 0 &amp; \cdots \cr 0 &amp; \Gamma _2 &amp; -\Gamma _3 &amp; 0 &amp; \cdots \cr 0 &amp; 0 &amp; \Gamma _3 &amp; -\Gamma _4 &amp; \cdots \cr \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \cr } \tag{11.6}\end{equation}</div>
+<p>La solution générale à un tel système d’équations est de la forme </p><div class="equation"><a id="x63-162003r7"></a>\begin{equation} \Nv (t) = \sum _a \Nv ^{(a)}(0) \er ^{\lambda _a t} \tag{11.7}\end{equation}</div>
+<p>où les valeurs propres de la matrice <span class="m">\(\Wv \)</span> sont notées <span class="m">\(\lambda _a\)</span> (<span class="m">\(a=1,2,3,\dots \)</span>). Comme la matrice <span class="m">\(\Wv \)</span> est nulle au-dessus de sa diagonale, ses
+valeurs propres sont justement ses éléments diagonaux. On a donc </p><div class="equation"><a id="x63-162004r8"></a>\begin{equation} \Nv (t) = \sum _a \Nv ^{(a)}(0) \er ^{-\Gamma _a t} \tag{11.8}\end{equation}</div>
+<p>On suppose maintenant que <span class="m">\(\Gamma _1\ll \Gamma _a\)</span> (<span class="m">\(a&gt;1\)</span>), c’est-à-dire que la première désintégration de la séquence est beaucoup plus lente
+que toutes les autres. Comme le temps initial remonte à la formation même des éléments (lors d’une explosion de
+supernovas), on peut négliger tous les facteurs <span class="m">\(\er ^{-\Gamma _a t}\)</span> sauf le premier, et ne rechercher que la première de ces solutions,
+soit celle qui décroit dans le temps comme <span class="m">\(\er ^{-\Gamma _1 t}\)</span>. Cette solution est telle qu’on peut remplacer, dans le système
+d’équations, toutes les dérivées temporelles par <span class="m">\(-\Gamma _1\)</span> et on obtient l’équation du vecteur propre associé à la valeur
+propre <span class="m">\(-\Gamma _1\)</span> : </p><div class="equation"><a id="x63-162005r9"></a>\begin{equation}\begin{aligned} -\Gamma _1 N_1 &amp;= -\Gamma _1 N_1 \\ -\Gamma _1 N_2 &amp;= -\Gamma _2 N_2 + \Gamma _1 N_1 \\ -\Gamma _1 N_3 &amp;= -\Gamma _3 N_3 + \Gamma _2 N_2 \\ \cdots \end{aligned}\tag{11.9}\end{equation}</div>
+<p>En négligeant maintenant <span class="m">\(\Gamma _1\)</span> devant <span class="m">\(\Gamma _2\)</span>, <span class="m">\(\Gamma _3\)</span>, etc., on trouve la condition </p><div class="equation"><a id="x63-162006r10"></a>\begin{equation} \Gamma _1 N_1 = \Gamma _2 N_2 = \Gamma _3 N_3 = \cdots \tag{11.10}\end{equation}</div>
+<p>qui caractérise un <em>équilibre séculaire </em>des populations, c’est-à-dire des valeurs presque constantes, en fait variant
+très lentement dans le temps. Ainsi, la population d’un nucléide dans un échantillon naturel (qu’on peut supposer
+avoir été composé exclusivement du nucléide initial de la séquence dans un passé lointain) est inversement
+proportionnelle à son taux de désintégration.
+</p>
+                                                                                         
+                                                                                         
+<figure class="cote" id="fig-11.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/equilibre_seculaire_seaux.svg" alt="Figure 11.1 – Modélisation simple de l’équilibre séculaire par une superposition de contenants perforés. Chaque contenant est perforé à sa base, mais la taille de la perforation varie d’un contenant à l’autre. La pression à la base du liquide est proportionnelle à la hauteur de la colonne de liquide, en vertu du principe d’Archimède. Il est alors plausible que le taux d’écoulement du liquide à travers la perforation soit proportionnel à la pression, donc à la quantité de liquide, ce qui est analogue à la loi exponentielle de désintégration. Les récipients possédant une ouverture plus grande se vident plus rapidement dans le récipient suivant et conséquemment le niveau de liquide y est plus bas, en proportion inverse de la taille (surface) de la perforation, du moins en situation d’équilibre séculaire." loading="lazy" style="width:7.8em;aspect-ratio:102/300"><a id="x63-162007r1"></a>
+
+<figcaption><span class="fig-num"> Figure 11.1 – </span><span class="content">Modélisation simple de l’équilibre séculaire par une superposition de contenants perforés. Chaque contenant est perforé
+ à sa base, mais la taille de la perforation varie d’un contenant à l’autre. La pression à la base du liquide est proportionnelle à la hauteur de
+ la colonne de liquide, en vertu du principe d’Archimède. Il est alors plausible que le taux d’écoulement du liquide à travers la perforation
+ soit proportionnel à la pression, donc à la quantité de liquide, ce qui est analogue à la loi exponentielle de désintégration. Les récipients
+ possédant une ouverture plus grande se vident plus rapidement dans le récipient suivant et conséquemment le niveau de liquide y est
+ plus bas, en proportion inverse de la taille (surface) de la perforation, du moins en situation d’équilibre séculaire.               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Analogie avec une série de récipients perforés</span>On peut comprendre l’équilibre séculaire à l’aide d’un modèle
+simple où la population de chaque nucléide de la chaine de désintégration est représentée par un
+récipient de largeur fixe contenant une certaine quantité de liquide (du mercure, par exemple). Voir la
+figure <a href="#fig-11.1">11.1</a>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse49.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="emission-gamma"><span class="num">B</span>   <a id="x64-163000B"></a>Émission gamma</h2></summary>
+
+
+<p>L’émission d’un rayon gamma par un noyau est comparable en principe à celle d’un photon par un atome dans un
+état excité. Cette émission n’entraine aucun changement dans la composition du noyau, mais seulement un
+changement dans son état. Le modèle en couches explique cette émission comme le fruit de la désexcitation d’un
+nucléon d’une couche supérieure vers une couche inférieure. Indépendamment du modèle utilisé pour décrire le
+noyau, il s’agit en fait d’un passage du noyau d’un état excité, souvent indiqué par un astérisque (\(\ce
+{^{A}_{Z}Sy^*}\)), vers l’état fondamental du noyau, ou vers un autre état excité, d’énergie plus basse :
+</p><div class="equation"><a id="x64-163001r11"></a>\begin{equation} \iso AZ{Sy^*} \to \iso AZ{Sy} + \gamma \tag{11.11}\end{equation}</div>
+<p>Cependant, comme c’est un photon qui est émis, le processus de transition est nécessairement gouverné par
+l’interaction électromagnétique, même si les états initial et final du noyau sont déterminés en majeure partie par
+l’interaction forte. Les vies moyennes associées à ces processus peuvent varier énormément, en fonction de
+l’énergie du photon émis et du spin de l’état excité. La figure <a href="#fig-11.2">11.2</a>a illustre un diagramme de transition entre
+différents états d’un noyau de \(\ce {^{24}_{12}Mg}\). Chaque état nucléaire est caractérisé par une énergie,
+une valeur du moment cinétique total du noyau et une parité (<span class="m">\(+\)</span> ou <span class="m">\(-\)</span> selon que la fonction d’onde du noyau est paire
+ou impaire quand on inverse les coordonnées de ses constituants : <span class="m">\(\rv \to -\rv \)</span>). Plusieurs transitions gamma possibles sont
+indiquées.
+</p>
+<figure class="dessous" id="fig-11.2"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Mg24.svg" alt="Figure 11.2 – À gauche : diagramme de transition entre différents états du \(\ce {^{24}_{12}Mg}\), par émission gamma. On indique le spin et la parité de chaque état. À droite : La même chose, pour la désintégration alpha du \(\ce {^{242}_{94}Pu}\)." loading="lazy" style="width:8.2em;aspect-ratio:94.337/203.621"><img src="figs/Pu242.svg" alt="Figure 11.2 – À gauche : diagramme de transition entre différents états du \(\ce {^{24}_{12}Mg}\), par émission gamma. On indique le spin et la parité de chaque état. À droite : La même chose, pour la désintégration alpha du \(\ce {^{242}_{94}Pu}\)." loading="lazy" style="width:16.4em;aspect-ratio:194.373/199.203">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 11.2 – </span><span class="content">À gauche : diagramme de transition entre différents états du \(\ce {^{24}_{12}Mg}\), par émission gamma. On
+ indique le spin et la parité de chaque état. À droite : La même chose, pour la désintégration alpha du \(\ce {^{242}_{94}Pu}\). </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+
+<a id="tailtse50.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="emission-beta"><span class="num">C</span>   <a id="x65-164000C"></a>Émission bêta</h2></summary>
+
+
+<p>L’émission bêta a longtemps été un mystère, du fait que, contrairement à l’émission alpha ou gamma, l’énergie du
+rayon bêta n’est pas constante, mais suit plutôt un spectre continu (voir fig. <a href="#fig-11.3">11.3</a>). Ce comportement est
+incompréhensible si on suppose que la désintégration n’implique que deux produits : l’électron et le noyau final.
+En effet, la conservation de l’énergie et de la quantité de mouvement entraine forcément que, dans une
+désintégration à deux corps, les deux produits ont des énergies bien définies dans le référentiel du
+noyau initial. Un paradoxe tout aussi important est la non-conservation du moment cinétique : En
+effet, les noyaux initial et final ont tous les deux un spin entier ou tous les deux un spin demi-entier,
+alors que l’électron a un spin <span class="m">\(\frac 12\)</span>, ce qui est incompatible avec la conservation du moment cinétique
+total.
+</p>
+<figure class="cote" id="fig-11.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/beta_spectrum_Ellis.svg" alt="Figure 11.3 – Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the Royal Society of London. Series A 117 (1927) 109–123." loading="lazy" style="width:27.3em;aspect-ratio:311.635/223.076"><a id="x65-164001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 11.3 – </span><span class="content">Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the
+ Royal Society of London. Series A <strong>117 </strong>(1927) 109–123.                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<details class="sous-section" open><summary><h4 id="le-neutrino"><span class="num">1</span>   <a id="x65-1650001"></a>Le neutrino</h4></summary>
+<p>La solution à ce paradoxe fut proposée par Pauli en 1930 : la désintégration bêta est en réalité un processus à trois
+corps, dont l’un est une particule électriquement neutre de spin <span class="m">\(\frac 12\)</span> et de très faible masse que Fermi appela
+<em>neutrino</em>. La répartition de l’énergie entre l’électron et le neutrino dépend de l’angle entre les deux
+particules, qui est variable. Ceci explique le spectre d’énergie continu de l’électron. Le neutrino est
+normalement non détecté, car il n’interagit que très faiblement avec les nucléons et les électrons. Les
+vies moyennes relativement longues associées à l’émission bêta (par rapport à l’émission gamma)
+s’expliquent justement par la faiblesse de l’interaction responsable du processus. Cette interaction, qui
+n’a rien à voir avec la force nucléaire forte, est justement connue sous le nom d’<em>interaction faible</em>.
+Il faudra attendre les années 1950 avant que des signes plus tangibles du neutrino en confirment
+l’existence.
+</p><p>Les neutrinos, comme les électrons et les autres particules de spin <span class="m">\(\hff \)</span>, sont décrits par l’équation de Dirac. Il existe
+donc des antineutrinos, comme il existe des positrons, des antiprotons et des antineutrons. La notation usuelle
+utilisée pour les antiparticules est d’utiliser le même symbole que pour la particule, mais surmonté d’une barre.
+Ainsi, <span class="m">\(\bar e\)</span> représente un positron, <span class="m">\(\bar \nu \)</span> un antineutrino, <span class="m">\(\bar p\)</span> un antiproton, etc.
+</p><p>De plus, on s’aperçut qu’il n’y avait pas qu’un seul type de neutrino (voir section <a href="subatomique-D.html#le-modele-standard-des-interactions-fondamentales">14.D</a>). Le neutrino qui nous
+occupe ici est le <em>neutrino électronique</em>, noté <span class="m">\(\nu _e\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="processus-croises"><span class="num">2</span>   <a id="x65-1660002"></a>Processus croisés</h4></summary>
+<p>La forme la plus simple de l’émission bêta est la désintégration du neutron libre : </p><div class="equation"><a id="x65-166001r12"></a>\begin{equation} n \to p + e^- + \bar \nu _e \Quad (\tau ={878\,\mathrm{s}}) \tag{11.12}\end{equation}</div>
+<p>Ce processus implique 4 particules : le neutron, le proton, l’électron et un antineutrino électronique. Un processus
+semblable peut se produire lors d’une réaction, par exemple </p><div class="equation"><a id="x65-166002r13"></a>\begin{equation} p + e \leftrightarrow n + \nu _e \tag{11.13}\end{equation}</div>
+<p>Une règle fondamentale de la théorie des particules élémentaires stipule que lorsqu’une particule participe à un
+processus dans un état initial, un autre processus est possible dans lequel l’antiparticule existe dans l’état final, ou
+vice-versa. Ainsi, la réaction <span class="m">\(n + \nu _e \to p + e\)</span> est en correspondance avec la désintégration <span class="m">\(n \to p + e + \bar \nu _e\)</span>, où le neutrino initial est
+devenu un antineutrino dans l’état final. On dit que ce dernier processus s’obtient du premier par
+<em>croisement</em>.<span class="footnote-mark"><a href="#fn1x16" id="fn1x16-bk"><sup class="textsuperscript">1</sup></a></span><a id="x65-166003f1"></a>
+De même, ce pourrait être l’électron qui change de rôle et on pourrait en principe observer la désintégration du
+proton </p><div class="equation"><a id="x65-166005r14"></a>\begin{equation} p \to n + \bar e + \nu _e \tag{11.14}\end{equation}</div>
+<p>sauf, évidemment, que la masse du neutron est plus élevée que celle du proton et donc ce processus est impossible
+                                                                                         
+                                                                                         
+par conservation de l’énergie.
+</p><p>Ceci dit, le bilan énergétique des différents processus peut être différent dans un noyau. L’émission bêta peut
+alors prendre trois formes :
+     </p><ol><li>L’émission par le noyau d’un électron et d’un antineutrino, accompagnée de la conversion d’un neutron en
+     proton : <div class="equation"><a id="x65-166007r15"></a>\begin{equation} (A,Z) \to (A,Z+1) + e + \bar \nu _e \qquad \mtext {émission $\beta ^-$} \tag{11.15}\end{equation}</div>
+
+     </li><li>L’émission par le noyau d’un positron et d’un neutrino, accompagnée de la conversion d’un proton en
+     neutron : <div class="equation"><a id="x65-166009r16"></a>\begin{equation} (A,Z) \to (A,Z-1) + \bar e + \nu _e \qquad \mtext {émission $\beta ^+$} \tag{11.16}\end{equation}</div>
+
+     </li><li>La capture, par un proton du noyau, d’un électron atomique dans un état <span class="m">\(s\)</span>, suivie de leur conversion en
+     neutron et neutrino : <div class="equation"><a id="x65-166011r17"></a>\begin{equation} (A,Z) + e \to (A,Z-1) + \nu _e \qquad \mtext {capture d'électron (EC)} \tag{11.17}\end{equation}</div>
+
+     </li></ol>
+
+</details><details class="sous-section" open><summary><h4 id="bilan-energetique-de-lemission-beta"><span class="num">3</span>   <a id="x65-1670003"></a>Bilan énergétique de l’émission bêta</h4></summary>
+<p>On désigne par la lettre <span class="m">\(Q\)</span> l’énergie cinétique disponible dans l’état final, soit la différence entre les masses des
+constituants initiaux et les constituants finaux. Il faut bien sûr que <span class="m">\(Q&gt;0\)</span> pour que le processus se réalise. En clair,
+</p><div class="equation"><a id="x65-167001r18"></a>\begin{equation}\begin{aligned} \frac 1{c^2}Q_{\b ^-} &amp;= M(A,Z) - M(A,Z+1) - m_e \\ \frac 1{c^2}Q_{\b ^+} &amp;= M(A,Z) - M(A,Z-1) - m_e \\ \frac 1{c^2}Q_{\rm EC} &amp;= M(A,Z) - M(A,Z-1) + m_e \end{aligned}\tag{11.18}\end{equation}</div>
+<p>Il peut être utile d’exprimer ces conditions non pas en fonction des masses nucléaires <span class="m">\(M(A,Z)\)</span>, mais des masses atomiques
+</p><div class="equation"><a id="x65-167002r19"></a>\begin{equation} \Mcal (A,Z) = M(A,Z) + Z m_e \tag{11.19}\end{equation}</div>
+<p>où nous avons ajouté les masses des <span class="m">\(Z\)</span> électrons de l’atome. Nous avons négligé ici l’énergie de liaison des atomes,
+de l’ordre de quelques eV, très petite en comparaison de l’énergie de liaison nucléaire. En fonction des masses
+atomiques, les valeurs de <span class="m">\(Q\)</span> deviennent </p><div class="equation" id="eq-Qbeta"><a id="x65-167003r20"></a>\begin{equation}\begin{aligned} \frac 1{c^2}Q_{\b ^-} &amp;= \Mcal (A,Z) - \Mcal (A,Z+1) \\ \frac 1{c^2}Q_{\b ^+} &amp;= \Mcal (A,Z) - \Mcal (A,Z-1) - 2m_e \\ \frac 1{c^2}Q_{\rm EC} &amp;= \Mcal (A,Z) - \Mcal (A,Z-1)  \end{aligned}\tag{11.20}\end{equation}</div>
+<p>L’émission bêta, lorsqu’elle est énergétiquement possible, va se produire inévitablement. Ce processus
+change <span class="m">\(Z\)</span> sans affecter <span class="m">\(A\)</span>, et permet typiquement à des nucléides éloignés de la courbe de stabilité de s’en
+rapprocher.
+</p><p>L’émission bêta est généralement suivie d’une émission gamma. Les noyaux produits par l’émission bêta ne sont
+pas dans leur état fondamental, et émettent un ou plusieurs photons avant d’y accéder. Les deux processus (bêta
+et gamma) sont donc étroitement liés en pratique.
+</p>
+<figure class="dessous" id="fig-11.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/isobares.svg" alt="Figure 11.4 – À gauche : Diagramme de masse atomique des nucléides associé à \(A=101\). À droite : la même chose, pour les nucléides associés à \(A=100\)." loading="lazy" style="width:38.2em;aspect-ratio:396.72/183.6"><a id="x65-167004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 11.4 – </span><span class="content">À gauche : Diagramme de masse atomique des nucléides associé à <span class="m">\(A=101\)</span>. À droite : la même chose, pour les nucléides associés
+ à <span class="m">\(A=100\)</span>.                                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="stabilite-des-nucleides-par-emission-beta"><span class="num">4</span>   <a id="x65-1680004"></a>Stabilité des nucléides par émission bêta</h4></summary>
+<p>Considérons la partie gauche de la figure <a href="#fig-11.4">11.4</a>. Elle indique les masses atomiques des isobares à <span class="m">\(A=101\)</span>. Les cercles noirs
+sont obtenus de la formule de Bethe-Weizsäcker (BW), alors que les cercles vides sont les valeurs réelles. En raison
+de la dépendance quadratique en <span class="m">\(Z\)</span> de l’énergie de liaison dans la formule de Bethe-Weizsäcker, les cercles noirs
+tombent sur une parabole. Le nucléide ayant la plus petite masse atomique est le \(\ce {^{101}_{~44}Ru}\).
+Tous les nucléides situés à sa gauche peuvent se convertir en \(\ce {^{101}_{~44}Ru}\) par émissions <span class="m">\(\beta ^-\)</span>
+successives, et tous les nucléides situés à droite peuvent subir le même sort par captures électroniques
+successives, car les conditions <span class="m">\(Q&gt;0\)</span> sont toujours satisfaites d’après l’éq. (<a href="#eq-Qbeta">11.20</a>), à la fois pour les valeurs
+prédites par la formule de Bethe-Weizsäcker et pour les valeurs réelles des masses atomiques. De
+plus, tous les nucléides situés à droite (<span class="m">\(Z&gt;44\)</span>) peuvent se convertir par émissions <span class="m">\(\beta ^+\)</span> successives, d’après les
+valeurs données par la formule semi-empirique. En réalité, l’émission <span class="m">\(\beta ^+\)</span> n’est pas énergétiquement
+possible entre <span class="m">\(Z=45\)</span> et <span class="m">\(Z=44\)</span>, mais la capture électronique l’est. Conclusion : le seul nucléide stable est le \(\ce
+{^{101}_{~44}Ru}\). En général, la même conclusion s’applique à tous les isobares à <span class="m">\(A\)</span> impair, en raison de
+l’absence du terme d’appariement : <em>Il n’y a au plus qu’un seul isobare stable pour les valeurs impaires de
+</em><span class="m">\(A\)</span><em>.</em>
+</p><p>Cette règle est vérifiée par l’observation. Le « au plus » est ajouté pour laisser la porte ouverte à d’autres formes
+d’instabilité, par émission alpha par exemple.
+</p><p>Considérons maintenant la partie droite de la figure <a href="#fig-11.4">11.4</a>. Elle indique maintenant les masses atomiques des
+isobares à <span class="m">\(A=100\)</span>. Les masses atomiques tirées de la formule de Bethe-Weizsäcker sont situées sur deux paraboles, en
+alternance, en raison du terme d’appariement qui distingue les nucléides pair-pair des nucléides impair-impair.
+Cette alternance fait que la chaine de désintégrations bêta peut être interrompue par une condition énergétique
+défavorable, et donc que plus d’un isobare stable peut coexister. En fait, la formule de Bethe-Weizsäcker nous
+pousse à émettre les hypothèses suivantes :
+     </p><ol><li>Il n’y a pas de nucléide impair-impair stable.
+     </li><li>Les nucléides pair-pair peuvent avoir plus d’un isobare stable.</li></ol>
+<p>La deuxième hypothèse est vraie. La première est presque vraie : les exceptions sont rares. Parmi les nucléides
+légers, quatre nucléides impair-impair stables existent : \(\ce {^{2}_{1}H}\), \(\ce {^{6}_{3}Li}\), \(\ce
+{^{10}_{5}B}\) et \(\ce {^{14}_{7}N}\). Seulement deux autres nucléides impair-impair sont
+stables : \(\ce {^{50}_{23}V}\) et \(\ce {^{180}_{~73}Ta}\); en fait, la désintégration est
+énergétiquement possible dans ces deux cas, mais les taux de transitions sont trop petits pour être
+observés.
+</p>
+<figure class="dessous" id="fig-11.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/sequence.svg" alt="Figure 11.5 – Les trois séquences d’émissions alpha et bêta. Les demi-vies sont indiquées, et les énergies \(Q_\alpha \) de la première séquence. Les émissions \(\alpha \) sont en rouge et les émissions \(\beta \) en bleu." loading="lazy" style="width:100%;aspect-ratio:649.209/712.203"><a id="x65-168003r5"></a>
+
+<figcaption><span class="fig-num"> Figure 11.5 – </span><span class="content">Les trois séquences d’émissions alpha et bêta. Les demi-vies sont indiquées, et les énergies <span class="m">\(Q_\alpha \) </span>de la première séquence.
+ Les émissions <span class="m">\(\alpha \) </span>sont en rouge et les émissions <span class="m">\(\beta \) </span>en bleu.                                                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x65-166004x2"></a><span class="note-num"><a href="#fn1x16-bk" id="fn1x16">1.</a></span>Cette terminologie est tirée de la méthode des diagrammes de Feynman (voir p. <a href="subatomique-A.html#x86-229003x2">14.A.2</a>), où cet échange d’une particule dans l’état initial
+avec son antiparticule dans l’état final revient à changer l’orientation de l’une des pattes du diagramme.</p></aside> 
+                 </div> 
+<a id="tailtse51.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="emission-alpha"><span class="num">D</span>   <a id="x66-169000D"></a>Émission alpha</h2></summary>
+
+
+<p>L’émission alpha est un processus d’éjection d’un noyau d’hélium par un noyau instable. Ce processus est
+gouverné par l’interaction forte, principalement, quoique l’interaction électrique joue un rôle important, comme
+nous allons le voir. L’émission alpha est en principe possible si <span class="m">\(Q_\alpha &gt;0\)</span>, où </p><div class="equation"><a id="x66-169001r21"></a>\begin{equation} Q_\alpha = M(A,Z) - M(A-4,Z-2) - M(4,2) \tag{11.21}\end{equation}</div>
+<p>Un calcul rapide basé sur la formule de Bethe-Weizsäcker montre que le bilan énergétique est favorable à
+l’émission alpha le long de la courbe de stabilité si <span class="m">\(A&gt;150\)</span> environ. Cependant, dans le domaine <span class="m">\(A\geq 144\)</span>, seuls 7 émetteurs alpha
+existent parmi les nucléides naturels.
+</p><p>En fait, le plus frappant dans l’ensemble des émissions alpha possibles est la variation des vies moyennes d’un
+processus à l’autre. Le plus lent des processus observés est </p><div class="equation"><a id="x66-169002r22"></a>\begin{equation} \iso {232}{~90}{Th}\to \iso {228}{~88}{Ra}+\alpha \Quad (\tau =2,03\ala {10}\,{\rm a}) \tag{11.22}\end{equation}</div>
+<p>alors que le plus rapide est </p><div class="equation"><a id="x66-169003r23"></a>\begin{equation} \iso {212}{~84}{Po}\to \iso {208}{~82}{Pb}+\alpha \Quad (\tau =4,3\ala {-7}\,{\rm s}) \tag{11.23}\end{equation}</div>
+<p>22 ordres de grandeur séparent ces deux vies moyennes. Nous verrons que cette diversité de vies moyennes se
+comprend par une théorie de l’émission alpha basée sur l’effet tunnel.
+</p><p>La figure <a href="#fig-11.2">11.2</a>b illustre un diagramme de transitions alpha entre le \(\ce {^{242}_{~94}Pu}\) et le \(\ce
+{^{238}_{~92}U}\). Les différentes émissions correspondent à des états différents du nucléide \(\ce
+{^{238}_{~92}U}\), et sont suivies, sauf pour la plus énergétique, par une émission gamma. Les différentes
+énergies des particules alpha impliquées sont indiquées, ainsi que les rapports d’embranchements, c’est-à-dire les
+probabilités relatives de transition.
+
+</p>
+<details class="sous-section" open><summary><h4 id="sequences-demission-alpha-et-beta"><span class="num">1</span>   <a id="x66-1700001"></a>Séquences d’émission alpha et bêta</h4></summary>
+<p>L’émission alpha, lorsqu’elle est possible, diminue <span class="m">\(A\)</span> de 4 et <span class="m">\(Z\)</span> de 2. Dans le plan <span class="m">\(Z-N\)</span>, elle procède par sauts de <span class="m">\((\Delta Z, \Delta N) = (-2,-2)\)</span>.
+L’émission alpha d’un nucléide lourd donnera naissance à une séquence radioactive, dans laquelle émissions
+alpha et bêta se succèdent afin de ramener les produits le plus près possible de la courbe de stabilité. Bien
+entendu, ces transmutations sont ponctuées d’émissions gamma, car les noyaux produits ne sont pas toujours
+dans leur état fondamental. Comme l’émission alpha change <span class="m">\(A\)</span> de 4, on pourrait s’attendre à 4 séquences distinctes.
+                                                                                         
+                                                                                         
+En fait, trois sont observées, car une émission alpha particulièrement lente les empêche de se vider dans un temps
+comparable à l’âge du système solaire. Les points de départ et les aboutissements de ces trois séquences sont :
+</p><div class="equation"><a id="x66-170001r24"></a>\begin{equation} \iso {238}{~92}U\to \iso {206}{~82}{Pb} \Quad \iso {235}{~92}U\to \iso {207}{~82}{Pb} \Quad \iso {232}{~90}{Th}\to \iso {208}{~82}{Pb} \tag{11.24}\end{equation}</div>
+<p>Les séquences elles-mêmes sont décrites à la figure <a href="#fig-11.5">11.5</a>.
+</p><p>Si ces séquences sont observées aujourd’hui, c’est que leur point de départ est une émission extrêmement lente,
+avec une vie moyenne excédant le milliard d’années. En supposant que des nucléides très massifs aient un jour
+existé, ils auraient disparu de longue date par émission alpha, pour aboutir au début des trois séquences de la
+figure <a href="#fig-11.5">11.5</a>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="mecanisme-de-lemission-alpha"><span class="num">2</span>   <a id="x66-1710002"></a>Mécanisme de l’émission alpha</h4></summary>
+<p>La caractéristique la plus frappante de l’émission alpha est la grande variation dans les taux de désintégration
+observés, comme mentionné plus haut. Ceci mène à l’hypothèse que l’émission alpha est le résultat d’un effet
+tunnel, car le taux de pénétration d’une barrière par effet tunnel dépend de manière très sensible de la hauteur et
+de la largeur de la barrière.
+</p>
+<figure class="cote" id="fig-11.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/tunnel.svg" alt="Figure 11.6 – Formation d’une particule alpha dans un noyau et diagramme énergétique contrôlant son émission par effet tunnel." loading="lazy" style="width:16.4em;aspect-ratio:208/172.56"><a id="x66-171001r6"></a>
+
+<figcaption><span class="fig-num"> Figure 11.6 – </span><span class="content">Formation d’une particule alpha dans un noyau et diagramme énergétique contrôlant son émission par effet tunnel.   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>On peut comprendre l’émission alpha à peu près de cette manière. Considérons deux protons et
+deux neutrons du noyau, dans la couche occupée la plus élevée. Si ces quatre nucléons formaient,
+à l’intérieur du noyau, une particule alpha, l’énergie de liaison gagnée par ce processus (<span class="m">\({28{,}3\,\mathrm{MeV}}\)</span>)
+pourrait propulser la particule vers une énergie supérieure à zéro à l’intérieur du noyau (voir
+fig. <a href="#fig-11.6">11.6</a>).<span class="footnote-mark"><a href="#fn2x16" id="fn2x16-bk"><sup class="textsuperscript">2</sup></a></span><a id="x66-171002f2"></a>
+Cependant, cette particule ne peut pas s’échapper du noyau, car le potentiel <span class="m">\(V(r)\)</span> qu’elle subit, dominé par
+l’interaction forte, comporte tout de même une barrière électrostatique considérable. Cette barrière, bien sûr,
+peut empêcher une particule alpha provenant de l’extérieur de pénétrer dans le noyau, comme dans
+l’expérience de Rutherford. Mais elle joue aussi le rôle inverse. Classiquement, la particule alpha est donc
+prisonnière du noyau. Lord Kelvin, au début du siècle, avait émis l’hypothèse que la radioactivité, en
+particulier l’émission de particules alpha, était un phénomène d’activation thermique, par lequel
+certaines parties de l’atome (c’est-à-dire du noyau) étaient éjectées par-dessus une barrière de potentiel.
+Rutherford a clairement démontré la fausseté de cette interprétation, en remarquant que l’énergie des
+particules alpha émises par les sources courantes était trop faible pour pénétrer à l’intérieur des noyaux
+(car celles-ci étaient diffusées par la répulsion coulombienne). Elles n’avaient donc pas l’énergie
+nécessaire pour traverser cette barrière de potentiel. C’est donc par effet tunnel qu’elles doivent
+s’échapper.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x66-171003x2"></a><span class="note-num"><a href="#fn2x16-bk" id="fn2x16">2.</a></span>Plus précisément, on peut affirmer que la fonction d’onde des quatre nucléons (<span class="m">\(ppnn\)</span>) dans le noyau comporte une projection non nulle vers la
+fonction d’onde de l’état fondamental du noyau d’hélium. Il n’y a donc pas « formation » de particule alpha, mais la particule alpha est
+toujours présente, avec une certaine amplitude de probabilité.</p></aside> 
+                                              </div> 
+<a id="tailtse52.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="sources-radioactives-communes"><span class="num">E</span>   <a id="x67-172000E"></a>Sources radioactives communes</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="cobalt-60"><span class="num">1</span>   <a id="x67-1730001"></a>Cobalt 60</h4></summary>
+<p>Le \(\ce {^{60}_{27}Co}\) est produit par irradiation du \(\ce {^{59}_{27}Co}\) – l’isotope stable de
+l’élément – par des neutrons. On appelle ce procédé <em>activation neutronique</em>. Ceci est typiquement accompli en
+insérant du cobalt au sein d’un réacteur nucléaire. Le \(\ce {^{60}_{27}Co}\) se désintègre par émission <span class="m">\(\beta \)</span>
+avec une demi-vie de <span class="m">\({1925\,\mathrm{jours}}\)</span> (<span class="m">\({5{,}27\,\mathrm{\text {années}}}\)</span>) en \(\ce {^{60}_{28}Ni}\). Cette émission <span class="m">\(\beta \)</span> s’accompagne d’émissions <span class="m">\(\g \)</span> de <span class="m">\({1{,}1732\,\mathrm{MeV}}\)</span> et <span class="m">\({1{,}3325\,\mathrm{MeV}}\)</span>,
+respectivement (voir fig. <a href="#fig-11.7">11.7</a>).
+</p>
+<figure class="dessous" id="fig-11.7"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/Co60.svg" alt="Figure 11.7 – À gauche : diagramme d’émission du \(\ce {^{60}_{27}Co}\). À droite : diagramme d’émission du \(\ce {^{137}_{55}Cs}\)." loading="lazy" style="width:16.4em;aspect-ratio:194.373/282.228"><img src="figs/Cs137.svg" alt="Figure 11.7 – À gauche : diagramme d’émission du \(\ce {^{60}_{27}Co}\). À droite : diagramme d’émission du \(\ce {^{137}_{55}Cs}\)." loading="lazy" style="width:16.4em;aspect-ratio:198.686/154.259">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 11.7 – </span><span class="content">À gauche : diagramme d’émission du \(\ce {^{60}_{27}Co}\). À droite : diagramme d’émission du \(\ce
+ {^{137}_{55}Cs}\).                                                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-11.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/I131.svg" alt="Figure 11.8 – Diagramme d’émission du \(\ce {^{131}_{~53}I}\)" loading="lazy" style="width:16.4em;aspect-ratio:195.323/182.624"><a id="x67-173002r8"></a>
+
+<figcaption><span class="fig-num"> Figure 11.8 – </span><span class="content">Diagramme d’émission du \(\ce {^{131}_{~53}I}\)                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le \(\ce {^{60}_{}Co}\) est utilisé comme source de rayons gamma en radiothérapie. Par exemple, une source
+contenant <span class="m">\({60\,\mathrm{\mu  \gram}}\)</span> de \(\ce {^{60}_{}Co}\) a une activité de <span class="m">\({2{,}8\,\mathrm{GBq}}\)</span> et génère une dose de <span class="m">\({1\,\mathrm{mSv}}\)</span> à un mètre de distance pendant
+une heure. Dans l’industrie alimentaire, le \(\ce {^{60}_{}Co}\) est utilisé dans la stérilisation
+des aliments par irradiation. L’utilité du \(\ce {^{60}_{}Co}\) vient de la facilité avec laquelle
+on peut le produire, et de sa demi-vie relativement courte, qui se traduit par une activité gamma
+importante.
+</p><p>Par contre, la gestion des sources usagées pose parfois des problèmes. Par exemple, en 2000, une source encore
+incorporée dans un appareil de radiothérapie a été cédée par erreur à des collecteurs de ferraille en
+Thaïlande. Dix employés du centre de tri ont été exposés à des doses dangereuses, et trois en sont
+morts.<span class="footnote-mark"><a href="#fn3x16" id="fn3x16-bk"><sup class="textsuperscript">3</sup></a></span><a id="x67-173003f3"></a>
+Il est aussi arrivé que le \(\ce {^{60}_{}Co}\) envoyé par erreur à la ferraille se retrouve dans de
+l’acier servant à manufacturer des produits de consommation, suite au recyclage. Quelques cas sont
+documentés; cependant l’activité des objets en question était généralement faible en raison de la
+dilution.<span class="footnote-mark"><a href="#fn4x16" id="fn4x16-bk"><sup class="textsuperscript">4</sup></a></span><a id="x67-173005f4"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="cesium-137"><span class="num">2</span>   <a id="x67-1740002"></a>Césium 137</h4></summary>
+<p>Le \(\ce {^{137}_{55}Cs}\) est l’un des produits fréquents de la fission de \(\ce {^{235}_{92}U}\). Il se
+désintègre par émission <span class="m">\(\b \)</span> vers un isomère de \(\ce {^{137}_{56}Ba}\) avec une demi-vie de <span class="m">\({30{,}17\,\mathrm{\text {années}}}\)</span> (voir fig. <a href="#fig-11.7">11.7</a>).
+Ce dernier retourne vers l’état fondamental en émettant un gamma de <span class="m">\({0{,}66\,\mathrm{MeV}}\)</span>. Le \(\ce {^{137}_{55}Cs}\) est
+souvent utilisé comme source gamma en laboratoire et dans certains procédés industriels. Par contre, comme il
+est chimiquement très réactif et a tendance à s’allier à plusieurs éléments pour former des sels, il
+est difficile à contrôler et peut se répandre facilement dans l’environnement. Notons la demi-vie
+particulièrement longue de l’isomère \(\ce {^{137}_{56}Ba}\)<span class="m">\(^*\)</span> (<span class="m">\({2{,}55\,\mathrm{min}}\)</span>), qui est attribuable à la différence <span class="m">\(\Delta l=4\)</span> entre les
+spins de l’isomère et de l’état fondamental, ce qui entraine que le rayonnement gamma est d’ordre <span class="m">\(2^4\)</span>
+(hexadécapolaire).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="iode-131"><span class="num">3</span>   <a id="x67-1750003"></a>Iode 131</h4></summary>
+<p>Le \(\ce {^{131}_{53}I}\) constitue environ 3% des produits de la fission de l’\(\ce {^{235}_{92}U}\), ce
+qui en fait l’un des plus importants. Sa demi-vie très courte (<span class="m">\({8\,\mathrm{jours}}\)</span>) en fait un émetteur <span class="m">\(\beta \)</span> et <span class="m">\(\gamma \)</span> intense. L’iode absorbé par
+l’organisme tend à se localiser dans la glande thyroïde. Lors d’un accident nucléaire très grave (comme
+Tchernobyl ou Fukushima), le \(\ce {^{131}_{53}I}\)échappé du réacteur est absorbé par l’organisme et
+peut causer des cancers de la glande thyroïde, surtout résultant du dommage à courte portée causé par le
+rayonnement <span class="m">\(\b \)</span>. Le traitement préventif utilisé est de distribuer aux populations (en particulier aux enfants) des
+comprimés d’iode normal (\(\ce {^{127}_{53}I}\)) afin de provoquer un renouvellement rapide de l’iode
+stocké dans la glande thyroïde.
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="polonium-210"><span class="num">4</span>   <a id="x67-1760004"></a>Polonium 210</h4></summary>
+<p>Le \(\ce {^{210}_{84}Po}\) est un élément de la séquence de désintégration du \(\ce {^{238}_{92}U}\),
+avec une demi-vie de <span class="m">\({138\,\mathrm{jours}}\)</span>. C’est un émetteur alpha, qui se désintègre vers le fondamental du \(\ce
+{^{206}_{82}Pb}\). Une désintégration sur 100 000 produit aussi un rayon <span class="m">\(\gamma \)</span> via un état excité du
+\(\ce {^{206}_{82}Pb}\). Cette émission alpha presque pure rend difficile la détection du \(\ce
+{^{210}_{84}Po}\), car la particule alpha a un rayon de pénétration extrêmement court et est de ce fait
+indétectable si la source est le moindrement confinée (enveloppe, etc.). Cet isotope est l’un des premiers
+découverts par Marie et Pierre Curie, et une source de quelques curies suffit à causer une luminescence
+bleutée de l’air environnant, en raison de l’ionisation des molécules d’air suite à l’impact des particules
+alpha.
+</p><p>Parmi les usages du \(\ce {^{210}_{84}Po}\), signalons :
+     </p><ol><li>Source d’énergie dans les satellites et sondes spatiales. La chaleur dégagée suffit à alimenter des
+     cellules thermoélectriques qui à leur tour fournissent à la sonde l’énergie électrique nécessaire à son
+     fonctionnement : un seul gramme de \(\ce {^{210}_{84}Po}\) génère <span class="m">\({140\,\mathrm{W}}\)</span>. Cependant, sa courte
+     période ne le rend utile que pour les missions spatiales de courte durée.
+     </li><li>Initiateurs  des  armes  nucléaires.  Le  bombardement  alpha  du  \(\ce {^{9}_{4}Be}\) éjecte  un
+     neutron, et ces neutrons initient la réaction en chaine de fission.
+     </li><li>Le  \(\ce {^{210}_{84}Po}\) a  vraisemblablement  été  utilisé  comme  poison  discret  afin
+     d’éliminer  certaines  personnes,  dont  l’ex-agent  soviétique  Alexandre  V.  Litvinenko  en  2006.  Les
+     rayons alpha sont sans danger à l’extérieur de l’organisme, car ils ne peuvent traverser l’épiderme.
+     Ils sont cependant très dommageables lorsqu’ingérés, par exemple via des aliments. Une petite dose
+     peut causer la mort au bout de quelques semaines.</li></ol>
+
+</details><details class="sous-section" open><summary><h4 id="carbone-14"><span class="num">5</span>   <a id="x67-1770005"></a>Carbone 14</h4></summary>
+<p>Le \(\ce {^{14}_{~6}C}\) est produit naturellement par la réaction suivante dans la haute atmosphère :
+</p><div class="equation"><a id="x67-177001r25"></a>\begin{equation} n + \iso {14}7N \to \iso {14}{~6}C + p \tag{11.25}\end{equation}</div>
+<p>Les neutrons libres initiaux sont des secondaires de l’impact de rayons cosmiques sur les molécules
+d’air. La période du \(\ce {^{14}_{~6}C}\) est de <span class="m">\({5730\,\mathrm{\text {années}}}\)</span> et il se désintègre par émission <span class="m">\(\beta \)</span> vers le \(\ce
+{^{14}_{7}N}\), sans émission gamma concomitante. Le \(\ce {^{14}_{~6}C}\) est utilisé
+principalement dans la datation d’objets d’origine organique : le carbone de l’atmosphère ou de la lithosphère,
+ingéré par les organismes vivants, contient une proportion de \(\ce {^{14}_{~6}C}\) déterminée
+par le taux d’incidence des rayons cosmiques (qu’on peut considérer comme constant en première
+approximation). Cette proportion commence à chuter, en raison de l’émission <span class="m">\(\beta \)</span>, dès que le carbone n’est
+                                                                                         
+                                                                                         
+plus renouvelé dans l’objet, soit à la mort de l’organisme. La mesure subséquente de l’abondance
+isotopique du \(\ce {^{14}_{~6}C}\) dans un échantillon de matière organique suffit alors à
+déterminer le temps écoulé depuis la mort de l’organisme qui l’a produit. En pratique, la séparation
+isotopique par spectrométrie de masse est utilisée pour mesurer cette abondance, car cette méthode est
+plus précise que la mesure directe de l’activité <span class="m">\(\beta \)</span> pour de très petits échantillons ou des objets très
+anciens.
+</p><p>La calibration de la méthode est un aspect important : on doit en fait tenir compte du mélange possible du carbone
+atmosphérique avec le carbone des océans, etc., ce qui modifie l’abondance atmosphérique du \(\ce
+{^{14}_{~6}C}\) d’une manière variable selon les époques et les climats. Le flux de rayons cosmiques peut aussi
+varier avec le temps.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x67-173004x1"></a><span class="note-num"><a href="#fn3x16-bk" id="fn3x16">3.</a></span><a href="http://www-pub.iaea.org/MTCD/publications/PDF/Pub1124_scr.pdf">,</a> IAEA. 2002.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x67-173006x1"></a><span class="note-num"><a href="#fn4x16-bk" id="fn4x16">4.</a></span>Par exemple, l’incident de <a href="https://en.wikipedia.org/wiki/Ciudad_Juárez_cobalt-60_contamination_incident">Ciudad Juarez</a> en 1984.</p></aside> 
+                                                      </div> 
+<a id="tailtse53.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="elements-de-radioprotection"><span class="num">F</span>   <a id="x68-178000F"></a>Éléments de radioprotection</h2></summary>
+
+
+<p>Les radiations émanant des nucléides actifs et les rayons X sont potentiellement néfastes pour la santé. Plusieurs
+scientifiques en ont fait les frais avant que la chose soit connue, ou bien caractérisée. Le premier cancer de la peau
+radio-induit, chez un opérateur de radiologie, est décrit en 1902. Pierre et Marie Curie ont subi des brulures
+causées par leur manipulation fréquente de produits radioactifs. Encore aujourd’hui, on détecte un excès de
+radiation sur la chaise utilisée par Marie Curie, à l’endroit même du dossier où elle la saisissait par la main, de
+même que sur la poignée d’armoire de son cabinet de travail. D’un autre côté, la peur des radiations,
+ou <em>radiophobie</em>, peut aussi être grandement exagérée et mener à des comportements irrationnels,
+voire à des choix de société mal avisés. Dans cette courte section, nous allons tenter d’éclairer cette
+situation.
+</p>
+<figure class="dessous" id="fig-11.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/doses_radiation.pdf.png" alt="Figure 11.9 – Doses de radiation (en \(\mu {\rm Sv}\), \({\mathrm{mSv}}\) ou \({\mathrm{Sv}}\)) associées à certains évènements ou comportements. [source: wikimedia (adapté).]" loading="lazy" style="width:100%;aspect-ratio:708.2/781.2"><a id="x68-178001r9"></a>
+
+<figcaption><span class="fig-num"> Figure 11.9 – </span><span class="content">Doses de radiation (en <span class="m">\(\mu {\rm Sv}\)</span>, <span class="m">\({\mathrm{mSv}}\) </span>ou <span class="m">\({\mathrm{Sv}}\)</span>) associées à certains évènements ou comportements. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Exposure_chart-fr-XKCD.svg">wikimedia</a> (adapté).]</span>      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Le danger des radiations provient de la capacité des particules énergétiques à induire des changements chimiques,
+à créer des radicaux libres dans les tissus. En particulier, le support matériel du code génétique, l’ADN, peut subir
+des dommages. Il faut cependant noter que l’ADN subit constamment des dommages et qu’il existe des
+mécanismes naturels de réparation. La question n’est pas la possibilité de dommages, mais plutôt la possibilité que
+le nombre de bris par seconde soit supérieur à la capacité de réparation de l’organisme. Ainsi, le danger des
+radiations est lié au débit de dose (dose par unité de temps) beaucoup plus qu’à la dose proprement
+dite.
+</p><p>L’unité de dose de rayonnement pertinente à la radioprotection n’est pas le curie ou le becquerel, mais plutôt le
+<em>sievert</em>, mis de l’avant par le physicien suédois Rolf <span class="nom">Sievert </span>(1896/1966). Le sievert est une unité de <em>dose efficace</em>,
+notée <span class="m">\(E\)</span>, qui est différente de la <em>dose absorbée </em><span class="m">\(D\)</span>, qui elle se mesure en \(\mathrm {J}/\mathrm {kg}\), soit l’énergie déposée par unité de masse du
+sujet. La relation entre <span class="m">\(E\)</span> et <span class="m">\(D\)</span> est </p><div class="equation"><a id="x68-178002r26"></a>\begin{equation} E = w_R w_T D \tag{11.26}\end{equation}</div>
+<p>où <span class="m">\(w_R\)</span> est un facteur numérique qui dépend du type de rayonnement, alors que <span class="m">\(w_T\)</span> est un autre facteur numérique qui
+dépend du type de tissu biologique visé (voir fig. <a href="#tab-11.1">11.1</a>). Ainsi, le sievert est fondamentalement un \(\mathrm {J}/\mathrm {kg}\), mais corrigé
+par des facteurs adimensionnés. La figure <a href="#fig-11.9">11.9</a> donne de nombreux exemples de doses, des plus insignifiantes
+jusqu’aux doses mortelles.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-11.1"><span></span>
+                                                                                         
+                                                                                         
+<div class="rangee">
+<img src="figs/wr.svg" alt="Table 11.1 – À gauche : tableau du coefficient \(w_R\) pour différents types de rayonnement. Notons que la source \(\alpha \) doit être ingérée, car ce type de rayonnement ne peut pas traverser la peau. À droite : coefficients \(w_T\) pour les différents organes du corps (la somme doit être l’unité)." loading="lazy" style="width:19.9em;aspect-ratio:297/207"><img src="figs/wt.svg" alt="Table 11.1 – À gauche : tableau du coefficient \(w_R\) pour différents types de rayonnement. Notons que la source \(\alpha \) doit être ingérée, car ce type de rayonnement ne peut pas traverser la peau. À droite : coefficients \(w_T\) pour les différents organes du corps (la somme doit être l’unité)." loading="lazy" style="width:10.8em;aspect-ratio:188/394">
+
+</div>
+
+<figcaption><span class="fig-num"> Table 11.1 – </span><span class="content">À gauche : tableau du coefficient <span class="m">\(w_R\) </span>pour différents types de rayonnement. Notons que la source <span class="m">\(\alpha \) </span>doit être ingérée, car ce type
+ de rayonnement ne peut pas traverser la peau. À droite : coefficients <span class="m">\(w_T\) </span>pour les différents organes du corps (la somme doit être l’unité).  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+<p><span class="marge">Hypothèse LSS</span>Beaucoup de mesures traditionnelles face aux radiations sont basées sur l’hypothèse
+LSS (linéaire sans seuil), qui stipule que le dommage est proportionnel à la dose accumulée. Voir à
+cet effet la page <em>Linéaire sans seuil </em>de wikipédia. Cette hypothèse est fortement contestée par les
+radiobiologistes. On la compare souvent à l’effet d’autres substances, comme l’alcool. L’hypothèse
+LSS dans ce contexte signifierait que le danger de boire un verre de vin par jour pendant un mois
+équivaut à celui encouru en buvant une quantité équivalente d’alcool en une heure (ce qui serait en fait
+mortel).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>La désintégration d’un noyau est un processus aléatoire caractérisé par une probabilité par unité de
+     temps <span class="m">\(\Gamma \)</span>, d’où la loi exponentielle (<a href="#eq-eq-loi_expo">11.2</a>). On lui associe la vie moyenne <span class="m">\(\tau =1/\Gamma \)</span> et la demi-vie <span class="m">\(T_{1/2}=\tau \ln 2\)</span>; l’<em>activité </em>est
+     le nombre de désintégrations par unité de temps.
+     </li><li>Le  nombre  de  désintégrations  observées  pendant  un  intervalle  donné  suit  la  distribution  de
+     Poisson (<a href="#eq-eq-Poisson">11.3</a>), dont la moyenne et la variance sont égales. Dans une chaine de désintégrations, un
+     <em>équilibre séculaire </em>finit par s’établir : tous les descendants ont alors la même activité que l’ancêtre à
+     longue période.
+     </li><li>L’<em>émission gamma </em>est la désexcitation d’un noyau, sans changement de <span class="m">\(A\)</span> ni de <span class="m">\(Z\)</span>.
+     </li><li>L’<em>émission bêta </em>change <span class="m">\(Z\)</span> sans changer <span class="m">\(A\)</span>. Le spectre continu des électrons émis a mené Pauli à postuler
+     le <em>neutrino</em>. Elle se décline en trois processus croisés – <span class="m">\(\b ^-\)</span>, <span class="m">\(\b ^+\)</span> et capture électronique – dont le bilan
+     énergétique (<a href="#eq-Qbeta">11.20</a>) détermine lesquels sont possibles; c’est ce mécanisme qui ramène les nucléides
+     vers la vallée de stabilité.
+     </li><li>L’<em>émission alpha </em>touche surtout les noyaux lourds; elle s’explique par l’effet tunnel d’une particule
+     <span class="m">\(\alpha \)</span> à travers la barrière de Coulomb, ce qui rend compte de l’énorme étendue des périodes observées.
+     Les émissions alpha et bêta s’enchainent en séquences qui relient les nucléides lourds naturels.
+     </li><li>Les  sources  radioactives  courantes  (\(\ce {^{60}_{}Co}\),  \(\ce {^{137}_{}Cs}\),  \(\ce
+     {^{131}_{}I}\),  \(\ce {^{210}_{}Po}\),  \(\ce {^{14}_{}C}\))  illustrent  la  variété  des
+     usages, dont la datation au carbone 14.
+     </li><li>La radioprotection distingue la dose absorbée (gray) de la dose équivalente (sievert), obtenue en
+     pondérant selon la nature du rayonnement et le tissu touché (tableau <a href="#tab-11.1">11.1</a>). L’hypothèse linéaire
+     sans seuil, qui sous-tend bien des normes, est contestée par les radiobiologistes.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse54.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes9"><span class="num">G</span>   <a id="x69-179000G"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179001r1"></a>
+<a id="x69-179002x1"></a>
+<p><span class="boite-num">Problème 11.1</span> Activité d’une barre de combustible
+</p>
+</div>
+<p>Calculez l’activité d’une barre de combustible nucléaire de \(2\) \(\mathrm {kg}\) d’uranium naturel (0,7% de \(\ce
+{^{235}_{92}U}\)).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’activité d’une espèce radioactive comportant <span class="m">\(N\)</span> noyaux est <span class="m">\(I=\Gamma N = N\ln 2/t_{1/2}\)</span>. Données : masse molaire de l’uranium naturel <span class="m">\(M={238\,\mathrm{g/mol}}\)</span>;
+demi-vies <span class="m">\(t_{1/2}={4{,}47\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{238}_{92}U}\) et <span class="m">\({7{,}04\times 10^{8}\,\mathrm{ans}}\)</span> pour \(\ce {^{235}_{92}U}\); <span class="m">\({1\,\mathrm{an}}={3{,}156\times 10^{7}\,\mathrm{s}}\)</span>.
+</p><p>Le nombre total de noyaux d’uranium est </p><div class="equation">\begin{equation*} N = \frac {{2000\,\mathrm{g}}}{{238\,\mathrm{g/mol}}}\times {6{,}022\times 10^{23}\,\mathrm{mol^{-1}}} = 5,06\ala {24} \end{equation*}</div>
+<p>dont <span class="m">\(N_{238} = 0,993N = 5,02\ala {24}\)</span> et <span class="m">\(N_{235}=0,007N = 3,54\ala {22}\)</span>. Les taux de désintégration sont </p><div class="equation">\begin{equation*} \Gamma _{238} = \frac {\ln 2}{{4{,}47\times 10^{9}\,\mathrm{ans}}} = {4{,}92\times 10^{-18}\,\mathrm{s^{-1}}} \Quad \Gamma _{235} = \frac {\ln 2}{{7{,}04\times 10^{8}\,\mathrm{ans}}} = {3{,}12\times 10^{-17}\,\mathrm{s^{-1}}} \end{equation*}</div>
+<p>d’où les activités </p><div class="equation">\begin{equation*} I_{238} = \Gamma _{238}N_{238} = {2{,}47\times 10^{7}\,\mathrm{Bq}} \Quad I_{235} = \Gamma _{235}N_{235} = {1{,}1\times 10^{6}\,\mathrm{Bq}} \end{equation*}</div>
+<p>et une activité totale <span class="m">\(I\approx {2{,}6\times 10^{7}\,\mathrm{Bq}}\)</span> (environ \(0\mathord {,}7\) \(\mathrm {mCi}\)), dominée par l’uranium 238.
+</p><p><em>Remarques. </em>(i) Si on oublie le facteur <span class="m">\(\ln 2\)</span> (c’est-à-dire si on confond la demi-vie avec la vie moyenne <span class="m">\(\tau = t_{1/2}/\ln 2\)</span>), on obtient <span class="m">\({3{,}7\times 10^{7}\,\mathrm{Bq}}\)</span>; la
+bonne relation est <span class="m">\(I = N/\tau = N\ln 2/t_{1/2}\)</span>. (ii) L’uranium naturel contient aussi une trace d’\(\ce {^{234}_{92}U}\) (environ 0,005%),
+en équilibre séculaire avec l’uranium 238 dont il est un descendant : son activité est égale à celle de l’uranium 238,
+ce qui porterait l’activité totale à environ <span class="m">\({5\times 10^{7}\,\mathrm{Bq}}\)</span>. On a ignoré ici les autres descendants, qui sont éliminés lors de la
+purification chimique de l’uranium.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179003r2"></a>
+<a id="x69-179004x2"></a>
+<p><span class="boite-num">Problème 11.2</span> Activité du potassium 40 dans le corps humain
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Le \(\ce {^{40}_{}K}\) compte pour 0,012% du potassium naturel, et le potassium compte pour 0,3%
+de la masse corporelle. Quelle est l’activité due au \(\ce {^{40}_{}K}\) dans une personne de
+\(80\) \(\mathrm {kg}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Données : demi-vie du \(\ce {^{40}_{}K}\), <span class="m">\(t_{1/2}={1{,}25\times 10^{9}\,\mathrm{ans}}\)</span>; masse molaire <span class="m">\({40\,\mathrm{g/mol}}\)</span>; <span class="m">\({1\,\mathrm{an}}={3{,}156\times 10^{7}\,\mathrm{s}}\)</span>.
+</p><p>La masse de potassium dans le corps est <span class="m">\({80\,\mathrm{kg}}\times 0,003 = {240\,\mathrm{g}}\)</span>, et la masse de \(\ce {^{40}_{}K}\) est <span class="m">\({240\,\mathrm{g}}\times 1,2\ala {-4} = {0{,}0288\,\mathrm{g}}\)</span>. Le nombre de noyaux de
+\(\ce {^{40}_{}K}\) est donc </p><div class="equation">\begin{equation*} N = \frac {{0{,}0288\,\mathrm{g}}}{{40\,\mathrm{g/mol}}}\times {6{,}022\times 10^{23}\,\mathrm{mol^{-1}}} = 4,34\ala {20} \end{equation*}</div>
+<p>Le taux de désintégration est <span class="m">\(\Gamma = \ln 2/t_{1/2} = {1{,}76\times 10^{-17}\,\mathrm{s^{-1}}}\)</span>, d’où l’activité </p><div class="equation">\begin{equation*} I = \Gamma N \approx {7{,}6\times 10^{3}\,\mathrm{Bq}} \end{equation*}</div>
+<p>Environ 7600 désintégrations par seconde se produisent donc en permanence dans le corps humain, du seul fait du
+potassium 40. (La proportion de 0,012% est en principe une abondance en nombre d’atomes; en l’interprétant
+ainsi avec la masse molaire moyenne du potassium, <span class="m">\({39{,}1\,\mathrm{g/mol}}\)</span>, on trouve <span class="m">\({7{,}8\times 10^{3}\,\mathrm{Bq}}\)</span>, ce qui ne change pas l’ordre de
+grandeur.)
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179005r3"></a>
+<a id="x69-179006x3"></a>
+<p><span class="boite-num">Problème 11.3</span> Abondance de l’uranium 235 dans le passé
+</p>
+</div>
+<p>Aujourd’hui l’abondance relative de <span class="m">\(\iso {235}{}U\)</span> à <span class="m">\(\iso {238}{}U\)</span> est de 0,0072. Quelle était-elle il y a deux milliards d’années, considérant
+que les demi-vies sont de <span class="m">\({4{,}5\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{238}_{}U}\) et <span class="m">\({0{,}7\times 10^{9}\,\mathrm{ans}}\)</span> pour \(\ce {^{235}_{}U}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Selon la loi exponentielle, la population de chaque isotope à un temps <span class="m">\(t\)</span> (positif dans le passé) est reliée à sa
+population actuelle par </p><div class="equation">\begin{equation*} N(-t) = N(0)\,2^{t/t_{1/2}} \end{equation*}</div>
+<p>puisque la population est divisée par deux à chaque demi-vie qui s’écoule. Le rapport des abondances il y a <span class="m">\(t={2\times 10^{9}\,\mathrm{ans}}\)</span> était
+donc </p><div class="equation">\begin{equation*} \frac {N_{235}}{N_{238}}(-t) = 0,0072\times \frac {2^{2/0,7}}{2^{2/4,5}} = 0,0072\times 2^{2/0,7-2/4,5} = 0,0072\times \frac {7,24}{1,36} \approx 0,038 \end{equation*}</div>
+<p>L’abondance relative de l’uranium 235 était donc d’environ 3,7% (en proportion de l’uranium total), soit une valeur
+comparable à celle de l’uranium enrichi utilisé aujourd’hui dans les réacteurs nucléaires. C’est ce qui a permis le
+fonctionnement spontané de réacteurs nucléaires naturels, comme celui découvert à Oklo (Gabon), actif il y a
+environ deux milliards d’années.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179007r4"></a>
+<a id="x69-179008x4"></a>
+<p><span class="boite-num">Problème 11.4</span> Barrière de Coulomb d’une réaction alpha
+</p>
+</div>
+<p>Dans la réaction <span class="m">\(\alpha + \iso {12}{}{C}\to \iso {15}{}{N} + p\)</span>, quelle est la hauteur approximative de la barrière de Coulomb qui doit être franchie par la
+particule <span class="m">\(\alpha \)</span>, en \(\mathrm {MeV}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La barrière de Coulomb est l’énergie potentielle électrique de la particule <span class="m">\(\alpha \)</span> (charge <span class="m">\(2e\)</span>) au moment où elle entre en
+contact avec le noyau de \(\ce {^{12}_{}C}\) (charge <span class="m">\(Ze\)</span>, avec <span class="m">\(Z=6\)</span>). Estimons la distance de contact
+par le rayon du noyau de carbone, <span class="m">\(a\approx 1,18A^{1/3}\,{\mathrm{fm}} = 1,18\times 12^{1/3}\,{\mathrm{fm}} = {2{,}70\,\mathrm{fm}}\)</span>. En utilisant <span class="m">\(e^2/4\pi \eps _0 = \alpha _{\rm em}\hbar c\)</span>, avec <span class="m">\(\hbar c = {197\,\mathrm{MeV\,fm}}\)</span> et <span class="m">\(\alpha _{\rm em}=1/137\)</span> (constante de structure fine), on trouve
+</p><div class="equation">\begin{equation*} U = \frac {2Ze^2}{4\pi \eps _0 a} = \frac {2Z\hbar c}{137\,a} = \frac {2\times 6\times {197\,\mathrm{MeV\,fm}}}{137\times {2{,}70\,\mathrm{fm}}} \approx {6{,}4\,\mathrm{MeV}} \end{equation*}</div>
+<p>Il s’agit d’une estimation grossière. Si on tient compte de la taille de la particule <span class="m">\(\alpha \)</span> elle-même, la distance de contact
+est plutôt la somme des deux rayons, <span class="m">\(1,18\,(12^{1/3}+4^{1/3})\,{\mathrm{fm}}\approx {4{,}6\,\mathrm{fm}}\)</span>, ce qui donne une barrière d’environ \(3\mathord {,}8\) \(\mathrm {MeV}\). Dans tous les cas, la barrière est de
+quelques \(\mathrm {MeV}\) : une particule <span class="m">\(\alpha \)</span> d’énergie inférieure ne peut provoquer la réaction que par effet tunnel, avec une
+probabilité d’autant plus faible que son énergie est basse.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-179009r5"></a>
+<a id="x69-179010x5"></a>
+<p><span class="boite-num">Problème 11.5</span> Moyenne et variance de la distribution de Poisson
+</p>
+</div>
+<p>Démontrez que la moyenne de la distribution de Poisson (<a href="#eq-eq-Poisson">11.3</a>) est bien <span class="m">\(\la \)</span> et que sa variance est aussi égale à <span class="m">\(\la \)</span>.
+Indice : dériver par rapport à <span class="m">\(\la \)</span> peut être utile.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Considérons la fonction génératrice <span class="m">\(S(\la ) = \sum _{k=0}^\infty \la ^k/k! = \er ^{\la }\)</span>, de sorte que <span class="m">\(P_k = \er ^{-\la }\la ^k/k!\)</span> et <span class="m">\(\sum _kP_k = \er ^{-\la }S(\la ) = 1\)</span>. L’astuce consiste à remarquer que l’opérateur <span class="m">\(\la \,\dr /\dr \la \)</span> multiplie le
+terme <span class="m">\(\la ^k\)</span> par <span class="m">\(k\)</span> : </p><div class="equation">\begin{equation*} \la \del {}{\la }\la ^k = k\la ^k \end{equation*}</div>
+
+<p><span class="paragraphHead" id="moyenne"> <a id="x69-180000"></a><strong>Moyenne.</strong></span>
+</p>
+                                                                                         
+                                                                                         
+<div class="equation">\begin{equation*} \L k\R = \sum _{k=0}^\infty kP_k = \er ^{-\la }\sum _{k=0}^\infty k\frac {\la ^k}{k!} = \er ^{-\la }\,\la \del {}{\la }\sum _{k=0}^\infty \frac {\la ^k}{k!} = \er ^{-\la }\,\la \del {\er ^{\la }}{\la } = \er ^{-\la }\la \er ^{\la } = \la \end{equation*}</div>
+
+<p><span class="paragraphHead" id="variance"> <a id="x69-181000"></a><strong>Variance.</strong></span>
+De même, en appliquant deux fois l’opérateur <span class="m">\(\la \,\dr /\dr \la \)</span>, </p><div class="equation">\begin{equation*} \L k^2\R = \er ^{-\la }\sum _{k=0}^\infty k^2\frac {\la ^k}{k!} = \er ^{-\la }\left (\la \del {}{\la }\right )^2\er ^{\la } = \er ^{-\la }\,\la \del {}{\la }\left (\la \er ^{\la }\right ) = \er ^{-\la }\la \left (\er ^{\la }+\la \er ^{\la }\right ) = \la +\la ^2 \end{equation*}</div>
+<p>La variance est donc </p><div class="equation">\begin{equation*} \sigma ^2 = \L k^2\R - \L k\R ^2 = \la + \la ^2 - \la ^2 = \la \end{equation*}</div>
+<p>et l’écart-type est <span class="m">\(\sigma =\sqrt \la \)</span>. L’écart-type relatif, <span class="m">\(\sigma /\L k\R = 1/\sqrt \la \)</span>, diminue quand le nombre moyen d’évènements augmente.
+</p><p>(On peut aussi procéder directement : <span class="m">\(\L k\R = \er ^{-\la }\sum _{k\ge 1}\la ^k/(k-1)! = \la \er ^{-\la }\sum _{j\ge 0}\la ^j/j! = \la \)</span> et, de même, <span class="m">\(\L k(k-1)\R = \la ^2\)</span>, d’où <span class="m">\(\L k^2\R = \la ^2+\la \)</span>.)
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181001r6"></a>
+<a id="x69-181002x6"></a>
+<p><span class="boite-num">Problème 11.6</span> Vie moyenne d’un noyau instable
+</p>
+</div>
+<p>Démontrez que la vie moyenne <span class="m">\(\tau =\Gamma ^{-1}\)</span> est véritablement la moyenne de la durée d’existence d’un noyau (ou d’une
+particule) instable, sachant que la probabilité qu’il survive un temps <span class="m">\(t\)</span> est <span class="m">\(\er ^{-\Gamma t}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La moyenne se calcule selon les règles habituelles, avec la distribution exponentielle de probabilité <span class="m">\(P(t) = A\er ^{-\Gamma t}\)</span>. La constante <span class="m">\(A\)</span>
+est fixée par la condition de normalisation. Or </p><div class="equation">\begin{equation*} \int _0^\infty \dr t \; \er ^{-\Gamma t} = \frac 1\Gamma \end{equation*}</div>
+<p>Donc <span class="m">\(A=\Gamma \)</span>. D’autre part, </p><div class="equation">\begin{equation*} \L t\R = A\int _0^\infty \dr t\; t\er ^{-\Gamma t} = -A \pdel {}\Gamma \int _0^\infty \dr t\;\er ^{-\Gamma t} = -A \pdel {}\Gamma \frac 1\Gamma = \frac {A}{\Gamma ^2} = \frac 1\Gamma = \tau \end{equation*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181003r7"></a>
+<a id="x69-181004x7"></a>
+<p><span class="boite-num">Problème 11.7</span> Radium et radon
+</p>
+</div>
+<p>Le radium 226 (<span class="m">\(t_{1/2} = {1600\,\mathrm{ans}}\)</span>) se désintègre par émission <span class="m">\(\alpha \)</span> en radon 222, un gaz radioactif (<span class="m">\(t_{1/2} = {3{,}8\,\mathrm{jours}}\)</span>). Pour les estimations numériques,
+vous pouvez utiliser <span class="m">\(\ln 2\approx 0,7\)</span>, <span class="m">\(\ln 10\approx 2,3\)</span> et <span class="m">\({1\,\mathrm{an}}\approx \pi \times {10^{7}\,\mathrm{s}}\)</span>.
+</p><p><span class="partie">A</span> Exprimez l’activité d’un gramme de radium 226 en fonction de sa demi-vie et du nombre d’Avogadro, puis
+estimez-en l’ordre de grandeur. Comparez au curie.
+</p><p><span class="partie">B</span> Un gramme de radium pur est scellé dans une ampoule au temps <span class="m">\(t=0\)</span>. Écrivez l’équation différentielle qui gouverne
+                                                                                         
+                                                                                         
+le nombre <span class="m">\(N_2(t)\)</span> d’atomes de radon dans l’ampoule et résolvez-la, en considérant que la population <span class="m">\(N_1\)</span> de radium est
+constante sur l’échelle de temps considérée.
+</p><p><span class="partie">C</span> Au bout de combien de temps la quantité de radon atteint-elle 90% de sa valeur d’équilibre? Exprimez la
+réponse en multiple de la demi-vie du radon, puis en jours.
+</p><p><span class="partie">D</span> Exprimez la masse de radon à l’équilibre en fonction des demi-vies et des masses molaires, puis estimez-la. Quel
+volume ce gaz occuperait-il dans les conditions normales de température et de pression (une mole de gaz parfait y
+occupe <span class="m">\({22{,}4\,\mathrm{L}}\)</span>)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le nombre de noyaux dans une masse <span class="m">\(m\)</span> de radium de masse molaire <span class="m">\(M_1\)</span> est <span class="m">\(N_1 = mN_0/M_1\)</span>, et le taux de désintégration est <span class="m">\(\Gamma _1 = \ln 2/t_{1/2}\)</span>.
+L’activité est donc </p><div class="equation">\[ \boxed {I = \Gamma _1N_1 = \frac {\ln 2}{t_{1/2}}\,\frac {mN_0}{M_1}} \]</div>
+<p>Numériquement : </p><div class="equation">\[ N_1 = \frac {{6\times 10^{23}\,\mathrm{}}}{226} \approx {2{,}7\times 10^{21}\,\mathrm{}} \qquad t_{1/2} \approx 1600\times {3{,}1\times 10^{7}\,\mathrm{s}} \approx {5\times 10^{10}\,\mathrm{s}} \qquad \Gamma _1 \approx \frac {0,7}{{5\times 10^{10}\,\mathrm{s}}} = {1{,}4\times 10^{-11}\,\mathrm{s^{-1}}} \]</div>
+<div class="equation">\[ I \approx {2{,}7\times 10^{21}\,\mathrm{}}\times {1{,}4\times 10^{-11}\,\mathrm{s^{-1}}} \approx \boxed {{4\times 10^{10}\,\mathrm{Bq}} \approx {1\,\mathrm{Ci}}} \]</div>
+<p>Ce n’est pas une coïncidence : le curie a été défini à l’origine comme l’activité d’un gramme de radium (valeur
+précise : <span class="m">\({3{,}66\times 10^{10}\,\mathrm{Bq}}\)</span>).
+</p><p><span class="partie">B</span> Le radon est produit au taux <span class="m">\(\Gamma _1N_1\)</span> (chaque désintégration du radium produit un noyau de radon) et disparait au taux
+<span class="m">\(\Gamma _2N_2\)</span> : </p><div class="equation">\[ \boxed {\del {N_2}t = \Gamma _1N_1 - \Gamma _2N_2} \qquad N_2(0) = 0 \]</div>
+<p>Comme <span class="m">\(N_1\)</span> est constant (la demi-vie du radium est environ <span class="m">\(10^5\)</span> fois plus longue que celle du radon), c’est une équation
+linéaire à coefficients constants. Sa solution est la somme d’une solution particulière constante, <span class="m">\(N_2 = \Gamma _1N_1/\Gamma _2\)</span>, et de la solution
+générale de l’équation homogène, <span class="m">\(K\er ^{-\Gamma _2t}\)</span>. La condition initiale <span class="m">\(N_2(0)=0\)</span> impose <span class="m">\(K=-\Gamma _1N_1/\Gamma _2\)</span> : </p><div class="equation">\[ \boxed {N_2(t) = \frac {\Gamma _1}{\Gamma _2}N_1\left (1-\er ^{-\Gamma _2t}\right )} \]</div>
+<p>À l’équilibre (<span class="m">\(t\to \infty \)</span>), <span class="m">\(\Gamma _2N_2 = \Gamma _1N_1\)</span> : les deux activités sont égales (équilibre séculaire).
+</p><p><span class="partie">C</span> On cherche <span class="m">\(t\)</span> tel que <span class="m">\(1-\er ^{-\Gamma _2t} = 0,9\)</span>, soit <span class="m">\(\er ^{-\Gamma _2t}=0,1\)</span> : </p><div class="equation">\[ t = \frac {\ln 10}{\Gamma _2} = \frac {\ln 10}{\ln 2}\,t_{1/2}^{\rm Rn} \approx \frac {2,3}{0,7}\,t_{1/2}^{\rm Rn} \approx \boxed {3,3\,t_{1/2}^{\rm Rn} \approx {13\,\mathrm{jours}}} \]</div>
+<p><span class="partie">D</span> À l’équilibre, <span class="m">\(N_2 = (\Gamma _1/\Gamma _2)N_1 = (t_{1/2}^{\rm Rn}/t_{1/2}^{\rm Ra})N_1\)</span>. Les masses étant proportionnelles au nombre de noyaux multiplié par la masse molaire,
+</p><div class="equation">\[ \boxed {m_{\rm Rn} = m_{\rm Ra}\,\frac {M_{\rm Rn}}{M_{\rm Ra}}\,\frac {t_{1/2}^{\rm Rn}}{t_{1/2}^{\rm Ra}}} \approx {1\,\mathrm{g}}\times \frac {222}{226}\times \frac {{3{,}8\,\mathrm{j}}}{1600\times {365\,\mathrm{j}}} \approx \frac {{3{,}8\,\mathrm{g}}}{{6\times 10^{5}\,\mathrm{}}} \approx \boxed {{6\,\mathrm{\mu  g}}} \]</div>
+<p>Cela représente <span class="m">\({6\times 10^{-6}\,\mathrm{g}}/{222\,\mathrm{g/mol}}\approx {3\times 10^{-8}\,\mathrm{mol}}\)</span>, qui occupent dans les conditions normales </p><div class="equation">\[ V \approx {3\times 10^{-8}\,\mathrm{mol}}\times {22{,}4\,\mathrm{L/mol}} \approx {7\times 10^{-7}\,\mathrm{L}} \approx \boxed {{0{,}7\,\mathrm{mm^3}}} \]</div>
+<p>(car <span class="m">\({1\,\mathrm{L}} = {10^{6}\,\mathrm{mm^3}}\)</span>). Une quantité minuscule de radon, mais dont l’activité est égale à celle d’un gramme de radium, soit environ
+un curie.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181005r8"></a>
+<a id="x69-181006x8"></a>
+<p><span class="boite-num">Problème 11.8</span> Désintégrations couplées
+</p>
+</div>
+<p>L’isotope \(\ce {^{210}_{~83}Bi}\) se désintègre par émission <span class="m">\(\beta \)</span> en \(\ce {^{210}_{~84}Po}\) avec une
+                                                                                         
+                                                                                         
+vie moyenne de <span class="m">\({7{,}2\,\mathrm{jours}}\)</span>. À son tour, le \(\ce {^{210}_{~84}Po}\) se désintègre en \(\ce {^{206}_{~82}Pb}\) par
+émission <span class="m">\(\alpha \)</span> avec une vie moyenne de <span class="m">\({200\,\mathrm{jours}}\)</span>. Si la source ne contient que du \(\ce {^{210}_{~83}Bi}\)
+initialement, après combien de jours le taux de production de particules <span class="m">\(\alpha \)</span> est-il maximum? (rép. :
+<span class="m">\({24{,}8\,\mathrm{jours}}\)</span>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(N_1\)</span> la population de \(\ce {^{210}_{~83}Bi}\), et <span class="m">\(N_2\)</span> la population de \(\ce {^{210}_{~84}Po}\). Elles
+obéissent aux équations suivantes : </p><div class="equation">\[\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 - \del {N_1}t \end{aligned}\]</div>
+<p>Trouver le maximum d’émission <span class="m">\(\alpha \)</span> revient à maximiser <span class="m">\(\Gamma _2 N_2\)</span>, donc à maximiser <span class="m">\(N_2\)</span>. Il faut donc trouver la dépendance en
+temps <span class="m">\(N_2(t)\)</span> pour résoudre le problème. Il nous faut pour cela résoudre le système linéaire ci-haut, qu’on représente
+comme suit sous forme matricielle : </p><div class="equation"><a id="x69-181007r23"></a>\begin{equation} \del {}t\matrixp {N_1\cr N_2\cr } = \matrixp {-\Gamma _1 &amp; 0 \cr \Gamma _1 &amp; -\Gamma _2\cr }\matrixp {N_1\cr N_2\cr } \tag{S.25}\end{equation}</div>
+
+<p>La technique habituelle de résolution de tels systèmes consiste à trouver les valeurs et vecteurs propres de la
+matrice. Si <span class="m">\(M\)</span> dénote cette matrice, <span class="m">\(X\)</span> un vecteur propre et <span class="m">\(\la \)</span> la valeur propre associée, alors <span class="m">\(MX = \la X\)</span> et le vecteur <span class="m">\(CX\er ^{\la t}\)</span> est une
+solution au système linéaire ci-haut (<span class="m">\(C\)</span> est une constante numérique). La solution générale est une combinaison
+linéaire des solutions associées aux différents vecteurs propres. Comme la matrice <span class="m">\(M\)</span> est triangulaire, ses valeurs
+propres sont égales à ses éléments diagonaux, soit <span class="m">\(-\Gamma _1\)</span> et <span class="m">\(-\Gamma _2\)</span>. On calcule facilement que les vecteurs propres
+(non normalisés) correspondants sont <span class="m">\((\Gamma _2-\Gamma _1,\Gamma _1)\)</span> et <span class="m">\((0,1)\)</span>, de sorte que la solution générale du système linéaire est
+</p><div class="equation"><a id="x69-181008r24"></a>\begin{equation} \matrixp {N_1\cr N_2\cr } = A\er ^{-\Gamma _1 t}\matrixp {\Gamma _2-\Gamma _1\cr \Gamma _1\cr }+ B\er ^{-\Gamma _2 t} \matrixp {0\cr 1\cr } \tag{S.26}\end{equation}</div>
+
+<p>où <span class="m">\(A\)</span> et <span class="m">\(B\)</span> sont des constantes à déterminer. Elles sont déterminées en posant que <span class="m">\(N_2(0)=0\)</span> et <span class="m">\(N_1(0)=N_o\)</span>, et on trouve finalement
+</p><div class="equation">\[\begin{aligned} N_1(t) &amp;= N_o \er ^{-\Gamma _1 t}\\ N_2(t) &amp;= {N_o \Gamma _1\over (\Gamma _1-\Gamma _2)}(\er ^{-\Gamma _2 t}-\er ^{-\Gamma _1 t}) \end{aligned}\]</div>
+<p>Le maximum de <span class="m">\(N_2\)</span> se trouve en demandant l’annulation de sa dérivée : </p><div class="equation"><a id="x69-181009r25"></a>\begin{equation} 0 = \del {N_2}t = -{N_o \Gamma _1\over (\Gamma _1-\Gamma _2)} \left \{ \Gamma _2\er ^{-\Gamma _2 t}-\Gamma _1\er ^{-\Gamma _1 t} \right \} \tag{S.27}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x69-181010r26"></a>\begin{equation} \Gamma _2\er ^{-\Gamma _2 t} = \Gamma _1\er ^{-\Gamma _1 t}\implies t = {1\over \Gamma _1-\Gamma _2}\ln {\Gamma _1\over \Gamma _2} \tag{S.28}\end{equation}</div>
+
+<p>Sachant que <span class="m">\(\Gamma _1^{-1}=7,2\)</span>j et <span class="m">\(\Gamma _2^{-1}=200\)</span>j, on trouve numériquement </p><div class="equation"><a id="x69-181011r27"></a>\begin{equation} t = 24,8 {\rm ~jours} \tag{S.29}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181012r9"></a>
+<a id="x69-181013x9"></a>
+<p><span class="boite-num">Problème 11.9</span> Vie moyenne à partir de l’activité
+</p>
+</div>
+<p>Le potassium naturel a un poids atomique de 39,089 et contient une proportion égale à <span class="m">\(1,18\ala {-4}\)</span> de l’isotope \(\ce
+{^{40}_{19}K}\). Cet isotope est instable et comporte deux modes de désintégration : </p><div class="equation"><a id="x69-181014r27"></a>\begin{equation} \iso {40}{19}{K} \to \iso {40}{20}{Ca} + \er ^- + \bar \nu _e \mtext {et} \iso {40}{19}{K} + \er ^- \to \iso {40}{18}{Ar} + \g + \nu _e \tag{11.27}\end{equation}</div>
+
+<p>Le premier est une désintégration <span class="m">\(\b ^-\)</span> (émission d’un électron), le deuxième une capture d’électron atomique.
+                                                                                         
+                                                                                         
+L’intensité de la désintégration <span class="m">\(\b ^-\)</span> est de <span class="m">\(\rm 2,7\ala 4\,kg^{-1}s^{-1}\)</span> (par kilogramme de potassium naturel). De plus, en moyenne, 12 rayons <span class="m">\(\g \)</span>
+sont émis pour chaque centaine de rayons <span class="m">\(\b \)</span>. À partir de ces données, calculez la vie moyenne du \(\ce
+{^{40}_{19}K}\).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le taux de désintégration total du \(\ce {^{40}_{19}K}\) est la somme de deux contributions : <span class="m">\(\Gamma = \Gamma _1 + \Gamma _2\)</span>, correspondant
+respectivement à la désintégration <span class="m">\(\b \)</span> et à la capture d’électrons. Le rapport des deux est <span class="m">\(\Gamma _2/\Gamma _1 = 12/100\)</span>. Le taux <span class="m">\(\Gamma _1\)</span> est connu en
+fonction d’une masse de potassium naturel, soit <span class="m">\({2{,}7\times 10^{4}\,\mathrm{kg^{-1}\,s^{-1}}}\)</span>. On désire l’exprimer plutôt en <span class="m">\({\mathrm{s^{-1}}}\)</span> par atome, et donc on doit
+connaitre la masse d’un atome de \(\ce {^{40}_{19}K}\). Une mole de potassium naturel comprend <span class="m">\(6,023\ala {23}\)</span> atomes et
+représente une masse de <span class="m">\({39{,}089\,\mathrm{g}}\)</span>. Donc <span class="m">\({1000\,\mathrm{g}}\)</span> de potassium naturel comporte <span class="m">\(1,541\ala {25}\)</span> atomes. De ce nombre, <span class="m">\(1,18\ala {-4}\times 1,541\ala {25}=1,82\ala {21}\)</span> sont des atomes de
+\(\ce {^{40}_{19}K}\). Donc le nombre de désintégrations par atome par seconde est <span class="m">\(\Gamma _1 = {2{,}7\times 10^{4}\,\mathrm{kg^{-1}\,s^{-1}}}\div {1{,}82\times 10^{21}\,\mathrm{kg^{-1}}}={1{,}48\times 10^{-17}\,\mathrm{s^{-1}}}\)</span>. Ensuite, <span class="m">\(\Gamma = (112/100)\Gamma _1 = {1{,}66\times 10^{-17}\,\mathrm{s^{-1}}}\)</span> et la vie
+moyenne est <span class="m">\(\tau = \Gamma ^{-1} = {6{,}02\times 10^{16}\,\mathrm{s}}\)</span>, soit <span class="m">\({1{,}9\times 10^{9}\,\mathrm{\text {années}}}\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181015r10"></a>
+<a id="x69-181016x10"></a>
+<p><span class="boite-num">Problème 11.10</span> Calcul de l’âge d’une météorite
+</p>
+</div>
+<p>Une météorite, soumise à l’analyse chimique, se révèle contenir <span class="m">\({1\,\mathrm{g}}\)</span> de potassium et <span class="m">\({1\times 10^{-5}\,\mathrm{g}}\)</span> d’argon. En supposant que tout
+cet argon provient de la désintégration du \(\ce {^{40}_{19}K}\), qu’aucune partie de l’argon ne s’est
+échappée, et que le potassium n’est pas renouvelé par la désintégration d’autres éléments, calculez l’âge de cette
+météorite (c’est-à-dire le temps écoulé depuis que les hypothèses ci-dessus sont valables). Servez-vous des
+données du problème précédent.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit : </p>
+     <ul class="itemize1">
+     <li class="itemize"><span class="m">\(N_0\)</span> le nombre initial d’atomes de \(\ce {^{40}_{19}K}\) dans la météorite.
+     </li>
+     <li class="itemize"><span class="m">\(t\)</span> le temps écoulé depuis la formation de la météorite.
+     </li>
+     <li class="itemize"><span class="m">\(\tau \)</span> la vie moyenne de l’isotope.
+     </li>
+                                                                                         
+                                                                                         
+     <li class="itemize"><span class="m">\(N\)</span> le nombre d’atomes de \(\ce {^{40}_{19}K}\) dans la météorite après un temps <span class="m">\(t\)</span>.</li></ul>
+<p>Alors <span class="m">\(N=N_0\er ^{-t/\tau }\)</span> et <span class="m">\(N_0-N\)</span> est le nombre de produits de désintégration, dont <span class="m">\(12/112\)</span> sont des atomes d’argon. Par ailleurs, <span class="m">\(N\)</span> correspond à <span class="m">\({1\,\mathrm{g}}\)</span>
+de potassium naturel, c’est-à-dire à <span class="m">\({1{,}18\times 10^{-4}\,\mathrm{g}}\)</span> de \(\ce {^{40}_{19}K}\), si on néglige la différence de masse entre les
+différents isotopes. Comme la masse est aussi celle de l’argon, le rapport des masses est ici le rapport d’abondance
+et </p><div class="equation"><a id="x69-181017r28"></a>\begin{equation} {{1\times 10^{-5}\,\mathrm{g}}\over {1{,}18\times 10^{-4}\,\mathrm{g}}} = {12\over 112}(N_0-N) \div N \tag{S.30}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x69-181018r29"></a>\begin{equation} 0,085 = {12\over 112}(\er ^{t/\tau }-1) \implies t = \tau \,\ln \left ( 1+ {112\over 12}\cdot 0,085\right ) = {1{,}1\times 10^{9}\,\mathrm{ans}} \tag{S.31}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181019r11"></a>
+<a id="x69-181020x11"></a>
+<p><span class="boite-num">Problème 11.11</span> Minerai d’uranium
+</p>
+</div>
+<p>On vise à extraire du radium à partir du minerai brut d’uranium. Une tonne de ce minerai comporte 0,1% de \(\ce
+{^{238}_{~92}U}\) par poids.
+</p><p><span class="partie">A</span> Quelle est la quantité de radium contenue dans cette tonne de minerai (en mg)?
+</p><p><span class="partie">B</span> Quelle masse d’hélium est produite en un an dans cette tonne de minerai?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La tonne de minerai comporte <span class="m">\({1\,\mathrm{kg}}\)</span> d’uranium. La proportion numérique des noyaux d’uranium et de radium dans
+l’échantillon est le rapport de leurs vies moyennes, car les espèces sont en équilibre séculaire. Le rapport des
+masses des deux nucléides est de <span class="m">\(226/238\)</span>. Donc la masse de radium est </p><div class="equation"><a id="x69-181021r30"></a>\begin{equation} {1\,\mathrm{kg}} \cdot \frac {2,31\ala 3}{6,45\ala 9}\cdot \frac {226}{238} = {3{,}4\times 10^{-7}\,\mathrm{kg}} = {0{,}34\,\mathrm{mg}} \tag{S.32}\end{equation}</div>
+
+<p><span class="partie">B</span> En moyenne, chaque désintégration d’un noyau de \(\ce {^{238}_{~92}U}\) dans l’échantillon entraine la
+désintégration d’un noyau correspondant des autres maillons de la chaine de désintégration, puisque les différents
+maillons sont en équilibre séculaire : l’activité est la même pour chaque maillon. La chaine de désintégration du
+\(\ce {^{238}_{~92}U}\) comporte 8 émissions <span class="m">\(\alpha \)</span>. En un an, un noyau de \(\ce {^{238}_{~92}U}\) a une
+chance sur <span class="m">\(6,45\ala 9\)</span> de se désintégrer, car la portion restante de noyaux après un temps <span class="m">\(t\)</span> est <span class="m">\(\er ^{-t/\tau }\approx 1-t/\tau \)</span> si <span class="m">\(t\ll \tau \)</span>. La masse d’hélium
+produite en un an est donc </p><div class="equation"><a id="x69-181022r31"></a>\begin{equation} {1\,\mathrm{kg}} \cdot 8\cdot \frac 1{6,45\ala 9}\cdot \frac {m_\alpha }{m_U} = {1\,\mathrm{kg}} \cdot 8\cdot \frac 1{6,45\ala 9}\cdot \frac {4}{238} = {2{,}08\times 10^{-11}\,\mathrm{kg}} \tag{S.33}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181023r12"></a>
+<a id="x69-181024x12"></a>
+<p><span class="boite-num">Problème 11.12</span> Activité d’un minerai d’uranium purifié
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>Un bloc de minerai brut contenant de l’uranium a une certaine activité <span class="m">\(I\)</span>. Supposons qu’on réussisse
+instantanément à isoler chimiquement l’uranium du minerai. Quelle serait l’activité <span class="m">\(I'\)</span> de cet échantillon d’uranium
+chimiquement pur? Supposez qu’on peut ignorer la présence de l’isotope \(\ce {^{235}_{}U}\) dans le
+minerai, ainsi que la possibilité de chemins multiples dans la chaine de désintégration. Supposez que le minerai
+est dans un état d’équilibre séculaire.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\Gamma _i N_i = I_i\)</span> l’activité de chaque maillon de la chaine. En équilibre séculaire, toutes les activités <span class="m">\(I_i\)</span> sont identiques. Il y a 14
+désintégrations dans cette chaine, dont deux impliquant l’uranium (\(\ce {^{238}_{}U}\) et
+\(\ce {^{234}_{}U}\)). Donc l’uranium vaut pour 2/14 = 1/7 de l’activité. La réponse est donc
+<span class="m">\(I'=I/7\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x69-181025r13"></a>
+<a id="x69-181026x13"></a>
+<p><span class="boite-num">Problème 11.13</span> Les trois modes bêta du cuivre 64
+</p>
+</div>
+<p>Le cuivre 64 se désintègre (demi-vie de <span class="m">\({12{,}7\,\mathrm{h}}\)</span>) soit vers le zinc 64, soit vers le nickel 64. Les masses <em>atomiques </em>sont :
+</p><div class="equation">\[ \Mcal (\iso {64}{28}{Ni}) = {63{,}927\,966\,\mathrm{u}} \Quad \Mcal (\iso {64}{29}{Cu}) = {63{,}929\,764\,\mathrm{u}} \Quad \Mcal (\iso {64}{30}{Zn}) = {63{,}929\,142\,\mathrm{u}} \]</div>
+<p>On rappelle que la masse atomique est <span class="m">\(\Mcal (A,Z)=M(A,Z)+Zm_e\)</span> (on néglige l’énergie de liaison des électrons).
+</p><p><span class="partie">A</span> Écrivez les réactions correspondant aux émissions <span class="m">\(\b ^-\)</span> et <span class="m">\(\b ^+\)</span> et à la capture électronique du \(\ce {^{64}_{29}Cu}\).
+Exprimez la valeur de <span class="m">\(Q\)</span> de chacun de ces processus en fonction des masses <em>atomiques</em>, estimez-la (on peut prendre <span class="m">\({1\,\mathrm{u}}\approx {930\,\mathrm{MeV/c^2}}\)</span>)
+et dites quels processus sont possibles.
+</p><p><span class="partie">B</span> À l’aide de la formule de Bethe-Weizsäcker, déterminez la valeur <span class="m">\(Z_0\)</span> (non entière) de <span class="m">\(Z\)</span> qui maximise l’énergie de
+liaison pour <span class="m">\(A\)</span> donné. Estimez <span class="m">\(Z_0\)</span> pour <span class="m">\(A=64\)</span> (notez que <span class="m">\(64^{2/3}=16\)</span>).
+</p><p><span class="partie">C</span> Expliquez pourquoi le \(\ce {^{64}_{29}Cu}\), dont le <span class="m">\(Z\)</span> est le plus près de <span class="m">\(Z_0\)</span>, est néanmoins instable, alors que
+\(\ce {^{64}_{28}Ni}\) et \(\ce {^{64}_{30}Zn}\) sont tous deux stables.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[ \b ^-:\ \iso {64}{29}{Cu}\to \iso {64}{30}{Zn}+e^-+\bar \nu _e \qquad \b ^+:\ \iso {64}{29}{Cu}\to \iso {64}{28}{Ni}+e^++\nu _e \qquad \text {CE}:\ \iso {64}{29}{Cu}+e^-\to \iso {64}{28}{Ni}+\nu _e \]</div>
+<p>En remplaçant les masses nucléaires par les masses atomiques dans <span class="m">\(Q_{\b ^-} = [M(A,Z)-M(A,Z+1)-m_e]c^2\)</span>, les masses des électrons se compensent;
+dans <span class="m">\(Q_{\b ^+}\)</span>, il reste <span class="m">\(-2m_e\)</span>; et dans la capture électronique, l’électron capturé compense : </p><div class="equation">\[ \boxed {\begin{aligned} Q_{\b ^-} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Zn}]c^2 = {0{,}000\,622\,\mathrm{u}}\,c^2\approx {0{,}58\,\mathrm{MeV}}\\ Q_{\rm CE} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Ni}]c^2 = {0{,}001\,798\,\mathrm{u}}\,c^2\approx {1{,}67\,\mathrm{MeV}}\\ Q_{\b ^+} &amp;= [\Mcal _{\rm Cu}-\Mcal _{\rm Ni}-2m_e]c^2 = Q_{\rm CE}-2m_ec^2\approx 1,67-1,02 = {0{,}65\,\mathrm{MeV}} \end{aligned}} \]</div>
+                                                                                         
+                                                                                         
+<p>Les trois valeurs sont positives : les trois processus sont possibles (et sont effectivement observés).
+</p><p><span class="partie">B</span> Seuls les termes de Coulomb et d’asymétrie dépendent de <span class="m">\(Z\)</span> à <span class="m">\(A\)</span> fixe (on ignore le terme d’appariement) :
+</p><div class="equation">\[ \pdel BZ = -\frac {2a_cZ}{A^{1/3}} + \frac {4a_a(A-2Z)}A = 0 \qquad \Rightarrow \qquad \boxed {Z_0 = \frac {A}{2+\dfrac {a_c}{2a_a}A^{2/3}}} \]</div>
+<p>Pour <span class="m">\(A=64\)</span> : <span class="m">\(\frac {a_c}{2a_a}\approx \frac {0,7}{46,6}\approx 0,015\)</span>, donc <span class="m">\(\frac {a_c}{2a_a}A^{2/3}\approx 0,015\times 16 = 0,24\)</span> et </p><div class="equation">\[ Z_0\approx \frac {64}{2,24}\approx \boxed {28,6} \]</div>
+<p>La répulsion coulombienne déplace <span class="m">\(Z_0\)</span> sous <span class="m">\(A/2=32\)</span>.
+</p><p><span class="partie">C</span> Le \(\ce {^{64}_{29}Cu}\) est impair-impair (<span class="m">\(Z=29\)</span>, <span class="m">\(N=35\)</span>), alors que ses deux voisins \(\ce {^{64}_{28}Ni}\) (<span class="m">\(Z=28\)</span>, <span class="m">\(N=36\)</span>)
+et \(\ce {^{64}_{30}Zn}\) (<span class="m">\(Z=30\)</span>, <span class="m">\(N=34\)</span>) sont pair-pair. Le terme d’appariement augmente l’énergie de liaison des
+noyaux pair-pair de <span class="m">\(a_p/\sqrt A = {12\,\mathrm{MeV}}/8 = {1{,}5\,\mathrm{MeV}}\)</span> et diminue d’autant celle des noyaux impair-impair : à <span class="m">\(A\)</span> pair, les masses se répartissent sur
+deux paraboles décalées de <span class="m">\({3\,\mathrm{MeV}}\)</span>. Le Cu, sur la parabole supérieure, est plus massif que ses deux voisins même s’il est
+plus près du minimum, et peut se désintégrer vers l’un ou l’autre. Le Ni et le Zn, sur la parabole inférieure, ne
+peuvent se désintégrer l’un vers l’autre qu’en changeant <span class="m">\(Z\)</span> de 2 unités, ce qui est impossible par une seule émission
+bêta : ils sont tous deux stables.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse55.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="noyaux-complet.html">← 10. Le noyau atomique</a><a class="apres" href="fission_fusion-complet.html">12. Fission et fusion →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.A Interprétation probabiliste des ondes de matière – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a aria-current="page" href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="interpretation-probabiliste-des-ondes-de-matiere"><span class="num">A</span>   <a id="x51-118000A"></a>Interprétation probabiliste des ondes de matière</h2>
+
+<details class="sous-section" open><summary><h4 id="la-mecanique-des-matrices"><span class="num">1</span>   <a id="x51-1190001"></a>La mécanique des matrices</h4></summary>
+                                                                                         <div class="flushright">
+<p>
+ <em>Jetzt benützen die verdammten Göttinger meine schöne Wellenmechanik zur Ausrechnung ihrer
+Scheiß-Matrixelemente!</em><br>
+— <span class="nom">Schrödinger</span></p></div>
+<p><span class="marge">Born, Heisenberg &amp; Jordan</span>Parallèlement à Schrödinger et même un peu avant, une équipe de
+jeunes physiciens à l’Université de Göttingen sous la direction de Max <span class="nom">Born </span>(1882/1970) et
+composée de Werner <span class="nom">Heisenberg </span>(1901/1976) et de Pascual <span class="nom">Jordan </span>(1902/1980), travaillait à une
+reformulation de la théorie de Bohr. Au cours de l’année 1925/26, cette équipe publia une série
+d’articles<span class="footnote-mark"><a href="#fn1x14" id="fn1x14-bk"><sup class="textsuperscript">1</sup></a></span><a id="x51-119001f1"></a>
+dans lesquels cette nouvelle théorie était formulée. Ils appelèrent cette nouvelle théorie <em>mécanique quantique </em>(all.
+<em>Quantenmechanik</em>). À la différence de la théorie de Bohr, celle-ci se voulait très générale et formulait une manière
+précise de passer du traitement classique d’un problème à un traitement quantique du même système. C’était
+donc une théorie générale. D’un point de vue mathématique, la différence majeure entre cette mécanique
+quantique et la mécanique classique était que les variables dynamiques, comme la position ou la quantité de
+mouvement, n’étaient plus représentées par des nombres, mais par des matrices (ou plus justement, par
+des opérateurs linéaires). D’où le nom <em>mécanique des matrices </em>souvent donné à cette formulation à
+l’époque. Nous n’en exposerons pas les principes ici : ce sera aux cours de mécanique quantique de le
+faire.
+</p><p><span class="marge">Complexité mathématique relative</span>L’appareil mathématique de la mécanique des matrices était relativement complexe
+pour l’époque, et surtout inconnu : pratiquement personne en physique ne connaissait le concept de matrices. La
+proximité à Göttingen d’une forte équipe de mathématiciens, dont le plus connu était David <span class="nom">Hilbert </span>(1862/1943),
+a sans doute teinté la naissance de la mécanique quantique. Il se trouve que la formulation de Schrödinger est
+équivalente à celle de Born-Heisenberg-Jordan. Cette équivalence mathématique a été démontrée par Schrödinger
+lui-même.<span class="footnote-mark"><a href="#fn2x14" id="fn2x14-bk"><sup class="textsuperscript">2</sup></a></span><a id="x51-119003f2"></a>
+L’avantage de la formulation de Schrödinger est qu’elle est plus facile à utiliser et que les techniques
+mathématiques associées étaient déjà connues d’un plus grand nombre de physiciens et de mathématiciens.
+</p><p><span class="marge">Dirac</span>Signalons qu’un troisième joueur s’ajouta : le jeune physicien britannique Paul Adrien Maurice <span class="nom">Dirac</span>
+(1902/1984), suite à son étude du premier article de Heisenberg (1925), réussit à formuler la nouvelle mécanique
+quantique de manière encore plus profilée, en introduisant la notation mathématique encore utilisée de nos jours.
+Schrödinger, Born, Heisenberg, Jordan et Dirac sont considérés les fondateurs de la mécanique quantique.
+                                                                                         
+                                                                                         
+Heisenberg reçut le prix Nobel de physique en 1932, alors que Schrödinger et Dirac se partagèrent le prix
+Nobel de physique en 1933. Born reçut le prix Nobel en 1954 pour son interprétation statistique de la
+fonction d’onde, alors que Jordan fut ignoré sur ce plan, sans doute en raison de ses mauvais choix
+politiques.<span class="footnote-mark"><a href="#fn3x14" id="fn3x14-bk"><sup class="textsuperscript">3</sup></a></span><a id="x51-119005f3"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="lexperience-des-fentes-de-young"><span class="num">2</span>   <a id="x51-1200002"></a>L’expérience des fentes de Young</h4></summary>
+<p>Une question capitale qui se pose est : quel est le sens de la fonction d’onde <span class="m">\(\psi \)</span> pour une onde de matière? Pour
+réfléchir à cette question, considérons l’expérience suivante, dite des <em>fentes de Young</em>. Cette expérience peut être
+menée à l’aide de particules (des électrons) ou de lumière. C’est l’expérience classique d’interférence, celle qui
+révéla la nature ondulatoire de la lumière au début du XIXe siècle.
+</p>
+<figure class="cote" id="fig-9.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/fentes.svg" alt="Figure 9.1 – Schéma de l’expérience des fentes de Young. [source: wikimedia (adapté).]" loading="lazy" style="width:21.8em;aspect-ratio:1338/644"><a id="x51-120001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 9.1 – </span><span class="content">Schéma de l’expérience des fentes de Young.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Double-slit.svg">wikimedia</a> (adapté).]</span>                               </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Il est important que l’onde incidente sur le plan contenant les fentes soit monochromatique, c’est-à-dire ait une
+longueur d’onde bien définie. Dans l’interprétation ondulatoire, chacune des deux fentes émet alors une onde
+secondaire et ces deux ondes secondaires interfèrent de manière constructive ou destructive en fonction de la
+position sur l’écran, ce qui produit une figure (ou patron) d’interférence avec des bandes alternées de
+haute et faible intensité. Si on bouche l’une des deux fentes, alors cette interférence n’a plus lieu et
+on observe alors un patron diffus sur l’écran, qui résulte de la diffraction de l’onde par une seule
+fente.
+</p><p><span class="marge">Expérience de Tonomura</span>Comment réconcilier cette observation avec la nature corpusculaire de la lumière ou
+de l’électron? L’expérience a été raffinée en 1986 par Akira <span class="nom">Tonomura </span>(1942/2012), un chercheur
+japonais spécialiste de la microscopie électronique chez Hitachi, qui réussit à contrôler l’expérience
+de manière à ce qu’un seul électron à la fois soit présent dans l’appareil (voir <a href="https://www.ifi.unicamp.br/~cabrera/teaching/aula%208%202010s1.pdf">cet article</a>). Dans ce
+cas, le patron se forme graduellement, de manière statistique, au fur et à mesure que les électrons
+s’accumulent. Il est donc inexact d’interpréter le phénomène comme une interférence entre des ondes
+associées à des électrons différents. Chaque électron individuel doit alors littéralement <em>passer par
+les deux fentes en même temps</em>. Si l’électron passait par l’une ou l’autre des deux fentes, alors on
+observerait simplement la superposition de deux patrons diffus, comme si on bouchait l’une des
+deux fentes la moitié du temps, et l’autre fente l’autre moitié du temps. Il n’y aurait alors pas de
+franges d’interférence. Ce n’est que lorsque l’électron interagit avec le détecteur (l’écran) que sa
+position précise se manifeste par une altération de l’état de ce détecteur. En somme, la position de
+l’électron se manifeste de manière précise lors d’une interaction avec un appareil de mesure, mais n’est
+pas déterminée de manière précise lors de son mouvement, c’est-à-dire lors de la propagation de
+l’onde. Cette expérience contient à elle seule tout le paradoxe du comportement quantique de la
+matière.
+</p><p>Notons que dans l’expérience de Tonomura, toutes les composantes (lentilles, détecteur, etc) sont électroniques,
+car on a affaire à des électrons qui sont manipulés à l’aide de champs électriques dans le vide. Par
+exemple, les deux fentes sont remplacées par un mince filament métallique porté à potentiel électrique
+négatif situé entre deux plaques métalliques; ce filament repousse les électrons d’un côté ou de
+l’autre, ce qui crée deux types de trajectoires : celles qui passent à droite du fil et celles qui passent à
+gauche. Une expérience équivalente menée à l’aide de photons pourrait au contraire utiliser un film
+photographique comme détecteur, et de vraies fentes physiques. Dans le cas des photons, on pourrait
+remplacer les deux fentes par deux polarisation différentes de la lumière (horizontale et verticale) et les
+détecteurs pourraient être précédés de polariseurs, etc. Bref, l’expérience des fentes d’Young existe en
+plusieurs variétés, la constante étant qu’on a affaire à deux états possibles (deux fentes, deux types de
+trajectoire, deux polarisations, etc) et une manière simple de définir l’interférence entre ces deux
+états.
+</p><p><span class="marge">Importance de l’ignorance a priori</span>Dans une expérience basée sur la polarisation de la lumière, il est
+possible d’ajouter une composante qui mesure par quelle “fente” la photon vient de passer, sans le
+détruire.<span class="footnote-mark"><a href="#fn4x14" id="fn4x14-bk"><sup class="textsuperscript">4</sup></a></span><a id="x51-120002f4"></a> Si
+cette mesure est effectuée, on trouve que le patron d’interférence est détruit. Autrement dit, dès qu’une mesure de
+la propriété “quelle fente?” est effectuée, l’état du photon change soudainement et le système se comporte comme
+si l’autre fente avait été bouchée dès le départ.
+</p>
+<figure class="cote" id="fig-9.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<p><span class="omise">Image omise de la version en ligne, faute de permission de reproduction.</span><a id="x51-120004r2"></a>
+</p>
+<figcaption><span class="fig-num"> Figure 9.2 – </span><span class="content">Résultat de l’expérience des fentes de Young menée par Tonomura, avec un nombre total d’électrons croissant. Le patron
+ d’interférence se forme de manière statistique, même quand un seul électron à la fois se trouve dans l’appareil. Tirée de A. Tonomura
+ et al., Demonstration of single-electron buildup of an interference pattern, Am. J. Phys 57, 117–120 (1989).                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="linterpretation-statistique"><span class="num">3</span>   <a id="x51-1210003"></a>L’interprétation statistique</h4></summary>
+<p>Revenons à la question du sens de la fonction d’onde <span class="m">\(\psi \)</span> pour une onde de matière. Dans le cas d’une onde sonore,
+l’amplitude de l’onde représente une variation dans la pression du milieu, et n’a de sens que pour une
+région de l’espace comportant plusieurs centaines de molécules. Autrement dit, l’amplitude de l’onde
+sonore est un concept macroscopique qui n’est pas défini à l’échelle atomique. Dans le cas d’une onde
+électromagnétique, l’amplitude de l’onde est la valeur du champ électrique oscillant en un point donné, du
+moins dans son interprétation classique. Mais qu’en est-il d’une onde de matière représentant des
+électrons?
+</p><p><span class="marge">Fonction d’onde et probabilité</span>Dans le patron d’interférence de l’expérience des fentes de Young, l’intensité du patron
+sur l’écran est proportionnelle au module carré de l’onde à cette position. C’est ce qui ressort du calcul classique
+de l’interférence. Il devrait donc en être de même pour les ondes de matière : le module carré <span class="m">\(|\psi (\rv ,t)|^2\)</span> est la probabilité
+relative de trouver un électron à la position <span class="m">\(\rv \)</span> au temps <span class="m">\(t\)</span>. C’est Max Born qui proposa cette interprétation
+probabiliste,<span class="footnote-mark"><a href="#fn5x14" id="fn5x14-bk"><sup class="textsuperscript">5</sup></a></span><a id="x51-121001f5"></a>
+qui fut rapidement adoptée par la jeune génération de physiciens des années 1920.
+</p><p>Autrement dit, si on avait la possibilité de mesurer précisément la position d’une particule, on la trouverait à la
+position <span class="m">\(\rv \)</span> avec une probabilité proportionnelle à <span class="m">\(|\psi (\rv ,t)|^2\)</span>. Que veut-on dire par là? Cela signifie que la probabilité que la
+particule soit située quelque part dans un volume bien défini <span class="m">\(\vol \)</span> est l’intégrale de <span class="m">\(|\psi |^2\)</span> au sein de ce volume :
+</p><div class="equation"><a id="x51-121003r1"></a>\begin{equation} \Prob (\vol ) = \int _\vol \dr ^3r\; |\psi (\rv )|^2 \tag{9.1}\end{equation}</div>
+<p>Comme le module carré de la fonction d’onde est une distribution de probabilité, par convention
+on doit exiger que cette distribution soit normalisée, de sorte que la probabilité totale soit l’unité :
+</p><div class="equation"><a id="x51-121004r2"></a>\begin{equation} \int \dr ^3 r\; |\psi (\rv ,t)|^2 = 1 \tag{9.2}\end{equation}</div>
+<p>Cette condition règle la question de la normalisation de l’onde. Notons cependant que <span class="m">\(\psi (\rv ,t)\)</span> n’est pas une densité de
+probabilité : c’est un nombre complexe en général, alors qu’une probabilité est nécessairement positive. On dit
+habituellement que <span class="m">\(\psi (\rv ,t)\)</span> est une <em>amplitude de probabilité</em>.
+</p><p>Cette interprétation, centrale dans la nouvelle mécanique quantique qui voit alors le jour, a suscité d’énormes
+controverses, car elle marquait le passage d’une théorie classique déterministe vers une nouvelle théorie
+quantique <em>indéterministe </em>qui, dans ses principes mêmes, ne pouvait pas prédire des certitudes (sauf exception)
+mais uniquement des probabilités.
+</p><p><span class="marge">Différences d’avec la mécanique statistique</span>Bien sûr, on était alors habitués à la mécanique statistique, qui
+elle-aussi ne permet que de prédire des probabilités, mais dans ce cas les probabilités sont le résultat de notre
+ignorance de l’état précis d’un système macroscopique. Par exemple, dans un gaz, on ne connait pas les
+positions et vitesses de toutes les molécules. Par contre, on croyait que ces positions et vitesses étaient
+fondamentalement déterminées avec une précision infinie et que les concepts statistiques n’étaient
+utiles qu’en raison de notre ignorance de leurs valeurs précises. Mais dans la nouvelle mécanique
+quantique, les quantités dynamiques sont fondamentalement indéterminées, tout dépendant de l’état du
+système.
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="mesure-et-effondrement-de-la-fonction-donde"><span class="num">4</span>   <a id="x51-1220004"></a>Mesure et effondrement de la fonction d’onde</h4></summary>
+<p>L’expérience des fentes de Young démontre un aspect fondamental du mouvement quantique : si on bouche l’une
+des fentes pendant l’expérience, ce qui revient à s’assurer que la particule passe par l’autre fente et donc à obtenir
+de l’information sur l’état du système, alors cet état est modifié par le fait même. Dans ce cas, le patron
+d’interférence va disparaitre et il ne restera qu’un patron de diffraction ordinaire causé par la propagation de
+l’onde au travers d’une seule fente.
+</p><p>Si les deux fentes sont ouvertes, l’état de la particule est une onde qui passe par les deux fentes, ou encore une
+superposition (c’est-à-dire une somme) de deux ondes, chacune passant par l’une des deux fentes. On pourrait
+écrire alors </p><div class="equation"><a id="x51-122001r3"></a>\begin{equation} \psi (\rv ) = \psi _A(\rv ) + \psi _B(\rv ) \tag{9.3}\end{equation}</div>
+<p>où <span class="m">\(\psi _A(\rv )\)</span> est une fonction d’onde décrivant une particule qui passe assurément par la fente <span class="m">\(A\)</span>, alors que <span class="m">\(\psi _B(\rv )\)</span> est une fonction
+d’onde décrivant une particule qui passe assurément par la fente <span class="m">\(B\)</span>. La distribution de probabilité associée à <span class="m">\(\psi \)</span> est
+</p><div class="equation"><a id="x51-122002r4"></a>\begin{equation} |\psi |^2 = | \psi _A + \psi _B|^2 = |\psi _A|^2 + |\psi _B|^2 + \psi ^*_A \psi _B + \psi _A\psi ^*_B~~. \tag{9.4}\end{equation}</div>
+<p>La distribution <span class="m">\(|\psi _A|^2\)</span> serait observée si la fente <span class="m">\(B\)</span> était obstruée, alors que <span class="m">\(|\psi _B|^2\)</span> serait observée si la fente <span class="m">\(A\)</span> était obstruée. Les
+deux autres termes constituent les termes d’interférence et ne sont présents que si les deux fentes sont ouvertes.
+Dans ce cas, si les deux fentes sont disposées symétriquement, la probabilité de passer par l’une ou l’autre fente
+devrait être de <span class="m">\(\hf \)</span>, de sorte que </p><div class="equation"><a id="x51-122003r5"></a>\begin{equation} \int \dr ^3r\; |\psi _A(\rv )|^2 = \hf \qquad \int \dr ^3r\; |\psi _B(\rv )|^2 = \hf ~~. \tag{9.5}\end{equation}</div>
+<p>Or, si on ajoute à cette expérience un dispositif permettant de détecter si la particule est passée par une fente ou
+l’autre, dispositif qu’on peut activer sur demande, alors la chose suivante se produit : en raison du processus de
+mesure, l’état de la particule est changé et devient soudainement <span class="m">\(\psi _A\)</span> (si c’est le passage par la fente <span class="m">\(A\)</span> qui est mesuré).
+À vrai dire, la fonction d’onde deviendrait plutôt <span class="m">\(\sqrt 2\psi _A\)</span>, car il faut maintenant qu’elle soit normalisée pour produire une
+distribution de probabilité dont l’intégrale est l’unité. Ce processus par lequel l’état de la particule change
+brusquement suite à une mesure est couramment appelé <em>effondrement de la fonction d’onde</em>, car la
+fonction d’onde initiale <span class="m">\(\psi \)</span> s’effondre littéralement sur l’une de ses deux composantes, en l’occurrence
+<span class="m">\(\psi _A\)</span>.
+</p><p><span class="marge">Mesure de l’énergie</span>L’interprétation probabiliste s’applique à d’autres variables que la position. Désignons par <span class="m">\(\psi _n(\rv )\)</span> les
+solutions à l’équation de Schrödinger indépendante du temps, associées à des énergies <span class="m">\(E_n\)</span>. Si le système physique
+étudié est dans un état d’énergie bien définie <span class="m">\(E_n\)</span>, alors sa fonction d’onde dépendant du temps est
+</p><div class="equation"><a id="x51-122004r6"></a>\begin{equation} \psi (\rv , t) = \psi _n(\rv )\er ^{-iE_nt/\hbar }~~. \tag{9.6}\end{equation}</div>
+<p>Cependant, en général le système physique n’est pas dans un état d’énergie bien définie et sa fonction d’onde <span class="m">\(\psi (\rv ,t)\)</span> à
+un instant donné (disons <span class="m">\(t=0\)</span>) peut être exprimée en fonction de la base des fonctions <span class="m">\(\psi _n(\rv )\)</span> : </p><div class="equation"><a id="x51-122005r7"></a>\begin{equation} \psi (\rv ,0) = \sum _n a_n \psi _n(\rv ) \tag{9.7}\end{equation}</div>
+<p>où les coefficients complexes <span class="m">\(a_n\)</span> peuvent s’obtenir par le produit scalaire </p><div class="equation"><a id="x51-122006r8"></a>\begin{equation} a_n = \braket {\psi _n}{\psi } = \int \dr ^3r\; \psi _n^*(\rv )\psi (\rv ,0) \tag{9.8}\end{equation}</div>
+<p>(en supposant que les fonctions <span class="m">\(\psi _n(\rv )\)</span> sont normalisées : <span class="m">\(\braket {\psi _n}{\psi _n}=1\)</span>). L’évolution dans le temps de la fonction d’onde s’obtient de
+                                                                                         
+                                                                                         
+l’évolution de chaque état de la base : </p><div class="equation" id="eq-eq-etatNS"><a id="x51-122007r9"></a>\begin{equation} \psi (\rv ,t) = \sum _n a_n \psi _n(\rv )\er ^{-iE_nt/\hbar }~~. \tag{9.9}\end{equation}</div>
+<p>Supposons qu’on dispose d’un appareil capable de mesurer l’énergie de la particule (il n’est pas clair
+comment un tel appareil pourrait fonctionner, mais acceptons ce point pour le moment). Dans l’état (<a href="#eq-eq-etatNS">9.9</a>),
+l’énergie de la particule n’est pas bien définie, car la fonction d’onde est une superposition de plusieurs
+fonctions de base, chacune décrivant une particule d’énergie <span class="m">\(E_n\)</span>. L’interprétation probabiliste stipule
+qu’une mesure de l’énergie donnerait le résultat <span class="m">\(E_n\)</span> avec une probabilité égale à <span class="m">\(|a_n|^2\)</span> (en supposant que
+la fonction d’onde <span class="m">\(\psi \)</span> est normalisée – la relation (<a href="quantique-C.html#eq-eq-normalisation2">9.39</a>) reflète le fait que la somme des probabilités
+est égale à 1) et qu’immédiatement après la mesure la fonction d’onde serait précisément égale à
+<span class="m">\(\psi _n(x)\)</span>.
+</p><p><span class="marge">Expérience de Stern-Gerlach et intrication.</span>L’expérience de Stern-Gerlach est un autre exemple où l’état d’une
+particule (un atome d’argent dans ce cas) peut prendre deux valeurs (deux projections du spin de l’atome).
+Chacune des deux projections de spin est associée à une fonction d’onde différente, notée <span class="m">\(\psi _\ups (\rv )\)</span> ou <span class="m">\(\psi _\downarrow (\rv )\)</span> selon le cas. Les
+distributions de probabilité <span class="m">\(|\psi _\ups (\rv )|^2\)</span> et <span class="m">\(|\psi _\downarrow (\rv )|^2\)</span> sont différentes : elles sont nettement séparées spatialement, du moins à la hauteur
+de l’écran. La mesure s’effectue lors de l’interaction de l’atome d’argent avec l’écran et détermine aléatoirement
+une position sur l’écran, associée soit à <span class="m">\(\psi _\ups (\rv )\)</span>, soit à <span class="m">\(\psi _\downarrow (\rv )\)</span> avec des probabilités égales. Dans ce cas, le processus de mesure
+détermine le spin de l’atome en même temps que sa position sur l’écran. On dit que la variable de spin est
+<em>enchevêtrée </em>ou <em>intriquée </em>avec la position <span class="m">\(\rv \)</span>, de sorte qu’une mesure de <span class="m">\(\rv \)</span> se trouve à révéler le spin en même
+temps.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x51-119002x1"></a><span class="note-num"><a href="#fn1x14-bk" id="fn1x14">1.</a></span>W. Heisenberg, <em>Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen</em>. Zeitschrift für Physik <strong>33 </strong>879 (1925). M.
+Born &amp; P. Jordan, <em>Zur Quantenmechanik</em>, Zeitschrift für Physik <strong>34</strong>, 858–888 (1925). M. Born, W. Heisenberg &amp; P. Jordan, <em>Zur
+Quantenmechanik II</em>, Zeitschrift für Physik <strong>35</strong>, 557–615 (1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x51-119004x1"></a><span class="note-num"><a href="#fn2x14-bk" id="fn2x14">2.</a></span>E. Schrödinger, <em>Über das Verhältnis der Heisenberg-Born-Jordanschen Quantenmechanik zu der meinen</em>, Annalen der Physik, <strong>79</strong>, 734–756
+(1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x51-119006x1"></a><span class="note-num"><a href="#fn3x14-bk" id="fn3x14">3.</a></span>Jordan se joignit au parti nazi en 1933.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x51-120003x2"></a><span class="note-num"><a href="#fn4x14-bk" id="fn4x14">4.</a></span>Voir, par exemple, W. Rueckner and J. Peidle, <em>Young’s double-slit experiment with single photons and quantum eraser</em>, <a href="https://sciencedemonstrations.fas.harvard.edu/sites/g/files/omnuum7861/files/science-demonstrations/files/single_photon_paper.pdf">American Journal of
+Physics <strong>81</strong>, 951 (2013)</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x51-121002x3"></a><span class="note-num"><a href="#fn5x14-bk" id="fn5x14">5.</a></span>M. Born, <em>Zur Quantenmechanik der Stoßvorgänge</em>. Zeitschrift für Physik, <strong>37</strong>, 863–867 (1926).</p></aside> 
+                        </div> 
+<a id="tailtse39.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantique.html">← 9. La mécanique quantique</a><a class="apres" href="quantique-B.html">Principe d’incertitude →</a></nav>
+</main>
+</div>
+</body>
+</html>

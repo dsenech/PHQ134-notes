@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.F Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a><ol><li><a href="Lorentz-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="Lorentz-B.html"><b>B</b> Espace-temps et intervalle</a><ol><li><a href="Lorentz-B.html#espacetemps"><b>1</b> Espace-temps</a></li><li><a href="Lorentz-B.html#rapidite"><b>2</b> Rapidité</a></li><li><a href="Lorentz-B.html#intervalle"><b>3</b> Intervalle</a></li></ol></li><li><a href="Lorentz-C.html"><b>C</b> Contraction des longueurs et dilatation du temps</a><ol><li><a href="Lorentz-C.html#contraction-des-longueurs"><b>1</b> Contraction des longueurs</a></li><li><a href="Lorentz-C.html#dilatation-du-temps"><b>2</b> Dilatation du temps</a></li><li><a href="Lorentz-C.html#paradoxe-des-jumeaux"><b>3</b> Paradoxe des jumeaux</a></li></ol></li><li><a href="Lorentz-D.html"><b>D</b> Transformation des vitesses</a></li><li><a href="Lorentz-E.html"><b>E</b> Effet Doppler</a><ol><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-source-en-mouvement"><b>1</b> Effet Doppler non relativiste : source en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-observateur-en-mouvement"><b>2</b> Effet Doppler non relativiste : observateur en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-relativiste"><b>3</b> Effet Doppler relativiste</a></li><li><a href="Lorentz-E.html#effet-doppler-transverse"><b>4</b> Effet Doppler transverse</a></li></ol></li><li><a aria-current="page" href="Lorentz-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="Lorentz-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Lorentz.html">3. La transformation de Lorentz</a></p>
+
+<h2 id="problemes2"><span class="num">F</span>   <a id="x21-43000F"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43001r1"></a>
+<a id="x21-43002x1"></a>
+<p><span class="boite-num">Problème 3.1</span> Référentiel où deux évènements sont simultanés
+</p>
+</div>
+<p>Étant donnés deux évènements <span class="m">\((ct_1,x_1)\)</span> et <span class="m">\((ct_2,x_2)\)</span> tels que repérés dans le référentiel <span class="m">\(S\)</span>, trouvez la vitesse du référentiel
+<span class="m">\(S'\)</span> dans lequel ils se produisent en même temps. Sous quelle condition une solution à ce problème
+existe-t-elle?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La condition visée est <span class="m">\(t'_1 = t'_2\)</span>, ou encore </p><div class="equation">\begin{equation*} \g (ct_2-\b x_2) = \g (ct_1-\b x_1) \implies (ct_2-\b x_2) = (ct_1-\b x_1) \implies c(t_2-t_1) = \b (x_2-x_1) \end{equation*}</div>
+<p>ce qui entraine que </p><div class="equation">\begin{equation*} \b = c\frac {t_2-t_1}{x_2-x_1} \end{equation*}</div>
+<p>Comme <span class="m">\(|\b |\)</span> doit être inférieur à 1, il faut que <span class="m">\(c^2(t_2-t_1)^2 &lt; (x_2-x_1)^2\)</span>, c’est-à-dire que l’intervalle entre les deux évènements doit être négatif
+(de genre espace).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43003r2"></a>
+<a id="x21-43004x2"></a>
+<p><span class="boite-num">Problème 3.2</span> Le sauteur à la perche en diagramme d’espace-temps
+</p>
+</div>
+<p>Revenons au paradoxe du sauteur à la perche et de la grange. Appelons A l’évènement correspondant au moment
+où le derrière de la perche est exactement vis-à-vis la première porte de la grange. On peut choisir cet évènement
+comme origine de l’espace-temps. Du point de vue du coureur (référentiel <span class="m">\(S'\)</span>), lorsque cet évènement se
+                                                                                         
+                                                                                         
+produit, quels sont les évènements associés à la première extrémité de la perche (désigné par B) et à
+la porte avant de la grange (désigné par C)? Trouvez les coordonnées d’espace-temps de ces deux
+évènements dans le référentiel du coureur (<span class="m">\(S'\)</span>) et dans celui de la grange (<span class="m">\(S\)</span>). Illustrez-les sur un diagramme
+d’espace-temps dont les axes sont ceux du référentiel <span class="m">\(S\)</span>. La longueur de la perche (et de la grange) est
+<span class="m">\(L\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Il faut trouver les coordonnées suivantes : </p><div class="equation">\begin{equation*} (ct_B, x_B)\quad ,\quad (ct'_B, x'_B)\quad ,\quad (ct_C, x_C)\quad ,\quad (ct'_C, x'_C) \end{equation*}</div>
+<p>Par définition, <span class="m">\(x'_B = L\)</span> et <span class="m">\(t'_B = t'_C = 0\)</span>. En vertu des transformations de Lorentz, </p><div class="equation">\begin{equation*} x_B = \g (x'_B + \b c t'_B) = \g L \Quad ct_B = \g (ct'_B + \b x'_B) = \g \b L \end{equation*}</div>
+<p>Par définition encore, <span class="m">\(x_C = L\)</span>. En appliquant encore les transformations de Lorentz, </p><div class="equation">\begin{equation*} ct_C = \g (ct'_C + \b x'_C) = \g \b x'_C \Quad x_C = \g (x'_C + \b ct'_C) = \g x'_C = L \end{equation*}</div>
+<p>On en conclut que <span class="m">\(x'_C = L/\g \)</span> et <span class="m">\(ct_C = \b L\)</span>. Les évènements recherchés sont donc : </p><div class="equation">\begin{equation*} (ct_B, x_B)=L(\g \b , \g )\qquad (ct'_B, x'_B)=L(0, 1)\qquad (ct_C, x_C)=L(\b , 1)\qquad (ct'_C, x'_C)=L(0, 1/\g ) \end{equation*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43005r3"></a>
+<a id="x21-43006x3"></a>
+<p><span class="boite-num">Problème 3.3</span> Ordonnancement temporel dans l’ailleurs
+</p>
+</div>
+<p>Soit un évènement de coordonnées <span class="m">\((ct,x)\)</span> situé en dehors du cône de lumière par rapport à l’origine <span class="m">\((0,0)\)</span> de l’espace-temps,
+c’est-à-dire dans <em>l’ailleurs</em>. Supposons que <span class="m">\(t&gt;0\)</span>. Démontrez qu’on peut choisir un autre référentiel <span class="m">\(S'\)</span> dans lequel la
+coordonnée temporelle <span class="m">\(t'\)</span> est négative (<span class="m">\(t'&lt;0\)</span>). Autrement dit, l’ordonnancement temporel des évènements situés dans
+l’ailleurs dépend du référentiel de l’observateur.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’évènement <span class="m">\((ct,x)\)</span> étant dans l’ailleurs, l’intervalle correspondant est négatif : <span class="m">\(c^2t^2-x^2 = -\alpha ^2\)</span>, où <span class="m">\(\alpha \)</span> est réel. <span class="m">\(\alpha \)</span> étant indépendant du
+référentiel utilisé, on peut le considérer comme constant et substituer <span class="m">\(x=\sqrt {c^2t^2+\alpha ^2}\)</span> dans la transformation de Lorentz :
+</p><div class="equation">\begin{equation*} ct' = \gamma \left ( ct - \beta x \right ) = \gamma \left ( ct - \beta \sqrt {c^2t^2+\alpha ^2} \right ) ~~. \end{equation*}</div>
+<p>Demander <span class="m">\(t'&lt;0\)</span> revient à poser </p><div class="equation">\begin{equation*} ct &lt; \beta \sqrt {c^2t^2+\alpha ^2} \implies \beta &gt; \frac {ct}{\sqrt {c^2t^2+\alpha ^2}}~~. \end{equation*}</div>
+<p>Or le membre de droite de cette inégalité est nécessairement inférieur à 1 car <span class="m">\(\alpha \)</span> est réel. Donc il est possible de
+choisir une valeur de <span class="m">\(\beta \)</span> qui respecte à la fois cette inégalité et la contrainte <span class="m">\(\beta &lt;1\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43007r4"></a>
+<a id="x21-43008x4"></a>
+                                                                                         
+                                                                                         
+<p><span class="boite-num">Problème 3.4</span> Apparence d’un objet se déplaçant à grande vitesse
+</p>
+</div>
+<p>Considérons un carré de côté <span class="m">\(a\)</span> disposé parallèlement à l’axe des <span class="m">\(x\)</span>, mais se déplaçant à une vitesse <span class="m">\(v\)</span> le long de cet
+axe (voir figure). Le but de l’exercice est de montrer que l’objet apparait à un observateur stationnaire comme s’il
+était tourné d’un angle <span class="m">\(\alpha \)</span> par rapport à l’axe des <span class="m">\(x\)</span>, où <span class="m">\(\sin \alpha =v/c\)</span>. Supposez, pour simplifier, que l’observateur est loin de l’objet,
+de sorte que les rayons qui lui proviennent de l’objet sont parallèles. Indice : vous devez considérer la position <span class="m">\(C'\)</span> du
+coin supérieur gauche du carré au moment où un rayon lumineux émis de ce point arrive sur l’axe des <span class="m">\(x\)</span> en même
+temps que le rayon émis du point <span class="m">\(B\)</span>.
+</p>
+</div>
+<div class="figure-nc">
+<img src="figs/carre_rotation.svg" alt="Figure" loading="lazy" style="width:18.4em;aspect-ratio:212.813/126.875">
+
+</div>
+<details class="solution"><summary>Solution</summary>
+<p>Le temps pris par la lumière pour franchir la distance <span class="m">\(a\)</span> vers l’axe des <span class="m">\(x\)</span> à partir du point <span class="m">\(C'\)</span> est <span class="m">\(a/c\)</span>, mais aussi égal
+au temps requis pour que le coin supérieur gauche du carré se déplace du point <span class="m">\(C'\)</span> au point <span class="m">\(C\)</span>, soit <span class="m">\(\overline {C'C}/v\)</span> :
+</p><div class="equation">\begin{equation*} \overline {C'C} = \frac vc a \end{equation*}</div>
+<p>D’un autre côté, la longueur apparente du côté <span class="m">\(AB\)</span> dans le référentiel <span class="m">\(S\)</span> est dictée par la contraction des
+longueurs : <span class="m">\(a\sqrt {1-v^2/c^2}\)</span>. Donc les longueurs observées dans <span class="m">\(S\)</span> entre les points <span class="m">\(C\)</span> et <span class="m">\(B\)</span> et entre les points <span class="m">\(B\)</span> et <span class="m">\(A\)</span> sont
+</p><div class="equation">\begin{equation*} \overline {CB}_{\rm obs.} = \frac vc a \Quad \overline {BA}_{\rm obs.} = a\sqrt {1-v^2/c^2} \end{equation*}</div>
+<p>On remarque que ces longueurs sont compatibles avec une rotation d’angle <span class="m">\(\alpha \)</span> telle que </p><div class="equation">\begin{equation*} \sin \alpha = \frac vc \Quad \cos \alpha = \sqrt {1-v^2/c^2} \end{equation*}</div>
+<div class="rangee">
+<img src="figs/SOL-carre_rotation.svg" alt="Figure" loading="lazy" style="width:10.9em;aspect-ratio:120.905/145.622">
+
+</div>
+</details>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43009r5"></a>
+<a id="x21-43010x5"></a>
+<p><span class="boite-num">Problème 3.5</span> Décalage vers le rouge d’une galaxie
+</p>
+</div>
+<p>Une galaxie lointaine est observée au radio-télescope et la raie caractéristique de l’hydrogène (longueur
+d’onde de <span class="m">\({21\,\mathrm{cm}}\)</span>) est détectée avec une longueur d’onde de <span class="m">\({28\,\mathrm{cm}}\)</span>. À quelle vitesse cette galaxie s’éloigne-t-elle de
+nous?
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p>On applique ici la formule de l’effet Doppler longitudinal ainsi que la relation <span class="m">\(\nu = c/\lambda \)</span> : </p><div class="equation">\begin{equation*} \frac {\nu '}\nu = \frac {21}{28} = \frac 34 = \sqrt {\Frac {1-\b }{1+\b }}\implies (1+\b )\frac 9{16} = 1-\b \end{equation*}</div>
+<p>donc <span class="m">\(\ffrac {25}{16}\b = \ffrac 7{16}\)</span> et <span class="m">\(\b = \ffrac 7{25} = 0,28\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-43011r6"></a>
+<a id="x21-43012x6"></a>
+<p><span class="boite-num">Problème 3.6</span> Invariance de la vitesse de la lumière
+</p>
+</div>
+<p>Vérifiez à l’aide de la loi d’addition des vitesses qu’un objet se déplaçant à vitesse <span class="m">\(c\)</span> se déplace à cette vitesse dans
+tous les référentiels.
+</p>
+<details class="solution"><summary>Solution</summary>
+
+<p><span class="paragraphHead" id="mouvement-parallele-a-v"> <a id="x21-44000"></a><strong>Mouvement parallèle à </strong><span class="m">\(\Vv \)</span><strong>.</strong></span>
+Si l’objet se déplace à la vitesse <span class="m">\(v_x=c\)</span> dans le référentiel <span class="m">\(S\)</span>, la loi de transformation des vitesses (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) donne
+</p><div class="equation">\begin{equation*} v'_x = \frac {c-V}{1-Vc/c^2} = \frac {c-V}{1-V/c} = c\,\frac {c-V}{c-V} = c \end{equation*}</div>
+<p>De même, si <span class="m">\(v_x=-c\)</span>, on trouve <span class="m">\(v'_x = (-c-V)/(1+V/c) = -c\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="direction-quelconque"> <a id="x21-45000"></a><strong>Direction quelconque.</strong></span>
+Soit maintenant un objet dont la vitesse dans <span class="m">\(S\)</span> a une grandeur <span class="m">\(c\)</span> : <span class="m">\(v_x^2+v_y^2+v_z^2 = c^2\)</span>. Posons <span class="m">\(D = 1-Vv_x/c^2\)</span>. D’après les relations (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>),
+</p><div class="equation">\begin{equation*} v'^2 = \frac {(v_x-V)^2 + (1-V^2/c^2)(v_y^2+v_z^2)}{D^2} \end{equation*}</div>
+<p>puisque <span class="m">\(1/\gamma ^2 = 1-V^2/c^2\)</span>. En remplaçant <span class="m">\(v_y^2+v_z^2\)</span> par <span class="m">\(c^2-v_x^2\)</span>, le numérateur devient </p><div class="equation">\begin{align*} v_x^2 - 2Vv_x + V^2 + \left (1-\frac {V^2}{c^2}\right )(c^2-v_x^2) &amp;= v_x^2 - 2Vv_x + V^2 + c^2 - v_x^2 - V^2 + \frac {V^2v_x^2}{c^2}\\ &amp;= c^2 - 2Vv_x + \frac {V^2v_x^2}{c^2} = c^2\left (1-\frac {Vv_x}{c^2}\right )^2 = c^2D^2 \end{align*}</div>
+<p>Donc <span class="m">\(v'^2 = c^2\)</span> : l’objet se déplace aussi à la vitesse <span class="m">\(c\)</span> dans <span class="m">\(S'\)</span>, quelle que soit la vitesse <span class="m">\(V\)</span> du référentiel et quelle que soit la
+direction du mouvement (seule la direction change, ce qui correspond au phénomène d’aberration). Ce résultat
+était attendu, puisque la transformation de Lorentz a précisément été construite de manière à préserver la vitesse
+de la lumière.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45001r7"></a>
+<a id="x21-45002x7"></a>
+<p><span class="boite-num">Problème 3.7</span> Addition des rapidités
+</p>
+</div>
+<p>Démontrez que l’application successive de deux transformations de Lorentz de rapidités <span class="m">\(\eta _1\)</span> et <span class="m">\(\eta _2\)</span> (dans la même
+direction) est équivalente à une transformation de Lorentz de rapidité <span class="m">\(\eta _3=\eta _1+\eta _2\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Ne considérons que les coordonnées <span class="m">\(x\)</span> et <span class="m">\(t\)</span>. Les deux transformations de Lorentz sont représentées par les matrices
+suivantes : </p><div class="equation">\begin{equation*} \Lambdac _1 = \matrixp {\cosh \eta _1 &amp; -\sinh \eta _1 \\ -\sinh \eta _1 &amp; \cosh \eta _1} \Quad \Lambdac _2 = \matrixp {\cosh \eta _2 &amp; -\sinh \eta _2 \\ -\sinh \eta _2 &amp; \cosh \eta _2} \end{equation*}</div>
+<p>La transformation de Lorentz résultant de l’application successive des deux transformations ci-dessus est
+représentée par le produit des deux matrices : </p><div class="equation">\begin{equation*} \Lambdac _2 \Lambdac _1 = \matrixp {\cosh \eta _1 \cosh \eta _2 + \sinh \eta _1 \sinh \eta _2 &amp; -\cosh \eta _2\sinh \eta _1 -\sinh \eta _2\cosh \eta _1 \\ -\cosh \eta _2\sinh \eta _1 -\sinh \eta _2\cosh \eta _1 &amp; \cosh \eta _1 \cosh \eta _2 + \sinh \eta _1 \sinh \eta _2} \end{equation*}</div>
+<p>Or les règles d’addition des fonctions hyperboliques sont les suivantes : </p><div class="equation">\begin{equation*} \cosh (\eta _1+\eta _2) = \cosh \eta _1\cosh \eta _2 + \sinh \eta _1 \sinh \eta _2 \qquad \sinh (\eta _1+\eta _2) = \cosh \eta _1\sinh \eta _2 + \sinh \eta _1 \cosh \eta _2 \end{equation*}</div>
+<p>comme on le vérifie facilement à partir des règles correspondantes pour les fonctions circulaires et les identités <span class="m">\(\cosh x = \cos (ix)\)</span> et
+<span class="m">\(\sinh x = -i\sin (ix)\)</span>. Donc </p><div class="equation">\begin{equation*} \Lambdac _2 \Lambdac _1 = \matrixp {\cosh (\eta _1+\eta _2) &amp; -\sinh (\eta _1+\eta _2) \\ -\sinh (\eta _1+\eta _2) &amp; \cosh (\eta _1+\eta _2)} \end{equation*}</div>
+<p>tel qu’annoncé.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45003r8"></a>
+<a id="x21-45004x8"></a>
+<p><span class="boite-num">Problème 3.8</span> Transformation de Lorentz à partir de l’invariance de l’intervalle
+</p>
+</div>
+<p>En partant du principe que l’intervalle est un invariant, déduisez la forme (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>) de la transformation de Lorentz,
+en supposant en outre que les coordonnées <span class="m">\(y\)</span> et <span class="m">\(z\)</span> ne sont pas affectées par la transformation.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>On doit poser la transformation linéaire </p><div class="equation">\begin{equation*} x' = ax + bct \Quad ct' = ex + fct \mtext {ou encore} \matrixp {x'\\ ct'} = \matrixp {a &amp; b \\ e &amp; f}\matrixp {x\\ ct} \end{equation*}</div>
+<p>et déterminer les constantes sans unités <span class="m">\(a\)</span>, <span class="m">\(b\)</span>, <span class="m">\(e\)</span> et <span class="m">\(f\)</span> en imposant l’invariance de l’intervalle, soit </p><div class="equation">\begin{equation*} (ct')^2 - (x')^2 = c^2t^2-x^2 \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} (ex + fct)^2 - (ax + bct)^2 = c^2t^2-x^2 \end{equation*}</div>
+<p>pour toutes valeurs de <span class="m">\(x\)</span> et <span class="m">\(t\)</span>. En développant et en collectant les coefficients des différents monômes, on trouve
+                                                                                         
+                                                                                         
+</p><div class="equation">\begin{equation*} (e^2 - a^2)x^2 + (f^2-b^2)(ct)^2 + 2c(ef - ab)xt = (ct)^2 - x^2~~. \end{equation*}</div>
+<p>Les coefficients de <span class="m">\(x^2\)</span>, de <span class="m">\(xt\)</span> et de <span class="m">\(t^2\)</span> doivent être les mêmes des deux côtés de l’équation : </p><div class="equation">\begin{equation*} e^2-a^2 = -1 \Quad f^2-b^2 = 1 \Quad ef - ab = 0 \end{equation*}</div>
+<p>Ces trois équations nous permettent d’exprimer <span class="m">\(b\)</span>, <span class="m">\(e\)</span> et <span class="m">\(f\)</span> en fonction de <span class="m">\(a\)</span>. On commence par éliminer <span class="m">\(e\)</span> et <span class="m">\(f\)</span> :
+</p><div class="equation">\begin{equation*} e^2 = a^2-1 \Quad f^2 = 1 + b^2 \end{equation*}</div>
+<p>et donc la dernière équation devient </p><div class="equation">\begin{equation*} e^2f^2 = (a^2-1)(1 + b^2) = a^2b^2 \implies -b^2 + a^2 -1 = 0 \implies b^2 = a^2-1~~. \end{equation*}</div>
+<p>En résumé, </p><div class="equation">\begin{equation*} b^2 = a^2-1 \Quad e^2 = a^2-1 \Quad f^2 = a^2~~. \end{equation*}</div>
+<p>Bien sûr, <span class="m">\(a\)</span> est une fonction de la vitesse relative <span class="m">\(V\)</span>, qui doit tendre vers 1 quand <span class="m">\(V\to 0\)</span>.
+</p><p>Pour déterminer <span class="m">\(a(V)\)</span>, nous devons poser que <span class="m">\(x'=0\)</span> correspond à <span class="m">\(x = Vt\)</span> (l’origine de <span class="m">\(S'\)</span> se déplace à une vitesse <span class="m">\(V\)</span> par rapport à <span class="m">\(S\)</span>).
+Donc <span class="m">\(ax+bct=0\)</span> entraine <span class="m">\(x = -(bc/a)t\)</span> ou encore <span class="m">\(V = -bc/a\)</span>. En mettant au carré, </p><div class="equation">\begin{equation*} \frac {V^2}{c^2} = \frac {b^2}{a^2} = \frac {a^2-1}{a^2} \end{equation*}</div>
+<p>ce qui entraine </p><div class="equation">\begin{equation*} a^2 = \frac 1{1-V^2/c^2}~~. \end{equation*}</div>
+<p>En choisissant la racine positive, il reste </p><div class="equation">\begin{equation*} a = \frac 1{\sqrt {1-V^2/c^2}} \Quad b = -\frac {V/c}{\sqrt {1-V^2/c^2}} = e \Quad f = a \end{equation*}</div>
+<p>ce qui coïncide effectivement avec la transformation (<a href="Lorentz-A.html#eq-Lorentz1">3.11</a>).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45005r9"></a>
+<a id="x21-45006x9"></a>
+<p><span class="boite-num">Problème 3.9</span> Transformation de l’accélération
+</p>
+</div>
+<p>Un référentiel <span class="m">\(S'\)</span> se déplace par rapport au référentiel <span class="m">\(S\)</span> à une vitesse <span class="m">\(V\xh \)</span>. Une particule dans <span class="m">\(S'\)</span> a une vitesse nulle et une
+accélération <span class="m">\(a'\)</span> dans la direction <span class="m">\(\xh \)</span>. Montrez que son accélération telle que mesurée dans le référentiel <span class="m">\(S\)</span> est
+</p><div class="equation">\[ a = a' \left ( 1-{V^2\over c^2} \right )^{3/2} \]</div>
+<p>Indice : utilisez la formule de transformation des vitesses, prenez-en la différentielle et divisez par la
+différentielle <span class="m">\(\dr t\)</span> pour calculer l’accélération, comme ce qui a été fait pour obtenir la transformation des
+vitesses.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La transformation des vitesses dicte que </p><div class="equation">\[ v_x = {v'_x +V\over 1 + \Frac {V v'_x}{c^2}} \]</div>
+<p>Calculons la différentielle de <span class="m">\(v_x\)</span> (où <span class="m">\(v'_x\)</span> est supposé variable) et ensuite posons <span class="m">\(v'_x=0\)</span> : </p><div class="equation">\[\begin{aligned} \dr v_x &amp;= {\dr v'_x \over 1 + \Frac {V v'_x}{c^2}}- {v'_x +V\over \left ( 1 + \Frac {V v'_x}{c^2} \right )^2}\Frac {V \dr v'_x}{c^2} \\ &amp;= \dr v'_x - \Frac {V^2 \dr v'_x}{c^2} \qquad (v'_x=0) \\ &amp;= \dr v'_x \left ( 1 - \Frac {V^2}{c^2} \right ) \end{aligned} \]</div>
+<p>D’autre part, la relation entre les différentielles de temps écoulé dans les deux référentiels est </p><div class="equation">\[ \dr t = \g (\dr t'+ V\dr x'/c^2) = \g \dr t' \]</div>
+<p>car <span class="m">\(v_x'=0\)</span> à ce moment-là et donc <span class="m">\(\dr x'=0\)</span>. Il s’ensuit que </p><div class="equation">\[ a_x = \del {v_x}t = \Frac 1\g \del {v'_x}{t'} \left ( 1 - \Frac {V^2}{c^2} \right ) = a'_x \left ( 1 - \Frac {V^2}{c^2} \right )^{3/2} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<a id="x21-45007r10"></a>
+<a id="x21-45008x10"></a>
+<p><span class="boite-num">Problème 3.10</span> Expérience de Fizeau
+</p>
+</div>
+<p>En 1851, Fizeau procéda à l’expérience suivante : il fit passer de l’eau dans un tuyau transparent (disons, de gauche
+à droite) à une vitesse <span class="m">\(v\)</span>. En même temps, il mesura la vitesse de la lumière en la faisant passer dans l’eau en
+mouvement (aussi de gauche à droite), le long du tuyau. Dans le référentiel où l’eau est au repos, la lumière a une
+vitesse <span class="m">\(c/n\)</span> (<span class="m">\(n\)</span> est l’indice de réfraction de l’eau). Démontrez qu’au premier ordre en <span class="m">\(v/c\)</span>, la vitesse <span class="m">\(u\)</span> du faisceau lumineux
+telle que mesurée dans le laboratoire est </p><div class="equation">\[ u = {c\over n} + v\left ( 1-{1\over n^2}\right ) \]</div>
+<p>En quoi cela diffère-t-il du résultat auquel Fizeau était en droit de s’attendre à son époque?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>On associe à l’eau un référentiel <span class="m">\(S'\)</span> se déplaçant à la vitesse <span class="m">\(v\xh \)</span> par rapport au référentiel <span class="m">\(S\)</span> du laboratoire. La loi de
+transformation des vitesses de Lorentz permet de relier la vitesse de la lumière dans <span class="m">\(S\)</span> et dans <span class="m">\(S'\)</span> de la façon suivante :
+</p><div class="equation">\[v_x={v'_x+v\over 1+{vv'_x/c^2}}~.\]</div>
+<p>Il n’y a pas de mouvement dans les autres directions. On sait que <span class="m">\(v'_x=c/n\)</span>, donc </p><div class="equation">\[v_x={{c/n}+v\over 1+{v/nc}}~.\]</div>
+<p>En développant cette expression au premier ordre, on obtient : </p><div class="equation">\[v_x={c\over n}+v\left ( 1-{1\over n^2}\right ) ~.\]</div>
+<p>Fizeau aurait spontanément utilisé la loi de transformation des vitesses de Galilée : </p><div class="equation">\[v_x=v'_x+v~,\]</div>
+<p>obtenant un résultat de <span class="m">\(c/n+v\)</span>, entaché d’une erreur relative de <span class="m">\(v/nc\)</span>, c’est-à-dire difficile à mesurer.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45009r11"></a>
+<a id="x21-45010x11"></a>
+<p><span class="boite-num">Problème 3.11</span> Vaisseau uniformément accéléré
+</p>
+</div>
+<p>Un voyageur quitte la Terre (le référentiel <span class="m">\(S\)</span>) à <span class="m">\(t=0\)</span>, à bord d’un vaisseau spatial accéléré uniformément par rapport à
+son propre référentiel instantané. Autrement dit, à un temps <span class="m">\(t\)</span>, on peut considérer un référentiel inertiel <span class="m">\(S'\)</span> dont la
+vitesse par rapport à <span class="m">\(S\)</span> (appelons-la <span class="m">\(v(t)\)</span>) est celle du vaisseau. Par rapport à ce référentiel <span class="m">\(S'\)</span>, le vaisseau a une vitesse
+nulle à ce moment-là et une accélération <span class="m">\(g\)</span>. L’instant d’après, il faut considérer un référentiel <span class="m">\(S'\)</span> dont
+la vitesse est <span class="m">\(v(t+\dr t)\)</span> par rapport à <span class="m">\(S\)</span>; dans ce nouveau référentiel, l’accélération du vaisseau est encore <span class="m">\(g\)</span>,
+etc.
+</p><p><span class="partie">A</span> Montrez que la vitesse <span class="m">\(v\)</span> du vaisseau par rapport à <span class="m">\(S\)</span>, en fonction du temps, est </p><div class="equation">\[ v(t) = {gt\over \sqrt {1+(gt/c)^2}} \]</div>
+<p>(<span class="m">\(t\)</span> est le temps tel qu’il s’écoule sur la Terre). Indice : utilisez le résultat du problème <a href="#x21-45006x9">3.9</a>, en reliant la différentielle <span class="m">\(\dr t\)</span>
+à la différentielle de vitesse <span class="m">\(\dr v\)</span>. Utilisez les bonnes conditions initiales.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> Recommencez la partie <span class="partie">A</span>, cette fois en utilisant comme paramètre non pas le temps <span class="m">\(t\)</span> tel qu’il s’écoule dans <span class="m">\(S\)</span>,
+mais le temps <span class="m">\(\tau \)</span> tel qu’il s’écoule dans le vaisseau (le temps propre). Montrez que </p><div class="equation">\[ v(\tau ) = c \tanh \left ( {g\tau \over c} \right ) \]</div>
+<p><span class="partie">C</span> Exprimez le temps écoulé sur terre (<span class="m">\(t\)</span>) en fonction du temps propre <span class="m">\(\tau \)</span> sur le vaisseau. Trouvez une forme
+approchée de votre résultat quand (i) <span class="m">\(\tau \ll c/g\)</span> et (ii) <span class="m">\(\tau \gg c/g\)</span>.
+</p><p><span class="partie">D</span> Montrez que la distance parcourue en fonction du temps propre écoulé est </p><div class="equation">\[ x(\tau ) = {c^2\over g}\left ( \cosh (g\tau /c) -1 \right ) \]</div>
+<p><span class="partie">E</span> Supposons que, dans le but de parcourir une distance <span class="m">\(D\)</span> au total, en un temps propre total <span class="m">\(T\)</span>, le vaisseau change le
+signe de son accélération à mi-course pour arriver à destination avec une vitesse nulle (par rapport à <span class="m">\(S\)</span>). Reliez <span class="m">\(D\)</span> à <span class="m">\(T\)</span>
+et trouvez la valeur numérique de <span class="m">\(T\)</span> associée à un voyage vers (1) alpha du Centaure [<span class="m">\({4{,}3\,\mathrm{\text {a\,l\,}}}\)</span>] et (2) la galaxie
+d’Andromède [<span class="m">\({2{,}6\times 10^{6}\,\mathrm{\text {a\,l\,}}}\)</span>].
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> D’après le résultat du problème <a href="#x21-45006x9">3.9</a>, l’accélération du voyageur dans le référentiel <span class="m">\(S\)</span> est </p><div class="equation">\[ a = g\left ( 1-{v^2\over c^2} \right )^{3/2} \]</div>
+<p>Comme <span class="m">\(a=\dr v/\dr t\)</span>, on peut récrire cette relation, sous forme différentielle, comme </p><div class="equation">\[ {\dr \b \over (1-\b ^2)^{3/2}} = {g\over c}\dr t \Quad (\b \equiv v/c)\]</div>
+<p>d’où l’intégrale </p><div class="equation">\[ {gt\over c} = \int {\dr \b \over (1-\b ^2)^{3/2}} = {\b \over \sqrt {1-\b ^2}} + \cst \]</div>
+<p>La constante d’intégration est choisie de sorte que <span class="m">\(\b =0\)</span> à <span class="m">\(t=0\)</span> (c’est-à-dire qu’elle est nulle). On doit ensuite inverser la
+relation pour isoler <span class="m">\(\b \)</span> : </p><div class="equation">\[ (1-\b ^2)\left ({gt\over c}\right )^2 = \b ^2 \implies \b (t) = {gt/c\over \sqrt {1+(gt/c)^2}} \]</div>
+<p><span class="partie">B</span> La relation entre la différentielle de temps propre et <span class="m">\(\dr t\)</span> est <span class="m">\(\dr \tau =\dr t\sqrt {1-\b ^2}\)</span>. En reprenant les calculs de la partie <span class="partie">A</span>, on trouve
+</p><div class="equation">\[ {\dr \b \over (1-\b ^2)^{3/2}} = {g\over c}{\dr \tau \over \sqrt {1-\b ^2}} \]</div>
+<p>ou encore </p><div class="equation">\[ {\dr \b \over (1-\b ^2)} = {g\over c}\dr \tau \]</div>
+<p>d’où l’intégrale </p><div class="equation">\[ {g\tau \over c} = \int {\dr \b \over (1-\b ^2)} = \ln \sqrt {1+\b \over 1-\b } + \cst \]</div>
+<p>La constante d’intégration est encore choisie de sorte que <span class="m">\(\b =0\)</span> à <span class="m">\(t=0\)</span> (c’est-à-dire qu’elle est encore nulle). On doit ensuite
+inverser la relation pour isoler <span class="m">\(\b \)</span> : </p><div class="equation">\[ {1+\b \over 1-\b } = \er ^{2g\tau /c} \implies \b (\tau ) = {\er ^{2g\tau /c}-1\over \er ^{2g\tau /c}+1} = {\er ^{g\tau /c}-\er ^{-g\tau /c}\over \er ^{g\tau /c}+\er ^{-g\tau /c}} = \tanh (g\tau /c)\]</div>
+<p><span class="partie">C</span> On sait d’une part que </p><div class="equation">\[ \frac {gt}c = \frac \b {\sqrt {1-\b ^2}} \mtext {et que} \b = \tanh (g\tau /c) \]</div>
+<p>donc, par simple propriété des fonctions hyperboliques, </p><div class="equation">\[ \frac {gt}c = \sinh (g\tau /c) \implies t = \frac cg \sinh (g\tau /c) \]</div>
+<p>Si <span class="m">\(g\tau /c\ll 1\)</span>, alors on peut appliquer l’approximation <span class="m">\(\sinh x\approx x\)</span> et donc <span class="m">\(t\approx \tau \)</span>. Au contraire, si <span class="m">\(g\tau /c\gg 1\)</span>, on peut appliquer l’approximation <span class="m">\(\sinh x\approx \hff \er ^x\)</span> et donc
+<span class="m">\(t\approx (c/2g)\exp (g\tau /c)\)</span> : le temps <span class="m">\(t\)</span> augmente exponentiellement avec le temps propre.
+</p><p><span class="partie">D</span> La position s’obtient ensuite par simple intégration : </p><div class="equation">\[ x = c\int \b (\tau )\dr t = c\int \b (\tau ){\dr \tau \over \sqrt {1-\b ^2}} \]</div>
+<p>Comme <span class="m">\(\b =\tanh u\)</span>, où <span class="m">\(u=g\tau /c\)</span>, alors il s’ensuit des propriétés des fonctions hyperboliques que </p><div class="equation">\[ {\b \over \sqrt {1-\b ^2}} = \sinh u \]</div>
+<p>et donc </p><div class="equation">\[ x(\tau ) = {c^2\over g}\int \sinh u\;\dr u = {c^2\over g}\left ( \cosh u - 1\right ) \]</div>
+<p>(la constante d’intégration a été choisie de sorte que <span class="m">\(x=0\)</span> quand <span class="m">\(\tau =0\)</span>). On trouve donc le résultat annoncé.
+</p><p><span class="partie">E</span> La première moitié du voyage se fait en un temps propre <span class="m">\(T/2\)</span> et la distance parcourue est <span class="m">\(D/2\)</span>. La deuxième moitié est
+identique, sauf pour le sens de l’accélération. Donc </p><div class="equation">\[ \hff D = {c^2\over g}\left ( \cosh {gT\over 2c}-1 \right ) \]</div>
+<p>Dans le but d’effectuer des calculs numériques, il est préférable d’utiliser comme unités de temps et de distance les
+années et les années-lumière. Les facteurs en jeu sont les suivants : si <span class="m">\(T\)</span> est mesuré en années, on a
+</p><div class="equation">\[\begin{aligned} {gT\over c} &amp;= {{9{,}8\,\mathrm{m/s^2}} \cdot {3{,}16\times 10^{7}\,\mathrm{s/an}}\cdot T\over {3\times 10^{8}\,\mathrm{m/s}}} = 1,03 T \\ {c^2\over g} &amp;= {0{,}97\,\mathrm{\text {a\,l\,}}} \end{aligned} \]</div>
+                                                                                         
+                                                                                         
+<p>Donc </p><div class="equation">\[ D = 2\cdot 0,97\left ( \cosh {\hff 1,03 T}-1 \right ) \]</div>
+<p>ou encore </p><div class="equation">\[ T = 1,94\,{\rm arccosh}\,\left (1+0,515 D\right ) \]</div>
+<p>Valeurs numériques :
+     </p><ol><li>Si <span class="m">\(D=4,3\)</span>, alors <span class="m">\(T={3{,}56\,\mathrm{\text {années}}}\)</span>.
+     </li><li>Si <span class="m">\(D=2,6\ala 6\)</span>, alors <span class="m">\(T={28{,}7\,\mathrm{\text {années}}}\)</span>.</li></ol>
+<p>Notons qu’en principe, le voyage vers la galaxie d’Andromède est possible dans la vie d’une personne; il ne reste
+qu’à trouver le vaisseau spatial approprié.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45013r12"></a>
+<a id="x21-45014x12"></a>
+<p><span class="boite-num">Problème 3.12</span> Paradoxe des jumeaux
+</p>
+</div>
+<p>Une sonde spatiale (appelons-la Boris) est envoyée, à une vitesse constante <span class="m">\(v\)</span>, jusqu’à une destination intéressante,
+et fait immédiatement demi-tour pour revenir sur Terre à la même vitesse. On suppose que les diverses phases
+d’accélération (au début, à mi-chemin et au retour) sont foudroyantes, de sorte que la distance parcourue
+pendant celles-ci est négligeable. C’est d’ailleurs pour cela qu’on envoie un robot et non un être vivant.
+Une sonde identique (Arthur), avec une horloge interne identique, est restée sur Terre. Boris émet
+régulièrement un signal vers la Terre, à un intervalle de temps <span class="m">\(h\)</span>, tel que mesuré par son horloge
+interne.
+</p><p><span class="partie">A</span> Dessinez un diagramme d’espace-temps, dans le référentiel terrestre, qui illustre (i) les lignes d’univers d’Arthur
+et de Boris et (ii) les signaux lumineux émis par Boris vers la Terre (par exemple si Boris a le temps d’en émettre 6
+entre son départ et l’arrivée à sa destination lointaine).
+</p><p><span class="partie">B</span> Soit <span class="m">\(T_A\)</span> et <span class="m">\(T_B\)</span> les temps propres écoulés selon Arthur et Boris entre le lancement de Boris et son retour. Soit <span class="m">\(N_B=T_B/h\)</span> le
+nombre de signaux envoyés par Boris vers la Terre pendant son trajet. Écrivez une expression pour le temps de
+réception par Arthur sur Terre <span class="m">\(t^A_n\)</span> du <span class="m">\(n\ieme \)</span> signal envoyé par Boris. Attention! L’expression n’est pas la même selon que
+le signal a été envoyé à l’aller ou au retour.
+</p><p><span class="partie">C</span> Arthur aussi émet des signaux à intervalle <span class="m">\(h\)</span> vers Boris. Quels sont les temps de réception <span class="m">\(\tau ^B_n\)</span> de ces signaux par
+Boris (dans son temps propre)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p>
+<div class="rangee">
+                                                                                         
+                                                                                         
+<img src="figs/SOL-jumeaux.svg" alt="Figure" loading="lazy" style="width:10.9em;aspect-ratio:131.424/236.9">
+
+</div>
+<p><span class="partie">B</span> Le <span class="m">\(n\ieme \)</span> signal est envoyé au temps propre <span class="m">\(nh\)</span> par Boris, ce qui correspond au temps <span class="m">\(\g nh\)</span> pour Arthur. À ce moment-là, la
+position de Boris est <span class="m">\(x_n = v\g nh\)</span> à l’aller et le temps nécessaire pour que le signal parvienne à Arthur est <span class="m">\(x_n/c\)</span>. Le temps de
+réception est donc </p><div class="equation">\[ t_n^A = n\g h + x_n/c = n\g h + \frac vc n\g h = n\g h\left (1+\frac vc\right ) = nh\sqrt {\Frac {1+v/c}{1-v/c}}~~.\qquad \mbox {(aller)} \]</div>
+<p>Au retour, la position de Boris sera plutôt <span class="m">\(x_n = (N-n)v\g h\)</span>, où <span class="m">\(N\)</span> est le nombre total de signaux envoyés pendant le trajet, soit <span class="m">\(N/2\)</span>
+signaux pendant l’aller et autant au retour. Le temps de réception est alors </p><div class="equation">\[ t_n^A = n\g h + x_n/c = n\g h - \frac vc n\g h + N\frac vc \g h = nh\sqrt {\Frac {1-v/c}{1+v/c}} + T_A\frac vc ~~.\qquad \mbox {(retour)} \]</div>
+<p>car <span class="m">\(T_A = \g T_B = \g Nh\)</span>. On vérifie que cette expression est compatible avec la relation <span class="m">\(T_A=\g T_B\)</span>, en posant <span class="m">\(n=N\)</span>, alors que <span class="m">\(T_B=Nh\)</span> et <span class="m">\(t_N^A = T_A\)</span> : </p><div class="equation">\[ T_A = T_B\sqrt {\Frac {1-v/c}{1+v/c}} + T_A\frac vc \implies (1-v/c)T_A = T_B\sqrt {\Frac {1-v/c}{1+v/c}} \implies T_A = \g T_B~~. \]</div>
+<p><span class="partie">C</span> Le temps d’émission du <span class="m">\(n\ieme \)</span> signal par Arthur est <span class="m">\(t_n=nh\)</span>. Le temps de réception par Boris, mais dans le référentiel
+d’Arthur, dépend de la distance parcourue par Boris dans cet intervalle, soit <span class="m">\(t^B_n v\)</span>. Donc </p><div class="equation">\[ t^B_n = nh + t^B_n\frac vc \implies t^B_n = \frac {nh}{1-v/c} \]</div>
+<p>Dans le référentiel de Boris, le temps correspondant est </p><div class="equation">\[ \tau ^B_n = \frac 1\g t^B_n = nh\sqrt {\Frac {1+v/c}{1-v/c}} \qquad \mbox {(aller)} \]</div>
+<p>On peut raisonner sur la formule ci-dessus soit à l’aide de la relation entre temps propre et temps-coordonnées,
+soit en procédant à une transformation de Lorentz inverse (du référentiel de Boris vers celui d’Arthur), sachant
+que la position de l’évènement est nulle dans le référentiel de Boris. Au retour, on peut raisonner de manière
+semblable, sauf que la position de Boris n’est plus <span class="m">\(t^B_nv\)</span>, mais plutôt </p><div class="equation">\[ \hff T_A v - (t^B_n-\hff T_A)v = (T_A-t^B_n)v~~. \]</div>
+<p>Donc </p><div class="equation">\begin{align*} t^B_n &amp;= nh + (T_A-t^B_n)\frac vc \implies t^B_n = \frac {nh + T_Av/c}{1+v/c} \\ &amp;\implies \tau ^B_n = \frac 1\g \frac {nh + T_Av/c}{1+v/c} = (nh + T_Av/c)\sqrt {\Frac {1-v/c}{1+v/c}}\qquad \mbox {(retour)} \end{align*}</div>
+<p>En particulier, le dernier signal envoyé par Arthur qui atteigne Boris est émis au temps <span class="m">\(nh=T_A\)</span> et correspond donc à
+</p><div class="equation">\[ T_B = (T_A + T_Av/c)\sqrt {\Frac {1-v/c}{1+v/c}} = T_A\frac 1\g ~~, \]</div>
+<p>comme il se doit.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45015r13"></a>
+<a id="x21-45016x13"></a>
+<p><span class="boite-num">Problème 3.13</span> Aberration de la lumière
+</p>
+</div>
+<p>Un faisceau lumineux est émis avec un angle <span class="m">\(\theta _0\)</span> par rapport à l’axe des <span class="m">\(x'\)</span> dans le référentiel <span class="m">\(S'\)</span> qui se déplace à une
+vitesse <span class="m">\(v\xh \)</span> par rapport au référentiel <span class="m">\(S\)</span>. Montrez que l’angle <span class="m">\(\theta \)</span> du faisceau par rapport à l’axe des <span class="m">\(x\)</span> dans <span class="m">\(S\)</span> est donné par
+</p><div class="equation">\[ \cos \theta = \frac {\cos \theta _0 + \beta }{1 + \beta \cos \theta _0} \qquad (\beta \equiv v/c)\]</div>
+<details class="solution"><summary>Solution</summary>
+<p>Supposons que le faisceau lumineux puisse être représenté par un objet (un photon) se déplaçant à la vitesse <span class="m">\(c\)</span>, à
+un angle <span class="m">\(\t _0\)</span> de l’axe des <span class="m">\(x'\)</span>, dans le plan <span class="m">\(x'y'\)</span>. Les composantes du vecteur vitesse <span class="m">\(\uv '\)</span> de cet objet dans le référentiel <span class="m">\(S'\)</span> sont <span class="m">\(u'_x=c\cos \t _0\)</span> et <span class="m">\(u'_y=c\sin \t _0\)</span>.
+D’après la loi d’addition des vitesses (inversée pour exprimer <span class="m">\(\uv \)</span> en fonction de <span class="m">\(\uv '\)</span> et non l’inverse) on a
+</p><div class="equation">\[ u_x = {u'_x + v\over 1 +\Frac {v u'_x}{c^2}} \]</div>
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(v\)</span> est la vitesse relative de <span class="m">\(S'\)</span> par rapport à <span class="m">\(S\)</span>. L’angle <span class="m">\(\t \)</span> sous-tendu par le faisceau et l’axe des <span class="m">\(x\)</span> dans le référentiel <span class="m">\(S\)</span> est
+tel que <span class="m">\(u_x = c\cos \t \)</span>. Donc </p><div class="equation">\[ c\cos \t = {c\cos \t _0 + v\over 1 +\Frac {v}{c}\cos \t _0} \]</div>
+<p>ou, comme <span class="m">\(\b =v/c\)</span>, </p><div class="equation">\[ \cos \t = {\cos \t _0 + \beta \over 1 +\beta \cos \t _0} \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45017r14"></a>
+<a id="x21-45018x14"></a>
+<p><span class="boite-num">Problème 3.14</span> Effet de phare
+</p>
+</div>
+<p>Considérons une source lumineuse qui, lors d’une brève explosion, émet de manière isotrope, c’est-à-dire
+qu’une quantité égale de lumière est émise dans toutes les directions, dans le référentiel de la source.
+Supposons maintenant qu’on observe cette source à partir d’un référentiel se déplaçant à une vitesse <span class="m">\(v\)</span>
+vers la gauche par rapport à la source (la source se déplace donc à une vitesse <span class="m">\(v\xh \)</span> vers la droite par
+rapport au référentiel de l’observateur). Soit <span class="m">\(\t \)</span> l’angle entre une direction dans l’espace et l’axe des
+<span class="m">\(x\)</span>.
+</p><p><span class="partie">A</span> Trouvez la proportion de lumière émise (du point de vue de l’observateur) entre l’angle <span class="m">\(\t \)</span> et <span class="m">\(\t +\dr \t \)</span>. Note :
+chaque angle <span class="m">\(\t \)</span> définit un certain cône et cette question réfère donc à la lumière émise entre deux
+cônes.
+</p><p><span class="partie">B</span> À quelle vitesse doit se déplacer la source pour que la moitié de la lumière soit émise dans un cône dont le
+demi-angle d’ouverture est de <span class="m">\(10^{-3}\)</span> radians? Cet effet est observé dans les accélérateurs de particules : le rayonnement
+émis par une particule accélérée est fortement confiné à un cône étroit dans la direction de la vitesse de la
+particule, comme si elle était munie de «phares»...
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Ce problème est étroitement relié au problème <a href="#x21-45016x13">3.13</a>. Utilisons donc le résultat de ce dernier, à savoir que la
+relation entre l’angle <span class="m">\(\t \)</span> d’émission dans le référentiel du laboratoire et l’angle <span class="m">\(\t _0\)</span> dans le référentiel de la source est
+</p><div class="equation">\[ \cos \t = {\cos \t _0+\b \over 1+\b \cos \t _0} \]</div>
+<p>On peut facilement inverser cette relation pour exprimer <span class="m">\(\t _0\)</span> en fonction de <span class="m">\(\t \)</span> : </p><div class="equation">\[ \cos \t _0 = {\cos \t -\b \over 1-\b \cos \t } \]</div>
+<div class="rangee">
+<img src="figs/phare2.svg" alt="Figure" loading="lazy" style="width:13.6em;aspect-ratio:420/308">
+
+</div>
+<p><span class="partie">A</span> Plaçons-nous premièrement dans le référentiel de la source. Quelle est alors la proportion de lumière émise
+entre l’angle <span class="m">\(\t _0\)</span> et <span class="m">\(\t _0+\dr \t _0\)</span>? Voyons à cet effet la figure ci-dessus. La proportion recherchée est simplement le rapport entre
+la surface de la bande d’épaisseur <span class="m">\(\dr \t _0\)</span> sur la surface totale de la sphère (<span class="m">\(4\pi \)</span>, si le rayon est unité), à savoir
+</p><div class="equation">\[ {2\pi \sin \t _0 \dr \t _0\over 4\pi } = \hf \sin \t _0 \dr \t _0 = \hf |\dr (\cos \t _0)| \]</div>
+                                                                                         
+                                                                                         
+<p>Déplaçons-nous maintenant vers le référentiel du laboratoire. À l’angle <span class="m">\(\t _0\)</span> correspond l’angle <span class="m">\(\t \)</span>, et à <span class="m">\(\t _0+\dr \t _0\)</span> correspond <span class="m">\(\t +\dr \t \)</span>. La
+relation entre les deux s’obtient de la formule ci-haut : </p><div class="equation">\[\begin{aligned} \dr (\cos \t _0) &amp;= {-\sin \t \dr \t \over 1-\b \cos \t }-{\cos \t -\b \over (1-\b \cos \t )^2}\b \sin \t \dr \t \\ &amp;= -{\sin \t \dr \t \over (1-\b \cos \t )^2}(1-\b ^2) \\ &amp;= \dr (\cos \t ) {1-\b ^2\over (1-\b \cos \t )^2}\end{aligned} \]</div>
+<p>Donc la proportion de lumière émise entre les cônes d’angles <span class="m">\(\t \)</span> et <span class="m">\(\t +\dr \t \)</span> est </p><div class="equation">\[ \hf |\dr (\cos \t _0)| = \hf |\dr (\cos \t )| {1-\b ^2\over (1-\b \cos \t )^2} \]</div>
+<p>Quand l’angle est petit (donc <span class="m">\(\cos \t \)</span> proche de l’unité), la proportion de lumière émise dans ce cône a tendance à
+augmenter en raison du dénominateur.
+</p><p><span class="partie">B</span> Dans le référentiel de la source, la moitié de la lumière est émise à <span class="m">\(\t _0&lt;\pi /2\)</span>. L’angle <span class="m">\(\t \)</span> tel que la moitié de la lumière est
+émise en deçà de cet angle dans le référentiel du laboratoire sera donc tel que <span class="m">\(\cos \t _0=0\)</span> (<span class="m">\(\t _0=\pi /2\)</span>), à savoir <span class="m">\(\cos \t =\b \)</span>. Supposons maintenant
+que la source est très rapide, donc que <span class="m">\(\b \)</span> est très proche de 1 et donc <span class="m">\(\t \)</span> très proche de zéro. On peut utiliser le
+développement <span class="m">\(\cos \t \approx 1-\hf \t ^2\)</span>. Donc <span class="m">\(\b =1-\hf \t ^2\)</span>. Avec <span class="m">\(\t =10^{-3}\)</span> radians, on trouve <span class="m">\(\b =v/c=0,9999995\)</span>.
+</p><p><strong>Note </strong>: Ce que l’on calcule en fait dans ce problème est la proportion de particules de lumière émises dans le cône,
+et non la proportion de l’intensité lumineuse, malgré le langage utilisé. L’intensité, en tant qu’énergie
+par unité de surface par unité de temps, dépend aussi de la fréquence de la lumière, c’est-à-dire de
+l’énergie des particules de lumière (photons). Cette énergie aussi sera transformée dans le référentiel de
+l’observateur par rapport au référentiel de la source, et un calcul de l’intensité doit tenir compte de ce
+fait.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45019r15"></a>
+<a id="x21-45020x15"></a>
+<p><span class="boite-num">Problème 3.15</span> Rotation du Soleil mesurée par effet Doppler
+</p>
+</div>
+<p>L’une des raies spectrales les plus intenses de l’hydrogène est notée <span class="m">\(H_\alpha \)</span> et sa longueur d’onde est <span class="m">\({656{,}1\,\mathrm{nm}}\)</span>. On peut détecter
+cette raie dans la lumière solaire. Si on se concentre sur des points situés sur l’équateur solaire, aux extrémités
+gauche et droite du disque solaire, on trouve une différence de longueur d’onde de <span class="m">\({9\times 10^{-12}\,\mathrm{m}}\)</span>. En supposant que cette
+différence est causée par l’effet Doppler, estimez la période de rotation du Soleil sur lui-même. Le diamètre du
+Soleil est <span class="m">\({1{,}4\times 10^{9}\,\mathrm{m}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’extrémité est de l’équateur solaire s’approche de nous à une vitesse <span class="m">\(v\)</span>, alors que l’extrémité ouest
+s’éloigne de nous à la même vitesse. Par rapport à la fréquence au repos <span class="m">\(f_0\)</span> associée à la raie <span class="m">\(H_\alpha \)</span>, la fréquence
+provenant de l’extrémité est est plus grande et celle provenant de l’autre extrémité est plus petite :
+</p><div class="equation">\[ f_{\rm est} = f_0\sqrt {1+v/c\over 1-v/c} \approx f_0(1+v/c) \Quad f_{\rm ouest} = f_0\sqrt {1-v/c\over 1+v/c} \approx f_0(1-v/c) \]</div>
+<p>Donc la différence relative de fréquence est </p><div class="equation">\[ {\Delta f\over f_0} = {f_{\rm est}-f_{\rm ouest}\over f_0} = 2{v\over c} \]</div>
+<p>La différence relative de longueurs d’onde est la même, en valeur absolue : </p><div class="equation">\[{\Delta \lambda \over \lambda _0} = -{\Delta f\over f_0} = -2{v\over c} \]</div>
+<p>Or, </p><div class="equation">\[\begin{aligned} \left |{\Delta \lambda \over \lambda _0}\right | &amp;= {9\ala {-12}{\rm m}\over 6,56\ala {-7}{\rm m}} =1,4\ala {-5} \\ &amp; \implies \b =6,9\ala {-6}\\ &amp;\implies v = 2\ala 3{\rm m/s}\end{aligned} \]</div>
+<p>La période de rotation de l’équateur solaire est alors </p><div class="equation">\[ T = {\pi D\over v} = 2,1\ala 6 {\rm s} \approx 25~{\rm jours} \]</div>
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x21-45021r16"></a>
+<a id="x21-45022x16"></a>
+<p><span class="boite-num">Problème 3.16</span> Transformation du facteur gamma
+</p>
+</div>
+<p><span class="partie">A</span> Une particule se déplace à une vitesse <span class="m">\(-v\xh \)</span> dans un référentiel <span class="m">\(S\)</span> et possède donc un facteur <span class="m">\(\g _v=(1-v^2/c^2)^{-1/2}\)</span>. Utilisez la loi de
+transformation des vitesses pour calculer son facteur <span class="m">\(\g \)</span> dans un référentiel <span class="m">\(S'\)</span> se déplaçant à une vitesse <span class="m">\(V\xh \)</span> par rapport
+à <span class="m">\(S\)</span>. Réponse : <span class="m">\(\g ' = \g _V\g _v(1 + Vv/c^2)\)</span>
+</p><p><span class="partie">B</span> Refaites le même problème, cette fois en utilisant les propriétés de transformation de la 4-vitesse.
+</p><p><span class="partie">C</span> Un objet se déplace à une vitesse <span class="m">\(-v\xh \)</span> dans le référentiel <span class="m">\(S\)</span>. Sa longueur, telle que mesurée dans <span class="m">\(S\)</span>, est <span class="m">\(L\)</span>. Quelle serait sa
+longueur <span class="m">\(L'\)</span> mesurée dans <span class="m">\(S'\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La vitesse de la particule dans <span class="m">\(S'\)</span> est (en tenant compte des signes opposés) </p><div class="equation">\begin{equation*} w = \frac {v+V}{1+vV/c^2} \end{equation*}</div>
+<p>donc </p><div class="equation">\begin{align*} \frac 1{\gamma _w^2} &amp;= 1-\frac {w^2}{c^2} \\ &amp;= 1 - \frac {(v^2+V^2+2vV)/c^2}{(1+vV/c^2)^2} \\ &amp;= \frac {1 + 2vV/c^2 + v^2V^2/c^4 -v^2/c^2 -V^2/c^2-2vV/c^2}{(1+vV/c^2)^2} \\ &amp;= \frac {1 + v^2V^2/c^4 -v^2/c^2 -V^2/c^2}{(1+vV/c^2)^2} \\ &amp;= \frac {(1 -v^2/c^2)(1-V^2/c^2)}{(1+vV/c^2)^2} \\ &amp;= \frac 1{\gamma _v^2} \frac 1{\gamma _V^2}\frac 1{(1+vV/c^2)^2} \end{align*}</div>
+<p>et donc </p><div class="equation">\begin{equation*} \g _w = \g ' = \g _v \g _V \left (1+\frac {vV}{c^2}\right ) \end{equation*}</div>
+<p><span class="partie">B</span> Le facteur <span class="m">\(\g \)</span> est aussi la composante temporelle de la 4-vitesse, qui vaut ici <span class="m">\(\uq = (\g _v c, -\g _v v)\)</span> dans <span class="m">\(S\)</span>, puisque la particule s’y déplace
+à la vitesse <span class="m">\(-v\xh \)</span>. Or, </p><div class="equation">\begin{equation*} u^{\prime 0} = \g ' c = \g _V (u^0 - \beta _V u^1) = \g _V (c\g _v + \beta _V v\g _v) = \g _V\g _v(c + Vv/c) \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} \g ' = \g _V\g _v(1 + Vv/c^2) \end{equation*}</div>
+<p><span class="partie">C</span> Soit <span class="m">\(L_0\)</span> la longueur propre de l’objet. La formule habituelle de contraction des longueurs n’est valable que par
+rapport à cette longueur. Donc </p><div class="equation">\begin{equation*} L' = \frac {L_0}{\g '} = \frac {L \g _v}{\g '} = \frac {L}{\g _V(1 + Vv/c^2)} \end{equation*}</div>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse15.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Lorentz-E.html">← Effet Doppler</a><a class="apres" href="quadrivecteurs.html">4. Quadrivecteurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

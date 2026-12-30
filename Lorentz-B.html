@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.B Espace-temps et intervalle – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a><ol><li><a href="Lorentz-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a aria-current="page" href="Lorentz-B.html"><b>B</b> Espace-temps et intervalle</a><ol><li><a href="Lorentz-B.html#espacetemps"><b>1</b> Espace-temps</a></li><li><a href="Lorentz-B.html#rapidite"><b>2</b> Rapidité</a></li><li><a href="Lorentz-B.html#intervalle"><b>3</b> Intervalle</a></li></ol></li><li><a href="Lorentz-C.html"><b>C</b> Contraction des longueurs et dilatation du temps</a><ol><li><a href="Lorentz-C.html#contraction-des-longueurs"><b>1</b> Contraction des longueurs</a></li><li><a href="Lorentz-C.html#dilatation-du-temps"><b>2</b> Dilatation du temps</a></li><li><a href="Lorentz-C.html#paradoxe-des-jumeaux"><b>3</b> Paradoxe des jumeaux</a></li></ol></li><li><a href="Lorentz-D.html"><b>D</b> Transformation des vitesses</a></li><li><a href="Lorentz-E.html"><b>E</b> Effet Doppler</a><ol><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-source-en-mouvement"><b>1</b> Effet Doppler non relativiste : source en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-non-relativiste-observateur-en-mouvement"><b>2</b> Effet Doppler non relativiste : observateur en mouvement</a></li><li><a href="Lorentz-E.html#effet-doppler-relativiste"><b>3</b> Effet Doppler relativiste</a></li><li><a href="Lorentz-E.html#effet-doppler-transverse"><b>4</b> Effet Doppler transverse</a></li></ol></li><li><a href="Lorentz-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="Lorentz-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Lorentz.html">3. La transformation de Lorentz</a></p>
+
+<h2 id="espacetemps-et-intervalle"><span class="num">B</span>   <a id="x17-29000B"></a>Espace-temps et intervalle</h2>
+
+<details class="sous-section" open><summary><h4 id="espacetemps"><span class="num">1</span>   <a id="x17-300001"></a>Espace-temps</h4></summary>
+<p>Comme le temps n’est plus absolument indépendant de l’espace – la distinction entre les deux dépend du
+référentiel utilisé – on parle volontiers d’<em>espace-temps</em>, un lieu géométrique auquel appartiennent des
+<em>évènements</em>. Un évènement est un point dans l’espace, considéré à un instant bien précis et à cet
+instant seulement. Un évènement est défini en spécifiant le vecteur position <span class="m">\(\rv \)</span> et le temps <span class="m">\(t\)</span>, et on le note
+souvent <span class="m">\((\rv , ct)\)</span> (on multiplie <span class="m">\(t\)</span> par <span class="m">\(c\)</span> pour que les unités de toutes les coordonnées soient les mêmes). On
+peut même représenter cette notion graphiquement, en portant la coordonnée <span class="m">\(x\)</span> en abscisse et la
+coordonnée temporelle <span class="m">\(ct\)</span> en ordonnée. Un évènement E correspond alors à un point sur le plan <span class="m">\((x,ct)\)</span>. Un
+référentiel différent correspond alors à deux autres axes <span class="m">\(x'\)</span> et <span class="m">\(ct'\)</span>, comme illustré à la fig. <a href="Lorentz-A.html#fig-3.2">3.2</a>. Une particule se
+déplaçant à la vitesse de la lumière (un photon) et passant par l’origine <span class="m">\(x=ct=0\)</span> est représentée par la droite <span class="m">\(x=ct\)</span> (ou
+<span class="m">\(x'=ct'\)</span>).
+</p><p><span class="marge">Prob. <a href="Lorentz-F.html#x21-43004x2">3.2</a></span> Notons qu’une particule ayant une valeur fixe de <span class="m">\(x'\)</span>, disons <span class="m">\(x'=0\)</span>, décrit la droite <span class="m">\(x=Vt\)</span> sur le diagramme <a href="Lorentz-A.html#fig-3.2">3.2</a>,
+conformément à la transformation de Lorentz. De même, l’ensemble des évènements se produisant au temps <span class="m">\(t'=0\)</span> dans
+<span class="m">\(S'\)</span> sont situés sur la droite <span class="m">\(t = Vx/c^2\)</span> sur le diagramme <a href="Lorentz-A.html#fig-3.2">3.2</a>. Donc ces évènements, simultanés dans <span class="m">\(S'\)</span>, ne le sont pas dans <span class="m">\(S\)</span>. C’est
+une manifestation de la relativité de la simultanéité.
+</p>
+<figure class="cote" id="fig-3.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/rapidite.svg" alt="Figure 3.3 – Vitesse \(V\) en fonction de la rapidité \(\eta \)." loading="lazy" style="width:24.0em;aspect-ratio:250.76/120"><a id="x17-30001r3"></a>
+
+<figcaption><span class="fig-num"> Figure 3.3 – </span><span class="content">Vitesse <span class="m">\(V\) </span>en fonction de la rapidité <span class="m">\(\eta \)</span>.                                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="rapidite"><span class="num">2</span>   <a id="x17-310002"></a>Rapidité</h4></summary>
+<p>La relation entre deux référentiels <span class="m">\(S\)</span> et <span class="m">\(S'\)</span> ne correspond pas exactement à une rotation des axes (comparons la
+fig. <a href="Lorentz-A.html#fig-3.2">3.2</a> à la fig. <a href="annexes-A.html#fig-16.1">16.1</a>). On peut cependant lui donner l’apparence mathématique d’une rotation, mais par un angle
+imaginaire. Expliquons. On définit la <em>rapidité </em><span class="m">\(\eta \)</span> associée à une vitesse <span class="m">\(V\)</span> comme </p><div class="equation"><a id="x17-31001r15"></a>\begin{equation} \frac Vc = \b = \tanh \eta \tag{3.15}\end{equation}</div>
+<p>L’avantage de cette définition est que </p><div class="equation"><a id="x17-31002r16"></a>\begin{equation} \frac 1{\sqrt {1-\b ^2}} = \cosh \eta \mtext {et} \frac \b {\sqrt {1-\b ^2}} = \sinh \eta \tag{3.16}\end{equation}</div>
+<p>On peut donc écrire la transformation de Lorentz comme </p><div class="equation" id="eq-Lorentz3"><a id="x17-31003r17"></a>\begin{equation}\begin{split} x' &amp;= x\cosh \eta - ct \sinh \eta \\ ct' &amp;= ct \cosh \eta - x \sinh \eta \end{split}\tag{3.17}\end{equation}</div>
+<p>(en plus de <span class="m">\(y'=y\)</span> et <span class="m">\(z'=z\)</span>). Cette formule ressemble étrangement à la relation entre les coordonnées <span class="m">\((x,y)\)</span> et <span class="m">\((x',y')\)</span> suite à une rotation
+d’angle <span class="m">\(\t \)</span> des axes cartésiens : </p><div class="equation" id="eq-rota4"><a id="x17-31004r18"></a>\begin{equation}\begin{split} x' &amp;= \phantom {-}x\cos \t + y\sin \t \\ y' &amp;= -x\sin \t + y\cos \t \end{split}\tag{3.18}\end{equation}</div>
+<p>cette fois pour les coordonnées <span class="m">\(x\)</span> et <span class="m">\(ct\)</span>, sauf que ce sont des fonctions hyperboliques qui sont utilisées. En fait, comme
+</p><div class="equation"><a id="x17-31005r19"></a>\begin{equation} \cosh \eta = \cos (i\eta ) \mtext {et} \sinh \eta = -i\sin (i\eta )~, \tag{3.19}\end{equation}</div>
+<p>on peut récrire la transformation de Lorentz ainsi : </p><div class="equation"><a id="x17-31006r20"></a>\begin{equation}\begin{split} x' &amp;= x\cos (i\eta ) + ict \sin (i\eta ) \\ ict' &amp;= -x \sin (i\eta )+ ict \cos (i\eta ) \end{split}\tag{3.20}\end{equation}</div>
+<p>En comparant avec la transformation (<a href="#eq-rota4">3.18</a>), on voit qu’il s’agit formellement d’une rotation, mais par un angle
+imaginaire <span class="m">\(i\eta \)</span>. De plus, les coordonnées subissant cette rotation sont <span class="m">\((x,ict)\)</span> et non <span class="m">\((x,ct)\)</span>.
+</p><p>La différence essentielle entre la rapidité <span class="m">\(\eta \)</span> et un angle <span class="m">\(\t \)</span> est que la rapidité n’est pas périodique : elle ne revient pas à
+elle-même après une variation de <span class="m">\(2\pi \)</span>. Elle varie en fait de <span class="m">\(-\infty \)</span> à <span class="m">\(\infty \)</span>. Cependant, elle a ceci de commun avec l’angle de
+rotation que la rapidité associée à deux transformations de Lorentz successives est la somme des rapidités
+associées. Autrement dit, l’application successive de deux transformations de Lorentz de rapidités <span class="m">\(\eta _1\)</span> et <span class="m">\(\eta _2\)</span> (dans la
+même direction) est équivalente à une transformation de Lorentz de rapidité <span class="m">\(\eta _3=\eta _1+\eta _2\)</span>. Ceci découle directement des lois
+d’addition des sinus et cosinus hyperboliques.
+</p>
+<figure class="cote" id="fig-3.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/cone.svg" alt="Figure 3.4 – Le cône de lumière sépare les régions de l’espace-temps qui sont séparées de l’origine par un intervalle de genre temps (\(s^2&gt;0\)) de celles qui en sont séparées par un intervalle de genre espace (\(s^2&lt;0\)). Le cône de lumière sépare l’espace-temps en trois régions : le passé, le futur et l’ailleurs. Ces trois régions sont définies de manière indépendante du référentiel utilisé." loading="lazy" style="width:19.1em;aspect-ratio:186.938/170.223"><a id="x17-31007r4"></a>
+
+<figcaption><span class="fig-num"> Figure 3.4 – </span><span class="content">Le cône de lumière sépare les régions de l’espace-temps qui sont séparées de l’origine par un intervalle de genre temps (<span class="m">\(s^2&gt;0\)</span>)
+ de celles qui en sont séparées par un intervalle de genre espace (<span class="m">\(s^2&lt;0\)</span>). Le cône de lumière sépare l’espace-temps en trois régions : le passé,
+ le futur et l’ailleurs. Ces trois régions sont définies de manière indépendante du référentiel utilisé.                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les notions d’espace-temps et d’intervalle furent introduites en 1908 par Hermann <span class="nom">Minkowski</span>
+(1864/1909).<span class="footnote-mark"><a href="#fn1x6" id="fn1x6-bk"><sup class="textsuperscript">1</sup></a></span><a id="x17-31008f1"></a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="intervalle"><span class="num">3</span>   <a id="x17-320003"></a>Intervalle</h4></summary>
+<p>Lorsqu’on procède à une rotation des axes cartésiens en deux dimensions en suivant la formule (<a href="#eq-rota4">3.18</a>),
+la distance <span class="m">\(l\)</span> entre le point considéré et l’origine demeure la même dans les deux systèmes d’axes :
+</p><div class="equation"><a id="x17-32001r21"></a>\begin{equation} l^2 = x^2 + y^2 = (x')^2 + (y')^2 \tag{3.21}\end{equation}</div>
+<p>Cela se vérifie aisément par substitution. On dit que la distance entre un point et l’origine est un <em>invariant</em>, une
+quantité qui demeure inchangée lors de la transformation des coordonnées.
+</p><p>De même, en relativité, un invariant existe. Comme les coordonnées <span class="m">\((x,ict)\)</span> se comportent mathématiquement comme
+les coordonnées <span class="m">\((x,y)\)</span> dans le plan, on devine que la quantité </p><div class="equation"><a id="x17-32002r22"></a>\begin{equation} x^2 + (ict)^2 = x^2 -c^2 t^2 \tag{3.22}\end{equation}</div>
+<p>pourrait jouer ce rôle. On définit l’<em>intervalle </em><span class="m">\(s\)</span> entre un évènement <span class="m">\((x,ct)\)</span> et l’origine de l’espace-temps par
+</p><div class="equation"><a id="x17-32003r23"></a>\begin{equation} s^2 = c^2t^2 - x^2 -y^2 -z^2 \tag{3.23}\end{equation}</div>
+<p>(noter le signe relatif entre <span class="m">\(t^2\)</span> et les coordonnées spatiales). L’intervalle est un invariant de la transformation de
+Lorentz, c’est-à-dire que </p><div class="equation"><a id="x17-32004r24"></a>\begin{equation} c^2t^2 - x^2 -y^2 -z^2 = c^2t'^2 - x'^2 -y'^2 -z'^2 ~~. \tag{3.24}\end{equation}</div>
+<p>Cette invariance se démontre aisément : il suffit de substituer la transformation de Lorentz dans l’expression <span class="m">\(c^2t'^2-x'^2\)</span>
+(nous savons déjà que <span class="m">\(y'=y\)</span> et <span class="m">\(z'=z\)</span>) : </p><div class="equation"><a id="x17-32005r25"></a>\begin{equation}\begin{split} c^2t'^2-x'^2 &amp;= \g ^2(ct-\b x)^2 -\g ^2(x-\b ct)^2\\ &amp;= \g ^2\left [ c^2t^2 + \b ^2 x^2 -2 ct\b x - x^2 - \b ^2 c^2 t^2 + 2ct\b x\right ]\\ &amp;= \g ^2 (1-\b ^2)(c^2t^2-x^2)\\ &amp;= c^2t^2-x^2 \end{split}\tag{3.25}\end{equation}</div>
+<p>Plus généralement, étant donnés deux évènements <span class="m">\(E_1\)</span> et <span class="m">\(E_2\)</span> de coordonnées d’espace-temps <span class="m">\((ct_1,\rv _1)\)</span> et <span class="m">\((ct_2, \rv _2)\)</span>, on définit l’intervalle <span class="m">\(s^2\)</span>
+entre les deux évènements comme </p><div class="equation" id="eq-eq-intervalle"><a id="x17-32006r26"></a>\begin{equation} \boxEq {s^2 = c^2(t_2-t_1)^2 - (\rv _2-\rv _1)^2 } \tag{3.26}\end{equation}</div>
+<p>Cet intervalle, ainsi que son expression mathématique en fonction des coordonnées et du temps,
+sont les mêmes dans tous les référentiels inertiels, et ne dépendent que des deux évènements <span class="m">\(E_1\)</span> et
+<span class="m">\(E_2\)</span>.
+</p><p>À la différence de la distance au carré <span class="m">\(l^2\)</span> dans le plan cartésien, l’intervalle, bien qu’il soit noté <span class="m">\(s^2\)</span>, peut être négatif ou
+positif. En fait, on distingue les trois cas suivants :
+</p><ol><li>Intervalle de genre lumière : <span class="m">\(s^2=0\)</span>. Dans ce cas, les deux évènements séparés par cet intervalle peuvent
+     être reliés par un signal lumineux direct : l’évènement 1 peut être l’émission d’un signal lumineux et
+     l’évènement 2 peut être la réception de ce signal, à un temps ultérieur. L’ensemble des évènements
+     séparés de l’origine par un intervalle de genre lumière forme un cône, appelé <em>cône de lumière</em>, illustré
+                                                                                         
+                                                                                         
+     à la fig. <a href="#fig-3.4">3.4</a>.
+     </li><li>Intervalle de genre temps : <span class="m">\(s^2&gt;0\)</span>. Dans ce cas, les deux évènements séparés par cet intervalle peuvent être
+     en relation causale : l’un des deux se produit après l’autre, et ce, dans tous les référentiels. On peut
+     toujours trouver un référentiel dans lequel les deux évènements se produisent à la même position,
+     mais à des temps différents. Par contre, si l’un des deux évènements est ultérieur à l’autre dans un
+     référentiel, il le sera dans tous les référentiels, et vice-versa. Si on place l’origine de l’espace-temps au
+     premier évènement, alors les évènements situés à l’intérieur du cône à un temps ultérieur forment
+     le <em>futur </em>de cet évènement, alors que les évènements situés à l’intérieur du cône mais à des temps
+     antérieurs en forment le <em>passé</em>.
+     </li><li>Intervalle de genre espace : <span class="m">\(s^2&lt;0\)</span>. Dans ce cas, les deux évènements séparés par cet intervalle ne peuvent
+     être en relation causale : on peut toujours trouver un référentiel dans lequel 1 précède 2 et un autre
+     référentiel dans lequel 2 précède 1, ainsi qu’un troisième référentiel dans lequel ils sont simultanés.
+     L’ensemble des évènements à l’extérieur du cône forme l’<em>ailleurs </em>de l’évènement situé à l’origine du
+     cône.</li></ol>
+<p>Notons que le cône de lumière est toujours défini relativement à un évènement précis. Dans la figure <a href="#fig-3.4">3.4</a>, cet
+évènement est l’origine, mais chaque évènement de l’espace-temps est le sommet d’un cône de lumière qui lui est
+propre.
+</p><p><span class="marge">L’espace-temps est pseudo-euclidien</span>On dit que l’espace tridimensionnel habituel possède une structure
+<em>euclidienne </em>car il obéit aux règles de la géométrie d’Euclide. Ces règles sont une conséquence de la
+notion de distance entre deux points. En particulier, la distance <span class="m">\(\ell \)</span> entre deux points repérés par des
+coordonnées cartésiennes <span class="m">\((x_1,y_1,z_1)\)</span> et <span class="m">\((x_2,y_2,z_2)\)</span> est <span class="m">\(\ell ^2=(x_1-x_2)^2 + (y_1-y_2)^2 + (z_1-z_2)^2\)</span>. La distance au carré <span class="m">\(\ell ^2\)</span> est toujours positive si les deux points sont
+différents. L’espace-temps, par contre, possède une structure géométrique particulière, qualifiée de
+<em>pseudo-euclidienne</em>, en raison de la forme (<a href="#eq-eq-intervalle">3.26</a>) de l’intervalle, qui peut prendre des valeurs positives, négatives
+ou nulles. Cette structure est caractérisée par l’existence d’un cône de lumière autour de chaque
+évènement.
+</p><p><span class="marge">Démonstration alternative de la transformation de Lorentz<span class="m">\(^*\)</span></span>Nous avons démontré l’invariance de l’intervalle à
+partir de la transformation de Lorentz. On peut inverser le raisonnement : faire de l’invariance de l’intervalle un
+principe et en déduire la transformation de Lorentz. Ce dernier point de vue est en fait plus fondamental.
+Comment peut-on justifier <em>a priori </em>que l’intervalle soit invariant? Il est clair que l’invariance de la vitesse de la
+lumière entraine qu’un intervalle nul (<span class="m">\(s^2=0\)</span>) doit être nul dans tous les référentiels. En effet, un intervalle nul
+représente le cône de lumière, soit l’expansion en fonction du temps d’un front d’onde sphérique à la vitesse <span class="m">\(c\)</span>.
+Cette expansion est la même pour tous les référentiels dont l’origine est la même à <span class="m">\(t=0\)</span>. Si par contre l’intervalle
+n’est pas nul (<span class="m">\(s^2\ne 0\)</span>), comment justifier qu’il soit le même dans tous les référentiels? Raisonnons de la
+manière suivante : comme la transformation de Lorentz doit être linéaire (les particules à vitesse
+constante doivent apparaitre à vitesse constante dans tous les référentiels), on se convainc facilement
+que l’intervalle <span class="m">\(s_1^2\)</span> entre deux évènements vus d’un référentiel <span class="m">\(S_1\)</span> doit être proportionnel à l’intervalle <span class="m">\(s_2^2\)</span>
+entre les deux mêmes évènements, vus d’un référentiel <span class="m">\(S_2\)</span> se déplaçant à une vitesse <span class="m">\(\vv _{12}\)</span> par rapport à <span class="m">\(S_1\)</span> :
+</p><div class="equation"><a id="x17-32010r27"></a>\begin{equation} s_2^2 = K(v_{12}) s_1^2 \tag{3.27}\end{equation}</div>
+<p>où <span class="m">\(K(v_{12})\)</span> est une constante qui ne peut dépendre, par symétrie, que de la grandeur <span class="m">\(v_{12}\)</span> de <span class="m">\(\vv _{12}\)</span>. Considérons un troisième
+référentiel <span class="m">\(S_3\)</span>, se déplaçant à une vitesse <span class="m">\(\vv _{13}\)</span> par rapport à <span class="m">\(S_1\)</span> et à une vitesse <span class="m">\(\vv _{23}\)</span> par rapport à <span class="m">\(S_2\)</span>. On a forcément les relations
+correspondantes </p><div class="equation"><a id="x17-32011r28"></a>\begin{equation} s_3^2 = K(v_{13}) s_1^2 \mtext {et} s_3^2 = K(v_{23}) s_2^2 \tag{3.28}\end{equation}</div>
+<p>et donc, en prenant le rapport de ces deux équations, </p><div class="equation" id="eq-eq-K-v-"><a id="x17-32012r29"></a>\begin{equation} K(v_{13}) = K(v_{23})K(v_{12})~~. \tag{3.29}\end{equation}</div>
+<p>Or, pour des grandeurs <span class="m">\(v_{23}\)</span> et <span class="m">\(v_{12}\)</span> données, il y a plusieurs valeurs possibles de <span class="m">\(v_{13}\)</span>, dépendant de l’angle entre les vitesses <span class="m">\(\vv _{23}\)</span>
+et <span class="m">\(\vv _{12}\)</span>. En particulier, si <span class="m">\(\vv _{23}\)</span> et <span class="m">\(\vv _{12}\)</span> sont dans le même axe, la grandeur <span class="m">\(\vv _{13}\)</span> va changer selon que <span class="m">\(\vv _{23}\)</span> et <span class="m">\(\vv _{12}\)</span> sont parallèles ou
+anti-parallèles. La relation (<a href="#eq-eq-K-v-">3.29</a>) est donc impossible, sauf si la fonction <span class="m">\(K(v)\)</span> est constante, et de plus égale à 1. Donc
+l’intervalle est un invariant, même quand il est non nul. <span class="marge">Prob. <a href="Lorentz-F.html#x21-45004x8">3.8</a></span> Dès lors qu’on accepte ce fait, il est relativement
+simple de démontrer la forme de la transformation de Lorentz pour un changement de référentiel qui n’implique
+aucune rotation des axes spatiaux.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x17-31009x2"></a><span class="note-num"><a href="#fn1x6-bk" id="fn1x6">1.</a></span>Curieusement, Minkowski était l’un des professeurs d’Einstein à Zurich et n’avait pas une très haute opinion de son élève à l’époque. En
+revanche, Einstein pensait initialement que la notion d’espace-temps était inutile, alors qu’elle constitue peut-être le concept le plus
+fructueux de la théorie de la relativité et est essentielle à la relativité générale.</p></aside> 
+                                   </div> 
+<a id="tailtse11.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Lorentz-A.html">← Transformation de Lorentz</a><a class="apres" href="Lorentz-C.html">Contraction des longueurs et dilatation du temps →</a></nav>
+</main>
+</div>
+</body>
+</html>

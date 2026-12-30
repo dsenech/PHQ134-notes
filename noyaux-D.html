@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.D Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a><ol><li><a href="noyaux-A.html"><b>A</b> Taille des noyaux</a><ol><li><a href="noyaux-A.html#facteur-de-forme"><b>1</b> Facteur de forme</a></li></ol></li><li><a href="noyaux-B.html"><b>B</b> Composition des noyaux : le neutron</a><ol><li><a href="noyaux-B.html#le-numero-atomique"><b>1</b> Le numéro atomique</a></li><li><a href="noyaux-B.html#les-isotopes"><b>2</b> Les isotopes</a></li><li><a href="noyaux-B.html#le-proton"><b>3</b> Le proton</a></li><li><a href="noyaux-B.html#le-neutron"><b>4</b> Le neutron</a></li><li><a href="noyaux-B.html#linteraction-nucleaire-forte"><b>5</b> L’interaction nucléaire forte</a></li><li><a href="noyaux-B.html#terminologie"><b>6</b> Terminologie</a></li></ol></li><li><a href="noyaux-C.html"><b>C</b> Masses des noyaux</a><ol><li><a href="noyaux-C.html#les-noyaux-stables"><b>1</b> Les noyaux stables</a></li><li><a href="noyaux-C.html#energie-de-liaison"><b>2</b> Énergie de liaison</a></li><li><a href="noyaux-C.html#termes-de-volume-et-de-surface"><b>3</b> Termes de volume et de surface</a></li><li><a href="noyaux-C.html#terme-de-coulomb"><b>4</b> Terme de Coulomb</a></li><li><a href="noyaux-C.html#terme-dasymetrie"><b>5</b> Terme d’asymétrie</a></li><li><a href="noyaux-C.html#terme-dappariement"><b>6</b> Terme d’appariement</a></li><li><a href="noyaux-C.html#modele-en-couches-et-ile-de-stabilite"><b>7</b> Modèle en couches et île de stabilité</a></li></ol></li><li><a aria-current="page" href="noyaux-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="noyaux-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="noyaux.html">10. Le noyau atomique</a></p>
+
+<h2 id="problemes8"><span class="num">D</span>   <a id="x61-158000D"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158001r1"></a>
+<a id="x61-158002x1"></a>
+<p><span class="boite-num">Problème 10.1</span> Diffusion d’un neutron de basse énergie
+</p>
+</div>
+<p>Un neutron de basse énergie (<span class="m">\({1\,\mathrm{keV}}\)</span>) est incident sur un noyau de rayon <span class="m">\(a={5\,\mathrm{fm}}\)</span>. Expliquez pourquoi on doit s’attendre, dans ce
+cas, à ce que la section différentielle de diffusion soit pratiquement isotrope, c’est-à-dire indépendante de l’angle
+de diffusion <span class="m">\(\t \)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le neutron diffuse sur un potentiel central <span class="m">\(V(r)\)</span> qu’on peut modéliser approximativement comme un puits sphérique
+de rayon <span class="m">\(a\)</span> et de profondeur <span class="m">\(V_0\)</span>. La section différentielle serait alors proportionnelle à <span class="m">\(|\tilde V(\qv )|^2\)</span>, où <span class="m">\(\qv \)</span> est le transfert d’impulsion,
+relié à l’angle de diffusion par la relation suivante : </p><div class="equation"><a id="x61-158003r10"></a>\begin{equation} q^2 = 4p^2\sin ^2\frac \t 2 \tag{S.12}\end{equation}</div>
+
+<p>où <span class="m">\(p\)</span> est la quantité de mouvement du neutron incident. La valeur maximale que <span class="m">\(q\)</span> peut atteindre est donc <span class="m">\(2p\)</span>. La
+transformée de Fourier d’un puits carré a été calculée dans le contexte du facteur de forme d’un noyau à densité
+constante, et vaut </p><div class="equation"><a id="x61-158004r11"></a>\begin{equation} \tilde V(q) = -3V_0 \frac {\sin x-x\cos x }{x^3} \Quad x\define qa \tag{S.13}\end{equation}</div>
+
+<p>Si le neutron a une énergie de <span class="m">\({1\,\mathrm{keV}}\)</span>, alors on montre facilement que <span class="m">\(x&lt;0,07\)</span>, c’est-à-dire est un nombre relativement petit. En
+effet, si <span class="m">\(T_n\)</span> est l’énergie cinétique du neutron et <span class="m">\(m_n\)</span> sa masse, la valeur maximale de <span class="m">\(x\)</span> est </p><div class="equation"><a id="x61-158005r12"></a>\begin{equation} 2pa = 2a\sqrt {2m_nT_n} = 2\cdot {5\,\mathrm{fm}}\cdot \sqrt {2\cdot {939\,\mathrm{MeV}}\cdot {0{,}001\,\mathrm{MeV}}}\div {197\,\mathrm{MeV\,fm}} \sim 0,07 \tag{S.14}\end{equation}</div>
+
+<p>Pour de petites valeurs de <span class="m">\(x\)</span>, la fonction <span class="m">\(\tilde V(q)\)</span> ci-dessus est pratiquement égale à sa valeur à <span class="m">\(x=0\)</span>, qui est finie dans ce cas <span class="m">\((\tilde V(0)=-V_0)\)</span>,
+comme on peut le voir en développant le numérateur en série de puissances de <span class="m">\(x\)</span>. Cette conclusion est valable pour
+tout potentiel diffuseur menant à une section efficace finie (cela exclut le potentiel de Coulomb) dont la seule
+longueur caractéristique est le rayon <span class="m">\(a\)</span> du noyau. Donc la dépendance en <span class="m">\(q\)</span> est négligeable à faible énergie : tous les
+                                                                                         
+                                                                                         
+processus de ce genre se comportent comme des collisions entre sphères dures classiques (c’est-à-dire qu’ils sont
+isotropes). Une autre façon d’affirmer la même chose est que le potentiel diffuseur, quand sa longueur
+caractéristique <span class="m">\(a\)</span> est beaucoup plus petite que la longueur d’onde du projectile (<span class="m">\(pa\ll 1\)</span>), est l’équivalent d’une fonction
+delta : <span class="m">\(V(\rv )\propto \delta (\rv )\)</span> et que la transformée de Fourier d’une fonction delta est une constante, indépendante de
+<span class="m">\(\qv \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158006r2"></a>
+<a id="x61-158007x2"></a>
+<p><span class="boite-num">Problème 10.2</span> Énergie électrique d’une sphère chargée
+</p>
+</div>
+<p><span class="partie">A</span> Calculez l’énergie électrique associée à une sphère uniformément chargée de rayon <span class="m">\(a\)</span> et de charge <span class="m">\(q\)</span>; autrement
+dit, démontrez l’éq. (<a href="noyaux-C.html#eq-eq-CoulombE">10.22</a>). Pour cela, vous avez le choix entre les deux méthodes suivantes : (1) utiliser le fait que
+le champ électrique porte une densité d’énergie égale à <span class="m">\(\hf \eps _0\Ev ^2\)</span> en chaque point de l’espace ou (2) utiliser la
+formule de l’énergie potentielle d’une distribution de charge <span class="m">\(\rho (\rv )\)</span> dans son propre potentiel électrique <span class="m">\(\Phi (\rv )\)</span> :
+</p><div class="equation"><a id="x61-158008r28"></a>\begin{equation} U = \hf \int \dr ^3r\; \rho (\rv )\Phi (\rv )~~. \tag{10.28}\end{equation}</div>
+
+<p><span class="partie">B</span> Expliquez comment transposer ce calcul au cas gravitationnel, sans le refaire. Considérez alors une
+sphère de rayon <span class="m">\(a\)</span> de densité massique uniforme, pour une masse totale <span class="m">\(M\)</span>. Démontrez dans ce cas que
+</p><div class="equation"><a id="x61-158009r29"></a>\begin{equation} U = -\frac 35\frac {GM^2}a~~. \tag{10.29}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Commençons par la première méthode. Le champ électrique en fonction de <span class="m">\(r\)</span> est </p><div class="equation">\begin{equation*} E(r) = \begin{cases}\Frac {q}{4\pi \eps _0}\Frac 1{r^2} \qquad (r&gt;a) \\ \Frac {q}{4\pi \eps _0}\Frac r{a^3} \qquad (r&lt;a) \end{cases} \end{equation*}</div>
+<p>On doit calculer l’énergie de Coulomb </p><div class="equation">\begin{align*} U &amp;= \hf \eps _0 \int \dr ^3 r\; \Ev ^2 \\ &amp;= \hf 4\pi \eps _0 \int \dr r\; r^2\Ev ^2 \\ &amp;= \frac {q^2}{8\pi \eps _0}\left \{ \int _0^a\dr r\; \frac {r^4}{a^6} + \int _a^\infty \dr r\; \frac {1}{r^2}\right \} \\ &amp;= \frac {q^2}{8\pi \eps _0}\left \{ \frac 1{5a} + \frac 1a \right \} \\ &amp;= \frac 65 \frac {q^2}{8\pi \eps _0a} = \frac 35 \frac {q^2}{4\pi \eps _0a} = \frac {3q^2}{20\pi \eps _0a} \end{align*}</div>
+<p>Passons maintenant à la deuxième méthode. Le potentiel électrique <span class="m">\(\Phi (r)\)</span> à l’intérieur de la sphère s’obtient du champ
+électrique par intégration : </p><div class="equation">\begin{equation*} \Phi (r) = -\int _0^r \dr r E(r) + \cst \end{equation*}</div>
+<p>où la constante doit être ajustée afin que le potentiel soit continu à <span class="m">\(r=a\)</span>. Comme <span class="m">\(\Phi (r)\)</span> est évidemment <span class="m">\(q/(4\pi \eps _0 r)\)</span> à l’extérieur de la
+sphère, on trouve </p><div class="equation">\begin{equation*} \Phi (r) = \frac 1{4\pi \eps _0} \frac {q}{2a}\left ( 3 - \frac {r^2}{a^2} \right )~~. \end{equation*}</div>
+<p>On applique ensuite la formule de l’énergie potentielle de la distribution : </p><div class="equation">\begin{equation*} U = \hf \int \dr ^3r\; \rho (\rv )\Phi (\rv ) = 2\pi \int _0^a \dr r\; r^2\rho \Phi (r) \Quad \rho = \frac q{\frac 43 \pi a^3}~~. \end{equation*}</div>
+<p>L’intégrale est très simple et on trouve alors sans peine le résultat désiré, soit </p><div class="equation">\begin{equation*} U = \frac 35 \iepsz \frac {q^2}a \end{equation*}</div>
+<p><span class="partie">B</span> Dans le cas gravitationnel, la force est attractive et on n’a qu’à substituer <span class="m">\(1/(4\pi \eps _0)\to -G\)</span> et <span class="m">\(q\to M\)</span>. On trouve immédiatement
+</p><div class="equation">\begin{equation*} U = -\frac 35\frac {GM^2}a~~. \end{equation*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158010r3"></a>
+                                                                                         
+                                                                                         
+<a id="x61-158011x3"></a>
+<p><span class="boite-num">Problème 10.3</span> Atomes muoniques
+</p>
+</div>
+<p>Le muon <span class="m">\(\mu ^-\)</span> est une particule semblable à l’électron (même charge, spin <span class="m">\(\hf \)</span>), mais environ 200 fois plus massive : <span class="m">\(m_\mu \approx 207\,m_e\)</span>. Un
+muon ralenti dans la matière peut être capturé par un noyau et former un <em>atome muonique</em>.
+</p><p><span class="partie">A</span> Dans le modèle de Bohr, exprimez le rayon <span class="m">\(r_1\)</span> et l’énergie <span class="m">\(E_1\)</span> de l’état fondamental de l’hydrogène muonique (un
+muon lié à un proton) en fonction du rayon de Bohr <span class="m">\(a_0\)</span>, de l’énergie de Rydberg (<span class="m">\({13{,}6\,\mathrm{eV}}\)</span>) et du rapport <span class="m">\(\mu /m_e\)</span>, où <span class="m">\(\mu \)</span> est la masse
+réduite du système muon-proton. Estimez ensuite l’ordre de grandeur de <span class="m">\(r_1\)</span> (en fm) et de <span class="m">\(E_1\)</span>, en utilisant
+<span class="m">\(m_p\approx 9\,m_\mu \)</span>.
+</p><p><span class="partie">B</span> Exprimez l’énergie du photon émis lors de la transition <span class="m">\(2\to 1\)</span> de l’hydrogène muonique en fonction de <span class="m">\(E_1\)</span>. Dans quel
+domaine du spectre électromagnétique se situe-t-il?
+</p><p><span class="partie">C</span> Considérons maintenant un muon capturé par un noyau de plomb (\(\ce {^{208}_{82}Pb}\)). En
+négligeant la correction de masse réduite, estimez le rayon de l’orbite <span class="m">\(n=1\)</span> prédit par le modèle de Bohr et comparez-le
+au rayon du noyau. Que peut-on en conclure sur la validité du calcul?
+</p><p><span class="partie">D</span> Toujours dans le modèle de Bohr, montrez que la vitesse du muon dans l’état fondamental du plomb muonique
+est <span class="m">\(v/c = Z\alpha \)</span>. Le traitement non relativiste est-il justifié?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Pour une particule de masse <span class="m">\(m\)</span> et de charge <span class="m">\(-e\)</span> en orbite circulaire autour d’une charge <span class="m">\(Ze\)</span>, la deuxième loi de Newton
+et la quantification du moment cinétique s’écrivent </p><div class="equation">\[ \frac {mv^2}{r} = \frac {Ze^2}{4\pi \eps _0r^2} \qquad mvr = n\hbar \]</div>
+<p>En éliminant <span class="m">\(v\)</span>, on trouve </p><div class="equation">\[ r_n = \frac {n^2\hbar ^2}{mZ}\eeqpi = \frac {n^2}{Z}\frac {m_e}{m}\,a_0 \qquad E_n = -\frac {Ze^2}{8\pi \eps _0 r_n} = -\frac {Z^2}{n^2}\frac {m}{m_e}\,({13{,}6\,\mathrm{eV}}) \]</div>
+<p>Le rayon est inversement proportionnel à la masse, et l’énergie lui est proportionnelle. Pour tenir
+compte du mouvement du proton, on remplace <span class="m">\(m\)</span> par la masse réduite. Pour l’hydrogène muonique (<span class="m">\(Z=1\)</span>, <span class="m">\(n=1\)</span>) :
+</p><div class="equation">\[ \boxed {r_1 = \frac {m_e}{\mu }\,a_0 \qquad E_1 = -\frac {\mu }{m_e}\,({13{,}6\,\mathrm{eV}})} \qquad \text {où}\qquad \mu = \frac {m_\mu m_p}{m_\mu +m_p} = \frac {m_\mu }{1+m_\mu /m_p} \approx \frac {m_\mu }{1+1/9} = 0,9\,m_\mu \approx 190\,m_e \]</div>
+<p>Avec <span class="m">\(a_0\approx {0{,}5\times 10^{-10}\,\mathrm{m}} = {5\times 10^{4}\,\mathrm{fm}}\)</span> : </p><div class="equation">\[ r_1 \approx \frac {{5\times 10^{4}\,\mathrm{fm}}}{200} \sim {250\,\mathrm{fm}} \qquad E_1 \approx -200\times {13{,}6\,\mathrm{eV}} \sim {-2{,}5\,\mathrm{keV}} \]</div>
+<p>(Les valeurs précises sont <span class="m">\({285\,\mathrm{fm}}\)</span> et <span class="m">\({-2{,}53\,\mathrm{keV}}\)</span>.) L’hydrogène muonique est environ 200 fois plus petit que l’hydrogène ordinaire, et
+ses niveaux sont environ 200 fois plus profonds.
+</p><p><span class="partie">B</span> Comme <span class="m">\(E_n = E_1/n^2\)</span>, </p><div class="equation">\[ E_\g = E_2 - E_1 = |E_1|\left (1-\frac 14\right ) = \boxed {\frac 34|E_1| \approx {2\,\mathrm{keV}}} \]</div>
+<p>La longueur d’onde correspondante est <span class="m">\(\la = hc/E_\g \)</span>, avec <span class="m">\(hc = 2\pi \hbar c \approx {1240\,\mathrm{MeV\,fm}} = {1240\,\mathrm{eV\,nm}}\)</span>, soit <span class="m">\(\la \approx {0{,}6\,\mathrm{nm}}\)</span> : c’est un rayon X. (La spectroscopie de ces transitions a
+permis de mesurer avec précision le rayon du proton.)
+</p><p><span class="partie">C</span> Le noyau de plomb est environ 2000 fois plus massif que le muon : la masse réduite est pratiquement égale à <span class="m">\(m_\mu \)</span>.
+Avec <span class="m">\(Z=82\)</span> : </p><div class="equation">\[ r_1 = \frac {a_0}{Z}\frac {m_e}{m_\mu } \approx \frac {{5\times 10^{4}\,\mathrm{fm}}}{80\times 200} \approx \boxed {{3\,\mathrm{fm}}} \]</div>
+<p>alors que le rayon du noyau est </p><div class="equation">\[ R \approx 1,2\times 208^{1/3}{\mathrm{fm}} \approx 1,2\times 6{\mathrm{fm}} \approx \boxed {{7\,\mathrm{fm}}} \qquad (6^3=216) \]</div>
+<p>L’orbite de Bohr se trouve donc <em>à l’intérieur </em>du noyau. Or le calcul de Bohr suppose un potentiel de charge
+ponctuelle, <span class="m">\(V=-Ze^2/4\pi \eps _0r\)</span>. À l’intérieur d’une distribution de charge étendue, le champ électrique est plus faible (il s’annule au
+                                                                                         
+                                                                                         
+centre d’une sphère uniformément chargée) : le muon est moins lié que ce que prédit le modèle, et le calcul n’est
+pas fiable. En revanche, la mesure des énergies des atomes muoniques renseigne sur la taille et la distribution de
+charge du noyau.
+</p><p><span class="partie">D</span> De <span class="m">\(mvr_n = n\hbar \)</span> et de l’expression de <span class="m">\(r_n\)</span> obtenue en A : </p><div class="equation">\[ v = \frac {n\hbar }{mr_n} = \frac {Z}{n\hbar }\eeqp \quad \Rightarrow \quad \frac vc = \frac Zn\,\frac {e^2}{4\pi \eps _0\hbar c} = \frac {Z\alpha }{n} \]</div>
+<p>indépendamment de la masse de la particule. Pour <span class="m">\(n=1\)</span> et <span class="m">\(Z=82\)</span> : </p><div class="equation">\[ \boxed {\frac vc = \frac {82}{137} \approx 0,6} \qquad \g = \frac 1{\sqrt {1-0,36}} = \frac 1{0,8} = 1,25 \]</div>
+<p>Le traitement non relativiste n’est pas justifié : les corrections relativistes sont de l’ordre de 25%.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158012r4"></a>
+<a id="x61-158013x4"></a>
+<p><span class="boite-num">Problème 10.4</span> Recul d’un proton : photon ou neutron?
+</p>
+</div>
+<p><span class="partie">A</span> Quelle serait l’énergie minimale d’un rayon gamma qui, par diffusion Compton, pourrait donner à un proton
+initialement au repos une énergie de \(5\mathord {,}7\) \(\mathrm {MeV}\)? Solutionnez le problème de manière analytique avant d’y substituer des
+valeurs numériques.
+</p><p><span class="partie">B</span> Quelle serait l’énergie cinétique minimale d’un neutron qui, à la suite d’une collision, pourrait donner à un
+proton initialement au repos une énergie de \(5\mathord {,}7\) \(\mathrm {MeV}\)?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le transfert d’énergie est évidemment maximal si le projectile est rétrodiffusé. On peut adopter les formes
+non-relativistes de l’énergie pour les particules massives (proton et neutron) car l’énergie transférée (\(5\mathord {,}7\) \(\mathrm {MeV}\)) est
+beaucoup plus petite que leur énergie de masse (<span class="m">\(\sim {938\,\mathrm{MeV}}\)</span>).
+</p><p><span class="partie">A</span> Dans le cas du rayon gamma, la conservation de l’énergie et de la quantité de mouvement dicte :
+</p><div class="equation">\begin{equation*} E = E' + \frac {p^2}{2m_p}\Quad E/c = -E'/c + p \end{equation*}</div>
+<p>où <span class="m">\(p\)</span> est la quantité de mouvement du proton après la collision (le mouvement est unidimensionnel), <span class="m">\(E\)</span> l’énergie du
+photon incident et <span class="m">\(E'\)</span> celle du photon diffusé. En additionnant ces deux équations (la deuxième multipliée par <span class="m">\(c\)</span>), on
+trouve </p><div class="equation">\begin{equation*} 2E = \frac {p^2}{2m_p} + pc = T + \sqrt {2m_pc^2 T} \approx \sqrt {2m_pc^2 T} \implies E \approx \hf \sqrt {2m_pc^2 T} \end{equation*}</div>
+<p>où <span class="m">\(T\)</span> est l’énergie cinétique du proton. Notons que <span class="m">\(T\)</span> est négligeable devant <span class="m">\(\sqrt {2m_pc^2 T}\)</span>, car l’énergie de masse <span class="m">\(m_pc^2\)</span> est beaucoup
+plus grande que <span class="m">\(T\)</span>. L’énergie du photon doit donc être la moyenne géométrique de l’énergie cinétique du
+proton final et de la moitié de son énergie de masse, soit <span class="m">\({52\,\mathrm{MeV}}\)</span>. Sans l’approximation que <span class="m">\(T \ll \sqrt {2m_pc^2 T}\)</span>, c’est plutôt
+<span class="m">\({54{,}6\,\mathrm{MeV}}\)</span>.
+</p><p><span class="partie">B</span> Le neutron a une masse à peu près égale à celle du proton. Si elle était précisément égale à celle du proton, la
+collision serait très simple : le neutron initial doit avoir une énergie cinétique de <span class="m">\({5{,}7\,\mathrm{MeV}}\)</span>, énergie qu’il transfère
+entièrement au proton lors de la collision.
+</p>
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158014r5"></a>
+<a id="x61-158015x5"></a>
+<p><span class="boite-num">Problème 10.5</span> Collision élastique avec une particule inconnue
+</p>
+</div>
+<p>Une particule inconnue de masse <span class="m">\(M\)</span> entre en collision avec un proton au repos (de masse <span class="m">\(m\)</span>) et lui donne ainsi une
+énergie cinétique <span class="m">\(\eps \)</span>. Dans ce processus on suppose que la particule initiale n’est pas détruite (la collision est
+élastique). On ne peut a priori supposer que la particule inconnue est relativiste ou non relativiste, car on ne
+connait pas sa masse.
+</p><p><span class="partie">A</span> Démontrez que l’énergie cinétique <span class="m">\(T\)</span> de la particule incidente est </p><div class="equation">\[ T = \frac {m \left (\eps - 2 Mc^2\right ) + \sqrt {m \left (2 M^2c^2 + \eps m\right ) \left (\eps + 2 mc^2\right )}}{2 m} \]</div>
+<p>si on suppose que l’angle de diffusion est nul (diffusion vers l’avant).
+</p><p><span class="partie">B</span> Considérez le cas <span class="m">\(M=0\)</span> (celui d’un rayon gamma). Distinguez les cas <span class="m">\(\eps \ll mc^2\)</span> et <span class="m">\(\eps \gg mc^2\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La manière la plus économique de résoudre le problème utilise les quadrivecteurs. On applique la loi de
+conservation de l’énergie-impulsion : </p><div class="equation">\[ \pq _1 + \pq _2 = \pq _3 + \pq _4 \]</div>
+<p>où les étiquettes 1 et 3 correspondent à la particule inconnue (avant et après la collision), alors que les étiquettes 2
+et 4 correspondent au proton. Comme on ne s’intéresse pas aux données cinématiques de la particule inconnue
+après la collision, on isole <span class="m">\(\pq _3\)</span> et on le met au carré : </p><div class="equation">\[ \pq _3^2 = (\pq _1+\pq _2-\pq _4)^2 = \pq _1^2 + \pq _2^2 + \pq _4^2 + 2\pq _1\cdot \pq _2 - 2\pq _1\cdot \pq _4 - 2\pq _2\cdot \pq _4 \]</div>
+<p>On sait que <span class="m">\(\pq _1^2 = M^2\)</span> et <span class="m">\(\pq _2^2=\pq _4^2 = m^2\)</span>. D’autre part, </p><div class="equation">\[ \pq _1 = (M+T, \pv _1) \Quad \pq _2 = (m, 0) \Quad \pq _4 = (m+\eps , \pv _4) \]</div>
+<p>On obtient donc la relation suivante : </p><div class="equation">\[ M^2c^4 = M^2c^4 + 2m^2c^4 + 2(T+Mc^2)mc^2 -2(T+Mc^2)(mc^2+\eps ) + 2\pv _1\cdot \pv _4c^2 - 2mc^2(\eps +mc^2) \]</div>
+<p>qui se simplifie en </p><div class="equation">\[ 0 = (T+Mc^2+mc^2)\eps - \pv _1\cdot \pv _4 c^2 = (T+Mc^2+mc^2)\eps - |\pv _1||\pv _4|c^2 \]</div>
+<p>étant donné notre condition d’angle de diffusion nul. Or <span class="m">\(|\pv _1|c = \sqrt {T(T+2Mc^2)}\)</span> et <span class="m">\(|\pv _4|c = \sqrt {\eps (\eps +2mc^2)}\)</span>. Donc, en isolant les racines carrées et en mettant au
+carré (on a divisé par <span class="m">\(\eps \)</span>) : </p><div class="equation">\[ T(T+2Mc^2)(\eps +2mc^2) = (T+Mc^2+mc^2)^2\eps \]</div>
+<p>ce qui constitue une équation quadratique pour <span class="m">\(T\)</span>, qu’on peut récrire ainsi, après simplification : </p><div class="equation">\[ 2mT^2 + 2Tm(2Mc^2-\eps ) - (M+m)^2c^2\eps = 0 \]</div>
+<p>dont la solution est </p><div class="equation">\[ T = \frac {m (\eps - 2 Mc^2) \pm \sqrt {m (2 M^{2}c^2 + \eps m) (\eps + 2 mc^2)}}{2 m} \]</div>
+<p>Il faut choisir laquelle des deux racines conserver. Considérons pour cela le cas <span class="m">\(\eps =0\)</span>, qui devrait donner <span class="m">\(T=0\)</span> :
+</p><div class="equation">\[ 0 = \frac {-2Mm \pm 2mM}{2 m} \]</div>
+<p>ce qui nous force à choisir le signe <span class="m">\(+\)</span>. La solution est donc </p><div class="equation">\[ T = \frac {m (\eps - 2 Mc^2) + \sqrt {m (2 M^2c^2 + \eps m) (\eps + 2 mc^2)}}{2 m} \]</div>
+<p><span class="partie">B</span> Dans le cas <span class="m">\(M=0\)</span>, </p><div class="equation">\[ T = \frac {\eps + \sqrt {\eps (\eps + 2 mc^2)}}{2} \]</div>
+<p>Si <span class="m">\(\eps \ll mc^2\)</span>, alors on peut écrire </p><div class="equation">\[ T \approx \frac {\eps + \sqrt {\eps (2 mc^2)}}{2} \approx \sqrt {\Frac {\eps mc^2}2} \]</div>
+<p>Au contraire, si <span class="m">\(\eps \gg mc^2\)</span>, alors <span class="m">\(T \approx \eps \)</span>. Le cas utile dans la découverte du neutron est le premier (non relativiste). Il mène à une
+énergie <span class="m">\(T\)</span> trop grande pour être réaliste.
+                                                                                         
+                                                                                         
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158016r6"></a>
+<a id="x61-158017x6"></a>
+<p><span class="boite-num">Problème 10.6</span> Terme d’asymétrie
+</p>
+</div>
+<p>La plupart des termes qui sont motivés par le modèle de la goutte liquide sont des termes d’énergie potentielle. Il
+faut aussi tenir compte de l’énergie cinétique, qui donne naissance au terme d’asymétrie. Pour cela, nous adoptons
+ici le modèle du gaz de Fermi, qui traite les nucléons comme des particules libres dans un volume restreint égal au
+volume du noyau, soit <span class="m">\(\vol = \ffrac 43\pi r_0^3 A\)</span>, où <span class="m">\(r_0\)</span> est le « rayon » d’un nucléon. Les neutrons et les protons obéissent séparément
+au principe de Pauli, mais pas ensemble, et ont chacun un spin <span class="m">\(\hf \)</span>. Le noyau contient donc deux gaz
+de fermions indépendants, l’un de <span class="m">\(N\)</span> neutrons et l’autre de <span class="m">\(Z\)</span> protons, qui occupent le même volume <span class="m">\(\vol \)</span>.
+Le modèle s’applique strictement au cas où <span class="m">\(N\)</span> et <span class="m">\(Z\)</span> sont grands. Aux fins du problème, on négligera la
+différence de masse entre proton et neutron. Les résultats du problème <a href="quantique-F.html#x56-139049x20">9.20</a> sur le gaz de fermions seront
+utiles.
+</p><p><span class="partie">A</span> À l’aide des résultats du problème <a href="quantique-F.html#x56-139049x20">9.20</a>, montrez que l’énergie de Fermi du gaz de <span class="m">\(N\)</span> neutrons, soit l’énergie du
+dernier neutron ajouté au gaz, est </p><div class="equation"><a id="x61-158018r30"></a>\begin{equation} E_F = {\hbar ^2\over 2mr_0^2}\left ({9\pi N\over 4A}\right )^{2/3} \tag{10.30}\end{equation}</div>
+
+<p>Que vaut cette énergie numériquement, si <span class="m">\(r_0=1,2\,\)</span>fm et <span class="m">\(N=A/2\)</span>?
+</p><p><span class="partie">B</span> Justifiez que l’énergie cinétique totale du gaz de nucléons (protons et neutrons) est </p><div class="equation"><a id="x61-158019r31"></a>\begin{equation} E = \ffrac 35 (NE_F(n) + ZE_F(p)) \tag{10.31}\end{equation}</div>
+
+<p>où <span class="m">\(E_F(n)\)</span> est l’énergie de Fermi du gaz de neutrons et <span class="m">\(E_F(p)\)</span> celle du gaz de protons.
+</p><p><span class="partie">C</span> En posant <span class="m">\(\eps =N-Z\)</span>, montrez que l’énergie cinétique totale du gaz de nucléons est approximativement (pour <span class="m">\(\eps \)</span> petit)
+</p><div class="equation"><a id="x61-158020r32"></a>\begin{equation} E(A) = \frac 35 E_F A + \frac 13 E_F {\eps ^2\over A} \tag{10.32}\end{equation}</div>
+
+<p>où <span class="m">\(E_F\)</span> est l’énergie de Fermi calculée en (a) pour <span class="m">\(N=Z=A/2\)</span>. Ceci justifie le terme d’asymétrie (le premier terme ci-haut
+contribue au terme de volume de la formule semi-empirique).
+</p><p><span class="partie">D</span> Comparez numériquement le coefficient du terme en <span class="m">\(\eps ^2/A\)</span> obtenu en (c) à la valeur empirique <span class="m">\(a_a\)</span> du coefficient
+d’asymétrie dans la formule de Bethe-Weizsäcker. Le modèle du gaz de Fermi explique-t-il à lui seul le terme
+d’asymétrie?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> D’après le problème <a href="quantique-F.html#x56-139049x20">9.20</a>, l’énergie de Fermi d’un gaz de <span class="m">\(N\)</span> fermions de spin <span class="m">\(\hf \)</span> et de masse <span class="m">\(m\)</span> occupant un volume <span class="m">\(\vol \)</span> est
+</p><div class="equation"><a id="x61-158021r13"></a>\begin{equation} E_F = \frac {\hbar ^2}{2m}\left (\frac {3\pi ^2N}{\vol }\right )^{2/3} \tag{S.15}\end{equation}</div>
+
+<p>Les neutrons obéissent au principe de Pauli entre eux seulement : la présence des protons n’affecte pas les états
+                                                                                         
+                                                                                         
+disponibles pour les neutrons. On peut donc appliquer cette formule au gaz de neutrons seul, avec
+<span class="m">\(N\)</span> le nombre de neutrons. On pose maintenant que le volume disponible <span class="m">\(\vol \)</span> est le volume du noyau :
+</p><div class="equation"><a id="x61-158022r14"></a>\begin{equation} \vol = \ffrac 43\pi r_0^3 A \implies \frac {3\pi ^2N}{\vol } = \frac {9\pi N}{4r_0^3A} \implies E_F = {\hbar ^2\over 2mr_0^2}\left ({9\pi N\over 4A}\right )^{2/3} \tag{S.16}\end{equation}</div>
+
+<p>Pour <span class="m">\(r_0=1,2\,\)</span>fm et <span class="m">\(N=A/2\)</span>, on trouve </p><div class="equation"><a id="x61-158023r15"></a>\begin{equation} E_F = {(197\,{\rm MeV\,fm})^2\over 2(939\,{\rm MeV})(1,2\, {\rm fm})^2}\left ({9\pi \over 8}\right )^{2/3} = 33\,{\rm MeV} \tag{S.17}\end{equation}</div>
+
+<p>Cette énergie ne dépend que du rapport <span class="m">\(N/A\)</span>, et non de la taille du noyau : la densité des nucléons est la même dans
+tous les noyaux.
+</p><p><span class="partie">B</span> Le problème <a href="quantique-F.html#x56-139049x20">9.20</a> montre que l’énergie totale d’un gaz de <span class="m">\(N\)</span> fermions dans son état fondamental est <span class="m">\(\ffrac 35NE_F\)</span>, l’énergie
+moyenne par particule étant <span class="m">\(\ffrac 35E_F\)</span>. Comme les deux gaz sont indépendants (les nucléons sont libres et le principe de
+Pauli s’applique séparément aux neutrons et aux protons), l’énergie cinétique totale est simplement la somme des
+énergies des deux gaz : </p><div class="equation"><a id="x61-158024r16"></a>\begin{equation} E = \ffrac 35 (NE_F(n) + ZE_F(p)) \tag{S.18}\end{equation}</div>
+
+<p>où <span class="m">\(E_F(n)\)</span> et <span class="m">\(E_F(p)\)</span> sont donnés par la formule de la partie (a), avec <span class="m">\(N\)</span> et <span class="m">\(Z\)</span> respectivement. A priori, l’énergie de Fermi des protons
+diffère de celle des neutrons, puisque <span class="m">\(N\ne Z\)</span> en général.
+</p><p><span class="partie">C</span> Posons </p><div class="equation"><a id="x61-158025r17"></a>\begin{equation} N = \hff (A+\eps ) \Quad Z = \hff (A-\eps ) \Quad \eps = N-Z \tag{S.19}\end{equation}</div>
+
+<p>Soit <span class="m">\(E_F\)</span> l’énergie de Fermi quand <span class="m">\(N=A/2\)</span>. Comme l’énergie de Fermi est proportionnelle à <span class="m">\((N/A)^{2/3}\)</span>, celle des neutrons et celle des
+protons s’écrivent </p><div class="equation"><a id="x61-158026r18"></a>\begin{equation} E_F(n) = E_F\left ({2N\over A}\right )^{2/3} = E_F\left (1+\frac \eps A\right )^{2/3} \Quad E_F(p) = E_F\left ({2Z\over A}\right )^{2/3} = E_F\left (1-\frac \eps A\right )^{2/3} \tag{S.20}\end{equation}</div>
+
+<p>L’énergie totale du système est alors </p><div class="equation"><a id="x61-158027r19"></a>\begin{equation} E = \ffrac 3{10}E_F\left \{ (A+\eps )\left (1+\frac \eps A\right )^{2/3} + (A-\eps )\left (1-\frac \eps A\right )^{2/3} \right \} \tag{S.21}\end{equation}</div>
+
+<p>On développe ensuite en série de puissances de <span class="m">\(\eps \)</span> au deuxième ordre, à l’aide de <span class="m">\((1+x)^{2/3}\approx 1+\ffrac 23x-\ffrac 19x^2\)</span> : </p><div class="equation"><a id="x61-158028r20"></a>\begin{equation} E = \ffrac 3{10}E_F\left \{ (A+\eps )\left (1+\ffrac 23 \frac \eps A - \ffrac 19\frac {\eps ^2}{A^2} \right ) + (A-\eps )\left (1-\ffrac 23 \frac \eps A - \ffrac 19\frac {\eps ^2}{A^2} \right ) \right \} \tag{S.22}\end{equation}</div>
+
+<p>Les termes linéaires en <span class="m">\(\eps \)</span> s’annulent (l’énergie est symétrique sous l’échange <span class="m">\(N\leftrightarrow Z\)</span>) et il reste </p><div class="equation"><a id="x61-158029r21"></a>\begin{equation} E = \ffrac 3{10}E_F\left \{ 2A + 2\left (\ffrac 23-\ffrac 19\right )\frac {\eps ^2}A\right \} = \ffrac 35 E_F A + \ffrac 13 E_F {\eps ^2\over A} \tag{S.23}\end{equation}</div>
+
+<p>Le premier terme est proportionnel à <span class="m">\(A\)</span> : il réduit le coefficient du terme de volume de <span class="m">\(\ffrac 35E_F\approx 20\,\)</span>MeV. Le deuxième terme
+augmente l’énergie (donc diminue l’énergie de liaison) lorsque <span class="m">\(N\ne Z\)</span>, et a exactement la forme <span class="m">\((N-Z)^2/A = (A-2Z)^2/A\)</span> du terme
+d’asymétrie.
+</p><p><span class="partie">D</span> Le modèle prédit un coefficient d’asymétrie </p><div class="equation"><a id="x61-158030r22"></a>\begin{equation} \ffrac 13E_F \approx \ffrac 13(33\,{\rm MeV}) \approx 11\,{\rm MeV} \tag{S.24}\end{equation}</div>
+
+<p>alors que la valeur empirique est <span class="m">\(a_a\approx 23\,\)</span>MeV. Le gaz de Fermi explique donc correctement la forme du terme d’asymétrie
+et environ la moitié de sa valeur. L’autre moitié provient de l’énergie potentielle : l’interaction nucléaire entre un
+neutron et un proton est en moyenne plus attractive que celle entre deux nucléons identiques, ce qui favorise aussi
+les noyaux où <span class="m">\(N\approx Z\)</span>. Ce terme d’énergie potentielle a la même dépendance en <span class="m">\((N-Z)^2/A\)</span>, ce que le modèle simple du gaz libre ne
+peut évidemment pas capturer.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158031r7"></a>
+                                                                                         
+                                                                                         
+<a id="x61-158032x7"></a>
+<p><span class="boite-num">Problème 10.7</span> Formule de Bethe-Weizsäcker
+</p>
+</div>
+<p>Jouons avec la formule de Bethe-Weizsäcker.
+</p><p><span class="partie">A</span> À l’aide des coefficients de cette formule donnés dans les notes et en ne considérant que les noyaux à <span class="m">\(A\)</span> impair,
+tracez un graphique sur le plan <span class="m">\(Z-N\)</span> sur lequel on retrouve (i) la courbe de stabilité (ii) la courbe d’émission de protons
+(<em>proton drip line</em>) et (iii) la courbe d’émission de neutrons (<em>neutron drip line</em>). Rappelons que la courbe de stabilité
+est fixée par la valeur de <span class="m">\(Z\)</span> qui, pour un <span class="m">\(A\)</span> donné, maximise l’énergie de liaison. La courbe d’émission de protons est
+le lieu géométrique dans le plan <span class="m">\(Z-N\)</span> où l’émission d’un proton est tout juste favorable énergétiquement, et
+pareillement pour la courbe d’émission de neutrons. Utilisez Python ou un autre outil pour faire les calculs (ex.
+recherche de racines) et les graphiques.
+</p><p><span class="partie">B</span> Toujours avec les mêmes outils informatiques, trouvez la valeur de <span class="m">\(Z\)</span> sur la courbe de stabilité à partir de laquelle
+l’émission d’une particule alpha est énergétiquement favorable. L’énergie de liaison de la particule alpha est de
+<span class="m">\({28{,}3\,\mathrm{MeV}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Comme on ne considère que les noyaux à <span class="m">\(A\)</span> impair, le terme d’appariement est nul et l’énergie de liaison est
+</p><div class="equation">\[ B(A,Z) = a_v A -a_s A^{2/3}-a_c\frac {Z^2}{A^{1/3}} -a_a \frac {(A-2Z)^2}{A} \]</div>
+<p>Les étapes à suivre sont les suivantes :
+     </p><ol><li>La courbe de stabilité est obtenue en maximisant <span class="m">\(B\)</span> par rapport à <span class="m">\(Z\)</span>, à <span class="m">\(A\)</span> fixe : <div class="equation">\[ \frac {\partial B}{\partial Z} = -2a_c\frac {Z}{A^{1/3}} + 4a_a\frac {A-2Z}{A} = 0 \quad \implies \quad Z = \frac {4a_a A}{8a_a + 2a_c A^{2/3}} \]</div>
+     </li><li>L’émission d’un neutron devient tout juste favorable quand <span class="m">\(B(A,Z) = B(A-1,Z)\)</span>. Pour chaque valeur de <span class="m">\(Z\)</span>, on résout cette
+     équation pour <span class="m">\(N=A-Z\)</span>.
+     </li><li>L’émission d’un proton devient tout juste favorable quand <span class="m">\(B(A,Z) = B(A-1,Z-1)\)</span>. Pour chaque valeur de <span class="m">\(N\)</span>, on résout cette
+     équation pour <span class="m">\(Z\)</span>.
+     </li><li>Sur la courbe de stabilité, l’émission alpha devient favorable quand <span class="m">\(B(A,Z) = B(A-4,Z-2) + B_\alpha \)</span>, où <span class="m">\(B_\alpha ={28{,}3\,\mathrm{MeV}}\)</span>. On résout cette équation
+     pour <span class="m">\(A\)</span>, en remplaçant <span class="m">\(Z\)</span> par sa valeur sur la courbe de stabilité.</li></ol>
+<p>Toutes les équations sont résolues numériquement à l’aide de la fonction brentq de scipy, qui trouve la racine
+d’une fonction dans un intervalle donné. Ce code est disponible dans le fichier SOL-BWnumerique.py :
+</p>
+<pre class="mathjax_process"><span class="no-ligne" data-n="1"></span><span style="color:#8B0000">import</span> numpy <span style="color:#8B0000">as</span> np
+<span class="no-ligne" data-n="2"></span><span style="color:#8B0000">import</span> matplotlib.pyplot <span style="color:#8B0000">as</span> plt
+<span class="no-ligne" data-n="3"></span><span style="color:#8B0000">from</span> scipy.optimize <span style="color:#8B0000">import</span> brentq
+<span class="no-ligne" data-n="4"></span>
+<span class="no-ligne" data-n="5"></span>av, as_, ac, aa = 15.56, 17.23, 0.697, 23.285 <span class="commentaire"># MeV</span>
+<span class="no-ligne" data-n="6"></span>Ba = 28.3 <span class="commentaire"># MeV</span>
+<span class="no-ligne" data-n="7"></span>
+<span class="no-ligne" data-n="8"></span><span style="color:#8B0000">def</span> B(A, Z):
+<span class="no-ligne" data-n="9"></span>    <span style="color:#8B0000">return</span> av*A - as_*A**(2/3) - ac*Z**2/A**(1/3) - aa*(A-2*Z)**2/A
+<span class="no-ligne" data-n="10"></span>
+<span class="no-ligne" data-n="11"></span><span style="color:#8B0000">def</span> Zstab(A):
+<span class="no-ligne" data-n="12"></span>    <span style="color:#8B0000">return</span> 4*aa*A/(8*aa + 2*ac*A**(2/3))
+<span class="no-ligne" data-n="13"></span>
+<span class="no-ligne" data-n="14"></span><span style="color:#8B0000">def</span> ndrip(Z): <span class="commentaire"># N en fonction de Z</span>
+<span class="no-ligne" data-n="15"></span>    <span style="color:#8B0000">return</span> brentq(<span style="color:#8B0000">lambda</span> N: B(N+Z, Z) - B(N+Z-1, Z), 1, 10*Z+10)
+<span class="no-ligne" data-n="16"></span>
+<span class="no-ligne" data-n="17"></span><span style="color:#8B0000">def</span> pdrip(N): <span class="commentaire"># Z en fonction de N</span>
+<span class="no-ligne" data-n="18"></span>    <span style="color:#8B0000">return</span> brentq(<span style="color:#8B0000">lambda</span> Z: B(N+Z, Z) - B(N+Z-1, Z-1), 1, 2*N+10)
+<span class="no-ligne" data-n="19"></span>
+<span class="no-ligne" data-n="20"></span>Aa = brentq(<span style="color:#8B0000">lambda</span> A: B(A, Zstab(A)) - B(A-4, Zstab(A)-2) - Ba, 20, 300)
+<span class="no-ligne" data-n="21"></span>Za = Zstab(Aa)
+<span class="no-ligne" data-n="22"></span>print('A =', Aa, ', Z =', Za, ', N =', Aa-Za)
+<span class="no-ligne" data-n="23"></span>
+<span class="no-ligne" data-n="24"></span>A = np.linspace(1, 220, 400)
+<span class="no-ligne" data-n="25"></span>Zn = np.linspace(2, 85, 200)
+<span class="no-ligne" data-n="26"></span>Np = np.linspace(5, 130, 200)
+<span class="no-ligne" data-n="27"></span>plt.plot(Zstab(A), A-Zstab(A), 'k-', label='stabilite')
+<span class="no-ligne" data-n="28"></span>plt.plot(Zn, [ndrip(z) <span style="color:#8B0000">for</span> z <span style="color:#8B0000">in</span> Zn], 'b-', label='emission de neutrons')
+<span class="no-ligne" data-n="29"></span>plt.plot([pdrip(n) <span style="color:#8B0000">for</span> n <span style="color:#8B0000">in</span> Np], Np, 'r-', label='emission de protons')
+<span class="no-ligne" data-n="30"></span>plt.plot([Za], [Aa-Za], 'ko')
+<span class="no-ligne" data-n="31"></span>plt.xlim(0, 85); plt.ylim(0, 130)
+<span class="no-ligne" data-n="32"></span>plt.xlabel('Z'); plt.ylabel('N'); plt.legend()
+<span class="no-ligne" data-n="33"></span>plt.show()
+</pre>
+<p>Le résultat affiché est <span class="m">\(A = 157{,}02\)</span>, <span class="m">\(Z = 64{,}47\)</span> et <span class="m">\(N = 92{,}55\)</span>. L’émission alpha devient donc favorable sur la courbe de stabilité à partir de <span class="m">\(Z\approx 64\)</span> (soit <span class="m">\(A\approx 157\)</span>).
+Dans la réalité, l’émission alpha n’est observée de manière appréciable que pour des noyaux plus lourds (<span class="m">\(Z\gtrsim 83\)</span>), car
+la barrière coulombienne rend la désintégration extrêmement lente lorsque l’énergie libérée est
+faible.
+</p><p>Le graphique résultant est le suivant (le point noir indique le seuil d’émission alpha) :
+                                                                                         
+                                                                                         
+</p>
+<div class="rangee">
+<img src="figs/BWnumeriqueSOL.svg" alt="Figure" loading="lazy" style="width:21.8em;aspect-ratio:254.88/254.88">
+
+</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158037r8"></a>
+<a id="x61-158038x8"></a>
+<p><span class="boite-num">Problème 10.8</span> Stabilité d’une étoile à neutrons
+</p>
+</div>
+<p>Utilisons la formule semi-empirique pour estimer grossièrement la taille minimale d’une étoile à neutrons.
+Considérons à cette fin une étoile entièrement faite de neutrons et supposons que les termes de la formule
+semi-empirique sont encore les mêmes à cette échelle.
+</p><p><span class="partie">A</span> L’énergie potentielle électrique d’une sphère de rayon <span class="m">\(R\)</span>, uniformément chargée, de charge <span class="m">\(q\)</span>, est <span class="m">\(3q^2/(20\pi \eps _0 R)\)</span>. En raisonnant
+par analogie avec la force électrique, montrez que l’énergie gravitationnelle d’une sphère de masse <span class="m">\(M\)</span> de densité
+uniforme et de rayon <span class="m">\(R\)</span> est </p><div class="equation">\[ -\frac 35 \frac {G M^2}{R} \]</div>
+<p><span class="partie">B</span> Montrez qu’en considérant aussi l’énergie gravitationnelle, on trouve un terme supplémentaire à l’énergie de
+liaison dans la formule semi-empirique, de la forme </p><div class="equation"><a id="x61-158039r33"></a>\begin{equation} a_g A^{5/3} \mtext {où} a_g = {5{,}8\times 10^{-37}\,\mathrm{MeV}} \tag{10.33}\end{equation}</div>
+
+<p>où on a supposé que le volume occupé par un seul neutron est celui d’une sphère de rayon <span class="m">\(r_0={1{,}2\,\mathrm{fm}}\)</span> et que les neutrons
+forment un fluide incompressible.
+</p><p><span class="partie">C</span> En supposant l’étoile formée uniquement de neutrons et suffisamment massive, quels termes de la formule
+semi-empirique sont tout à fait négligeables?
+</p><p><span class="partie">D</span> Montrez que l’étoile à neutrons est stable si sa masse excède environ 0,04 masse solaire. La masse du Soleil est
+de <span class="m">\({1{,}99\times 10^{30}\,\mathrm{kg}}\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Il faut changer le signe (la force gravitationnelle est attractive) et remplacer <span class="m">\(q^2/4\pi \eps _0\)</span> par <span class="m">\(GM^2\)</span>.
+</p><p><span class="partie">B</span> L’énergie de liaison a le signe opposé à l’énergie gravitationnelle, bien sûr. En supposant que les
+neutrons forment un fluide incompressible, on trouve <span class="m">\(R = A^{1/3}r_0\)</span>. Comme <span class="m">\(M=A m_n\)</span>, on trouve une énergie de liaison
+</p><div class="equation">\[ a_g A^{5/3} \mtext {où} a_g = \frac 35 \frac {G m_n^2}{r_0} = {5{,}8\times 10^{-37}\,\mathrm{MeV}} \]</div>
+<p>où on a utilisé la valeur de la constante de Cavendish dans un système d’unités adapté à la physique
+subatomique : <span class="m">\(G=6,70881(67)\ala {-39}\hbar c{\mathrm{c^2 GeV^{-2}}}\)</span>.
+</p><p><span class="partie">C</span> Le terme de Coulomb ne s’applique pas. Le terme d’appariement est tout à fait négligeable et on ne s’occupe pas
+                                                                                         
+                                                                                         
+de ce que le nombre de neutrons soit pair ou impair. Enfin, le terme de surface aussi est négligeable, car <span class="m">\(A\)</span> est
+très grand. Restent les termes de volume et d’asymétrie, ainsi que le terme gravitationnel trouvé
+ci-haut.
+</p><p><span class="partie">D</span> La condition de stabilité est que l’énergie de liaison soit positive. Les trois termes qui nous occupent sont :
+</p><div class="equation">\[ B(A,0) = (a_v - a_a)A + a_g A^{5/3} \]</div>
+<p>où <span class="m">\(a_v={15{,}56\,\mathrm{MeV}}\)</span> et <span class="m">\(a_a = {23{,}285\,\mathrm{MeV}}\)</span>. L’énergie de liaison est positive si </p><div class="equation">\[ A^{2/3} &gt; \frac {a_a-a_v}{a_g}= 1,3\ala {37} \implies A &gt; 4,8\ala {55} \]</div>
+<p>Ceci se traduit par une masse </p><div class="equation">\[ M = 4,8\ala {55} \times {1{,}67\times 10^{-27}\,\mathrm{kg}} \div {1{,}99\times 10^{30}\,\mathrm{kg}} = 0,04 M_\odot \]</div>
+<p>Un modèle plus perfectionné donne en fait une valeur limite de <span class="m">\(0,1 M_\odot \)</span>. Notre estimation est donc remarquablement
+bonne, étant donné sa simplicité. Notons que nous avons extrapolé une loi empirique sur 53 ordres de
+grandeur!
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158040r9"></a>
+<a id="x61-158041x9"></a>
+<p><span class="boite-num">Problème 10.9</span> Spectromètre de masse
+</p>
+</div>
+<p>Une particule de charge <span class="m">\(q\)</span>, de masse <span class="m">\(m\)</span> et d’énergie cinétique <span class="m">\(T\)</span> pénètre à l’intérieur d’un <em>spectromètre de masse</em>,
+c’est-à-dire d’une région dans laquelle un champ magnétique uniforme <span class="m">\(B\)</span> est appliqué. La trajectoire de la particule
+devient alors circulaire et elle frappe la paroi à une distance <span class="m">\(d\)</span> de son point d’entrée. On suppose dans ce contexte
+que l’énergie <span class="m">\(T\)</span> est connue, puisqu’elle résulte de l’accélération préalable de la particule par une différence de
+potentiel <span class="m">\(V\)</span> connue. On mesure <span class="m">\(d\)</span> dans le but de déterminer la masse <span class="m">\(m\)</span>, qui est inconnue. Exprimez <span class="m">\(m\)</span> en fonction des
+autres paramètres du problème.
+</p>
+<div class="figure-nc">
+<img src="figs/spectro_masse.svg" alt="Figure" loading="lazy" style="width:10.9em;aspect-ratio:154/114.75">
+
+</div>
+<details class="solution"><summary>Solution</summary>
+<p>La force exercée par le champ magnétique sur la particule est <span class="m">\(\Fv = q\vv \pvec \Bv \)</span>. La grandeur de cette force, pour une vitesse
+perpendiculaire à <span class="m">\(\Bv \)</span> (c’est le cas ici) est <span class="m">\(F = qvB\)</span>. La particule sera en trajectoire circulaire de rayon <span class="m">\(r\)</span> à l’intérieur de
+l’appareil, avec une accélération centripète <span class="m">\(v^2/r\)</span>. On pose donc </p><div class="equation">\begin{equation*} \frac {mv^2}r = qvB \implies r = \frac {mv}{qB} \implies d = 2r = \frac {2mv}{qB} = 2\frac {\sqrt {2mT}}{qB} \end{equation*}</div>
+<p>En isolant la masse, on trouve </p><div class="equation">\begin{equation*} m = \frac {(dqB)^2}{8T} \end{equation*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-158042r10"></a>
+                                                                                         
+                                                                                         
+<a id="x61-158043x10"></a>
+<p><span class="boite-num">Problème 10.10</span> Confinement d’un nucléon dans un noyau
+</p>
+</div>
+<p>Dans un noyau, un nucléon est confiné dans un diamètre de l’ordre de \(5\) \(\mathrm {fm}\). Quelle est l’incertitude
+correspondante de l’énergie cinétique et comment se compare-t-elle à l’énergie de liaison par nucléon
+typique?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Considérons l’incertitude de la contribution de <span class="m">\(p_x\)</span> à l’énergie cinétique et multiplions par 3 : </p><div class="equation">\[ \Delta T = 3\frac {\Delta p_x^2}{2m_p} = 3\frac {\hbar ^2}{2m_p\Delta x^2}= 3\frac {(\hbar c)^2}{2m_pc^2\Delta x^2} = 3\frac {({197\,\mathrm{MeV\,fm}})^2}{2\cdot {938\,\mathrm{MeV}}\cdot ({5\,\mathrm{fm}})^2} \approx {2{,}5\,\mathrm{MeV}} \]</div>
+<p>L’énergie de liaison typique par nucléon est de l’ordre de \(8\) \(\mathrm {MeV}\); il n’y a donc pas d’inquiétude à avoir pour la stabilité
+du noyau en général.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse48.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="noyaux-C.html">← Masses des noyaux</a><a class="apres" href="radioactivite.html">11. La radioactivité →</a></nav>
+</main>
+</div>
+</body>
+</html>

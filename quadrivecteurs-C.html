@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.C Quadrivitesse et quadriaccélération – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a><ol><li><a href="quadrivecteurs-A.html"><b>A</b> Quadrivecteurs</a></li><li><a href="quadrivecteurs-B.html"><b>B</b> Invariants et temps propre</a><ol><li><a href="quadrivecteurs-B.html#produit-scalaire-et-invariants"><b>1</b> Produit scalaire et invariants</a></li><li><a href="quadrivecteurs-B.html#ligne-dunivers-et-temps-propre"><b>2</b> Ligne d’univers et temps propre</a></li></ol></li><li><a aria-current="page" href="quadrivecteurs-C.html"><b>C</b> Quadrivitesse et quadriaccélération</a><ol><li><a href="quadrivecteurs-C.html#quadrivitesse"><b>1</b> Quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#transformation-des-vitesses-a-laide-de-la-quadrivitesse"><b>2</b> Transformation des vitesses à l’aide de la quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#quadriacceleration"><b>3</b> Quadriaccélération</a></li></ol></li><li><a href="quadrivecteurs-D.html"><b>D</b> Quadrivecteur d’onde</a><ol><li><a href="quadrivecteurs-D.html#ondes-planes-monochromatiques-et-vecteur-donde"><b>1</b> Ondes planes monochromatiques et vecteur d’onde</a></li><li><a href="quadrivecteurs-D.html#retour-sur-leffet-doppler"><b>2</b> Retour sur l’effet Doppler</a></li></ol></li></ol><p class="vue"><a href="quadrivecteurs-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quadrivecteurs.html">4. Quadrivecteurs</a></p>
+
+<h2 id="quadrivitesse-et-quadriacceleration"><span class="num">C</span>   <a id="x25-51000C"></a>Quadrivitesse et quadriaccélération</h2>
+
+<details class="sous-section" open><summary><h4 id="quadrivitesse"><span class="num">1</span>   <a id="x25-520001"></a>Quadrivitesse</h4></summary>
+<p>Au lieu de décrire une ligne d’univers en fonction du temps <span class="m">\(t\)</span> dans un référentiel donné, on pourrait utiliser le
+temps propre à cette ligne d’univers comme paramètre. C’est l’équivalent en géométrie analytique de décrire une
+courbe en fonction de la longueur de la courbe depuis un point de référence. La ligne d’univers serait alors définie
+par une fonction <span class="m">\(\xq (\tau )\)</span>.
+</p><p>On peut alors introduire un autre quadrivecteur qui caractérise la ligne d’univers d’une particule, la <em>quadrivitesse </em>:
+</p><div class="equation"><a id="x25-52001r17"></a>\begin{equation} {\uq } = \del {\xq }\tau = \left (c\del t\tau , \del \rv \tau \right ) ~~. \tag{4.17}\end{equation}</div>
+<p>Comme </p><div class="equation"><a id="x25-52002r18"></a>\begin{equation} \del \rv \tau = \del \rv t \del t\tau = \frac \vv {\sqrt {1-v^2/c^2}} \tag{4.18}\end{equation}</div>
+<p>les composantes de la quadrivitesse sont donc </p><div class="equation" id="eq-eq-4vitesse"><a id="x25-52003r19"></a>\begin{equation} \boxEq {{\uq } = \frac 1{\sqrt {1-v^2/c^2}}(c,v_x,v_y,v_z) = c\g (1,\b _x,\b _y,\b _z)} \tag{4.19}\end{equation}</div>
+<p>où on a trouvé pratique de définir le vecteur sans unités </p><div class="equation"><a id="x25-52004r20"></a>\begin{equation} \betav = \frac {\vv }c\Quad \g = \frac 1{\sqrt {1-\betav ^2}}. \tag{4.20}\end{equation}</div>
+<p>La quadrivitesse est un quadrivecteur, parce qu’elle est le quotient d’un quadrivecteur (<span class="m">\(\dr \xq \)</span>) par un invariant (<span class="m">\(\dr \tau \)</span>). Donc,
+les composantes de la vitesse se transforment d’un référentiel à l’autre par la transformation de Lorentz (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>). À
+l’aide de la quadrivitesse on construit l’invariant suivant : </p><div class="equation"><a id="x25-52005r21"></a>\begin{equation} \uq \cdot \uq = \frac {c^2}{1-\b ^2}(1 - \betav ^2) = c^2 \tag{4.21}\end{equation}</div>
+<p>Il se trouve que cet invariant est trivial : il ne fait que réitérer l’invariance de la vitesse de la lumière. Par contre,
+comme <span class="m">\(\uq \cdot \uq &gt;0\)</span>, on dit que la quadrivitesse est un quadrivecteur de <em>genre temps</em>, par analogie avec un intervalle de même
+genre, correspondant à <span class="m">\(\xq \cdot \xq &gt;0\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="transformation-des-vitesses-a-laide-de-la-quadrivitesse"><span class="num">2</span>   <a id="x25-530002"></a>Transformation des vitesses à l’aide de la quadrivitesse</h4></summary>
+                                                                                         
+                                                                                         
+<p>Il est possible de retrouver la formule de transformation des vitesses (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>) en appliquant la transformation de
+Lorentz (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>) au quadrivecteur vitesse. En effet, soit <span class="m">\((u^0,u^1,0,0)\)</span> les composantes de la quadrivitesse dans un référentiel <span class="m">\(S\)</span>, et <span class="m">\((u^{0\prime },u^{1\prime },0,0)\)</span>
+les composantes de la même quadrivitesse dans un référentiel <span class="m">\(S'\)</span> (la particule se déplace dans la direction <span class="m">\(x\)</span>). Comme
+plusieurs vitesses interviennent dans les manipulations suivantes, on introduit la notation suivante :
+</p><div class="equation"><a id="x25-53001r22"></a>\begin{equation} \b _V = \frac Vc \Quad \g _V = \frac 1{\sqrt {1-\b _V^2}} \tag{4.22}\end{equation}</div>
+<p>pour distinguer les paramètres reliés à la vitesse relative des deux référentiels des paramètres liés à la particule
+observée (<span class="m">\(\b \)</span> et <span class="m">\(\g =1/\sqrt {1-\b ^2}\)</span>). Selon les règles de transformation (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>), on trouve </p><div class="equation"><a id="x25-53002r23"></a>\begin{equation} u^{0\prime } = \g _V(u^0-\b _V u^1) \Quad u^{1\prime } = \g _V(u^1-\b _V u^0) \tag{4.23}\end{equation}</div>
+<p>Comme <span class="m">\(u^0 = c\g \)</span> et <span class="m">\(u^1=v\g \)</span>, ceci devient </p><div class="equation"><a id="x25-53003r24"></a>\begin{equation} u^{0\prime } = c\g \g _V(1-\b _V\b ) \Quad u^{1\prime } = \g \g _V(v-V) \tag{4.24}\end{equation}</div>
+<p>et donc la vitesse de la particule dans le référentiel <span class="m">\(S'\)</span> est </p><div class="equation"><a id="x25-53004r25"></a>\begin{equation} v' = c\frac {u^{1\prime }}{u^{0\prime }} = \frac {v-V}{1-\Frac {Vv}{c^2}} \tag{4.25}\end{equation}</div>
+<p>ce qui coïncide bien avec la première des équations (<a href="Lorentz-D.html#eq-eq-transfoVit">3.42</a>). La transformation des autres composantes se trouve de
+manière semblable.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="quadriacceleration"><span class="num">3</span>   <a id="x25-540003"></a>Quadriaccélération</h4></summary>
+<p>Suite à la définition de la quadrivitesse, on peut définir la <em>quadriaccélération </em>ainsi : </p><div class="equation"><a id="x25-54001r26"></a>\begin{equation} \aq = \del {\uq }\tau \tag{4.26}\end{equation}</div>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x25-54002r2"></a>
+<a id="x25-54003x2"></a>
+<p><span class="boite-num">Calcul 4.2</span> Calcul des composantes de la quadri-accélération
+</p>
+</div>
+<p>Calculons les composantes de ce quadrivecteur en fonction de <span class="m">\(\betav \)</span> et de l’accélération habituelle <span class="m">\(\av \)</span>. Remarquons
+d’abord la relation suivante, qui nous sera utile : </p><div class="equation" id="eq-eq-dgammadt"><a id="x25-54004r27"></a>\begin{equation} \del \g t = \del {}t\frac 1{\sqrt {1-\b ^2}} = \frac 12 (1-\b ^2)^{-3/2} \del {}t\betav ^2 =\g ^3\betav \cdot \dot \betav = \frac {\g ^3}c\betav \cdot \av \tag{4.27}\end{equation}</div>
+
+<p>Commençons ensuite par la composante temporelle : </p><div class="equation"><a id="x25-54005r28"></a>\begin{equation} a^0 = c \del \g \tau = c\del \g t \del t\tau = c \frac {\g ^3}c\betav \cdot \av \g = \g ^4 \betav \cdot \av \tag{4.28}\end{equation}</div>
+
+<p>Ensuite, pour la composante spatiale : </p><div class="equation"><a id="x25-54006r29"></a>\begin{equation} c\del {(\g \betav )}\tau = c\del \g \tau \betav + c\g \del \betav \tau = a^0\betav + c\g \del \betav t \del t\tau = a^0\betav + \g ^2 \av \tag{4.29}\end{equation}</div>
+
+<p>Il en résulte l’expression suivante : </p><div class="equation" id="eq-eq-4accel"><a id="x25-54007r30"></a>\begin{equation} \boxEq {\aq = \g ^4\left (\betav \cdot \av , \frac \av {\g ^2} + (\betav \cdot \av )\betav \right ) } \tag{4.30}\end{equation}</div>
+
+<p>Prenons garde à la notation : <span class="m">\(\av \)</span> est l’accélération ordinaire, et non la composante spatiale de la quadriaccélération,
+pour laquelle nous n’avons pas de symbole particulier.
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p>À partir de la quadri-accélération, on peut construire certains invariants. Par exemple, </p><div class="equation"><a id="x25-54008r31"></a>\begin{equation} \uq \cdot \aq = \uq \cdot \del \uq \tau = \hf \del {}\tau (\uq \cdot \uq ) = 0 \tag{4.31}\end{equation}</div>
+<p>En utilisant les expressions explicites pour <span class="m">\(\uq \)</span> et <span class="m">\(\aq \)</span> en fonction des composantes temporelles et spatiales, la condition <span class="m">\(\uq \cdot \aq =0\)</span>
+ressort de manière triviale. Un autre invariant à considérer est <span class="m">\(\aq \cdot \aq \)</span>. On calcule que </p><div class="equation" id="eq-eq-quadriA"><a id="x25-54009r32"></a>\begin{equation} \boxEq {\aq \cdot \aq = -\g ^4\left (\av ^2 + \g ^2(\betav \cdot \av )^2\right )} \tag{4.32}\end{equation}</div>
+<p>Cette quantité est la même dans tous les référentiels, même si les valeurs de <span class="m">\(\betav \)</span> et de <span class="m">\(\av \)</span> changent. Voyons les détails du
+calcul : </p><div class="equation"><a id="x25-54010r33"></a>\begin{align} \aq ^2 &amp;= \g ^8\left [ (\betav \cdot \av )^2 - \left (\frac \av {\g ^2} + (\betav \cdot \av )\betav \right )^2 \right ] \notag \\ &amp;= \g ^8\left [ (\betav \cdot \av )^2 - \frac {\av ^2}{\g ^4} - (\betav \cdot \av )^2\betav ^2 - \frac 2{\g ^2}(\betav \cdot \av )^2 \right ] \notag \\ &amp;= \g ^8\left [ (\betav \cdot \av )^2 \left (1 - \beta ^2 - \frac 2{\g ^2}\right )- \frac {\av ^2}{\g ^4} \right ] \notag \\ &amp;= \g ^8\left [ -\frac 1{\g ^2}(\betav \cdot \av )^2 - \frac {\av ^2}{\g ^4} \right ] \notag \\ &amp;= - \g ^4\left (\g ^2(\betav \cdot \av )^2 + \av ^2 \right ) \tag{4.33}\end{align}</div>
+<p>En somme, la quadriaccélération est un quadrivecteur de <em>genre espace</em>, car <span class="m">\(\aq ^2 &lt; 0\)</span>.
+</p><p>Dans le cas où la vitesse est parallèle à l’accélération, <span class="m">\((\betav \cdot \av )^2=\betav ^2\av ^2\)</span> et cette expression devient </p><div class="equation"><a id="x25-54011r34"></a>\begin{equation} \aq ^2 = - \g ^4 \av ^2\left (\g ^2\betav ^2 + 1 \right ) = -\g ^6 \av ^2 \Quad (\av \|\betav )~~. \tag{4.34}\end{equation}</div>
+<p>Au contraire, dans le cas où la vitesse est perpendiculaire à l’accélération, on a plutôt ceci : </p><div class="equation"><a id="x25-54012r35"></a>\begin{equation} \aq ^2 = - \g ^4 \av ^2 \Quad (\av \bot \betav )~~. \tag{4.35}\end{equation}</div>
+<p><span class="marge">Accélération propre</span>Si on se place dans le référentiel instantané de la particule, sa vitesse étant alors nulle,
+l’invariant ci-dessus devient </p><div class="equation"><a id="x25-54013r36"></a>\begin{equation} \aq ^2 = -\av ^2 \Quad (\vv =0)~~. \tag{4.36}\end{equation}</div>
+<p>Ici <span class="m">\(\av \)</span> est l’accélération ressentie de l’objet dans son propre référentiel, ce qu’on appelle l’<em>accélération
+propre</em>.
+</p>
+<figure class="dessous" id="fig-4.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/accel_propre_jumeaux.svg" alt="Figure 4.3 – Accélération propre du voyageur de l’exemple 4.1 en fonction du temps, pour différentes valeurs de la vitesse maximale." loading="lazy" style="width:26.9em;aspect-ratio:311.76/198"><a id="x25-54014r3"></a>
+
+<figcaption><span class="fig-num"> Figure 4.3 – </span><span class="content">Accélération propre du voyageur de l’exemple <a href="quadrivecteurs-B.html#x24-50007x1">4.1</a> en fonction du temps, pour différentes valeurs de la vitesse maximale. </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="boite exemple"><div class="boite-titre">
+<a id="x25-54015r3"></a>
+<a id="x25-54016x3"></a>
+<p><span class="boite-num">Calcul 4.3</span> Paradoxe des jumeaux (suite)
+</p>
+</div>
+<p>Posons-nous maintenant la question suivante : quelle est l’accélération propre du voyageur B dans l’exemple <a href="quadrivecteurs-B.html#x24-50007x1">4.1</a>?
+Autrement dit, quelle est l’accélération <span class="m">\(g\)</span> ressentie par B dans son propre référentiel? On voit que
+</p><div class="equation"><a id="x25-54017r37"></a>\begin{equation} a(t) = \ffrac 12\ell \om ^2\cos \om t = c\beta _{\rm max}\om \cos \om t \mtext {et} \beta (t) = \beta _{\rm max}\sin \om t \tag{4.37}\end{equation}</div>
+
+<p>Donc </p><div class="equation"><a id="x25-54018r38"></a>\begin{equation} \g ^2 = \frac 1{1-\beta ^2_{\rm max}\sin ^2\om t}~~. \tag{4.38}\end{equation}</div>
+
+<p>Comme la vitesse est parallèle à l’accélération dans ce cas, on trouve </p><div class="equation"><a id="x25-54019r39"></a>\begin{equation} g^2 = -\aq ^2 = \frac 1{(1-\beta ^2_{\rm max}\sin ^2\om t)^3} c^2\beta ^2_{\rm max}\om ^2\cos ^2\om t \tag{4.39}\end{equation}</div>
+
+<p>Cette accélération propre n’est pas constante (voir fig. <a href="#fig-4.3">4.3</a>). Quand la vitesse maximale est modérée, l’accélération
+propre est maximale au départ, à l’arrivée et au point le plus éloigné. Au contraire, quand la vitesse maximale est
+proche de <span class="m">\(c\)</span>, des effets relativistes font augmenter considérablement l’accélération propre juste avant qu’elle
+ne s’annule. Évidemment, la forme du mouvement <span class="m">\(x(t)\)</span> imposée dans cet exemple est arbitraire et ne
+constitue pas un mouvement naturellement attendu dans une quelconque technologie de voyage
+intersidéral.
+</p>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse18.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quadrivecteurs-B.html">← Invariants et temps propre</a><a class="apres" href="quadrivecteurs-D.html">Quadrivecteur d’onde →</a></nav>
+</main>
+</div>
+</body>
+</html>

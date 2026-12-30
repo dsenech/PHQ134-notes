@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.B L’équation de Schrödinger – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a><ol><li><a href="ondulatoire-A.html"><b>A</b> L’hypothèse de de Broglie</a><ol><li><a href="ondulatoire-A.html#les-ondes-de-matiere"><b>1</b> Les ondes de matière</a></li><li><a href="ondulatoire-A.html#explication-de-la-regle-de-bohr"><b>2</b> Explication de la règle de Bohr</a></li><li><a href="ondulatoire-A.html#leffet-compton"><b>3</b> L’effet Compton</a></li><li><a href="ondulatoire-A.html#la-diffraction-des-electrons"><b>4</b> La diffraction des électrons</a></li></ol></li><li><a aria-current="page" href="ondulatoire-B.html"><b>B</b> L’équation de Schrödinger</a><ol><li><a href="ondulatoire-B.html#lequation-donde"><b>1</b> L’équation d’onde</a></li><li><a href="ondulatoire-B.html#solution-de-dalembert"><b>2</b> Solution de d’Alembert</a></li><li><a href="ondulatoire-B.html#lequation-de-kleingordon"><b>3</b> L’équation de Klein-Gordon</a></li><li><a href="ondulatoire-B.html#equation-de-schrodinger"><b>4</b> Équation de Schrödinger</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-infini"><b>5</b> Exemple : le puits de potentiel infini</a></li><li><a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-fini"><b>6</b> Exemple : le puits de potentiel fini</a></li><li><a href="ondulatoire-B.html#barriere-de-potentiel-et-effet-tunnel"><b>7</b> Barrière de potentiel et effet tunnel</a></li></ol></li><li><a href="ondulatoire-C.html"><b>C</b> L’atome d’hydrogène</a></li><li><a href="ondulatoire-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="ondulatoire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="ondulatoire.html">8. La mécanique ondulatoire</a></p>
+
+<h2 id="lequation-de-schrodinger"><span class="num">B</span>   <a id="x47-107000B"></a>L’équation de Schrödinger</h2>
+<p>Louis de Broglie ne formula pas de théorie précise et pratique pour mettre à profit son intuition sur la nature
+ondulatoire de la matière. L’amplitude <span class="m">\(\psi \)</span> de l’onde de matière doit en principe être une fonction de la position et du
+temps. Cette amplitude n’avait pas à l’époque une interprétation claire, sauf pour le fait qu’elle devait se
+comporter comme une onde, c’est-à-dire être susceptible d’interférer avec d’autres ondes de même nature. Une
+théorie formelle de l’onde de matière nécessite une manière précise de calculer l’amplitude <span class="m">\(\psi (\rv ,t)\)</span>, par exemple via une
+équation différentielle.
+
+</p>
+<details class="sous-section" open><summary><h4 id="lequation-donde"><span class="num">1</span>   <a id="x47-1080001"></a>L’équation d’onde</h4></summary>
+<p>Signalons premièrement que les ondes électromagnétiques dans le vide, ou encore les ondes sonores dans les gaz,
+ou même les déformations d’une corde vibrante, sont décrites par une équation différentielle simple qu’on appelle
+<em>l’équation d’onde </em>ou <em>l’équation de d’Alembert</em>, d’après Jean le Rond <span class="nom">d’Alembert </span>(1717/1783), l’un des principaux
+auteurs de <em>l’Encyclopédie </em>: </p><div class="equation" id="eq-eq-dAlembert"><a id="x47-108001r18"></a>\begin{equation} \pdel {^2\psi }{t^2} - v^2\pdel {^2\psi }{x^2} = 0~~, \tag{8.18}\end{equation}</div>
+<p>écrite ici dans sa forme unidimensionnelle. Dans cette équation, <span class="m">\(v\)</span> est la vitesse de propagation de l’onde, soit <span class="m">\(c\)</span> dans
+le cas de la lumière. Une onde plane se propageant dans la direction <span class="m">\(x\)</span> à une fréquence angulaire <span class="m">\(\om \)</span> a la forme
+suivante : </p><div class="equation" id="eq-eq-ondecos"><a id="x47-108002r19"></a>\begin{equation} \psi (x,t) = A\cos (kx-\om t + \phi )~~. \tag{8.19}\end{equation}</div>
+<p>On vérifie sans peine que cette forme est une solution à l’équation d’onde (<a href="#eq-eq-dAlembert">8.18</a>) : </p><div class="equation"><a id="x47-108003r20"></a>\begin{equation} \pdel {^2\psi }{t^2} = -\om ^2 \psi (x,t) \qquad ,\qquad \pdel {^2\psi }{x^2} = -k^2 \psi (x,t) \tag{8.20}\end{equation}</div>
+<p>et l’équation (<a href="#eq-eq-dAlembert">8.18</a>) est respectée si <span class="m">\(\om = vk\)</span>.
+</p><p>On peut également représenter l’onde à l’aide des nombres complexes, de la manière suivante : </p><div class="equation" id="eq-eq-ondeexp"><a id="x47-108004r21"></a>\begin{equation} \psi (x,t) = \RE A\er ^{i(kx-\om t)} \mtext {où} A = |A|\er ^{i\phi } \tag{8.21}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(\RE \)</span> signifie qu’on doit prendre la partie réelle de l’expression et où la phase supplémentaire <span class="m">\(\phi \)</span> a été incluse dans une
+amplitude complexe <span class="m">\(A\)</span>. C’est la forme avec laquelle on décrit généralement des ondes. Souvent le symbole <span class="m">\(\RE \)</span> est
+sous-entendu. Cette description est bien sûr tirée de la formule d’Euler <span class="m">\(\er ^{ix} = \cos x + i\sin x\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="solution-de-dalembert"><span class="num">2</span>   <a id="x47-1090002"></a>Solution de d’Alembert</h4></summary>
+<p>D’Alembert obtint la solution générale à l’équation (<a href="#eq-eq-dAlembert">8.18</a>) en la récrivant ainsi : </p><div class="equation"><a id="x47-109001r22"></a>\begin{equation} \left (\pdel {}t + v\pdel {}x\right ) \left (\pdel {}t - v\pdel {}x\right ) \psi (x,t) = 0 \tag{8.22}\end{equation}</div>
+<p>On peut ensuite définir deux nouvelles variables : </p><div class="equation"><a id="x47-109002r23"></a>\begin{equation} u = x - vt \qquad w = x + vt \mtext {ou encore} x = \frac {u+w}2 \qquad t = \frac {w-u}{2v} \tag{8.23}\end{equation}</div>
+<p>de sorte que </p><div class="equation"><a id="x47-109003r24"></a>\begin{align} \pdel {}u &amp;= \pdel tu\pdel {}t + \pdel xu\pdel {}x = \hff \left (-\frac 1v \pdel {}t + \pdel {}x \right ) \notag \\ \pdel {}w &amp;= \pdel tw\pdel {}t + \pdel xw\pdel {}x = \hff \left (\frac 1v \pdel {}t + \pdel {}x \right )~~. \tag{8.24}\end{align}</div>
+<p>L’équation (<a href="#eq-eq-dAlembert">8.18</a>) peut alors s’écrire ainsi : </p><div class="equation"><a id="x47-109004r25"></a>\begin{equation} -4v^2 \pdel {}u \pdel {}w \psi = 0 \tag{8.25}\end{equation}</div>
+<p>dont la solution évidente est une somme de deux fonctions quelconques à une variable : une fonction de <span class="m">\(u\)</span> et une
+fonction de <span class="m">\(w\)</span> : </p><div class="equation"><a id="x47-109005r26"></a>\begin{equation} \psi (x,t) = f(u) + g(w) = f(x-vt) + g(x+vt)~~. \tag{8.26}\end{equation}</div>
+<p>C’est la <em>solution de d’Alembert </em>à l’équation d’onde : une forme quelconque <span class="m">\(f\)</span> se déplace rigidement vers les <span class="m">\(x\)</span> positifs,
+et une forme quelconque <span class="m">\(g\)</span> se déplace rigidement vers la gauche. La solution (<a href="#eq-eq-ondecos">8.19</a>) est un cas très particulier de la
+solution générale, où <span class="m">\(g=0\)</span> et <span class="m">\(f(u)=A\cos (ku-\phi )\)</span>.
+</p><p><span class="marge">Équation d’onde en trois dimensions</span>L’équation d’onde (<a href="#eq-eq-dAlembert">8.18</a>) peut être immédiatement généralisée à des ondes se
+propageant en trois dimensions : </p><div class="equation" id="eq-eq-dAlembert3D"><a id="x47-109006r27"></a>\begin{equation} \pdel {^2\psi }{t^2} - v^2\lap \psi = 0~~\mtext {où} \lap \psi := \pdel {^2\psi }{x^2} + \pdel {^2\psi }{y^2} + \pdel {^2\psi }{z^2} \tag{8.27}\end{equation}</div>
+<p>où on a introduit l’opérateur de Laplace (ou <em>laplacien</em>) <span class="m">\(\lap \)</span>.
+</p><p><span class="marge">Vérification qu’une onde plane est une solution</span>On vérifie qu’une onde plane de la forme </p><div class="equation" id="eq-eq-ondecos2"><a id="x47-109007r28"></a>\begin{equation} \psi (\rv ,t) = A\er ^{i(\kv \cdot \rv - \om t)} \tag{8.28}\end{equation}</div>
+<p>est une solution à cette équation. En effet, dans le détail, </p><div class="equation"><a id="x47-109008r29"></a>\begin{equation} \pdel {^2}{x^2} \psi (\rv ,t) = (ik_x)^2\psi (\rv ,t) = -k_x^2 \psi (\rv ,t) \tag{8.29}\end{equation}</div>
+<p>et pareillement pour les autres dérivées spatiales, de sorte que </p><div class="equation"><a id="x47-109009r30"></a>\begin{equation} \lap \psi (\rv ,t) = -(k_x^2+k_y^2+k_z^2) \psi (\rv ,t) = -\kv ^2\psi (\rv ,t)~~. \tag{8.30}\end{equation}</div>
+<p>De même, </p><div class="equation"><a id="x47-109010r31"></a>\begin{equation} \pdel {^2}{t^2} \psi (\rv ,t) = (-i\om )^2 \psi (\rv ,t) = -\om ^2\psi (\rv ,t) \tag{8.31}\end{equation}</div>
+<p>et donc </p><div class="equation"><a id="x47-109011r32"></a>\begin{equation} \pdel {^2\psi }{t^2} - v^2\lap \psi = (v^2\kv ^2-\om ^2) \psi (\rv ,t)~~. \tag{8.32}\end{equation}</div>
+<p><span class="marge">Relation de dispersion, vitesse de phase</span>L’onde plane posée est donc une solution, pourvu que le vecteur d’onde et
+                                                                                         
+                                                                                         
+la fréquence obéissent à la <em>relation de dispersion </em>suivante : </p><div class="equation" id="eq-eq-dispersion1"><a id="x47-109012r33"></a>\begin{equation} \om = v|\kv | = 2\pi \frac {v}{\la }\mtext {ou encore} \la \nu = v \tag{8.33}\end{equation}</div>
+<p>Le rapport <span class="m">\(\om /|\kv |\)</span> est appelé <em>vitesse de phase</em>. L’équation d’onde (<a href="#eq-eq-dAlembert3D">8.27</a>) décrit donc des ondes dont la vitesse de phase est
+constante et donnée par <span class="m">\(v\)</span>. Une onde est qualifiée de <em>non dispersive </em>si la vitesse de phase est indépendante de la
+fréquence. Cela est lié au fait que la forme de l’onde n’est pas altérée par sa propagation, comme dans la solution
+de d’Alembert (l’onde ne se <em>disperse </em>pas).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="lequation-de-kleingordon"><span class="num">3</span>   <a id="x47-1100003"></a>L’équation de Klein-Gordon</h4></summary>
+<p>À quoi pourrait alors ressembler une équation d’onde décrivant les ondes de matière pour des particules de
+masse <span class="m">\(m\)</span>? Pour être compatible avec la relativité restreinte, cette onde devrait mener à une relation de
+dispersion compatible avec la relation relativiste (<a href="ondulatoire-A.html#eq-eq-dispersionrel">8.2</a>) entre l’énergie et la quantité de mouvement
+</p><div class="equation"><a id="x47-110001r34"></a>\begin{equation} E^2 - \pv ^2 c^2 = m^2c^4 \tag{8.34}\end{equation}</div>
+<p>ou encore, en fonction de la fréquence <span class="m">\(\om \)</span> et du vecteur d’onde <span class="m">\(\kv \)</span>, </p><div class="equation"><a id="x47-110002r35"></a>\begin{equation} \om ^2 - \kv ^2 c^2 = \frac {m^2c^4}{\hbar ^2} \tag{8.35}\end{equation}</div>
+<p>Cette relation doit bien sûr s’appliquer à une onde plane de la forme (<a href="#eq-eq-ondecos2">8.28</a>). Sur une telle expression, un facteur <span class="m">\(-\om ^2\)</span>
+serait obtenu en appliquant une deuxième dérivée par rapport au temps, et un facteur <span class="m">\(-\kv ^2\)</span> en appliquant l’opérateur
+de Laplace. Une équation d’onde dont l’expression (<a href="#eq-eq-ondecos2">8.28</a>) serait la solution s’écrit alors facilement :
+</p><div class="equation"><a id="x47-110003r36"></a>\begin{equation} \pdel {^2\psi }{t^2} - c^2\lap \psi + \frac {m^2c^4}{\hbar ^2}\psi = 0 ~~. \tag{8.36}\end{equation}</div>
+<p><span class="marge">équation de Klein-Gordon</span>Cette équation porte le nom d’<em>équation de Klein-Gordon </em>et pourrait à première vue
+décrire des ondes de matière relativistes telles que de Broglie les concevait. Évidemment, elle ne décrit que des
+ondes associées à des particules libres, pas des particules qui se déplacent dans un champ électrique, comme par
+exemple le champ électrique du noyau de l’atome d’hydrogène. Il faudrait modifier cette onde pour tenir compte
+de l’énergie potentielle ressentie par les particules.
+</p><p><span class="marge">Inclusion de l’énergie potentielle</span>Si on ajoute à l’énergie mécanique (énergie de masse et énergie cinétique) une
+énergie potentielle <span class="m">\(V\)</span>, alors la relation entre l’énergie et la quantité de mouvement prend la forme suivante :
+</p><div class="equation"><a id="x47-110004r37"></a>\begin{equation} E = \sqrt {\pv ^2c^2 + m^2c^4} + V \mtext {ou encore} (E-V)^2 - \pv ^2c^2 = m^2c^4 \tag{8.37}\end{equation}</div>
+<p>Or l’énergie <span class="m">\(E\)</span> est extraite de l’équation d’onde par l’opération <span class="m">\(i\hbar \d /\d t\)</span>. Il suffit donc de substituer dans l’équation
+</p><div class="equation"><a id="x47-110005r38"></a>\begin{equation} i\hbar \pdel {}t \to i\hbar \pdel {}t - V \mtext {ou encore } \pdel {}t \to \pdel {}t + \frac i\hbar V \tag{8.38}\end{equation}</div>
+<p>L’équation de Klein-Gordon en présence d’une énergie potentielle prend alors la forme suivante :
+</p><div class="equation"><a id="x47-110006r39"></a>\begin{equation} \left (\pdel {}t + \frac i\hbar V(\rv ) \right )^2\psi - c^2\lap \psi - \frac {m^2c^4}{\hbar ^2}\psi = 0 ~~. \tag{8.39}\end{equation}</div>
+<p>Erwin <span class="nom">Schrödinger </span>(1887/1961), intrigué par les propositions de de Broglie et plus apte que lui en
+mathématiques, formula le premier cette équation dite de Klein-Gordon, sans la publier. Il réussit à la
+résoudre dans le contexte du potentiel créé par le noyau de l’atome d’hydrogène, en s’intéressant aux
+                                                                                         
+                                                                                         
+<em>états stationnaires</em>, c’est-à-dire aux ondes stationnaires qui oscillent à une fréquence bien définie. On
+peut donc remplacer la dérivée <span class="m">\(\d _t\)</span> dans l’équation d’onde par <span class="m">\(-i\om = -iE/\hbar \)</span> et on trouve <span class="marge">Équation pour les états
+stationnaires</span></p><div class="equation"><a id="x47-110007r40"></a>\begin{equation} -\left [E- V(\rv ) \right ]^2\psi - c^2\hbar ^2\lap \psi - m^2c^4\psi = 0 ~~. \tag{8.40}\end{equation}</div>
+<p>(nous avons multiplié par <span class="m">\(\hbar ^2\)</span>). Schrödinger découvrit que cette équation n’a de solution que pour certaines valeurs
+de l’énergie <span class="m">\(E\)</span>. Il faut en effet que l’onde soit bien définie partout, en particulier qu’elle soit périodique en fonction
+de la coordonnée sphérique <span class="m">\(\p \)</span>, et cette contrainte impose un spectre de valeurs discrètes à l’énergie <span class="m">\(E\)</span> (nous allons
+illustrer ce phénomène plus bas). Malheureusement, malgré la prouesse mathématique que cela représente,
+Schrödinger s’aperçut que les niveaux d’énergie obtenus n’étaient pas en accord parfait avec les niveaux observés
+de l’atome d’hydrogène; en particulier, la structure fine du spectre de l’hydrogène n’était pas correctement
+décrite.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="equation-de-schrodinger"><span class="num">4</span>   <a id="x47-1110004"></a>Équation de Schrödinger</h4></summary>
+<p>Plutôt que d’abandonner, Schrödinger décida de se concentrer sur une approximation non relativiste de l’équation
+d’onde. À cette fin, il remplaça la relation de dispersion relativiste (<a href="ondulatoire-A.html#eq-eq-dispersionrel">8.2</a>) par une approximation non relativiste, où
+on soustrait de l’énergie la contribution <span class="m">\(mc^2\)</span> : </p><div class="equation"><a id="x47-111001r41"></a>\begin{equation} E = \frac {\pv ^2}{2m} \mtext {ou encore} \om = \frac {\hbar \kv ^2}{2m} \tag{8.41}\end{equation}</div>
+<p>En remplaçant <span class="m">\(E\)</span> par l’opération <span class="m">\(i\hbar \d _t\)</span> et <span class="m">\(\kv ^2\)</span> par <span class="m">\(-\lap \)</span>, il écrivit alors l’équation </p><div class="equation"><a id="x47-111002r42"></a>\begin{equation} i\hbar \pdel \psi t = -\frac {\hbar ^2}{2m}\lap \psi \tag{8.42}\end{equation}</div>
+<p>En complétant avec l’ajout de l’énergie potentielle <span class="m">\(V(\rv )\)</span> selon la même prescription que ci-dessus il écrivit enfin
+</p><div class="equation" id="eq-eq-Schrödinger"><a id="x47-111003r43"></a>\begin{equation} i\hbar \left (\pdel {} t + \frac i\hbar V(\rv )\right )\psi = -\frac {\hbar ^2}{2m}\lap \psi \mtext {ou encore} \boxEq {i\hbar \pdel \psi t = -\frac {\hbar ^2}{2m}\lap \psi + V(\rv )\psi } \tag{8.43}\end{equation}</div>
+<p>C’est la célébrissime <em>équation de Schrödinger</em>. En plus, pour des états stationnaires, on peut simplement remplacer <span class="m">\(i\hbar \d _t\)</span>
+par <span class="m">\(E\)</span> et alors l’équation prend la forme </p><div class="equation" id="eq-eq-SchrödingerE"><a id="x47-111004r44"></a>\begin{equation} \boxEq { -\frac {\hbar ^2}{2m}\lap \psi + V(\rv )\psi = E\psi } \tag{8.44}\end{equation}</div>
+<p>Schrödinger résolut cette équation dans le cas du potentiel coulombien du noyau d’hydrogène :
+</p><div class="equation"><a id="x47-111005r45"></a>\begin{equation} V(\rv ) = -\frac {e^2}{4\pi \eps _0}\frac 1{|\rv |} \tag{8.45}\end{equation}</div>
+<p>et trouva que les seules solutions possibles avaient une énergie donnée par la règle de Bohr (<a href="atome-C.html#eq-eq-spectreBohr">7.30</a>). Schrödinger
+compléta ainsi merveilleusement l’idée de de Broglie en la formulant de manière précise et en lui donnant un
+<em>pouvoir de prédiction</em>.
+</p><p><span class="marge">Importance des nombres complexes</span>L’utilisation des nombres complexes dans la représentation mathématique des
+ondes classiques est commode, mais non nécessaire. Les quantités oscillantes en physique classique (pression,
+champ électrique, déformation, etc.) peuvent être représentées par des nombres réels. Par contre, le rôle des
+nombres complexes en mécanique ondulatoire (ou en mécanique quantique, si on préfère) est primordial. L’onde <span class="m">\(\psi \)</span>
+dans l’équation de Schrödinger est essentiellement complexe, c’est-à-dire qu’il ne faut pas considérer que seule sa
+partie réelle est importante. La théorie ne peut pas être formulée de manière complète sans nombres complexes,
+même si dans plusieurs problèmes des solutions réelles à l’équation de Schrödinger sont possibles. Il y a ici une
+caractéristique fondamentale de la relation entre les mathématiques et la physique qui ne semble pas avoir
+                                                                                         
+                                                                                         
+d’explication satisfaisante.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="exemple-le-puits-de-potentiel-infini"><span class="num">5</span>   <a id="x47-1120005"></a>Exemple : le puits de potentiel infini</h4></summary>
+<p>Nous allons maintenant appliquer l’équation de Schrödinger (<a href="#eq-eq-SchrödingerE">8.44</a>) à deux problèmes relativement simples (le
+premier est extrêmement simple, le second un peu moins), afin de voir comment la quantification des niveaux
+d’énergie se manifeste en pratique.
+</p>
+<figure class="cote" id="fig-8.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/puits_infini.svg" alt="Figure 8.5 – Premières solutions de l’équation de Schrödinger dans un puits de potentiel infini. Les origines des différentes solutions ont été décalées verticalement pour bien distinguer les solutions." loading="lazy" style="width:22.0em;aspect-ratio:254.88/198"><a id="x47-112001r5"></a>
+
+<figcaption><span class="fig-num"> Figure 8.5 – </span><span class="content">Premières solutions de l’équation de Schrödinger dans un puits de potentiel infini. Les origines des différentes solutions
+ ont été décalées verticalement pour bien distinguer les solutions.                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Considérons une particule en une dimension, au sein d’un puits de potentiel infini de largeur <span class="m">\(L\)</span> : </p><div class="equation"><a id="x47-112002r46"></a>\begin{equation} V(x) = \begin{cases} 0 \Quad &amp;(0&lt; x &lt; L)\\ \infty &amp;(x&lt;0 \mtext {ou} x&gt;L) \end{cases} \tag{8.46}\end{equation}</div>
+<p>Classiquement, la particule prisonnière de ce puits fait des allers-retours entre les deux extrémités, à une vitesse <span class="m">\(v\)</span>
+déterminée par son énergie cinétique : <span class="m">\(v = \sqrt {2E/m}\)</span>.
+</p><p>L’équation de Schrödinger (<a href="#eq-eq-SchrödingerE">8.44</a>) prend dans ce puits la forme suivante : </p><div class="equation" id="eq-eq-Schrödinger_puits"><a id="x47-112003r47"></a>\begin{equation} E\psi = -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} \qquad (0&lt;x&lt;L) \tag{8.47}\end{equation}</div>
+<p>On peut supposer que <span class="m">\(\psi (x)=0\)</span> en dehors du puits, soit pour <span class="m">\(x&lt;0\)</span> et <span class="m">\(x&gt;L\)</span>. La raison étant que puisque le potentiel est infini dans ces
+régions, la seule façon de respecter l’équation (<a href="#eq-eq-SchrödingerE">8.44</a>) dans ce cas est de poser <span class="m">\(\psi =0\)</span>. On doit donc poser que
+<span class="m">\(\psi (0) = \psi (L) = 0\)</span>.<span class="footnote-mark"><a href="#fn3x13" id="fn3x13-bk"><sup class="textsuperscript">3</sup></a></span><a id="x47-112004f3"></a> Ce
+sont les conditions aux limites qui permettent de déterminer les solutions acceptables de l’équation (<a href="#eq-eq-Schrödinger_puits">8.47</a>). Or les
+solutions à cette équation ont nécessairement la forme <span class="m">\(\psi (x) = A\sin (kx)\)</span>, car la deuxième dérivée de <span class="m">\(\psi \)</span> doit être proportionnelle à <span class="m">\(-\psi \)</span>.
+En substituant cette forme dans l’équation, on trouve que <span class="m">\(E = \hbar ^2k^2/2m\)</span>, comme on s’y attendait. La condition <span class="m">\(\psi (0)=0\)</span> est d’emblée
+respectée, alors que la condition <span class="m">\(\psi (L)=0\)</span> mène à la règle de quantification <span class="m">\(kL=n\pi \)</span>, où <span class="m">\(n\)</span> est un entier positif. En effet, <span class="m">\(n\)</span> ne peut pas
+être nul (car alors <span class="m">\(\psi =0\)</span> partout, ce qui est exclu) et une valeur négative de <span class="m">\(n\)</span> est équivalente à une valeur positive,
+modulo un changement de signe de <span class="m">\(\psi \)</span>, qui ne constitue pas un réel changement de solution (le coefficient <span class="m">\(A\)</span> n’est pas
+fixé par les conditions aux limites). La condition de quantification mène donc à des énergies quantifiées :
+</p><div class="equation"><a id="x47-112006r48"></a>\begin{equation} E_n = \frac {\hbar ^2 n^2\pi ^2}{2mL^2} \tag{8.48}\end{equation}</div>
+<p>Le facteur <span class="m">\(A\)</span> de notre solution d’essai peut être fixé par une condition de normalisation, que nous discuterons plus
+bas. Les premières solutions sont illustrées à la figure <a href="#fig-8.5">8.5</a>
+</p><p><span class="marge">Application de la condition de quantification de Bohr-Sommerfeld</span>Notons que les niveaux d’énergie du puits infini
+peuvent quand même être obtenus par la condition de quantification de Bohr-Sommerfeld. Le mouvement
+classique de la particule est périodique. La condition (<a href="atome-C.html#eq-quantif-Bohr">7.26</a>) </p><div class="equation">\begin{equation*} \oint \pv \cdot \dr \rv = n h \end{equation*}</div>
+<p>prend alors la forme <span class="m">\(2pL = nh\)</span> (le facteur <span class="m">\(2\)</span> en raison de l’aller-retour dans le puits sur une période). La quantité de
+mouvement est alors <span class="m">\(p=nh/2L\)</span> et l’énergie est </p><div class="equation"><a id="x47-112007r49"></a>\begin{equation} E_n = \frac {p^2}{2m} = \frac {n^2 h^2}{8mL^2} = \frac {n^2 \hbar ^2 \pi ^2}{2mL^2} \tag{8.49}\end{equation}</div>
+<p>soit la même expression que ci-haut. Ce succès de la condition de quantification de Bohr n’est cependant pas
+universel : il ne sera pas au rendez-vous dans le prochain exemple (le puits de potentiel fini).
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="exemple-le-puits-de-potentiel-fini"><span class="num">6</span>   <a id="x47-1130006"></a>Exemple : le puits de potentiel fini</h4></summary>
+<p>Supposons maintenant que la particule est en présence d’un puits de potentiel fini de largeur <span class="m">\(2a\)</span> et de profondeur <span class="m">\(V_0\)</span> :
+</p><div class="equation"><a id="x47-113001r50"></a>\begin{equation} V(x) = \begin{cases} -V_0 \Quad &amp;(-a &lt; x &lt; a)\\ 0 &amp;(x\leq -a \mtext {ou} x\geq a) \end{cases} \tag{8.50}\end{equation}</div>
+<p>Cette fois nous avons centré le potentiel en <span class="m">\(x=0\)</span>. Classiquement, la particule peut avoir une énergie totale négative ou
+positive. Dans le premier cas, la particule est prisonnière du puits et fait des allers-retours entre les deux
+extrémités, comme dans le puits infini; il n’y a pas de différence entre les deux situations. Dans le deuxième cas (<span class="m">\(E&gt;0\)</span>)
+la particule se déplace à vitesse constante à l’extérieur du puits et sa vitesse augmente subitement
+                                                                                         
+                                                                                         
+(accélération infinie) lorsqu’elle passe vis-à-vis du puits, pour diminuer aussi subitement quand elle en
+sort.
+</p><p>L’équation de Schrödinger prend la forme suivante à l’intérieur et à l’extérieur du puits : </p><div class="equation"><a id="x47-113002r51"></a>\begin{align} E\psi &amp;= -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} \qquad (|x|\geq a) \notag \\ (E+V_0)\psi &amp;= -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} \qquad (|x|&lt;a) \tag{8.51}\end{align}</div>
+<p><span class="marge">État lié</span>Nous allons supposer dans ce qui suit que l’énergie <span class="m">\(E\)</span> est négative, ce qui correspond à un <em>état lié</em>.
+Classiquement, cela correspond à une particule prisonnière du puits de potentiel. Dans ce cas, la solution en
+dehors du puits doit avoir une forme exponentielle : </p><div class="equation"><a id="x47-113003r52"></a>\begin{equation} \psi (x) = A\er ^{-qx} + B\er ^{qx}\Quad E = -\frac {\hbar ^2 q^2}{2m} \tag{8.52}\end{equation}</div>
+<p>Comme on désire que <span class="m">\(\psi \)</span> reste borné, on doit choisir <span class="m">\(A=0\)</span> pour <span class="m">\(x&lt;-a\)</span> et <span class="m">\(B=0\)</span> pour <span class="m">\(x&gt;a\)</span>. Au contraire, la solution à l’intérieur du puits
+doit avoir une forme sinusoïdale : </p><div class="equation"><a id="x47-113004r53"></a>\begin{equation} \psi (x) = C\sin kx + D\cos kx \Quad E+V_0 = \frac {\hbar ^2 k^2}{2m} \tag{8.53}\end{equation}</div>
+<p>En résumé, la solution doit avoir la forme suivante dans chaque région de l’espace : </p><div class="equation"><a id="x47-113005r54"></a>\begin{equation} \psi (x) = \begin{cases} B\er ^{qx} &amp; x \leq -a \\ C\sin kx + D\cos kx &amp; -a &lt; x &lt; a \\ A\er ^{-qx} &amp; x \geq a \end{cases} \tag{8.54}\end{equation}</div>
+<p>Notons cette relation entre <span class="m">\(q\)</span> et <span class="m">\(k\)</span> : </p><div class="equation"><a id="x47-113006r55"></a>\begin{equation} V_0 = \frac {\hbar ^2}{2m}(k^2+q^2) \mtext {ou} \frac {2mV_0}{\hbar ^2} = k^2+q^2 \tag{8.55}\end{equation}</div>
+<p><span class="marge">Conditions de continuité</span>Ces différentes solutions doivent être raccordées à <span class="m">\(x=\pm a\)</span>. En ces points, on doit imposer que <span class="m">\(\psi \)</span> et
+sa dérivée première <span class="m">\(\dr \psi /\dr x\)</span> sont continues. La raison en est que l’équation de Schrödinger doit être applicable en tout
+point, incluant les points où le potentiel est discontinu. Voyons en détail. Supposons que le potentiel <span class="m">\(V(x)\)</span> possède une
+discontinuité à <span class="m">\(x=a\)</span>, avec des valeurs <span class="m">\(V(a-\eps )=V^-\)</span> et <span class="m">\(V(a+\eps )=V^+\)</span> (ici <span class="m">\(\epsilon \)</span> est un infinitésimal). Intégrons ensuite l’équation de Schrödinger
+indépendante du temps sur <span class="m">\(x\)</span>, de <span class="m">\(x=a-\eps \)</span> à <span class="m">\(x=a+\eps \)</span>. Comme <span class="m">\(\eps \)</span> est infinitésimal, on peut supposer que <span class="m">\(\psi \)</span> et <span class="m">\(V\)</span> sont constants dans les
+intervalles <span class="m">\([a-\eps ,a)\)</span> et <span class="m">\((a,a+\eps ]\)</span>. On obtient alors </p><div class="equation"><a id="x47-113007r56"></a>\begin{equation} \int _{a-\eps }^{a+\eps } \left \{ -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} + V(x)\psi - E\psi \right \} = -\frac {\hbar ^2}{2m}\left [ \psi '(x+\eps )-\psi '(x-\eps )\right ] + \eps (V^--E)\psi (a-\eps ) + \eps (V^+-E)\psi (a+\eps ) = 0~~. \tag{8.56}\end{equation}</div>
+<p>Si <span class="m">\(V^-\)</span> et <span class="m">\(V^+\)</span> sont finis, alors dans la limite <span class="m">\(\eps \to 0\)</span>, on trouve nécessairement <span class="m">\(\psi '(x+\eps )=\psi '(x-\eps )\)</span>, donc que la
+dérivée <span class="m">\(\psi '\)</span> est continue à <span class="m">\(x=a\)</span>. Il faut donc aussi que <span class="m">\(\psi \)</span> soit différentiable (donc continu) à
+<span class="m">\(x=a\)</span>.<span class="footnote-mark"><a href="#fn4x13" id="fn4x13-bk"><sup class="textsuperscript">4</sup></a></span><a id="x47-113008f4"></a> Ces
+conditions de continuité s’expriment comme suit : </p><div class="equation" id="eq-eq-puitsfini1"><a id="x47-113010r57"></a>\begin{align} B\er ^{-qa} &amp;= -C\sin ka + D\cos ka \notag \\ A\er ^{-qa} &amp;= C\sin ka + D\cos ka \notag \\ qB\er ^{-qa} &amp;= kC\cos ka + kD\sin ka \notag \\ -qA\er ^{-qa} &amp;= kC\cos ka - kD\sin ka \tag{8.57}\end{align}</div>
+<p>Il faut résoudre ces quatre équations linéaires couplées pour les constantes <span class="m">\(A\)</span>, <span class="m">\(B\)</span>, <span class="m">\(C\)</span> et <span class="m">\(D\)</span>. Or, ce système est homogène : si
+on trouve une solution <span class="m">\((A,B,C,D)\)</span>, alors un multiple <span class="m">\((\la A, \la B,\la C, \la D)\)</span> de cette solution en est encore une, <span class="m">\(\lambda \)</span> étant un nombre réel quelconque.
+Donc nous ne pouvons pas fixer les quatre constantes <span class="m">\((A,B,C,D)\)</span> complètement : il restera une constante multiplicative
+arbitraire à la fin.
+</p><p>Dit autrement, on pourrait écrire le système ci-dessus sous forme matricielle : </p><div class="equation"><a id="x47-113011r58"></a>\begin{equation} \begin{pmatrix} 0 &amp; \er ^{-qa} &amp; \sin ka &amp; -\cos ka \\ \er ^{-qa} &amp; 0 &amp; -\sin ka &amp; -\cos ka \\ 0 &amp; q\er ^{-qa} &amp; -k\cos ka &amp; -k\sin ka \\ -q\er ^{-qa} &amp; 0 &amp; -k\cos ka &amp; k\sin ka \end{pmatrix} \begin{pmatrix} A \\ B \\ C \\ D\end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 0 \\ 0\end{pmatrix} \tag{8.58}\end{equation}</div>
+<p>La matrice ci-dessus doit être singulière (c’est-à-dire ne pas avoir d’inverse) pour que la solution <span class="m">\((A,B,C,D)\)</span> soit non nulle.
+Cela entraine que son déterminant est nul : </p><div class="equation"><a id="x47-113012r59"></a>\begin{equation} \begin{vmatrix} 0 &amp; \er ^{-qa} &amp; \sin ka &amp; -\cos ka \\ \er ^{-qa} &amp; 0 &amp; -\sin ka &amp; -\cos ka \\ 0 &amp; q\er ^{-qa} &amp; -k\cos ka &amp; -k\sin ka \\ -q\er ^{-qa} &amp; 0 &amp; -k\cos ka &amp; k\sin ka \end{vmatrix} = 0 \tag{8.59}\end{equation}</div>
+<p>Cette équation, lorsqu’on exprime <span class="m">\(k\)</span> et <span class="m">\(q\)</span> en fonction de l’énergie <span class="m">\(E\)</span>, constitue en fait une équation transcendante qui
+nous permet de déterminer les valeurs possibles de <span class="m">\(E\)</span>. Nous allons obtenir ces équations dans ce qui suit, en
+utilisant une méthode légèrement différente.
+</p><p><span class="marge">Symétrie du problème</span>Pour résoudre ce système d’équations avec plus d’aisance, nous allons mettre à profit
+l’observation suivante : le puits de potentiel est symétrique, autrement dit le problème est le même
+                                                                                         
+                                                                                         
+si on change <span class="m">\(x\)</span> en <span class="m">\(-x\)</span>. Définissons <span class="m">\(x = -\tilde x\)</span> et substituons dans l’équation de Schrödinger en une dimension :
+</p><div class="equation"><a id="x47-113013r60"></a>\begin{equation} -\frac {\hbar ^2}{2m}\del {^2}{x^2}\psi (-\tilde x) + V(-\tilde x)\psi (-\tilde x) = E\psi (-\tilde x) ~~. \tag{8.60}\end{equation}</div>
+<p>Comme </p><div class="equation"><a id="x47-113014r61"></a>\begin{equation} \del {^2}{x^2} = \del {^2}{\tilde x^2} \mtext {et} V(-\tilde x) = V(\tilde x)~~, \mtext {on trouve} \tag{8.61}\end{equation}</div>
+<div class="equation"><a id="x47-113015r62"></a>\begin{equation} -\frac {\hbar ^2}{2m}\del {^2}{\tilde x^2}\psi (-\tilde x) + V(\tilde x)\psi (-\tilde x) = E\psi (-\tilde x) ~~. \tag{8.62}\end{equation}</div>
+<p>On peut ensuite simplement changer le symbole <span class="m">\(\tilde x\)</span> en <span class="m">\(x\)</span> et trouver </p><div class="equation"><a id="x47-113016r63"></a>\begin{equation} -\frac {\hbar ^2}{2m}\del {^2}{x^2}\psi (-x) + V(x)\psi (-x) = E\psi (-x) ~~. \tag{8.63}\end{equation}</div>
+<p>La conséquence de ce fait est que si <span class="m">\(\psi (x)\)</span> est une solution avec énergie <span class="m">\(E\)</span>, alors <span class="m">\(\psi (-x)\)</span> est aussi une solution avec la même
+énergie. Mais comme on s’attend généralement à une seule solution pour une énergie <span class="m">\(E\)</span> donnée, c’est donc que <span class="m">\(\psi (x)\)</span> et <span class="m">\(\psi (-x)\)</span>
+représentent la même solution, donc qu’elles sont proportionnelles : <span class="m">\(\psi (-x) = P\psi (x)\)</span>, où <span class="m">\(P\)</span> est une constante. Bien sûr on
+peut répéter l’argument pour de nouveau procéder au changement <span class="m">\(x\to -x\)</span> à partir de <span class="m">\(\psi (-x)\)</span> et trouver que <span class="m">\(\psi (x) = P\psi (-x) = P^2\psi (x)\)</span>, ce
+qui nous laisse deux possibilités : <span class="m">\(P=1\)</span> ou <span class="m">\(P=-1\)</span>. En somme, la fonction <span class="m">\(\psi (x)\)</span> peut être soit paire (<span class="m">\(\psi (-x) = \psi (x)\)</span>), soit impaire
+(<span class="m">\(\psi (-x)=-\psi (x)\)</span>).
+</p><p><span class="marge">Solutions paires</span>Commençons par les solutions paires. Pour ces solutions <span class="m">\(C=0\)</span> et <span class="m">\(A=B\)</span>. Donc les équations (<a href="#eq-eq-puitsfini1">8.57</a>) se
+réduisent à </p><div class="equation"><a id="x47-113017r64"></a>\begin{equation} A\er ^{-qa} = D\cos ka \Quad qA\er ^{-qa} = kD\sin ka \tag{8.64}\end{equation}</div>
+<p>ce qui peut se récrire ainsi : </p><div class="equation"><a id="x47-113018r65"></a>\begin{equation} \frac AD = \er ^{qa}\cos ka = \frac kq \er ^{qa}\sin ka \implies q = k\tan ka \tag{8.65}\end{equation}</div>
+<p>On doit donc résoudre deux équations simultanées : </p><div class="equation" id="eq-eq-puits_fini_eq_pair"><a id="x47-113019r66"></a>\begin{equation} qa = ka\tan ka \mtext {et} (ka)^2+(qa)^2 = \frac {2mV_0a^2}{\hbar ^2} := (\kappa _0a)^2 \tag{8.66}\end{equation}</div>
+<p>Ces équations peuvent être résolues de manière numérique (ou graphique), tel qu’illustré sur la partie gauche de
+la fig. <a href="#fig-8.6">8.6</a>.
+</p><p><span class="marge">Solutions impaires</span>Passons ensuite aux solutions impaires. Pour ces solutions <span class="m">\(D=0\)</span> et <span class="m">\(A=-B\)</span>. Donc les équations (<a href="#eq-eq-puitsfini1">8.57</a>) se
+réduisent à </p><div class="equation"><a id="x47-113020r67"></a>\begin{equation} A\er ^{-qa} = C\sin ka \Quad qA\er ^{-qa} = -kC\cos ka \tag{8.67}\end{equation}</div>
+<p>ce qui peut se récrire ainsi : </p><div class="equation"><a id="x47-113021r68"></a>\begin{equation} \frac AC = \er ^{qa}\sin ka = -\frac kq \er ^{qa}\cos ka \implies q = -k\cot ka \tag{8.68}\end{equation}</div>
+<p>On doit donc résoudre deux équations simultanées : </p><div class="equation" id="eq-eq-puits_fini_eq_impair"><a id="x47-113022r69"></a>\begin{equation} qa = -ka\cot ka \mtext {et} (ka)^2+(qa)^2 = \frac {2mV_0a^2}{\hbar ^2} := (\kappa _0a)^2 \tag{8.69}\end{equation}</div>
+<p>Encore une fois, ces équations peuvent être résolues de manière numérique (ou graphique), comme illustré sur la
+partie droite de la fig. <a href="#fig-8.6">8.6</a>.
+</p><p>Les niveaux d’énergie sont illustrés en fonction de la profondeur <span class="m">\(V_0\)</span> du puits sur la fig. <a href="#fig-8.8">8.8</a>. Des niveaux additionnels
+apparaissent au fur et à mesure que la profondeur du puits augmente. Cependant, il existe au moins un niveau lié,
+même pour une valeur infinitésimale de <span class="m">\(V_0\)</span>.
+</p>
+<figure class="dessous" id="fig-8.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/puits_fini_eq.svg" alt="Figure 8.6 – Solution graphique des équations (8.66) et (8.69). Une valeur de \(\kappa _0\) est illustrée. La courbe en rouge est un cercle (d’apparence elliptique sur la figure parce que les deux axes ont des échelles différentes); \(\kappa _0a\) est le rayon de ce cercle. Plus \(\kappa _0\) (donc \(V_0\)) est grand, plus il y a de solutions. Une nouvelle solution apparait chaque fois que \(\kappa _0a\) passe un multiple de \(\pi /2\)." loading="lazy" style="width:42.0em;aspect-ratio:487/176"><a id="x47-113023r6"></a>
+
+<figcaption><span class="fig-num"> Figure 8.6 – </span><span class="content">Solution graphique des équations (<a href="#eq-eq-puits_fini_eq_pair">8.66</a>) et (<a href="#eq-eq-puits_fini_eq_impair">8.69</a>). Une valeur de <span class="m">\(\kappa _0\) </span>est illustrée. La courbe en rouge est un cercle (d’apparence
+ elliptique sur la figure parce que les deux axes ont des échelles différentes); <span class="m">\(\kappa _0a\) </span>est le rayon de ce cercle. Plus <span class="m">\(\kappa _0\) </span>(donc <span class="m">\(V_0\)</span>) est grand, plus il y a
+ de solutions. Une nouvelle solution apparait chaque fois que <span class="m">\(\kappa _0a\) </span>passe un multiple de <span class="m">\(\pi /2\)</span>.                                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-8.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/puits_fini.svg" alt="Figure 8.7 – Solutions de l’équation de Schrödinger dans un puits fini (solutions paires à gauche, impaires à droite). Une valeur de \(\kappa _0\) est illustrée. Les différentes solutions sont décalées verticalement pour plus de clarté." loading="lazy" style="width:42.1em;aspect-ratio:488/177"><a id="x47-113024r7"></a>
+
+<figcaption><span class="fig-num"> Figure 8.7 – </span><span class="content">Solutions de l’équation de Schrödinger dans un puits fini (solutions paires à gauche, impaires à droite). Une valeur de <span class="m">\(\kappa _0\) </span>est
+ illustrée. Les différentes solutions sont décalées verticalement pour plus de clarté.                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-8.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/puits_fini_niveaux.svg" alt="Figure 8.8 – Niveaux d’énergie \(E\) dans le puits fini, en fonction de \(V_0\). De nouveaux niveaux apparaissent au fur et à mesure que la profondeur \(V_0\) du puits augmente." loading="lazy" style="width:22.0em;aspect-ratio:254.88/198"><a id="x47-113025r8"></a>
+
+<figcaption><span class="fig-num"> Figure 8.8 – </span><span class="content">Niveaux d’énergie <span class="m">\(E\) </span>dans le puits fini, en fonction de <span class="m">\(V_0\)</span>. De nouveaux niveaux apparaissent au fur et à mesure que la profondeur
+ <span class="m">\(V_0\) </span>du puits augmente.                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="barriere-de-potentiel-et-effet-tunnel"><span class="num">7</span>   <a id="x47-1140007"></a>Barrière de potentiel et effet tunnel</h4></summary>
+<p>L’une des conséquences remarquables de la nature ondulatoire de la matière qui n’a pas de contrepartie classique
+est l’<em>effet tunnel</em>, soit la capacité d’une particule d’énergie <span class="m">\(E\)</span> de «passer au travers» d’une barrière de potentiel qui
+serait infranchissable classiquement. Pour illustrer cet effet, considérons une particule de masse <span class="m">\(m\)</span> et d’énergie <span class="m">\(E\)</span> en
+une dimension, qui se propage à partir de <span class="m">\(x=-\infty \)</span> et qui frappe à <span class="m">\(x=0\)</span> une barrière de potentiel de largeur <span class="m">\(a\)</span> et de hauteur <span class="m">\(V_0\)</span>. Le
+potentiel est défini ainsi : </p><div class="equation"><a id="x47-114001r70"></a>\begin{equation} V(x) = \begin{cases} 0 &amp; (x\leq 0) \\ V_0 &amp; (0&lt;x&lt;a) \\ 0 &amp; (x\geq a) \end{cases} \tag{8.70}\end{equation}</div>
+<p>Nous allons supposer que l’énergie de la particule est inférieure à la hauteur de la barrière (<span class="m">\(E&lt;V_0\)</span>). En dehors de la
+barrière, l’équation de Schrödinger a la forme suivante : </p><div class="equation"><a id="x47-114002r71"></a>\begin{equation} -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} = E\psi \tag{8.71}\end{equation}</div>
+<p>alors que dans la barrière, l’équation est plutôt </p><div class="equation"><a id="x47-114003r72"></a>\begin{equation} -\frac {\hbar ^2}{2m}\del {^2\psi }{x^2} + V_0\psi = E\psi \tag{8.72}\end{equation}</div>
+<p>Les solutions à ces équations ont les formes suivantes dans les trois régions considérées : </p><div class="equation"><a id="x47-114004r73"></a>\begin{equation} \psi (x) = \begin{cases} \er ^{ikx} + A\er ^{-ikx} &amp; (x\leq 0) \Quad \qquad k = \sqrt {2mE}/\hbar \\ B\er ^{qx} + C\er ^{-qx} &amp; (0&lt;x&lt;a) \Quad q = \sqrt {2m(V_0-E)}/\hbar \\ D\er ^{ikx} &amp; (x\geq a) \end{cases} \tag{8.73}\end{equation}</div>
+<p>Dans la première région, on considère la somme d’une onde incidente d’amplitude unité et d’une onde réfléchie
+d’amplitude <span class="m">\(A\)</span> (le signe du nombre d’onde est opposé). Dans la deuxième région, les solutions sont des
+exponentielles réelles, car <span class="m">\(E&lt;V_0\)</span>. Dans la troisième région, on ne considère qu’une onde d’amplitude <span class="m">\(D\)</span> qui se propage
+vers la droite.
+</p><p>On doit imposer les conditions de continuité habituelles : <span class="m">\(\psi \)</span> et sa première dérivée sont continues à <span class="m">\(x=0\)</span> et à <span class="m">\(x=a\)</span>. Cela
+impose les conditions suivantes : </p><div class="equation"><a id="x47-114005r74"></a>\begin{align} 1 + A &amp;= B + C \notag \\ B\er ^{qa} + C\er ^{-qa} &amp;= D\er ^{ika} \notag \\ ik(1-A) &amp;= q(B-C) \notag \\ q(B\er ^{qa} - C\er ^{-qa}) &amp;= ik D\er ^{ika} \tag{8.74}\end{align}</div>
+<p>qu’on peut exprimer sous la forme d’une équation matricielle : </p><div class="equation"><a id="x47-114006r75"></a>\begin{equation} \begin{pmatrix} 1 &amp; -1 &amp; -1 &amp; 0 \\ 0 &amp; \er ^{qa} &amp; \er ^{-qa} &amp; -\er ^{ika} \\ -ik &amp; -q &amp; q &amp; 0 \\ 0 &amp; q\er ^{qa} &amp; -q\er ^{-qa} &amp; -ik\er ^{ika} \end{pmatrix} \begin{pmatrix} A \\ B \\ C \\ D \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \\ -ik \\ 0 \end{pmatrix} \tag{8.75}\end{equation}</div>
+<p>qu’on doit résoudre pour <span class="m">\((A,B,C,D)\)</span>.
+</p><p>Nous allons ici anticiper sur l’interprétation probabiliste de la fonction d’onde, qui stipule que le
+module carré <span class="m">\(|\psi (x)|^2\)</span> de la fonction d’onde est la probabilité relative que la particule se situe à la position <span class="m">\(x\)</span>.
+Ainsi, la probabilité relative que la particule passe au travers de la barrière est le module carré de
+l’amplitude de l’onde transmise, divisé par la quantité correspondante pour l’onde incidente, soit <span class="m">\(|D|^2\)</span>, qu’on
+appelle le <em>coefficient de transmission </em><span class="m">\(T\)</span>. De même, on définit le <em>coefficient de réflexion </em>qui serait ici <span class="m">\(R = |A|^2\)</span>. On
+montre sans peine que <span class="m">\(R+T=1\)</span>, c’est-à-dire que la somme des probabilités de réflexion et de transmission est
+l’unité.
+</p><p>On peut résoudre ce système linéaire analytiquement.<span class="marge">Prob. <a href="ondulatoire-D.html#x49-116016x8">8.8</a></span> On montre alors que </p><div class="equation" id="eq-eq-barriere_T"><a id="x47-114007r76"></a>\begin{equation} T = \left [ 1 + \frac {V_0^2 \sinh ^2(q a)}{4E\,(V_0 - E)} \right ]^{-1}, \tag{8.76}\end{equation}</div>
+<p>mais nous allons ici nous contenter d’illustrer une solution numérique. Le coefficient de transmission <span class="m">\(T\)</span> est illustré
+dans la partie droite de la fig. <a href="#fig-8.9">8.9</a> en fonction de l’énergie <span class="m">\(E\)</span> de la particule incidente. Ce coefficient diminue
+rapidement quand la différence <span class="m">\(V_0-E\)</span> devient trop grande, ou quand la largeur <span class="m">\(a\)</span> de la barrière devient aussi trop grande
+                                                                                         
+                                                                                         
+(non illustré ici).
+</p>
+<figure class="dessous" id="fig-8.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/barriere.svg" alt="Figure 8.9 – À gauche : partie réelle de la fonction d’onde \(\psi (x)\), avec le profil de la barrière de potentiel \(V(x)\), pour une hauteur \(V_0=4\) et une largeur \(a=2\). À droite, coefficient de transmission \(T\) en fonction de l’énergie \(E\) de la particule. Notez l’échelle logarithmique." loading="lazy" style="width:41.6em;aspect-ratio:481.68/169.92"><a id="x47-114008r9"></a>
+
+<figcaption><span class="fig-num"> Figure 8.9 – </span><span class="content">À gauche : partie réelle de la fonction d’onde <span class="m">\(\psi (x)\)</span>, avec le profil de la barrière de potentiel <span class="m">\(V(x)\)</span>, pour une hauteur <span class="m">\(V_0=4\) </span>et une largeur <span class="m">\(a=2\)</span>.
+ À droite, coefficient de transmission <span class="m">\(T\) </span>en fonction de l’énergie <span class="m">\(E\) </span>de la particule. Notez l’échelle logarithmique.                  </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Le microscope à effet tunnel</span>L’une des applications pratiques de l’effet tunnel est la possibilité de cartographier la
+surface d’un solide à l’échelle atomique, à l’aide du <em>microscope à effet tunnel </em>(angl. <em>scanning tunneling microscope :
+STM</em>) (fig. <a href="#fig-8.10">8.10</a>). Nous avons vu qu’on doit fournir une énergie minimum pour expulser un électron d’un métal : le
+travail de sortie (voir p. <span class="renvoi-page"><a href="quanta-B.html#x34-69003xB">6.B</a></span>). Par contre, si un autre métal est situé à proximité, ne serait-ce qu’une pointe, alors
+la distance qui sépare les deux métaux peut en principe être franchie par l’électron, même si son énergie est
+insuffisante du point de vue classique. Le vide qui sépare les deux métaux fait office de barrière de
+potentiel et la probabilité qu’un électron passe de l’un à l’autre est non nulle, même si l’énergie de
+l’électron est inférieure au travail de sortie. Dans un microscope à effet tunnel, une pointe métallique
+se promène à proximité de la surface métallique. Un courant tunnel est établi entre la pointe et la
+surface. Ce courant est maintenu constant par un système de rétroaction qui maintient fixe la distance
+entre la pointe et la surface en ajustant la hauteur de la pointe via un dispositif piézoélectrique, en
+même temps que la position latérale de la pointe est balayée. L’ajustement vertical de la position de la
+pointe nous renseigne sur la topographie de la surface et permet d’en générer une carte. De cette
+manière, on arrive à imager une surface en distinguant clairement les atomes individuels. Voir aussi la
+fig. <a href="#fig-8.11">8.11</a>, qui illustre un spectaculaire <em>enclos quantique</em>, une barrière fabriquée à partir d’atomes de fer
+individuels.
+</p>
+<figure class="dessous" id="fig-8.10"><span></span> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<div class="rangee">
+<img src="figs/STM.svg" alt="Figure 8.10 – À gauche : schéma du microscope à effet tunnel [source: wikimedia]. À droite : Surface de SiC réalisée au lppm à Orsay. Les atomes forment un réseau hexagonal et sont séparés de \(3\) \(\mathrm {nm}\). [source: Guillaume Baffou CC BY-SA 3.0]" loading="lazy" style="width:24.6em;aspect-ratio:420.54/338.085"><img src="figs/SiC.png" alt="Figure 8.10 – À gauche : schéma du microscope à effet tunnel [source: wikimedia]. À droite : Surface de SiC réalisée au lppm à Orsay. Les atomes forment un réseau hexagonal et sont séparés de \(3\) \(\mathrm {nm}\). [source: Guillaume Baffou CC BY-SA 3.0]" loading="lazy" style="width:8.2em;aspect-ratio:177/177">
+
+</div>
+
+<figcaption><span class="fig-num"> Figure 8.10 – </span><span class="content">À gauche : schéma du microscope à effet tunnel  <span class="source">[source: wikimedia]</span>. À droite : Surface de SiC réalisée au lppm à Orsay.
+ Les atomes forment un réseau hexagonal et sont séparés de \(3\) \(\mathrm {nm}\). <span class="source">[source: Guillaume Baffou <a href="https://commons.wikimedia.org/w/index.php?curid=9966400">CC BY-SA 3.0</a>]</span>                      </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-8.11"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/corral.svg" alt="Figure 8.11 – Un enclos quantique, formé de 48 atomes de fer sur une surface de cuivre. Les atomes ont été déposés individuellement par un microscope à effet tunnel, qui peut, en donnant à la tension tunnel des valeurs suffisantes, détacher un atome de la surface et le déposer ailleurs. À l’intérieur de l’enclos on aperçoit une distribution de probabilité, sondée par la même pointe STM, qui résulte de la fonction d’onde des électrons prisonniers de cet enclos. La fonction d’onde possède plusieurs nœuds radiaux, car elle représente non pas l’état fondamental d’un électron dans l’enclos, mais plutôt un état de la «couche externe» parmi les électrons prisonniers de l’enclos, donc un électron d’énergie plus élevée [source: NISE, Don Eigler, IBM Almaden Research Center.]" loading="lazy" style="width:21.8em;aspect-ratio:898.984/514.239"><a id="x47-114010r11"></a>
+
+<figcaption><span class="fig-num"> Figure 8.11 – </span><span class="content">Un enclos quantique, formé de 48 atomes de fer sur une surface de cuivre. Les atomes ont été déposés individuellement
+ par un microscope à effet tunnel, qui peut, en donnant à la tension tunnel des valeurs suffisantes, détacher un atome de la surface et
+ le déposer ailleurs. À l’intérieur de l’enclos on aperçoit une distribution de probabilité, sondée par la même pointe STM, qui résulte de
+ la fonction d’onde des électrons prisonniers de cet enclos. La fonction d’onde possède plusieurs nœuds radiaux, car elle représente non
+ pas l’état fondamental d’un électron dans l’enclos, mais plutôt un état de la «couche externe» parmi les électrons prisonniers de l’enclos,
+ donc un électron d’énergie plus élevée <span class="source">[source: <a href="https://www.nisenet.org/catalog/scientific-image-quantum-corral-top-view">NISE</a>, Don Eigler, IBM Almaden Research Center.]</span>                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x47-112005x5"></a><span class="note-num"><a href="#fn3x13-bk" id="fn3x13">3.</a></span>A priori, il n’est pas évident que la fonction d’onde doive être continue à <span class="m">\(x=0\) </span>et <span class="m">\(x=L\)</span>. Cela sera justifié à la section <a href="#exemple-le-puits-de-potentiel-fini">8.B.6</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x47-113009x6"></a><span class="note-num"><a href="#fn4x13-bk" id="fn4x13">4.</a></span>Si, par contre, l’un de <span class="m">\(V^+\) </span>ou <span class="m">\(V^-\) </span>est infini, alors la limite <span class="m">\(\eps \to 0\) </span>est mal définie (de type <span class="m">\(0\times \infty \)</span>) et la dérivée première n’est plus nécessairement continue.
+C’est le cas du puits infini étudié ci-dessus à <span class="m">\(x=0\) </span>et <span class="m">\(x=L\)</span>. Il faut alors considérer le puits infini comme la limite d’un puits fini et on vérifie alors que
+<span class="m">\(\psi \) </span>est continu aux discontinuités du potentiel, même si sa dérivée <span class="m">\(\psi '\) </span>ne l’est pas.</p></aside> 
+                                    </div> 
+<a id="tailtse36.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="ondulatoire-A.html">← L’hypothèse de de Broglie</a><a class="apres" href="ondulatoire-C.html">L’atome d’hydrogène →</a></nav>
+</main>
+</div>
+</body>
+</html>

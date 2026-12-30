@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.E Problèmes – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a><ol><li><a href="quanta-A.html"><b>A</b> Le rayonnement du corps noir</a></li><li><a href="quanta-B.html"><b>B</b> L’effet photoélectrique</a></li><li><a href="quanta-C.html"><b>C</b> La chaleur spécifique des solides</a></li><li><a href="quanta-D.html"><b>D</b> Annexes : démonstrations</a><ol><li><a href="quanta-D.html#denombrement-des-vecteurs-donde"><b>1</b> Dénombrement des vecteurs d’onde</a></li><li><a href="quanta-D.html#relation-entre-luminance-et-densite-denergie"><b>2</b> Relation entre luminance et densité d’énergie</a></li><li><a href="quanta-D.html#le-theoreme-dequipartition"><b>3</b> Le théorème d’équipartition</a></li><li><a href="quanta-D.html#demonstration-de-la-loi-de-planck"><b>4</b> Démonstration de la loi de Planck</a></li></ol></li><li><a aria-current="page" href="quanta-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quanta-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quanta.html">6. Premières manifestations des quanta</a></p>
+
+<h2 id="problemes4"><span class="num">E</span>   <a id="x37-77000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77001r1"></a>
+<a id="x37-77002x1"></a>
+<p><span class="boite-num">Problème 6.1</span> Loi de Planck en fonction de la longueur d’onde
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez la formule (<a href="quanta-A.html#eq-eq-luminance_lambda">6.21</a>) à partir de l’éq. (<a href="quanta-A.html#eq-eq-luminance_Planck">6.10</a>).
+</p><p><span class="partie">B</span> Démontrez la formule (<a href="quanta-A.html#eq-eq-Wien_lambda">6.22</a>). Vous aurez besoin de la solution à l’équation transcendante <span class="m">\(-5(\er ^x-1) + x\er ^x = 0\)</span>, soit
+<span class="m">\(x=4,96511423174428\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On doit avoir, manifestement, </p><div class="equation">\[ L_\la = \left |\del \nu \la \right | L_\nu = \frac c{\la ^2} \frac {2h\nu ^3}{c^2}\frac 1{\er ^{h\nu /k_BT}-1} = \frac c{\la ^2} \frac {2hc}{\la ^3}\frac 1{\er ^{hc/\la k_BT}-1} = \frac {2hc^2}{\la ^5}\frac 1{\er ^{hc/\la k_BT}-1} \]</div>
+<p><span class="partie">B</span> On doit résoudre l’équation pour le maximum : </p><div class="equation">\[ 0 = \del {L_\la (\la ,T)}{\la } = -\frac 5\la L_\la + \frac 1{\er ^{hc/\la k_BT}-1}\er ^{hc/\la k_BT}\frac {hc}{\la ^2 k_BT} L_\la = \frac {L_\la }\la \left [ -5 + \frac 1{\er ^x-1}x\er ^x \right ] \qquad x = \frac {hc}{\la k_BT} \]</div>
+<p>Donc on doit résoudre l’équation transcendante </p><div class="equation">\[ -5(\er ^x-1) + x\er ^x = 0 \]</div>
+<p>dont la solution se trouve par des méthodes numériques standard : <span class="m">\(x = 4,96511423174428\)</span>. Il en résulte que </p><div class="equation">\[ \la _{\rm max} = \frac {hc}{x k_BT} = {0{,}002\,897\,771\,955\,\mathrm{m\,K}}\frac 1T \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77003r2"></a>
+<a id="x37-77004x2"></a>
+<p><span class="boite-num">Problème 6.2</span> Absence de catastrophe ultraviolette
+</p>
+</div>
+<p>En procédant à une approximation sur la fonction <span class="m">\(L_\nu (\nu ,T)\)</span> donnée par la loi de Planck, montrez que la catastrophe
+ultraviolette est évitée.
+</p>
+<details class="solution"><summary>Solution</summary>
+                                                                                         
+                                                                                         
+<p>On doit procéder à une approximation de la loi de Planck (<a href="quanta-A.html#eq-eq-luminance_Planck">6.10</a>) aux fréquences élevées qui produise une fonction
+facilement intégrable sur les fréquences. Justement, quand <span class="m">\(h\nu \gg k_BT\)</span>, on peut négliger <span class="m">\(1\)</span> en comparaison de <span class="m">\(\er ^{h\nu /k_BT}\)</span> au
+dénominateur et on trouve </p><div class="equation">\[ L_\nu (\nu ,T) \approx \frac {2h\nu ^3}{c^2} \er ^{-h\nu /k_BT} \]</div>
+<p>Or toute intégrale de la forme </p><div class="equation">\[ \int _a^\infty x^m \er ^{-x}\dr x \]</div>
+<p>est finie, pour une puissance positive quelconque <span class="m">\(m\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77005r3"></a>
+<a id="x37-77006x3"></a>
+<p><span class="boite-num">Problème 6.3</span> Applications de la loi de Wien
+</p>
+</div>
+<p><span class="partie">A</span> Quelle est la température du Soleil si le maximum de <span class="m">\(L_\la \)</span> est observé à <span class="m">\(\la ={502\,\mathrm{nm}}\)</span>?
+</p><p><span class="partie">B</span> Le rayonnement fossile de l’Univers est caractérisé par une température <span class="m">\(T={2{,}7\,\mathrm{K}}\)</span>. Où est le maximum de <span class="m">\(L_\la \)</span> en longueur
+d’onde?
+</p><p><span class="partie">C</span> Quelle est la longueur d’onde dominante <span class="m">\(\la _{\rm max}\)</span> d’une fonderie d’acier à <span class="m">\({2000\,\mathrm{K}}\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>On applique la formule (<a href="quanta-A.html#eq-eq-Wien_lambda">6.22</a>) dans tous les cas.
+</p><p><span class="partie">A </span><span class="m">\(T={5772\,\mathrm{K}}\)</span>
+</p><p><span class="partie">B </span><span class="m">\(\la = {1{,}07\,\mathrm{mm}}\)</span>, ce qui correspond à des micro-ondes
+</p><p><span class="partie">C </span><span class="m">\(\la = 1,45\;\mu {\rm m}\)</span>, soit dans l’infrarouge
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77007r4"></a>
+<a id="x37-77008x4"></a>
+<p><span class="boite-num">Problème 6.4</span> Puissance rayonnée par le Soleil
+</p>
+</div>
+<p>Quelle est la puissance totale émise par le Soleil selon la loi de Stefan-Boltzmann, en supposant qu’il rayonne
+comme un corps noir? La longueur d’onde associée au rayonnement maximal du Soleil dans <span class="m">\(L_\lambda (\lambda ,T)\)</span> est de <span class="m">\({500\,\mathrm{nm}}\)</span>. Le rayon
+équatorial du Soleil est <span class="m">\({696\,342\,\mathrm{km}}\)</span>.
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary><div class="tcolorbox tcolorbox" id="tcolobox-2">     
+<div class="tcolorbox-content"><pre><span class="no-ligne" data-n="1"></span><span style="color:#8B0000">import</span><span style="color:#000000"> scipy.constants </span><span style="color:#8B0000">as</span><span style="color:#000000"> const 
+</span><span class="no-ligne" data-n="2"></span><span style="color:#000000">Rs</span><span style="color:#000000"> = 6.96e8 </span><span style="color:#000080"><em>rayon</em></span><span style="color:#000080"> <em>du Soleil</em> 
+</span><span class="no-ligne" data-n="3"></span><span style="color:#000000">lambd</span><span style="color:#000000"> = 500e-9 </span><span style="color:#000080"><em>longueur</em></span><span style="color:#000080"> <em>d'onde</em> 
+</span><span class="no-ligne" data-n="4"></span><span style="color:#000000">W</span><span style="color:#000000"> = 'Wien wavelength displacement law constant' 
+</span><span class="no-ligne" data-n="5"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">const</span><span style="color:#000000">.</span><span style="color:#000000"> de Wien:', const.value(W), const.unit(W)) 
+</span><span class="no-ligne" data-n="6"></span><span style="color:#000000">T</span><span style="color:#000000"> = const.value(W)/lambd 
+</span><span class="no-ligne" data-n="7"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">temperature</span><span style="color:#000000"> = ', T, 'K') 
+</span><span class="no-ligne" data-n="8"></span><span style="color:#000000">E</span><span style="color:#000000"> = const.Stefan_Boltzmann*T**4 
+</span><span class="no-ligne" data-n="9"></span><span style="color:#000000">P</span><span style="color:#000000"> = 4*const.pi*Rs**2*E 
+</span><span class="no-ligne" data-n="10"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">puissance</span><span style="color:#000000"> = ', P, 'W')</span>
+</pre>
+ 
+</div> 
+</div><div class="tcolorbox tcolorbox" id="tcolobox-3">     
+<div class="tcolorbox-content"><pre><span class="no-ligne" data-n="1"></span><span style="color:#000000">const</span><span style="color:#000000">.</span><span style="color:#000000"> de Wien: 0.002897771955 m K 
+</span><span class="no-ligne" data-n="2"></span><span style="color:#000000">temperature</span><span style="color:#000000"> = 5795.54391 K 
+</span><span class="no-ligne" data-n="3"></span><span style="color:#000000">puissance</span><span style="color:#000000"> = 3.894187714592083e+26 W</span>
+</pre>
+ 
+</div> 
+</div></details></div>
+
+                                                                                      
+                                                                                      
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77022r5"></a>
+<a id="x37-77023x5"></a>
+<p><span class="boite-num">Problème 6.5</span> Pression de radiation du Soleil sur la Terre
+</p>
+</div>
+<p>En supposant que tout le rayonnement solaire incident sur la Terre est absorbé, quel est le rapport
+entre la force répulsive exercée par ce rayonnement sur la Terre et la force de gravité exercée par le
+Soleil?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(L_\odot = {3{,}83\times 10^{26}\,\mathrm{W}}\)</span> la puissance rayonnée par le Soleil, <span class="m">\(d = {1{,}50\times 10^{11}\,\mathrm{m}}\)</span> la distance Terre-Soleil et <span class="m">\(R = {6{,}37\times 10^{6}\,\mathrm{m}}\)</span> le rayon de la Terre. L’intensité du
+rayonnement solaire au niveau de la Terre (la constante solaire) est </p><div class="equation">\begin{equation*} I = \frac {L_\odot }{4\pi d^2} = {1{,}36\times 10^{3}\,\mathrm{W/m^2}} \end{equation*}</div>
+<p>Le rayonnement transporte une quantité de mouvement <span class="m">\(E/c\)</span> par unité d’énergie (la relation <span class="m">\(E=pc\)</span> s’applique aux photons).
+S’il est entièrement absorbé, il transfère à la Terre, par unité de temps, la quantité de mouvement qu’il transporte
+à travers la section efficace <span class="m">\(\pi R^2\)</span> de la Terre : </p><div class="equation">\begin{equation*} F_{\rm rad} = \frac {I}{c}\,\pi R^2 = \frac {L_\odot R^2}{4cd^2} = {5{,}8\times 10^{8}\,\mathrm{N}} \end{equation*}</div>
+<p>La force de gravité exercée par le Soleil est </p><div class="equation">\begin{equation*} F_{\rm grav} = \frac {GM_\odot M_T}{d^2} = \frac {{6{,}67\times 10^{-11}\,\mathrm{N\,m^2/kg^2}}\times {1{,}99\times 10^{30}\,\mathrm{kg}}\times {5{,}97\times 10^{24}\,\mathrm{kg}}}{({1{,}50\times 10^{11}\,\mathrm{m}})^2} = {3{,}5\times 10^{22}\,\mathrm{N}} \end{equation*}</div>
+<p>Le rapport des deux forces est </p><div class="equation">\begin{equation*} \frac {F_{\rm rad}}{F_{\rm grav}} = \frac {L_\odot R^2}{4cGM_\odot M_T} = 1,6\ala {-14} \end{equation*}</div>
+<p>Il ne dépend pas de la distance au Soleil, puisque les deux forces décroissent comme <span class="m">\(1/d^2\)</span>. La pression de radiation est
+donc complètement négligeable pour le mouvement de la Terre. Elle ne l’est plus pour des objets beaucoup plus
+petits : le rapport est proportionnel à <span class="m">\(R^2/M_T\propto 1/(\rho R)\)</span>, de sorte que pour des grains de poussière de taille micrométrique, la
+pression de radiation peut rivaliser avec la gravité solaire (c’est ce qui oriente la queue des comètes à l’opposé du
+Soleil).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<a id="x37-77024r6"></a>
+<a id="x37-77025x6"></a>
+<p><span class="boite-num">Problème 6.6</span> Absorption d’un photon par un électron libre
+</p>
+</div>
+<p>Montrez qu’un électron libre (c’est-à-dire non lié à un atome ou un matériau) ne peut pas absorber un photon.
+Indice : vérifiez que la conservation simultanée de l’énergie et de la quantité de mouvement est impossible dans ce
+cas.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Plaçons-nous dans le référentiel où l’électron est initialement au repos (un tel référentiel existe toujours pour une
+particule massive), et supposons qu’il absorbe un photon d’énergie <span class="m">\(E_\gamma = h\nu \)</span> et de quantité de mouvement <span class="m">\(p_\gamma = h\nu /c\)</span>. Après
+l’absorption, il ne reste que l’électron, d’énergie <span class="m">\(E'\)</span> et de quantité de mouvement <span class="m">\(\pv '\)</span>. La conservation de l’énergie et de
+la quantité de mouvement impose </p><div class="equation">\begin{equation*} E' = m_ec^2 + h\nu \Quad \pv ' = \pv _\gamma \quad \implies \quad |\pv '| = \frac {h\nu }c \end{equation*}</div>
+<p>Or l’électron final doit satisfaire à la relation entre énergie et quantité de mouvement <span class="m">\(E'^2 = p'^2c^2 + m_e^2c^4\)</span>. En substituant,
+</p><div class="equation">\begin{equation*} \left (m_ec^2 + h\nu \right )^2 = (h\nu )^2 + m_e^2c^4 \quad \implies \quad 2m_ec^2\,h\nu = 0 \end{equation*}</div>
+<p>ce qui est impossible pour un photon d’énergie non nulle. Un électron libre ne peut donc pas absorber un
+photon.
+</p><p>On peut aussi raisonner avec la masse invariante : le quadrivecteur énergie-impulsion total avant l’absorption a
+une grandeur au carré <span class="m">\((m_ec^2+h\nu )^2 - (h\nu )^2 = m_e^2c^4 + 2m_ec^2h\nu &gt; m_e^2c^4\)</span>. Après l’absorption, il ne reste qu’un électron, dont la masse invariante est <span class="m">\(m_e\)</span>. Les deux ne
+peuvent pas être égales.
+</p><p>Ce n’est plus vrai si l’électron est lié à un atome ou à un matériau : l’atome ou le réseau peut alors absorber une
+partie de la quantité de mouvement (c’est le cas dans l’effet photoélectrique). Un électron libre peut par contre
+<em>diffuser </em>un photon, en émettant un autre photon : c’est l’effet Compton.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77026r7"></a>
+<a id="x37-77027x7"></a>
+<p><span class="boite-num">Problème 6.7</span> Refroidissement par rayonnement
+</p>
+</div>
+<p><span class="partie">A</span> Une boule uniforme de rayon <span class="m">\(R\)</span> possède une capacité calorifique <span class="m">\(C\)</span>. Cette quantité est la dérivée de l’énergie
+thermique par rapport à la température <span class="m">\(T\)</span>, de sorte qu’une variation <span class="m">\(\dr T\)</span> de la température entraine une variation <span class="m">\(C\dr T\)</span> de
+l’énergie interne de la boule. On suppose que <span class="m">\(C\)</span> est indépendante de la température. Cette boule, au temps <span class="m">\(t=0\)</span>, est
+à une température <span class="m">\(T_0\)</span> et perd de l’énergie par rayonnement selon la loi de Stefan-Boltzmann (<a href="quanta-A.html#eq-eq-Stefan-Boltzmann">6.19</a>).
+Obtenez une relation entre la température et le temps écoulé. Vous pouvez négliger le temps de
+transport de la chaleur au sein de la boule, c’est-à-dire supposer que la conductivité thermique est très
+grande. Vous pouvez aussi supposer que le rayon de la boule reste constant, indépendamment de la
+                                                                                         
+                                                                                         
+température.
+</p><p><span class="partie">B</span> Si la boule est un boulet de canon (style XVIIIe siècle) en fer de rayon <span class="m">\(R={10\,\mathrm{cm}}\)</span> tout frais sorti de la fonderie à <span class="m">\(T_0={2000\,\mathrm{K}}\)</span>, combien
+de temps faut-il avant qu’il n’atteigne la température ambiante de <span class="m">\({300\,\mathrm{K}}\)</span>? La densité du fer est de <span class="m">\({7{,}874\,\mathrm{g/cm^3}}\)</span> et sa chaleur
+massique (capacité calorifique par unité de masse) est <span class="m">\({440\,\mathrm{J\,kg^{-1}\,K^{-1}}}\)</span>.
+</p><p><span class="partie">C</span> Dans les mêmes conditions qu’à la partie précédente, combien de temps faudrait-il à la Terre (<span class="m">\(R={6380\,\mathrm{km}}\)</span>) pour refroidir?
+On suppose que la Terre est faite essentiellement de fer. Le résultat est-il raisonnable étant donné ce qu’on sait sur
+l’âge de la Terre? Comment expliquer cette énorme différence?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On suppose que la perte d’énergie de la boule se fait par rayonnement, donc </p><div class="equation">\[ \del Et = -\s T^4 (4\pi R^2) \]</div>
+<p>selon la loi de Stefan-Boltzmann. En même temps, </p><div class="equation">\[ \dr E = C\dr T \implies \del Tt = \frac 1C \del Et = -\frac \s C (4\pi R^2)T^4 \]</div>
+<p>ou encore </p><div class="equation">\[ \frac {\dr T}{T^4} = -\dr t \frac \s C (4\pi R^2) \implies \int _{T_0}^{T_f}\frac {\dr T}{T^4} = - \frac \s C (4\pi R^2) t \]</div>
+<p>où <span class="m">\(T_f\)</span> est la température finale au temps <span class="m">\(t\)</span>. L’intégrale est, heureusement, triviale : </p><div class="equation">\[ \frac 1{3T_f^3} - \frac 1{3T_0^3} = \frac \s C (4\pi R^2) t \implies t = \left (\frac 1{T_f^3} - \frac 1{T_0^3}\right ) \frac {C}{12\pi \s R^2} \]</div>
+<p><span class="partie">B</span> On calcule, selon ces données que <span class="m">\(M={32{,}98\,\mathrm{kg}}\)</span>, <span class="m">\(C={14\,512\,\mathrm{J/K}}\)</span> et donc <span class="m">\(t={6{,}96\,\mathrm{h}}\)</span>.
+</p><p><span class="partie">C</span> Pour la Terre, on a plutôt <span class="m">\(M={8{,}56\times 10^{24}\,\mathrm{kg}}\)</span> (trop élevé, car la Terre est moins dense en moyenne que le fer), <span class="m">\(C={3{,}77\times 10^{27}\,\mathrm{J/K}}\)</span> et donc <span class="m">\(t = {50\,662\,\mathrm{ans}}\)</span>. L’âge de la
+Terre est plutôt de <span class="m">\({4{,}5\times 10^{9}\,\mathrm{ans}}\)</span> et les petites imprécisions de notre calcul ne peuvent expliquer cette différence.
+En fait, la Terre contient une source de chaleur : la désintégration des nucléides instables en son
+sein.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77028r8"></a>
+<a id="x37-77029x8"></a>
+<p><span class="boite-num">Problème 6.8</span> Effet photoélectrique dans un modèle classique
+</p>
+</div>
+<p>Une surface de potassium (fonction de travail <span class="m">\(={2{,}0\,\mathrm{eV}}\)</span>) est située à <span class="m">\({75\,\mathrm{cm}}\)</span> d’une ampoule incandescente de <span class="m">\({100\,\mathrm{W}}\)</span>, dont on
+peut affirmer que 5% de la puissance d’entrée est en fait rayonnée. En supposant que chaque atome
+de potassium est l’équivalent d’un disque de diamètre <span class="m">\(2a={1\,\mathrm{Å}}\)</span>, calculez le temps requis pour que chaque
+atome accumule assez d’énergie pour éjecter un électron, dans un modèle classique ondulatoire du
+rayonnement, quand on suppose que tout le rayonnement incident est absorbé. Étant donné que
+dans ces circonstances le photo-courant débute presque immédiatement après l’illumination (<span class="m">\(\sim {1\times 10^{-9}\,\mathrm{s}}\)</span>), que
+concluez-vous?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La puissance de rayonnement incidente sur un atome est l’angle solide sous-tendu par l’atome divisé par <span class="m">\(4\pi \)</span>, fois la
+                                                                                         
+                                                                                         
+puissance rayonnée totale : </p><div class="equation">\[ W = \frac {\pi ({5\times 10^{-11}\,\mathrm{m}})^2}{4\pi ({0{,}75\,\mathrm{m}})^2} 0,05 \times {100\,\mathrm{W}} = {5{,}56\times 10^{-21}\,\mathrm{W}} \]</div>
+<p>Le temps requis pour absorber <span class="m">\({2{,}0\,\mathrm{eV}}\)</span> est </p><div class="equation">\[ t = \frac {{2{,}0\,\mathrm{eV}}\times {1{,}6\times 10^{-19}\,\mathrm{J/eV}}}{W} = {57{,}6\,\mathrm{s}} \]</div>
+<p>C’est <span class="m">\(10^{11}\)</span> fois trop long. On en conclut que l’énergie n’est pas absorbée progressivement, mais par paquets. Bien
+sûr la puissance absorbée totale sur l’échantillon de potassium est la même; c’est la distribution de
+l’absorption dans le temps qui change. Dans le cas quantique, les paquets sont absorbés de manière
+stochastique (aléatoire), et en moyenne le premier paquet est absorbé en deçà d’une nanoseconde pour cet
+exemple.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse28.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quanta-D.html">← Annexes : démonstrations</a><a class="apres" href="atome.html">7. La structure de l’atome →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6. Premières manifestations des quanta – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a><ol><li><a href="#le-rayonnement-du-corps-noir"><b>A</b> Le rayonnement du corps noir</a></li><li><a href="#leffet-photoelectrique"><b>B</b> L’effet photoélectrique</a></li><li><a href="#la-chaleur-specifique-des-solides"><b>C</b> La chaleur spécifique des solides</a></li><li><a href="#annexes-demonstrations"><b>D</b> Annexes : démonstrations</a><ol><li><a href="#denombrement-des-vecteurs-donde"><b>1</b> Dénombrement des vecteurs d’onde</a></li><li><a href="#relation-entre-luminance-et-densite-denergie"><b>2</b> Relation entre luminance et densité d’énergie</a></li><li><a href="#le-theoreme-dequipartition"><b>3</b> Le théorème d’équipartition</a></li><li><a href="#demonstration-de-la-loi-de-planck"><b>4</b> Démonstration de la loi de Planck</a></li></ol></li><li><a href="#problemes4"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quanta.html">Une page par section</a></p></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<h1><a id="premieres-manifestations-des-quanta"></a><a id="x32-670006"></a><span class="num">6</span> Premières manifestations des quanta</h1>
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+
+<a id="tailtch6.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="le-rayonnement-du-corps-noir"><span class="num">A</span>   <a id="x33-68000A"></a>Le rayonnement du corps noir</h2></summary>
+
+
+<p>Il arrive souvent en science que la première manifestation d’une révolution à venir ne se produise
+pas dans le problème le plus simple. C’est un caprice malheureux de l’histoire de la physique que la
+constante de Planck, qui représente la physique quantique partout où elle se manifeste, soit apparue pour
+expliquer un phénomène relativement complexe, soit le rayonnement électromagnétique d’un corps
+chauffé.
+</p><p><span class="marge">Luminance</span>Le problème est le suivant : lorsqu’un corps est chauffé, comme par exemple une barre de métal
+chauffée au rouge, il émet un rayonnement électromagnétique à large spectre, qui englobe le visible si
+la température est suffisamment élevée. En soi, il s’agit d’un problème physique difficile à étudier
+expérimentalement, car il soulève la question de la détection des ondes électromagnétiques dans le spectre visible,
+en deçà (dans l’infrarouge), et au-delà (dans l’ultraviolet). Les techniques de mesure ne sont pas les mêmes dans
+toutes les régions du spectre. En somme, ce qu’on désire mesurer et expliquer est la puissance émise par l’objet,
+par unité de surface de l’objet, par unité d’angle solide de l’observateur et par unité de fréquence. On appelle cette
+quantité la <em>luminance spectrale </em>et on la note <span class="m">\(L_\nu (\nu ,T)\)</span>. C’est une fonction de la fréquence et de la température :
+                                                                                         
+                                                                                         
+</p><div class="equation">\[ L_\nu (\nu ,T)\dr A\dr \Omega \dr \nu \quad =\quad \parbox{22em}{puissance émise dans un angle solide $\dr \Om $ par une surface $\dr A$ normale à la direction de propagation, sous la forme de rayonnement électromagnétique compris entre la fréquence $\nu $ et la fréquence $\nu +\dr \nu $, à une température $T$.} \]</div>
+<p>La notation <span class="m">\(L_\nu \)</span> indique que la luminance est une densité <em>en fréquence</em>, c’est-à-dire définie par unité de fréquence; elle
+dépend aussi de la fréquence et de la température, d’où la notation <span class="m">\(L_\nu (\nu ,T)\)</span>.
+</p>
+<figure class="cote" id="fig-6.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/corps_noir.svg" alt="Figure 6.1 – Schéma du corps noir : une cavité à température \(T\) qui absorbe tout rayonnement incident sur l’orifice (en bleu) et qui émet en contrepartie un rayonnement semblable qui sort de l’orifice après de multiples échanges avec les parois." loading="lazy" style="width:13.6em;aspect-ratio:341/227"><a id="x33-68001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 6.1 – </span><span class="content">Schéma du corps noir : une cavité à température <span class="m">\(T\) </span>qui absorbe tout rayonnement incident sur l’orifice (en bleu) et qui émet
+ en contrepartie un rayonnement semblable qui sort de l’orifice après de multiples échanges avec les parois.                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Densité d’énergie</span>La luminance peut aussi s’exprimer en fonction de la densité spectrale d’énergie du
+rayonnement émis par l’objet, qu’on note <span class="m">\(u_\nu (\nu ,T)\)</span> : </p><div class="equation">\[ u_\nu (\nu ,T)\dr V\dr \nu \quad =\quad \parbox{22em}{énergie du rayonnement électromagnétique contenu dans un volume $V$ et compris entre la fréquence $\nu $ et la fréquence $\nu +\dr \nu $, à une température $T$.} \]</div>
+<p>Cette énergie peut en principe se propager dans toutes les directions également (angle solide de <span class="m">\(4\pi \)</span>)
+à la vitesse de la lumière (<span class="m">\(c\)</span>). On montre à l’annexe <a href="#relation-entre-luminance-et-densite-denergie">6.D.2</a> que la relation entre <span class="m">\(u_\nu \)</span> et <span class="m">\(L_\nu \)</span> est simplement
+</p><div class="equation"><a id="x33-68002r1"></a>\begin{equation} L_\nu (\nu ,T) = \frac c{4\pi } u_\nu (\nu ,T)~~. \tag{6.1}\end{equation}</div>
+<p>La luminance <span class="m">\(L_\nu \)</span> est une quantité immédiatement observable expérimentalement, alors que la densité d’énergie <span class="m">\(u_\nu \)</span> est
+un concept plus fondamental, ou théorique.
+</p><p><span class="marge">Corps noir</span>Ce rayonnement peut être affecté par la nature du corps, cependant. Certaines substances et surfaces
+sont plus propres à absorber et émettre du rayonnement que d’autres, à une température donnée. Comme la
+température intervient, la notion d’équilibre thermique est aussi importante : on doit supposer que le
+corps est approximativement en équilibre thermique avec son environnement, et ce du point de vue
+même du rayonnement. Autrement dit, pour s’attaquer à ce problème de manière la plus simple
+possible, il faut supposer que le corps, maintenu à une température <span class="m">\(T\)</span>, absorbe autant de rayonnement
+qu’il en émet, et ce à toutes les fréquences. Il faut aussi que le corps absorbe tout le rayonnement
+incident, ce qui est moins courant. En effet, si le corps réfléchit (ou absorbe) une partie du rayonnement
+différemment selon les fréquences, la distribution en fréquence du rayonnement au sein du corps va
+être affectée. Le corps rayonnant idéal avec cette propriété d’absorption parfaite serait une cavité
+maintenue à une température <span class="m">\(T\)</span> dans laquelle un trou a été aménagé pour laisser entrer le rayonnement et
+le laisser sortir (voir fig. <a href="#fig-6.1">6.1</a>). Toute onde incidente sur le trou serait captée par la cavité, subirait
+peut-être de multiples réflexions à l’intérieur de la cavité, serait éventuellement absorbée par ses
+parois, en même temps que du rayonnement serait émis et pourrait éventuellement sortir par le même
+orifice. Comme ce système (l’orifice) absorbe tout le rayonnement qui le frappe, on le qualifie de
+<em>corps noir</em>. Le nom est paradoxal, évidemment, puisque c’est précisément le rayonnement émis par le
+corps noir qui nous intéresse, mais la situation d’équilibre force l’émission à compenser exactement
+l’absorption.
+</p>
+<figure class="cote" id="fig-6.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/angle_solide.png" alt="Figure 6.2 – Définition géométrique de l’angle solide en tant que surface \(A\) sur une sphère, divisée par le carré du rayon : \(\Omega = A/r^2\). L’angle solide maximal est de \(4\pi \), quand la totalité de la sphère est couverte. [source: wikimedia]" loading="lazy" style="width:16.4em;aspect-ratio:500/500"><a id="x33-68003r2"></a>
+
+<figcaption><span class="fig-num"> Figure 6.2 – </span><span class="content">Définition géométrique de l’angle solide en tant que surface <span class="m">\(A\) </span>sur une sphère, divisée par le carré du rayon : <span class="m">\(\Omega = A/r^2\)</span>. L’angle solide
+ maximal est de <span class="m">\(4\pi \)</span>, quand la totalité de la sphère est couverte.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Angle_solide_coordonnees.svg">wikimedia</a>]</span>                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<div class="boite encadre"><div class="boite-titre">
+<p>Notion d’angle solide
+</p>
+</div>
+<p>Un angle plan est défini comme le rapport entre la longueur de l’arc de cercle sous-tendu et le rayon du cercle. Un
+angle solide est la généralisation à trois dimensions du même concept : une portion <span class="m">\(A\)</span> de la surface d’une sphère de
+rayon <span class="m">\(r\)</span> sous-tend un angle solide <span class="m">\(\Omega \)</span>, défini par le rapport entre l’aire de cette portion de la surface et le carré du
+rayon de la sphère <span class="m">\(\Omega = A/r^2\)</span> (voir la fig. <a href="#fig-6.2">6.2</a>). Comme la surface de la sphère est <span class="m">\(4\pi r^2\)</span>, l’angle solide maximal est de
+<span class="m">\(4\pi \)</span>.
+</p><p>En coordonnées sphériques, l’angle solide s’obtient en intégrant sur <span class="m">\(\t \)</span> et <span class="m">\(\p \)</span> au sein d’une région angulaire
+déterminée : </p><div class="equation"><a id="x33-68004r2"></a>\begin{equation} \Omega = \int _\Omega \dr \p \;\sin \t \dr \t \tag{6.2}\end{equation}</div>
+
+<p>de sorte que l’élément d’angle solide <span class="m">\(\dr \Omega \)</span> s’exprime comme <span class="m">\(\dr \Omega = \sin \t \dr \t \;\dr \p \)</span>. Notez que ces expressions peuvent formellement mener
+à un résultat positif ou négatif selon l’ordre des limites d’intégration, alors que l’angle solide est toujours positif. Il
+est fréquent d’intégrer sur la variable <span class="m">\(u=\cos \t \)</span>, de sorte que <span class="m">\(\dr \cos \t = -\sin \t \dr \t \)</span> et </p><div class="equation"><a id="x33-68005r3"></a>\begin{equation} \int _0^\pi f(\t )\sin \t \dr \t = -\int _1^{-1} f(\t )\dr \cos \t = \int _{-1}^1 f(\t )\dr \cos \t ~~. \tag{6.3}\end{equation}</div>
+
+</div>
+<p><span class="marge">Loi de Wien</span>L’expérience montre que la fréquence de luminance maximale d’un corps noir est proportionnelle à la
+température du corps. C’est la <em>loi du déplacement de Wien</em>, nommée d’après Wilhelm <span class="nom">Wien </span>(1864/1928) :
+</p><div class="equation"><a id="x33-68006r4"></a>\begin{equation} \nu _{\rm max} = {58{,}8\,\mathrm{GHz/K}}\,T \tag{6.4}\end{equation}</div>
+<p>où <span class="m">\(T\)</span> est la température absolue du corps, en kelvin. La figure <a href="#fig-6.3">6.3</a> illustre les températures associées aux fréquences
+et aux longueurs d’onde du rayonnement.
+</p>
+<figure class="dessous" id="fig-6.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/spectreEM.svg" alt="Figure 6.3 – Spectre électromagnétique, en relation avec la température correspondante du corps noir, l’échelle de longueur d’onde associée et la pénétration dans l’atmosphère. [source: wikimedia]" loading="lazy" style="width:100%;aspect-ratio:657/379"><a id="x33-68007r3"></a>
+
+<figcaption><span class="fig-num"> Figure 6.3 – </span><span class="content">Spectre électromagnétique, en relation avec la température correspondante du corps noir, l’échelle de longueur d’onde
+ associée et la pénétration dans l’atmosphère. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:EM_Spectrum_Properties_edit_fr.svg">wikimedia</a>]</span>                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Un problème important de la fin du XIXe siècle fut le calcul théorique de la luminance du corps
+noir. Ce calcul devait être basé sur les lois nouvellement découvertes de la physique statistique et de
+l’électromagnétisme. On présumait que le rayonnement électromagnétique était émis par des charges accélérées
+au sein du corps rayonnant. On représentait généralement ces charges accélérées par des oscillateurs
+harmoniques avec un large spectre de fréquences possibles, qui pouvaient chacun émettre ou absorber de la
+lumière. La lumière, quant à elle, était une superposition de différents modes d’oscillation du champ
+électromagnétique. Chaque mode d’oscillation était considéré comme un système séparé, avec son énergie
+propre, etc.
+</p><p><span class="marge">formule de Rayleigh-Jeans</span>John William <span class="nom">Strutt</span>, baron <span class="nom">Rayleigh </span>(1842/1911) et James <span class="nom">Jeans </span>(1877/1946)
+appliquèrent les idées de Boltzmann à ce problème, en particulier le <em>théorème d’équipartition</em>, qui stipule que
+chaque mode impliqué devrait avoir la même énergie moyenne <span class="m">\(k_BT\)</span>. Il en résulte la formule suivante pour la
+luminance : </p><div class="equation"><a id="x33-68008r5"></a>\begin{equation} L_\nu (\nu ,T) = \frac {2\nu ^2 k_BT}{c^2} \Quad \mtext {(Rayleigh-Jeans)} \tag{6.5}\end{equation}</div>
+<p>ou encore, pour la densité spectrale, </p><div class="equation" id="eq-eq-uRayleigh-Jeans"><a id="x33-68009r6"></a>\begin{equation} u_\nu (\nu ,T) = \frac {8\pi \nu ^2 k_BT}{c^3} \Quad \mtext {(Rayleigh-Jeans)}~~. \tag{6.6}\end{equation}</div>
+<p>Voyons comment on démontre cette formule. <span class="marge">Dénombrement des modes</span>Il nous faut compter le nombre de
+vecteurs d’onde correspondant à une fréquence située entre <span class="m">\(\nu \)</span> et <span class="m">\(\nu +\dr \nu \)</span> et multiplier ce nombre par <span class="m">\(k_BT\)</span> pour obtenir
+l’énergie électromagnétique moyenne. Pour cela, il faut utiliser la formule (<a href="#eq-eq-k_décompte">6.33</a>) démontrée dans l’annexe <a href="#denombrement-des-vecteurs-donde">6.D.1</a>,
+qui nous permet de transformer une somme sur des modes d’oscillation en une intégrale sur les vecteurs d’onde.
+Cette formule nous permet de dénombrer le nombre de vecteurs d’onde associés à une intervalle de fréquences
+allant de <span class="m">\(\nu \)</span> à <span class="m">\(\nu +\dr \nu \)</span>. La relation entre fréquence et vecteur d’onde pour la lumière est <span class="m">\(\om = 2\pi \nu = c|\kv |\)</span>. Les modes dont la fréquence est
+contenue entre <span class="m">\(\nu \)</span> et <span class="m">\(\nu +\dr \nu \)</span> occupent une mince coquille sphérique de rayon <span class="m">\(|\kv | = 2\pi \nu /c\)</span> dans l’espace des vecteurs d’onde et
+d’épaisseur <span class="m">\(\dr |\kv | = 2\pi \dr \nu /c\)</span>. Le volume d’une coquille sphérique dans l’espace des vecteurs d’onde dont le rayon est <span class="m">\(|\kv |\)</span> et l’épaisseur
+<span class="m">\(\dr |\kv |\)</span> est simplement </p><div class="equation">\begin{equation*} 4\pi \kv ^2 \dr |\kv | = 4\pi \pfrac {2\pi }{c}^3 \nu ^2\dr \nu ~~. \end{equation*}</div>
+<p>Le nombre de vecteurs d’ondes dans cette coquille est donc (on multiplie par <span class="m">\(V/(2\pi )^3\)</span>, selon la formule (<a href="#eq-eq-k_décompte">6.33</a>))
+</p><div class="equation"><a id="x33-68010r7"></a>\begin{equation} 4\pi V\, \frac {\nu ^2\dr \nu }{c^3}~~. \tag{6.7}\end{equation}</div>
+<p>On doit ensuite multiplier ce nombre par 2, car les ondes électromagnétiques comptent 2 polarisations possibles
+par vecteur d’onde, ces deux polarisations constituant des modes d’oscillations indépendants. Si on multiplie
+ensuite par <span class="m">\(k_BT\)</span> et qu’on divise par le volume et par <span class="m">\(\dr \nu \)</span>, on obtient la densité spectrale d’énergie par unité de volume
+(<a href="#eq-eq-uRayleigh-Jeans">6.6</a>). Un point important est que le résultat est indépendant du volume <span class="m">\(V\)</span>, même si le volume apparait dans la
+formule (<a href="#eq-eq-k_décompte">6.33</a>).
+</p><p><span class="marge">Catastrophe ultraviolette</span>Selon cette relation, la puissance du rayonnement augmente de manière quadratique
+avec la fréquence, ce qui entraine que la puissance totale émise est infinie : </p><div class="equation" id="eq-eq-Rayleigh-Jeans"><a id="x33-68011r8"></a>\begin{equation} L(T) = \int _0^\infty \dr \nu \; L_\nu (\nu ,T) \to \infty \tag{6.8}\end{equation}</div>
+<p>Cet état de fait est appelé la <em>catastrophe ultraviolette</em>, comme tout résultat théorique n’ayant pas de sens en raison
+d’une divergence causée par un comportement aux hautes fréquences.
+</p>
+<figure class="cote" id="fig-6.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/spectre_noir.svg" alt="Figure 6.4 – Luminance \(L_\nu (\nu ,T)\) du corps noir selon la distribution de Planck à différentes températures." loading="lazy" style="width:27.3em;aspect-ratio:339.84/226.08"><a id="x33-68012r4"></a>
+
+<figcaption><span class="fig-num"> Figure 6.4 – </span><span class="content">Luminance <span class="m">\(L_\nu (\nu ,T)\) </span>du corps noir selon la distribution de Planck à différentes températures.                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Loi de Planck</span>La solution à ce paradoxe fut proposée par Max <span class="nom">Planck </span>(1858/1947) en 1900. Planck suppose que la
+lumière est émise et absorbée par des oscillateurs matériels (les atomes). L’hypothèse principale de Planck est que
+ces oscillateurs ne peuvent émettre ou absorber de la lumière qu’en paquets d’énergie <span class="m">\(E=h\nu \)</span>. Cela revient à dire, en
+pratique, qu’un mode d’oscillation donné de la lumière ne peut pas porter une énergie réelle quelconque, mais que
+son énergie doit être un multiple entier d’une énergie minimale <span class="m">\(E=h\nu \)</span>, où <span class="m">\(h\)</span> est une constante universelle. Dès lors le
+théorème d’équipartition n’est plus valable, et l’énergie moyenne dans le mode d’oscillation doit être
+calculée différemment. On montre dans l’annexe <a href="#demonstration-de-la-loi-de-planck">6.D.4</a> que cette énergie moyenne est donnée par
+</p><div class="equation" id="eq-eq-preuvePlanck1"><a id="x33-68013r9"></a>\begin{equation} \langle E\rangle = \frac {h\nu }{\er ^{h\nu /k_BT}-1} ~~. \tag{6.9}\end{equation}</div>
+<p>Planck en déduisit la formule suivante pour la luminance et la densité spectrale : </p><div class="equation" id="eq-eq-luminance_Planck"><a id="x33-68014r10"></a>\begin{equation} \boxEq { \begin{aligned} L_\nu (\nu ,T) &amp;= \frac {2h\nu ^3}{c^2}\frac 1{\er ^{h\nu /k_BT}-1}\\[8pt] u_\nu (\nu ,T) &amp;= \frac {8\pi h\nu ^3}{c^3}\frac 1{\er ^{h\nu /k_BT}-1} \end{aligned} } \Quad \mtext {(Planck)}\\ \tag{6.10}\end{equation}</div>
+<p>La constante <span class="m">\(h\)</span>, dite <em>constante de Planck</em>, est alors déterminée empiriquement à partir de la luminance observée. La
+valeur actuelle, déterminée par d’autres moyens, est </p><div class="equation"><a id="x33-68015r11"></a>\begin{equation} \boxEq {h = {6{,}626\,070\,15\times 10^{-34}\,\mathrm{J/Hz}}} \tag{6.11}\end{equation}</div>
+<p><span class="marge">Loi de Rayleigh-Jeans en tant que cas limite</span>On constate que la loi de Rayleigh-Jeans est une approximation de la
+loi de Planck, valable aux petites fréquences. En effet si on développe en série de Taylor la deuxième fraction de la
+loi de Planck, on trouve </p><div class="equation"><a id="x33-68016r12"></a>\begin{equation} \frac 1{\er ^{h\nu /k_BT}-1} \approx \frac 1{h\nu /k_BT} = \Frac {k_BT}{h\nu } \tag{6.12}\end{equation}</div>
+<p>ce qui mène, après multiplication par le facteur <span class="m">\(2h\nu ^3/c^2\)</span>, à l’expression (<a href="#eq-eq-Rayleigh-Jeans">6.8</a>).
+</p><p><span class="marge">La loi de Wien à partir de la loi de Planck</span>La loi du déplacement de Wien peut aussi être déduite de la formule de
+Planck, en cherchant le maximum de la luminance : </p><div class="equation"><a id="x33-68017r13"></a>\begin{equation} 0 = \del {L_\nu (\nu ,T)}\nu = \frac 3\nu I - I \frac {\er ^{h\nu /k_BT} h/k_BT}{\er ^{h\nu /k_BT}-1} = \frac I\nu \left ( 3 - \frac {\er ^x x}{\er ^x - 1} \right ) \qquad x:= \frac {h\nu }{k_BT} \tag{6.13}\end{equation}</div>
+<p>On doit alors résoudre l’équation transcendante </p><div class="equation"><a id="x33-68018r14"></a>\begin{equation} 3(\er ^x - 1) = x\er ^x \tag{6.14}\end{equation}</div>
+<p>numériquement. Outre la solution triviale à <span class="m">\(x=0\)</span> (qui ne nous intéresse pas ici car nous avons divisé par <span class="m">\(\nu \)</span> pour
+parvenir à l’équation ci-dessus), on trouve <span class="m">\(x=2,821439\)</span>. La loi de Wien est donc retrouvée : </p><div class="equation"><a id="x33-68019r15"></a>\begin{equation} \frac {h\nu _{\rm max}}{k_BT} = 2,821439 \mtext {ou} \nu _{\rm max} = {58{,}789\,257\,570\,\mathrm{GHz/K}}\,T \tag{6.15}\end{equation}</div>
+<p><span class="marge">Luminance intégrée</span>Une autre quantité d’intérêt est la luminance intégrée sur les fréquences, soit la puissance
+totale émise par unité de surface perpendiculaire à la direction du rayonnement et par unité d’angle solide. On
+constate facilement que </p><div class="equation"><a id="x33-68020r16"></a>\begin{equation} L(T) = \int _0^\infty \dr \nu \; L_\nu (\nu ,T) = \frac {2(k_BT)^4}{h^3c^2}\int _0^\infty \frac {x^3 \dr x}{\er ^x-1} \tag{6.16}\end{equation}</div>
+<p>L’intégrale peut se faire numériquement, quoiqu’il en existe aussi une expression exacte. Elle vaut <span class="m">\(\pi ^4/15 = 6,4939394022\)</span>. Il reste donc
+</p><div class="equation"><a id="x33-68021r17"></a>\begin{equation} L(T) = \frac {2k_B^4}{h^3c^2}\frac {\pi ^4}{15} T^4 \tag{6.17}\end{equation}</div>
+<p>Cependant, si on s’intéresse à la puissance totale rayonnée par un corps, par unité de surface du corps, on doit
+intégrer sur une demi-sphère d’angle solide, et corriger par un facteur <span class="m">\(\cos \t \)</span>, <span class="m">\(\t \)</span> étant l’angle entre la direction du
+rayonnement et la normale à la surface du corps. En effet, la luminance est une puissance par unité de surface
+perpendiculaire à la direction du rayonnement et non pas par unité de surface du corps. On doit donc multiplier le
+résultat ci-dessus par </p><div class="equation"><a id="x33-68022r18"></a>\begin{equation} \int _0^{\pi /2} \sin \t \dr \t \int _0^{2\pi }\dr \p \; \cos \t = \pi \tag{6.18}\end{equation}</div>
+<p>La luminance totale <span class="m">\(M\)</span> par unité de surface du corps est donc </p><div class="equation" id="eq-eq-Stefan-Boltzmann"><a id="x33-68023r19"></a>\begin{equation} M(T) = \s T^4 \qquad \s = \frac {2\pi ^5 k_B^4}{15h^3c^2} = {5{,}670\,374\,419\times 10^{-8}\,\mathrm{W\,m^{-2}\,K^{-4}}} \tag{6.19}\end{equation}</div>
+<p>La constante <span class="m">\(\s \)</span> est appelée <em>constante de Stefan-Boltzmann</em>. Le fait marquant est que la puissance émise augmente
+comme la quatrième puissance de la température.
+</p><p><span class="marge">Luminance par unité de longueur d’onde</span>Notons que la loi de Planck peut aussi s’exprimer comme une luminance
+par unité de longueur d’onde, <span class="m">\(L_\la (\la ,T)\)</span>, définie de telle manière que la luminance intégrée est la même que si elle était
+exprimée en fonction de <span class="m">\(L_\nu (\nu ,T)\)</span> : </p><div class="equation"><a id="x33-68024r20"></a>\begin{equation} L(T) = \int _0^\infty \dr \lambda \;L_\la (\la ,T) = \int _0^\infty \dr \nu \;L_\nu (\nu ,T) \tag{6.20}\end{equation}</div>
+<p>On montre alors que (voir Prob. <a href="#x37-77002x1">6.1</a>) </p><div class="equation" id="eq-eq-luminance_lambda"><a id="x33-68025r21"></a>\begin{equation} L_\la (\la ,T) = \frac {2hc^2}{\la ^5}\frac 1{\er ^{hc/\la k_BT}-1} \tag{6.21}\end{equation}</div>
+<p>La loi de déplacement de Wien prend alors la forme suivante pour la longueur d’onde <span class="m">\(\la _{\rm max}\)</span> qui maximise <span class="m">\(L_\la (\la ,T)\)</span> :
+</p><div class="equation" id="eq-eq-Wien_lambda"><a id="x33-68026r22"></a>\begin{equation} \la _{\rm max} = \frac bT \qquad b = {2{,}897\,771\,955\times 10^{-3}\,\mathrm{m\,K}} \tag{6.22}\end{equation}</div>
+<figure class="cote" id="fig-6.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/effet_photo_schema.svg" alt="Figure 6.5 – Schéma de l’expérience de base impliquant l’effet photoélectrique. La lumière incidente sur l’émetteur E éjecte des électrons qui sont récupérés par le collecteur C, qui se situe à un potentiel \(\pm V_c\) par rapport à l’émetteur. Si \(V_c&gt;0\), les électrons sont attirés par le collecteur, sinon ils sont repoussés par lui. Si l’énergie cinétique des électrons éjectés est suffisante, ils peuvent atteindre le collecteur malgré un \(V_c\) négatif et générer un courant \(I\) (appelé dans ce cas photo-courant). On peut alors mesurer l’énergie cinétique maximale des électrons en ajustant \(V_c\). [source: wikimedia (adapté).]" loading="lazy" style="width:16.4em;aspect-ratio:295/465"><a id="x33-68027r5"></a>
+
+<figcaption><span class="fig-num"> Figure 6.5 – </span><span class="content">Schéma de l’expérience de base impliquant l’effet photoélectrique. La lumière incidente sur l’émetteur E éjecte des électrons
+ qui sont récupérés par le collecteur C, qui se situe à un potentiel <span class="m">\(\pm V_c\) </span>par rapport à l’émetteur. Si <span class="m">\(V_c&gt;0\)</span>, les électrons sont attirés par le collecteur,
+ sinon ils sont repoussés par lui. Si l’énergie cinétique des électrons éjectés est suffisante, ils peuvent atteindre le collecteur malgré un <span class="m">\(V_c\)
+ </span>négatif et générer un courant <span class="m">\(I\) </span>(appelé dans ce cas <em>photo-courant</em>). On peut alors mesurer l’énergie cinétique maximale des électrons
+ en ajustant <span class="m">\(V_c\)</span>. <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Photoelectric_effect_measurement_apparatus_-_microscopic_picture.svg">wikimedia</a> (adapté).]</span>                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Émissivité</span>Les corps réels (non noirs) sont caractérisés par une certaine <em>émissivité </em><span class="m">\(\eps (\nu )\)</span>, qui dépend en général
+de la fréquence, et qui est définie par le rapport entre la luminance réelle et celle du corps noir :
+</p><div class="equation"><a id="x33-68028r23"></a>\begin{equation} L_\nu (\nu ,T) = \eps (\nu )\frac {2h\nu ^3}{c^2}\frac 1{\er ^{h\nu /k_BT}-1}~~,\Quad \mbox {(corps réel)} \tag{6.23}\end{equation}</div>
+<p>le corps noir idéal étant caractérisé par une émissivité <span class="m">\(\eps (\om )=1\)</span>. Beaucoup de matériaux ont des émissivités proches de 1.
+L’exception est constituée des matériaux à forte capacité de réflexion, comme les métaux polis. On peut consulter
+certaines valeurs mesurées sur <a href="https://en.wikipedia.org/wiki/Emissivity">wikimedia</a>. Par exemple, la pellicule d’aluminium polie a une très faible émissivité
+(0,03), alors que l’eau a une émissivité de 0,97 dans le domaine de fréquences en-dessous du visible (la
+végétation et les animaux se comportent comme l’eau). Les caméras thermiques, qui mesurent à
+distance la température via le rayonnement émis, peuvent donner des résultats erronés en raison de la
+dépendance en fréquence de l’émissivité, qui fausse la loi de déplacement de Wien. Voir par exemple cette
+<a href="https://en.wikipedia.org/wiki/Thermal_radiation#/media/File:Emissivity_differences_on_Chopfab_beer_can.png">figure</a>.
+</p><p>Curieusement, les étoiles sont d’assez bons corps noirs, car le rayonnement demeure coincé dans la
+photosphère suffisamment longtemps pour être à peu près à l’équilibre thermique. On peut donc se
+servir de la loi de Wien pour mesurer la température des étoiles, ce qui est d’une utilité capitale en
+astrophysique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse24.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="leffet-photoelectrique"><span class="num">B</span>   <a id="x34-69000B"></a>L’effet photoélectrique</h2></summary>
+
+
+<figure class="cote" id="fig-6.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/effet_photo_relation.svg" alt="Figure 6.6 – Relation entre l’énergie cinétique maximale \(E\) des photoélectrons et la fréquence de l’illumination, pour trois métaux différents. La pente de chaque droite est \(h = {4{,}135\,667\,\mathrm{eV/PHz}}\). L’ordonnée à l’origine est l’énergie qu’il faut fournir pour extraire un électron du métal, soit le travail de sortie." loading="lazy" style="width:29.3em;aspect-ratio:339.84/226.08"><a id="x34-69001r6"></a>
+
+<figcaption><span class="fig-num"> Figure 6.6 – </span><span class="content">Relation entre l’énergie cinétique maximale <span class="m">\(E\) </span>des photoélectrons et la fréquence de l’illumination, pour trois métaux
+ différents. La pente de chaque droite est <span class="m">\(h = {4{,}135\,667\,\mathrm{eV/PHz}}\)</span>. L’ordonnée à l’origine est l’énergie qu’il faut fournir pour extraire un électron du métal, soit le
+ travail de sortie.                                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>L’effet photoélectrique, découvert principalement par Heinrich <span class="nom">Hertz </span>(1857/1894) en 1887, consiste en l’émission
+d’électrons par un métal lorsque celui-ci est illuminé par de la lumière (et, par extension, dans l’ultraviolet). Voir
+la figure <a href="#fig-6.5">6.5</a> à cet effet. Une version sophistiquée de l’expérience nécessaire fut réalisée par Robert <span class="nom">Millikan</span>
+(1868/1953).<span class="footnote-mark"><a href="#fn1x9" id="fn1x9-bk"><sup class="textsuperscript">1</sup></a></span><a id="x34-69002f1"></a>
+L’appareil permet de mesurer l’énergie cinétique maximale donnée aux électrons par la lumière absorbée. Le fait
+capital est le suivant : l’énergie cinétique donnée aux électrons ne dépend pas de l’intensité de la
+lumière incidente, mais seulement de sa fréquence, et cela selon la relation linéaire illustrée sur la
+fig. <a href="#fig-6.6">6.6</a>.
+</p><p><span class="marge">Un défi pour la physique classique</span>Ce comportement est incompréhensible en physique classique. Expliquons. Une
+onde électromagnétique classique comporte un champ électrique oscillant qui peut agir sur une particule chargée
+comme l’électron et pourrait en principe exercer une force suffisante pour l’éjecter de son milieu métallique. Plus
+l’intensité de l’onde est grande, plus le champ électrique est important et plus il devient possible d’éjecter un
+électron. La fréquence de l’onde importe peu. À la rigueur, une fréquence trop élevée serait nuisible, car l’électron
+n’aurait pas le temps d’accélérer sous l’effet du champ que déjà celui-ci aurait changé de direction et son effet
+serait en quelque sorte nul; en d’autres termes, une fréquence trop élevée nous éloignerait de la
+situation de résonance, et en plus rendrait la pénétration de l’onde électromagnétique dans le métal plus
+problématique.
+</p><p><span class="marge">Travail de sortie</span> Or, l’intensité de l’onde n’a pas d’effet. C’est la fréquence qui compte. En deçà d’une certaine
+fréquence <span class="m">\(\nu _0\)</span> qui dépend du métal considéré, aucun électron n’est émis. Au-delà de cette fréquence, la relation entre
+l’énergie et la fréquence est linéaire : </p><div class="equation" id="eq-eq-photoelectrique"><a id="x34-69004r24"></a>\begin{equation} E = h(\nu - \nu _0) = h\nu - E_0  \tag{6.24}\end{equation}</div>
+<p>où <span class="m">\(E_0\)</span> est l’énergie qu’on doit fournir pour extraire l’électron, ou <em>travail de sortie </em>(angl. <em>work function</em>).
+</p><p><span class="marge">Interprétation par Einstein</span>L’interprétation correcte de ce comportement est due à Einstein, dans un célèbre article de
+1905.<span class="footnote-mark"><a href="#fn2x9" id="fn2x9-bk"><sup class="textsuperscript">2</sup></a></span><a id="x34-69005f2"></a> À
+l’instar des oscillateurs de Planck, les électrons du métal ne peuvent absorber de l’énergie lumineuse que par
+paquets d’énergie <span class="m">\(h\nu \)</span>. Si <span class="m">\(h\nu &lt; E_0\)</span>, alors ils ne pourront pas être extraits du métal, quelle que soit l’intensité de l’onde. Par
+contre, même si l’intensité est faible, ils pourront être extraits (en petit nombre si l’intensité est faible) si <span class="m">\(h\nu &gt; E_0\)</span>. Leur
+énergie après la sortie du métal sera simplement la différence <span class="m">\(h\nu -E_0\)</span>. L’intensité du photo-courant sera, quant à elle,
+proportionnelle à l’intensité de la lumière incidente, soit le nombre de paquets d’énergie disponibles. On ne parle
+pas à l’époque de «photons», mais le concept est le même. On dit plutôt «paquets de lumière» ou «quanta de
+lumière» (all. <em>Lichtquanta</em>). Il s’agit d’une manifestation du caractère corpusculaire de la lumière, donc de la
+dualité onde-corpuscule, qui sera en 1923 étendue aux particules de matière (donc aux électrons eux-mêmes) par
+de Broglie.<span class="footnote-mark"><a href="#fn3x9" id="fn3x9-bk"><sup class="textsuperscript">3</sup></a></span><a id="x34-69007f3"></a>
+</p><p><span class="marge">ARPES</span>L’effet photoélectrique n’est pas qu’une curiosité historique. Il est couramment utilisé pour étudier les
+propriétés des matériaux, sous une forme plus sophistiquée où la quantité de mouvement des électrons
+émis est mesurée, en plus de l’énergie : c’est la <em>spectroscopie de photo-émission résolue en angle </em>(angl.
+<em>Angle-resolved photoemission spectroscopy</em>), mieux connue sous son acronyme ARPES. De plus, les cellules
+photovoltaïques qui forment la base matérielle de la conversion d’énergie solaire en électricité mettent à
+profit un avatar de l’effet photoélectrique au sein des semi-conducteurs, dans lequel les électrons ne
+sont pas émis dans le vide, mais plutôt demeurent dans le matériau, dans un état d’énergie plus
+élevé.
+
+                                                                                         
+                                                                                         
+</p>
+<p><span class="paragraphHead" id="absorption-multiphoton"> <a id="x34-70000"></a><strong>Absorption multi-photon</strong></span>
+En réalité, il est possible qu’un électron absorbe plus qu’un photon en même temps. C’est simplement
+beaucoup moins probable que l’absorption d’un seul photon à la fois. On montre cependant que cette
+probabilité d’absorber deux photons (ou trois photons, etc.) simultanément est proportionnelle à l’intensité de
+la lumière, pourvu que la lumière soit très <em>cohérente</em>, c’est-à-dire qu’elle a une longueur d’onde vraiment
+précise, comme celle produite par un laser. Certains lasers pulsés peuvent produire des champs électriques de
+courte durée très intenses et dans ce cas les électrons se comportent d’une manière plus proche des attentes
+classiques. <span class="footnote-mark"><a href="#fn4x9" id="fn4x9-bk"><sup class="textsuperscript">4</sup></a></span><a id="x34-70001f4"></a>
+</p><p><span class="marge">La quantité de mouvement du photon</span>Les quanta de lumière possèdent une énergie <span class="m">\(E=h\nu \)</span>. Si ces objets se comportent
+comme des particules, alors ils doivent aussi posséder une quantité de mouvement <span class="m">\(p\)</span>. La logique relativiste impose
+que ces particules ont une masse nulle car elles se déplacent à la vitesse <span class="m">\(c\)</span>. Donc leur quantité de mouvement doit
+être <span class="m">\(p=E/c=h\nu /c=h/\lambda \)</span>, où <span class="m">\(\lambda \)</span> est la longueur d’onde associée : </p><div class="equation"><a id="x34-70003r25"></a>\begin{equation} \boxEq {p = \frac h\lambda }~~. \tag{6.25}\end{equation}</div>
+<p>Cette relation semble évidente, mais n’a pas été relevée par Einstein. Elle
+apparait pour le première fois dans les travaux de Johannes <span class="nom">Stark </span>sur les rayons
+X.<span class="footnote-mark"><a href="#fn5x9" id="fn5x9-bk"><sup class="textsuperscript">5</sup></a></span><a id="x34-70004f5"></a> Par contre,
+il était déjà connu à cette époque que la lumière porte une quantité de mouvement, donc qu’elle exerce une pression. Cet
+aspect est déjà clair dans la théorie électromagnétique de Maxwell et a été confirmé expérimentalement par Piotr <span class="nom">Lebedev</span>
+en 1899.<span class="footnote-mark"><a href="#fn6x9" id="fn6x9-bk"><sup class="textsuperscript">6</sup></a></span><a id="x34-70006f6"></a>
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69003xB"></a><span class="note-num"><a href="#fn1x9-bk" id="fn1x9">1.</a></span>Voir cette <a href="https://www.youtube.com/watch?v=fQzirkrXOxk">vidéo</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69006xB"></a><span class="note-num"><a href="#fn2x9-bk" id="fn2x9">2.</a></span>Albert Einstein, <em>Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt</em>, Annalen der Physik, vol.
+322, no 6, 9 juin 1905, p. 132-148.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69008xB"></a><span class="note-num"><a href="#fn3x9-bk" id="fn3x9">3.</a></span>C’est officiellement pour cette explication simple de l’effet photoélectrique qu’Einstein s’est vu décerner le prix Nobel de physique en
+1921. Il semble que la raison véritable de son prix soit la théorie de la relativité (en particulier de la relativité générale, qui venait de se voir
+confirmer de manière spectaculaire par l’observation de la déviation des rayons lumineux par le Soleil lors de l’éclipse de 1919), mais que
+des réticences importantes de certains membres du comité Nobel n’aient pas permis de lui accorder le prix sur cette base. Ces travaux sur
+l’effet photoélectrique ont donc servi de position de repli aux membres du comité qui tenaient absolument à lui accorder le
+prix.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70002x"></a><span class="note-num"><a href="#fn4x9-bk" id="fn4x9">4.</a></span>Voir, par exemple, ce court <a href="https://en.wikipedia.org/wiki/Photoionization">article</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70005x"></a><span class="note-num"><a href="#fn5x9-bk" id="fn5x9">5.</a></span>Johannes Stark, <em>Über Röntgenstrahlen und die atomistische Konstitution der Strahlung</em>, Physikalische Zeitschrift <strong>10 </strong>579–586
+(1909).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70007x"></a><span class="note-num"><a href="#fn6x9-bk" id="fn6x9">6.</a></span>P. Lebedew, <em>Les forces de Maxwell-Bartoli dues à la pression de la lumière</em>, Rapports présentés au Congrès International de Physique <strong>2</strong>, 133
+(1900).</p></aside> 
+                                                                                     </div> 
+<a id="tailtse25.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-chaleur-specifique-des-solides"><span class="num">C</span>   <a id="x35-71000C"></a>La chaleur spécifique des solides</h2></summary>
+
+
+<p>L’un des développements qui contribua le plus à convaincre la communauté scientifique de la validité
+du concept de quantum d’énergie autour du premier congrès Solvay de 1911 est l’explication par
+Einstein (1907) de la chaleur spécifique des corps solides. Nous expliquons de quoi il s’agit dans cette
+section.
+</p><p><span class="marge">Loi de Dulong et Petit</span>La chaleur spécifique molaire d’un corps à pression fixe, notée <span class="m">\(C_p\)</span>, est la quantité de
+chaleur nécessaire pour augmenter la température du corps de 1 degré, par mole de substance. En
+1819, les physiciens Pierre Louis <span class="nom">Dulong </span>et Alexis Thérèse <span class="nom">Petit </span>ont mesuré la chaleur spécifique
+molaire de plusieurs substances solides (principalement des éléments) et ont trouvé qu’elles étaient
+essentiellement identiques et indépendantes de la température, à environ \(25\) \(\mathrm {J}/\mathrm {K}\,\mathrm {mol}\). En fonction de la constante des
+gaz parfaits <span class="m">\(R\)</span>, cela s’exprime comme <span class="m">\(C_p = 3R\)</span>, pour tous les matériaux solides étudiés. Comme <span class="m">\(R=N_0k_B\)</span>, où <span class="m">\(N_0\)</span> est le
+nombre d’Avogadro et <span class="m">\(k_B\)</span> la constante de Boltzmann, la chaleur spécifique par atome est donc égale à
+<span class="m">\(3k_B\)</span>.
+</p><p><span class="marge">Modèle d’Einstein</span>Cette universalité de <span class="m">\(C_p\)</span> a pu être expliquée par le principe d’équipartition de l’énergie, ce que
+nous allons maintenant démontrer. On suppose premièrement que chaque atome du solide est inséré dans un
+cristal régulier et qu’il est lié aux atomes voisins par des forces qui se compensent exactement à la position
+d’équilibre de l’atome. Si l’atome dévie de sa position d’équilibre dans l’une des trois directions possibles (<span class="m">\(x\)</span>, <span class="m">\(y\)</span> ou <span class="m">\(z\)</span>),
+                                                                                         
+                                                                                         
+on suppose qu’il est rappelé vers sa position d’équilibre par une force proportionnelle à son déplacement,
+exactement comme si l’atome était fixé à sa position par un ressort. Bref, l’atome se comporte comme un
+oscillateur harmonique en trois dimensions. Si on note <span class="m">\(x,y,z\)</span> les composantes du déplacement de l’atome par rapport à
+l’équilibre, et <span class="m">\(v_{x,y,z}\)</span> les composantes de sa vitesse, l’énergie associée au mouvement de l’atome par rapport à l’équilibre
+est </p><div class="equation" id="eq-eq-oscillateur3D"><a id="x35-71001r26"></a>\begin{equation} E = \hf m(v_x^2 + v_y^2 + v_z^2) + \hf m\om ^2 (x^2+y^2+z^2) \tag{6.26}\end{equation}</div>
+<p>où <span class="m">\(k=m\om ^2\)</span> est la constante du ressort et <span class="m">\(\om \)</span> la fréquence naturelle d’oscillation de l’atome par rapport à sa position
+d’équilibre. Ce modèle très simple porte le nom de <em>modèle d’Einstein</em>.
+</p><p>Le principe d’équipartition stipule que l’énergie moyenne d’un oscillateur est égale à <span class="m">\(k_BT\)</span>. Plus précisément, il stipule
+que la valeur moyenne d’une contribution à l’énergie qui est quadratique en fonction de la variable associée (<span class="m">\(x\)</span>) ou
+de sa dérivée (<span class="m">\(v_x\)</span>) est de <span class="m">\(\hff k_B T\)</span>. Un oscillateur simple en une dimension comporte un terme d’énergie cinétique (<span class="m">\(\hff mv_x^2\)</span>) et un
+terme d’énergie potentielle (<span class="m">\(\hff kx^2\)</span>), tous deux quadratiques, ce qui donne une moyenne totale de <span class="m">\(k_BT\)</span>. Dans le cas d’un
+oscillateur en trois dimensions, le total est de 6 termes quadratiques, éq. (<a href="#eq-eq-oscillateur3D">6.26</a>), et donc l’énergie moyenne est de <span class="m">\(E = 3k_BT\)</span>.
+La chaleur spécifique par atome est alors la dérivée de l’énergie par rapport à la température, soit <span class="m">\(3k_B\)</span>, ce qui
+constitue la loi de Dulong et Petit.
+</p><p><span class="marge">Loi d’Einstein</span>Ce résultat est parfaitement classique. Or la loi de Dulong et Petit est de moins en moins adéquate
+quand la température diminue. À l’approche du zéro absolu, la chaleur spécifique tend même vers zéro. Ce
+comportement était tout-à-fait mystérieux jusqu’à ce qu’Einstein l’explique en 1907 en utilisant la loi de
+Planck.<span class="footnote-mark"><a href="#fn7x9" id="fn7x9-bk"><sup class="textsuperscript">7</sup></a></span><a id="x35-71002f7"></a>
+En effet, selon la loi de Planck, un oscillateur de fréquence <span class="m">\(\omega =2\pi \nu \)</span> à une température <span class="m">\(T\)</span> a une énergie moyenne donnée par
+l’éq. (<a href="#eq-eq-preuvePlanck1">6.9</a>) : </p><div class="equation"><a id="x35-71004r27"></a>\begin{equation} \langle E\rangle = 3\frac {h\nu }{\er ^{h\nu /k_BT}-1} ~~. \tag{6.27}\end{equation}</div>
+<p>(nous avons ajouté le facteur 3 approprié ici). La dérivée par rapport à la température donne donc une chaleur
+spécifique molaire de </p><div class="equation" id="eq-eq-EinsteinCp"><a id="x35-71005r28"></a>\begin{equation} C_p = 3N_0\pdel {}T\langle E\rangle = 3N_0\frac {(h\nu )^2}{k_BT^2}\frac {\er ^{h\nu /k_BT}}{(\er ^{h\nu /k_BT}-1)^2} ~~. \tag{6.28}\end{equation}</div>
+<p>On constate que cette valeur chute à zéro quand <span class="m">\(T\to 0\)</span> (voir fig. <a href="#fig-6.7">6.7</a>), alors qu’elle tend vers le résultat classique <span class="m">\(C_p = 3N_0 k_B = 3R\)</span> à
+température élevée. Cette expression constitue la loi d’Einstein pour la chaleur spécifique. La fréquence
+caractéristique du modèle est souvent exprimée sous forme d’une température caractéristique <span class="m">\(T_E=h\nu /k_B\)</span>. Ce travail
+d’Einstein démontra que la notion de quantum d’énergie s’applique aussi à la matière et pas seulement à la
+lumière.
+</p><p><span class="marge">Modèle de Debye</span>À très basse température, l’expression (<a href="#eq-eq-EinsteinCp">6.28</a>) s’annule très rapidement (exponentiellement), et ce
+détail n’est pas conforme aux observations. La cause de ce comportement est l’hypothèse trop simple que tous les
+oscillateurs ont la même fréquence <span class="m">\(\nu \)</span>. En réalité, les atomes sont liés les uns aux autres pour donner naissances à
+des modes vibratoires couvrant un continuum de fréquences, dont certaines sont très petites. Ce sont les ondes
+sonores dans le matériau. En 1912, le physico-chimiste Peter <span class="nom">Debye </span>(1884/1966) raffina la loi d’Einstein en
+introduisant un modèle un peu moins cru des vibrations des atomes pour tenir compte de cela. Le modèle de
+Debye applique quand même la loi de Planck, mais à un continuum de fréquences possibles, ce qui mène à
+un comportement de la chaleur spécifique en <span class="m">\(T^3\)</span> à très basse température, ce qui est plus conforme à
+l’observation.
+</p><p>En réalité, chaque matériau possède un spectre de vibrations propre, ce qui fait qu’il n’y a pas de loi universelle de
+la chaleur spécifique pour tous les domaines de température. Cependant, à très basse température, les modes
+vibratoires sont plus proches du modèle continu de Debye et le comportement observé est généralement en
+<span class="m">\(T^3\)</span>.
+</p>
+                                                                                         
+                                                                                         
+<figure class="cote" id="fig-6.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/chaleur_specifique.svg" alt="Figure 6.7 – Chaleur spécifique molaire d’un solide selon (i) la loi de Dulong et Petit, (ii) le modèle quantique d’Einstein et (iii) le modèle de Debye. La température caractéristique des deux modèles, \(T_E\) et \(T_D\), sont de \(150\) \(\mathrm {K}\) pour les besoins du graphique." loading="lazy" style="width:27.3em;aspect-ratio:311.76/198"><a id="x35-71006r7"></a>
+
+<figcaption><span class="fig-num"> Figure 6.7 – </span><span class="content">Chaleur spécifique molaire d’un solide selon (i) la loi de Dulong et Petit, (ii) le modèle quantique d’Einstein et (iii) le modèle
+ de Debye. La température caractéristique des deux modèles, <span class="m">\(T_E\) </span>et <span class="m">\(T_D\)</span>, sont de \(150\) \(\mathrm {K}\) pour les besoins du graphique.                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x35-71003xC"></a><span class="note-num"><a href="#fn7x9-bk" id="fn7x9">7.</a></span>A. Einstein, <em>Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme</em>, Annalen der Physik, <strong>327</strong>(1), 180–190
+(1907).</p></aside> 
+                                                                                     </div> 
+<a id="tailtse26.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="annexes-demonstrations"><span class="num">D</span>   <a id="x36-72000D"></a>Annexes : démonstrations</h2></summary>
+
+
+
+<details class="sous-section" open><summary><h4 id="denombrement-des-vecteurs-donde"><span class="num">1</span>   <a id="x36-730001"></a>Dénombrement des vecteurs d’onde</h4></summary>
+<p>Afin d’appliquer les principes de la mécanique statistiques aux ondes, il faut être en mesure de compter ou de
+sommer sur les différents «états» d’une onde, c’està-dire les différents modes d’oscillations. Pour ce faire,
+considérons un volume cubique de côté <span class="m">\(L\)</span> au sein de l’espace considéré. Ce volume est purement géométrique, pas
+physique. Son seul rôle est de nous aider à compter les modes d’oscillation possibles. On considère une onde plane
+monochromatique dont l’amplitude est </p><div class="equation"><a id="x36-73001r29"></a>\begin{equation} \psi (\rv ,t) = \psi _0 \er ^{i(\kv \cdot \rv -\omega t)} \tag{6.29}\end{equation}</div>
+<p>où <span class="m">\(\kv \)</span> est le vecteur d’onde. Nous n’allons considérer que les ondes qui sont périodiques au sein de ce volume,
+c’est-à-dire dont l’amplitude est la même sur les côtés opposés du cube. Cette condition de périodicité s’exprime
+ainsi : </p><div class="equation"><a id="x36-73002r30"></a>\begin{equation} k_x L = 2\pi n_x \qquad k_y L = 2\pi n_y \qquad k_z L = 2\pi n_z \tag{6.30}\end{equation}</div>
+<p>où <span class="m">\(n_x\)</span>, <span class="m">\(n_y\)</span> et <span class="m">\(n_z\)</span> sont des entiers. Ainsi, si <span class="m">\(x\)</span> (ou <span class="m">\(y\)</span>, ou <span class="m">\(z\)</span>) est remplacé par <span class="m">\(x+L\)</span>, la fonction <span class="m">\(\psi (\rv ,t)\)</span> ne change pas. La condition de
+périodicité dans un volume <span class="m">\(V\)</span> permet de <em>discrétiser </em>les modes d’oscillation, un peu comme les modes de vibration
+d’une corde vibrante de longueur fixe, sans toutefois avoir à se soucier des conditions aux limites physiques au
+sein de l’enceinte, soit les conditions que doit respecter l’onde électromagnétique à la surface interne de la cavité.
+Un mode donné est associé à des valeurs précises des entiers <span class="m">\((n_x,n_y,n_z)\)</span> et est séparé des modes suivants par des intervalles
+</p><div class="equation"><a id="x36-73003r31"></a>\begin{equation} \Delta k_x = \frac {2\pi }L \qquad \Delta k_y = \frac {2\pi }L \qquad \Delta k_z = \frac {2\pi }L ~~. \tag{6.31}\end{equation}</div>
+<p>Si on désire sommer une fonction quelconque du vecteur d’onde <span class="m">\(f(\kv )\)</span> sur les différents modes possibles, on doit
+sommer sur les entiers <span class="m">\((n_x,n_y,n_z)\)</span>, ce qui revient à intégrer sur les vecteurs d’ondes <span class="m">\((k_x,k_y,k_z)\)</span> si <span class="m">\(L\)</span> est suffisamment grand :
+</p><div class="equation"><a id="x36-73004r32"></a>\begin{equation} \sum _{n_x,n_y,n_z} f(\kv ) = \int \frac L{2\pi }\dr k_x\; \frac L{2\pi }\dr k_y\; \frac L{2\pi }\dr k_z\; f(\kv ) = V\int \frac {\dr ^3 k}{(2\pi )^3}f(\kv ) \tag{6.32}\end{equation}</div>
+<p>où <span class="m">\(V=L^3\)</span> est le volume de la boite fictive. On exprime souvent cette relation de la manière concise suivante :
+</p><div class="equation" id="eq-eq-k_décompte"><a id="x36-73005r33"></a>\begin{equation} \boxEq {\sum _\kv f(\kv ) = V\int \frac {\dr ^3 k}{(2\pi )^3}f(\kv ) } \tag{6.33}\end{equation}</div>
+<p>Cette partie du raisonnement peut paraitre abstruse, mais révèle simplement que le nombre de modes possibles
+s’obtient simplement en intégrant dans l’espace des vecteurs d’onde et en multipliant par le volume divisé
+                                                                                         
+                                                                                         
+par <span class="m">\((2\pi )^3\)</span>. Plus le volume d’une enceinte est élevé, plus le nombre de modes d’oscillation possibles est
+élevé. Notons aussi que le vecteur d’onde a les unités d’une longueur inverse. Donc l’élément <span class="m">\(\dr ^3k\)</span> a
+les unités d’un volume inverse, unités compensées par le facteur <span class="m">\(V\)</span> pour donner une quantité sans
+unités.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="relation-entre-luminance-et-densite-denergie"><span class="num">2</span>   <a id="x36-740002"></a>Relation entre luminance et densité d’énergie</h4></summary>
+<p>Introduisons une densité d’énergie résolue en vecteur d’onde, <span class="m">\(u_\nu (\kv ,T)\)</span>, définie de telle sorte que <span class="m">\(u_\nu (\kv ,T)\,\dr ^3k\)</span> est la portion de la
+densité d’énergie attribuée aux vecteurs d’onde contenus dans un élément de volume de l’espace des vecteurs
+d’onde <span class="m">\(\dr ^3k\)</span> autour du vecteur d’onde <span class="m">\(\kv \)</span>. En coordonnées sphériques dans l’espace des vecteurs d’ondes, l’élément de
+volume s’écrit </p><div class="equation"><a id="x36-74001r34"></a>\begin{equation} \dr ^3 k = k^2 \dr k\,\dr \Om ~~, \tag{6.34}\end{equation}</div>
+<p>où <span class="m">\(\dr \Om \)</span> est un élément d’angle solide autour de la direction de <span class="m">\(\kv \)</span> et <span class="m">\(k=|\kv |\)</span> est le nombre d’onde. Comme <span class="m">\(\nu = ck/2\pi \)</span>, la densité d’énergie
+associée au voisinage du vecteur d’onde <span class="m">\(\kv \)</span> est donc </p><div class="equation"><a id="x36-74002r35"></a>\begin{equation} u_\nu (\kv ,T)\,\dr ^3k = \frac {2\pi }c u_\nu (\kv ,T)\,k^2 \dr \nu \,\dr \Om ~~. \tag{6.35}\end{equation}</div>
+<p>Si on applique la définition de <span class="m">\(u_\nu (\nu ,T)\)</span>, on trouve donc </p><div class="equation"><a id="x36-74003r36"></a>\begin{equation} u_\nu (\nu ,T) = \int \frac {2\pi }c u_\nu (\kv ,T)\,k^2\, \dr \Om = 4\pi \frac {2\pi }c u_\nu (\kv ,T)\,k^2 \tag{6.36}\end{equation}</div>
+<p>où on a supposé que <span class="m">\(u_\nu (\kv ,T)\)</span> ne dépend pas de la direction de <span class="m">\(\kv \)</span>, ce qui nous permet de remplacer l’intégrale sur les angle
+solides par <span class="m">\(4\pi \)</span>.
+</p><p>D’un autre côté, l’énergie qui traverse une aire infinitésimale <span class="m">\(\dr A\)</span> perpendiculaire à <span class="m">\(\kv \)</span> dans un temps <span class="m">\(\dr t\)</span> et qui provient
+des vecteurs d’onde contenue dans l’élément <span class="m">\(\dr ^3k\)</span> autour de <span class="m">\(\kv \)</span> est celle qui est contenu dans un volume <span class="m">\(\dr V = c\dr A \dr t\)</span>, car
+cette énergie se déplace à la vitesse <span class="m">\(c\)</span> dans la direction perpendiculaire à <span class="m">\(\dr A\)</span>. Cette énergie est donc
+</p><div class="equation"><a id="x36-74004r37"></a>\begin{equation} c\frac {2\pi }c u_\nu (\kv ,T)\,k^2 \dr \nu \,\dr \Om \,\dr A\,\dr t~~. \tag{6.37}\end{equation}</div>
+<p>Par obtenir la luminance, on divise par <span class="m">\(\dr \nu \,\dr \Om \,\dr A\,\dr t\)</span>, car la luminance est une puissance par unité de surface, d’angle solide et
+de fréquence. On trouve alors </p><div class="equation"><a id="x36-74005r38"></a>\begin{equation} L_\nu (\nu ,T) = c \frac {2\pi }c u_\nu (\kv ,T)\,k^2 = \frac c{4\pi } u_\nu (\nu ,T)~~, \tag{6.38}\end{equation}</div>
+<p>soit la relation qu’on cherche à démontrer.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="le-theoreme-dequipartition"><span class="num">3</span>   <a id="x36-750003"></a>Le théorème d’équipartition</h4></summary>
+<p>Le théorème d’équipartition est un résultat important de la mécanique statistique classique qui stipule que chaque
+contribution à l’énergie d’un système physique qui est quadratique en fonction d’une variable donnée (une
+composante de la position ou de la vitesse) a une valeur moyenne égale à <span class="m">\(\hff k_B T\)</span>, où <span class="m">\(T\)</span> est la température absolue et <span class="m">\(k_B\)</span> la
+constante de Boltzmann.
+                                                                                         
+                                                                                         
+</p><p>Par exemple, dans le cas d’un gaz, l’énergie cinétique de translation de chaque molécule est <span class="m">\(K_{\rm trans.}=\hff m(v_x^2 +v_y^2 +v_z^2)\)</span> en fonction des 3
+composantes de la vitesse. Cela entraine que l’énergie cinétique de translation moyenne par molécule est <span class="m">\(\langle K_{\rm trans.}\rangle = \ffrac 32 k_BT\)</span>. Autre
+exemple : un oscillateur harmonique en une dimension. L’énergie totale <span class="m">\(E\)</span> de l’oscillateur est la somme
+de son énergie cinétique <span class="m">\(\hff mv_x^2\)</span> et de son énergie potentielle <span class="m">\(\hf kx^2\)</span>. Il y a donc deux termes quadratiques dans
+l’énergie totale et sa valeur moyenne sera donc <span class="m">\(\langle E\rangle = k_BT\)</span>. Un mode d’oscillation d’une onde électromagnétique se
+comporte exactement comme un oscillateur et par conséquent devrait avoir une énergie moyenne
+<span class="m">\(k_BT\)</span>.
+</p><p>Ce théorème se démontre facilement à l’aide de la loi de probabilité de Boltzmann, qui stipule que la probabilité
+relative d’un état d’énergie <span class="m">\(E\)</span> est <span class="m">\(\exp -E/k_BT\)</span>. En effet, concentrons-nous sur une variable (par exemple la position <span class="m">\(x\)</span>) qui est
+associée à une énergie quadratique, comme par exemple <span class="m">\(E=\hf kx^2\)</span>. Si on ne considère que cette variable, et en supposant
+qu’elle n’intervient que dans cette contribution à l’énergie et nulle part ailleurs, alors la valeur moyenne de cette
+contribution à l’énergie est </p><div class="equation"><a id="x36-75001r39"></a>\begin{equation} \langle E\rangle = \Frac {\int _{-\infty }^\infty \dr x\; \hff k x^2 \exp - kx^2/2k_B T}{\int _{-\infty }^\infty \dr x\; \exp - kx^2/2k_B T}~~. \tag{6.39}\end{equation}</div>
+<p>Cette expression découle de la définition générale d’une valeur moyenne et tient compte du fait que la probabilité <span class="m">\(\er ^{-E/k_BT}\)</span>
+est une probabilité <em>relative </em>et non <em>absolue</em>; il faut donc diviser par la probabilité totale, qui serait égale à 1 si la
+distribution de probabilité était d’emblée correctement normalisée.
+</p><p>Il est courant d’exprimer la température <span class="m">\(T\)</span> en fonction de la variable <span class="m">\(\beta = 1/k_BT\)</span>. Dans ce cas, on peut récrire l’expression
+ci-dessus comme </p><div class="equation"><a id="x36-75002r40"></a>\begin{equation} \langle E\rangle = \Frac {\int _{-\infty }^\infty \dr x\; \hff k x^2 \exp - \hff k\beta x^2}{\int _{-\infty }^\infty \dr x\; \exp - \hff k\beta x^2}~~. \tag{6.40}\end{equation}</div>
+<p>Considérons en particulier le dénominateur, qui est une fonction de <span class="m">\(\beta \)</span> qu’on désigne par <span class="m">\(Z\)</span> : </p><div class="equation"><a id="x36-75003r41"></a>\begin{equation} Z(\beta ) = \int _{-\infty }^\infty \dr x\; \exp - \hff k\beta x^2~~. \tag{6.41}\end{equation}</div>
+<p>Calculons sa dérivée par rapport à <span class="m">\(\beta \)</span> : </p><div class="equation"><a id="x36-75004r42"></a>\begin{equation} Z'(\beta ) = -\int _{-\infty }^\infty \dr x \; \left (\hff k x^2\right )\exp - \hff k\beta x^2~~. \tag{6.42}\end{equation}</div>
+<p>Clairement, on peut exprimer la valeur moyenne de l’énergie comme </p><div class="equation"><a id="x36-75005r43"></a>\begin{equation} \langle E\rangle = - \Frac {Z'(\beta )}{Z(\beta )}~~. \tag{6.43}\end{equation}</div>
+<p>Procédons maintenant au changement de variable d’intégration suivant : </p><div class="equation"><a id="x36-75006r44"></a>\begin{equation} y = \sqrt {\beta k} x \implies \dr y = \sqrt {\beta k} \dr x ~~. \tag{6.44}\end{equation}</div>
+<p>On trouve alors </p><div class="equation"><a id="x36-75007r45"></a>\begin{equation} Z(\beta ) = \frac 1{\sqrt {\beta k}} \int _{-\infty }^\infty \dr y \;\exp - \hff y^2 = \frac C{\sqrt {\beta k}} ~~, \tag{6.45}\end{equation}</div>
+<p>où <span class="m">\(C\)</span> est une constante numérique pure (en fait égale à <span class="m">\(\sqrt \pi \)</span>, quoique sa valeur ne soit pas importante ici). Il s’ensuit que
+</p><div class="equation"><a id="x36-75008r46"></a>\begin{equation} Z'(\beta ) = -\hf \frac C{\beta \sqrt {\beta k}} \mtext {et donc} - \frac {Z'(\beta )}{Z(\beta )} = \frac 1{2\beta } = \hf k_B T \tag{6.46}\end{equation}</div>
+<p>ce qui achève la démonstration du théorème d’équipartition.
+</p><p>Insistons cependant sur le fait que ce théorème s’inscrit dans la physique classique : il suppose que la variable
+considérée (<span class="m">\(x\)</span>) peut prendre toutes les valeurs réelles possibles. C’est une condition essentielle qui ne sera plus
+valable dans la domaine quantique.
+
+</p>
+                                                                                         
+                                                                                         
+</details><details class="sous-section" open><summary><h4 id="demonstration-de-la-loi-de-planck"><span class="num">4</span>   <a id="x36-760004"></a>Démonstration de la loi de Planck</h4></summary>
+<p>Les principes de la physique statistique stipulent que la probabilité relative qu’un système physique soit dans un
+état d’énergie <span class="m">\(E\)</span> est </p><div class="equation"><a id="x36-76001r47"></a>\begin{equation} P(E) = \exp -\frac E{k_B T} = \exp -\beta E \qquad \mbox {où}\qquad \beta \define \frac 1{k_BT}~~. \tag{6.47}\end{equation}</div>
+<p>C’est le principe en jeu dans la distribution de Maxwell des vitesses des molécules d’un gaz parfait, à l’éq. (<a href="classique-D.html#eq-eq-maxwell-distribution">1.1</a>),
+ainsi que dans la démonstration ci-dessus du théorème d’équipartition. Dans le cas qui nous occupe,
+l’hypothèse de base est qu’un mode d’oscillation du champ électromagnétique dans la cavité peut contenir
+un nombre quelconque de <em>paquets </em>(les futurs photons), ou <em>quanta</em>, chacun portant une énergie <span class="m">\(\eps =h\nu \)</span>. La
+probabilité relative qu’un mode d’oscillation contienne <span class="m">\(n\)</span> paquets d’énergie, soit une énergie <span class="m">\(nh\nu \)</span>, est donc <span class="m">\(p_n = \exp -\beta n\eps \)</span>. Le
+nombre moyen de paquets d’énergie dans ce mode s’obtient de la définition habituelle de la moyenne :
+</p><div class="equation"><a id="x36-76002r48"></a>\begin{equation} \langle n\rangle = \Frac {\sum _{n=0}^\infty n p_n}{\sum _{n=0}^\infty p_n}~~. \tag{6.48}\end{equation}</div>
+<p>Il est alors pratique de définir la quantité suivante, appelée <em>fonction de partition </em>(ou <em>somme sur les états</em>) :
+</p><div class="equation"><a id="x36-76003r49"></a>\begin{equation} Z = \sum _{n=0}^\infty p_n = \sum _{n=0}^\infty \er ^{-n\beta \eps }~~. \tag{6.49}\end{equation}</div>
+<p>La somme ci-dessus se fait facilement, car il s’agit d’une série géométrique : </p><div class="equation"><a id="x36-76004r50"></a>\begin{equation} Z = \frac 1{1-\er ^{-\beta \eps }}~~. \tag{6.50}\end{equation}</div>
+<p>Or la valeur moyenne ci-dessus peut s’exprimer ainsi, comme on le constate par substitution directe :
+</p><div class="equation"><a id="x36-76005r51"></a>\begin{equation} \langle n\rangle = -\frac 1\beta \frac 1Z \pdel Z\eps ~~. \tag{6.51}\end{equation}</div>
+<p>Or </p><div class="equation"><a id="x36-76006r52"></a>\begin{equation} \pdel Z\eps = -\frac 1{\left (1-\er ^{-\beta \eps }\right )^2} \er ^{-\beta \eps }\beta ~~. \tag{6.52}\end{equation}</div>
+<p>On calcule donc que </p><div class="equation"><a id="x36-76007r53"></a>\begin{equation} \langle n\rangle = -\frac 1\beta \left (1-\er ^{-\beta \eps }\right ) \pdel Z\eps = \frac {\er ^{-\beta \eps }}{1-\er ^{-\beta \eps }} = \frac 1{\er ^{\beta \eps }-1}~~. \tag{6.53}\end{equation}</div>
+<p>L’énergie moyenne dans le mode d’oscillation est alors le nombre moyen de quanta, multiplié par l’énergie d’un
+quantum, soit </p><div class="equation" id="eq-eq-preuvePlanck2"><a id="x36-76008r54"></a>\begin{equation} \langle E\rangle = \frac {h\nu }{\er ^{\beta \eps }-1} = \frac {h\nu }{\er ^{h\nu /k_BT}-1} ~~. \tag{6.54}\end{equation}</div>
+<p>Cependant, cette valeur ne s’applique qu’à un seul mode d’oscillation. Plusieurs modes d’oscillation, de vecteurs
+d’ondes différents, possèdent la même énergie <span class="m">\(\eps \)</span>.
+</p><p>Il nous reste donc à compter le nombre de vecteurs d’onde correspondant à une fréquence située entre <span class="m">\(\nu \)</span> et <span class="m">\(\nu +\dr \nu \)</span> et à
+multiplier ce nombre par la valeur moyenne (<a href="#eq-eq-preuvePlanck2">6.54</a>) pour obtenir l’énergie électromagnétique moyenne. Le
+dénombrement a été fait ci-haut pour la loi de Rayleigh-Jeans et il suffit de remplacer, dans cette loi, <span class="m">\(k_BT\)</span> par
+l’expression (<a href="#eq-eq-preuvePlanck2">6.54</a>) : </p><div class="equation"><a id="x36-76009r55"></a>\begin{equation} u_\nu (\nu ,T) = \frac {8\pi h\nu ^3}{c^3}\frac 1{\er ^{h\nu /k_BT}-1}~~. \tag{6.55}\end{equation}</div>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un <em>corps noir </em>est un absorbeur parfait; le rayonnement qu’il émet ne dépend que de sa température.
+     On le décrit par la <em>luminance </em><span class="m">\(L_\nu \)</span>, ou par la densité d’énergie <span class="m">\(u_\nu \)</span> à l’intérieur d’une cavité.
+     </li><li>L’analyse classique – dénombrement des modes de la cavité (<a href="#eq-eq-k_décompte">6.33</a>), puis théorème d’équipartition
+     – mène à la loi de Rayleigh-Jeans (<a href="#eq-eq-uRayleigh-Jeans">6.6</a>), dont l’intégrale sur les fréquences diverge (<a href="#eq-eq-Rayleigh-Jeans">6.8</a>) : c’est la
+     <em>catastrophe ultraviolette</em>.
+     </li><li>On peut dénombrer les vecteurs d’ondes possibles grâce à la formule (<a href="#eq-eq-k_décompte">6.33</a>).
+     </li><li>Le  théorème  d’équipartition  en  mécanique  statistique  classique  stipule  que  toute  contribution
+     élémentaire à l’énergie totale qui est quadratique en fonction d’une des variables du système (une
+     composante de la position ou de la vitesse) a une valeur moyenne <span class="m">\(\hff k_B T\)</span>.
+     </li><li>Planck (1900) obtient la loi correcte (<a href="#eq-eq-luminance_Planck">6.10</a>) en supposant que l’énergie d’un mode de fréquence <span class="m">\(\nu \)</span> ne
+     peut prendre que des valeurs multiples de <span class="m">\(h\nu \)</span>. L’énergie moyenne d’un mode (<a href="#eq-eq-preuvePlanck1">6.9</a>) remplace alors <span class="m">\(k_BT\)</span>, et
+     la loi de Rayleigh-Jeans en devient la limite <span class="m">\(h\nu \ll k_BT\)</span>.
+     </li><li>De la loi de Planck découlent la loi de Stefan-Boltzmann (<a href="#eq-eq-Stefan-Boltzmann">6.19</a>) pour la luminance intégrée, ainsi
+     que la loi du déplacement de Wien (<a href="#eq-eq-Wien_lambda">6.22</a>), exprimée à partir de la luminance par unité de longueur
+     d’onde (<a href="#eq-eq-luminance_lambda">6.21</a>).
+     </li><li>L’<em>effet  photoélectrique  </em>confirme  l’hypothèse  des  quanta  sous  une  forme  plus  radicale  :  l’énergie
+     maximale  des  électrons  émis  dépend  de  la  fréquence  et  non  de  l’intensité (<a href="#eq-eq-photoelectrique">6.24</a>),  l’ordonnée  à
+     l’origine définissant le <em>travail de sortie </em>du métal. Einstein (1905) en conclut que la lumière elle-même
+     est quantifiée en <em>photons</em>.
+     </li><li>La chaleur spécifique molaire <span class="m">\(C_p\)</span> des solides est une constante <span class="m">\(3R\)</span> selon la loi classique de Dulong et
+     Petit. Cette loi est inadéquate aux basses températures car <span class="m">\(C_p\)</span> tend alors vers zéro. Einstein expliqua ce
+     comportement en appliquant la loi de Planck aux modes vibratoires des solides, ce qui fit beaucoup
+     pour convaincre la communauté scientifique de la réalité des quanta et de leur pertinence à autre
+     chose que la lumière.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse27.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes4"><span class="num">E</span>   <a id="x37-77000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77001r1"></a>
+<a id="x37-77002x1"></a>
+<p><span class="boite-num">Problème 6.1</span> Loi de Planck en fonction de la longueur d’onde
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez la formule (<a href="#eq-eq-luminance_lambda">6.21</a>) à partir de l’éq. (<a href="#eq-eq-luminance_Planck">6.10</a>).
+</p><p><span class="partie">B</span> Démontrez la formule (<a href="#eq-eq-Wien_lambda">6.22</a>). Vous aurez besoin de la solution à l’équation transcendante <span class="m">\(-5(\er ^x-1) + x\er ^x = 0\)</span>, soit
+<span class="m">\(x=4,96511423174428\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On doit avoir, manifestement, </p><div class="equation">\[ L_\la = \left |\del \nu \la \right | L_\nu = \frac c{\la ^2} \frac {2h\nu ^3}{c^2}\frac 1{\er ^{h\nu /k_BT}-1} = \frac c{\la ^2} \frac {2hc}{\la ^3}\frac 1{\er ^{hc/\la k_BT}-1} = \frac {2hc^2}{\la ^5}\frac 1{\er ^{hc/\la k_BT}-1} \]</div>
+<p><span class="partie">B</span> On doit résoudre l’équation pour le maximum : </p><div class="equation">\[ 0 = \del {L_\la (\la ,T)}{\la } = -\frac 5\la L_\la + \frac 1{\er ^{hc/\la k_BT}-1}\er ^{hc/\la k_BT}\frac {hc}{\la ^2 k_BT} L_\la = \frac {L_\la }\la \left [ -5 + \frac 1{\er ^x-1}x\er ^x \right ] \qquad x = \frac {hc}{\la k_BT} \]</div>
+<p>Donc on doit résoudre l’équation transcendante </p><div class="equation">\[ -5(\er ^x-1) + x\er ^x = 0 \]</div>
+<p>dont la solution se trouve par des méthodes numériques standard : <span class="m">\(x = 4,96511423174428\)</span>. Il en résulte que </p><div class="equation">\[ \la _{\rm max} = \frac {hc}{x k_BT} = {0{,}002\,897\,771\,955\,\mathrm{m\,K}}\frac 1T \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77003r2"></a>
+<a id="x37-77004x2"></a>
+<p><span class="boite-num">Problème 6.2</span> Absence de catastrophe ultraviolette
+</p>
+</div>
+<p>En procédant à une approximation sur la fonction <span class="m">\(L_\nu (\nu ,T)\)</span> donnée par la loi de Planck, montrez que la catastrophe
+ultraviolette est évitée.
+</p>
+<details class="solution"><summary>Solution</summary>
+                                                                                         
+                                                                                         
+<p>On doit procéder à une approximation de la loi de Planck (<a href="#eq-eq-luminance_Planck">6.10</a>) aux fréquences élevées qui produise une fonction
+facilement intégrable sur les fréquences. Justement, quand <span class="m">\(h\nu \gg k_BT\)</span>, on peut négliger <span class="m">\(1\)</span> en comparaison de <span class="m">\(\er ^{h\nu /k_BT}\)</span> au
+dénominateur et on trouve </p><div class="equation">\[ L_\nu (\nu ,T) \approx \frac {2h\nu ^3}{c^2} \er ^{-h\nu /k_BT} \]</div>
+<p>Or toute intégrale de la forme </p><div class="equation">\[ \int _a^\infty x^m \er ^{-x}\dr x \]</div>
+<p>est finie, pour une puissance positive quelconque <span class="m">\(m\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77005r3"></a>
+<a id="x37-77006x3"></a>
+<p><span class="boite-num">Problème 6.3</span> Applications de la loi de Wien
+</p>
+</div>
+<p><span class="partie">A</span> Quelle est la température du Soleil si le maximum de <span class="m">\(L_\la \)</span> est observé à <span class="m">\(\la ={502\,\mathrm{nm}}\)</span>?
+</p><p><span class="partie">B</span> Le rayonnement fossile de l’Univers est caractérisé par une température <span class="m">\(T={2{,}7\,\mathrm{K}}\)</span>. Où est le maximum de <span class="m">\(L_\la \)</span> en longueur
+d’onde?
+</p><p><span class="partie">C</span> Quelle est la longueur d’onde dominante <span class="m">\(\la _{\rm max}\)</span> d’une fonderie d’acier à <span class="m">\({2000\,\mathrm{K}}\)</span>?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>On applique la formule (<a href="#eq-eq-Wien_lambda">6.22</a>) dans tous les cas.
+</p><p><span class="partie">A </span><span class="m">\(T={5772\,\mathrm{K}}\)</span>
+</p><p><span class="partie">B </span><span class="m">\(\la = {1{,}07\,\mathrm{mm}}\)</span>, ce qui correspond à des micro-ondes
+</p><p><span class="partie">C </span><span class="m">\(\la = 1,45\;\mu {\rm m}\)</span>, soit dans l’infrarouge
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77007r4"></a>
+<a id="x37-77008x4"></a>
+<p><span class="boite-num">Problème 6.4</span> Puissance rayonnée par le Soleil
+</p>
+</div>
+<p>Quelle est la puissance totale émise par le Soleil selon la loi de Stefan-Boltzmann, en supposant qu’il rayonne
+comme un corps noir? La longueur d’onde associée au rayonnement maximal du Soleil dans <span class="m">\(L_\lambda (\lambda ,T)\)</span> est de <span class="m">\({500\,\mathrm{nm}}\)</span>. Le rayon
+équatorial du Soleil est <span class="m">\({696\,342\,\mathrm{km}}\)</span>.
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary><div class="tcolorbox tcolorbox" id="tcolobox-2">     
+<div class="tcolorbox-content"><pre><span class="no-ligne" data-n="1"></span><span style="color:#8B0000">import</span><span style="color:#000000"> scipy.constants </span><span style="color:#8B0000">as</span><span style="color:#000000"> const 
+</span><span class="no-ligne" data-n="2"></span><span style="color:#000000">Rs</span><span style="color:#000000"> = 6.96e8 </span><span style="color:#000080"><em>rayon</em></span><span style="color:#000080"> <em>du Soleil</em> 
+</span><span class="no-ligne" data-n="3"></span><span style="color:#000000">lambd</span><span style="color:#000000"> = 500e-9 </span><span style="color:#000080"><em>longueur</em></span><span style="color:#000080"> <em>d'onde</em> 
+</span><span class="no-ligne" data-n="4"></span><span style="color:#000000">W</span><span style="color:#000000"> = 'Wien wavelength displacement law constant' 
+</span><span class="no-ligne" data-n="5"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">const</span><span style="color:#000000">.</span><span style="color:#000000"> de Wien:', const.value(W), const.unit(W)) 
+</span><span class="no-ligne" data-n="6"></span><span style="color:#000000">T</span><span style="color:#000000"> = const.value(W)/lambd 
+</span><span class="no-ligne" data-n="7"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">temperature</span><span style="color:#000000"> = ', T, 'K') 
+</span><span class="no-ligne" data-n="8"></span><span style="color:#000000">E</span><span style="color:#000000"> = const.Stefan_Boltzmann*T**4 
+</span><span class="no-ligne" data-n="9"></span><span style="color:#000000">P</span><span style="color:#000000"> = 4*const.pi*Rs**2*E 
+</span><span class="no-ligne" data-n="10"></span><span style="color:#8B0000">print</span><span style="color:#000000">(</span><span style="color:#000000">'</span><span style="color:#000000">puissance</span><span style="color:#000000"> = ', P, 'W')</span>
+</pre>
+ 
+</div> 
+</div><div class="tcolorbox tcolorbox" id="tcolobox-3">     
+<div class="tcolorbox-content"><pre><span class="no-ligne" data-n="1"></span><span style="color:#000000">const</span><span style="color:#000000">.</span><span style="color:#000000"> de Wien: 0.002897771955 m K 
+</span><span class="no-ligne" data-n="2"></span><span style="color:#000000">temperature</span><span style="color:#000000"> = 5795.54391 K 
+</span><span class="no-ligne" data-n="3"></span><span style="color:#000000">puissance</span><span style="color:#000000"> = 3.894187714592083e+26 W</span>
+</pre>
+ 
+</div> 
+</div></details></div>
+
+                                                                                      
+                                                                                      
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77022r5"></a>
+<a id="x37-77023x5"></a>
+<p><span class="boite-num">Problème 6.5</span> Pression de radiation du Soleil sur la Terre
+</p>
+</div>
+<p>En supposant que tout le rayonnement solaire incident sur la Terre est absorbé, quel est le rapport
+entre la force répulsive exercée par ce rayonnement sur la Terre et la force de gravité exercée par le
+Soleil?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(L_\odot = {3{,}83\times 10^{26}\,\mathrm{W}}\)</span> la puissance rayonnée par le Soleil, <span class="m">\(d = {1{,}50\times 10^{11}\,\mathrm{m}}\)</span> la distance Terre-Soleil et <span class="m">\(R = {6{,}37\times 10^{6}\,\mathrm{m}}\)</span> le rayon de la Terre. L’intensité du
+rayonnement solaire au niveau de la Terre (la constante solaire) est </p><div class="equation">\begin{equation*} I = \frac {L_\odot }{4\pi d^2} = {1{,}36\times 10^{3}\,\mathrm{W/m^2}} \end{equation*}</div>
+<p>Le rayonnement transporte une quantité de mouvement <span class="m">\(E/c\)</span> par unité d’énergie (la relation <span class="m">\(E=pc\)</span> s’applique aux photons).
+S’il est entièrement absorbé, il transfère à la Terre, par unité de temps, la quantité de mouvement qu’il transporte
+à travers la section efficace <span class="m">\(\pi R^2\)</span> de la Terre : </p><div class="equation">\begin{equation*} F_{\rm rad} = \frac {I}{c}\,\pi R^2 = \frac {L_\odot R^2}{4cd^2} = {5{,}8\times 10^{8}\,\mathrm{N}} \end{equation*}</div>
+<p>La force de gravité exercée par le Soleil est </p><div class="equation">\begin{equation*} F_{\rm grav} = \frac {GM_\odot M_T}{d^2} = \frac {{6{,}67\times 10^{-11}\,\mathrm{N\,m^2/kg^2}}\times {1{,}99\times 10^{30}\,\mathrm{kg}}\times {5{,}97\times 10^{24}\,\mathrm{kg}}}{({1{,}50\times 10^{11}\,\mathrm{m}})^2} = {3{,}5\times 10^{22}\,\mathrm{N}} \end{equation*}</div>
+<p>Le rapport des deux forces est </p><div class="equation">\begin{equation*} \frac {F_{\rm rad}}{F_{\rm grav}} = \frac {L_\odot R^2}{4cGM_\odot M_T} = 1,6\ala {-14} \end{equation*}</div>
+<p>Il ne dépend pas de la distance au Soleil, puisque les deux forces décroissent comme <span class="m">\(1/d^2\)</span>. La pression de radiation est
+donc complètement négligeable pour le mouvement de la Terre. Elle ne l’est plus pour des objets beaucoup plus
+petits : le rapport est proportionnel à <span class="m">\(R^2/M_T\propto 1/(\rho R)\)</span>, de sorte que pour des grains de poussière de taille micrométrique, la
+pression de radiation peut rivaliser avec la gravité solaire (c’est ce qui oriente la queue des comètes à l’opposé du
+Soleil).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<a id="x37-77024r6"></a>
+<a id="x37-77025x6"></a>
+<p><span class="boite-num">Problème 6.6</span> Absorption d’un photon par un électron libre
+</p>
+</div>
+<p>Montrez qu’un électron libre (c’est-à-dire non lié à un atome ou un matériau) ne peut pas absorber un photon.
+Indice : vérifiez que la conservation simultanée de l’énergie et de la quantité de mouvement est impossible dans ce
+cas.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Plaçons-nous dans le référentiel où l’électron est initialement au repos (un tel référentiel existe toujours pour une
+particule massive), et supposons qu’il absorbe un photon d’énergie <span class="m">\(E_\gamma = h\nu \)</span> et de quantité de mouvement <span class="m">\(p_\gamma = h\nu /c\)</span>. Après
+l’absorption, il ne reste que l’électron, d’énergie <span class="m">\(E'\)</span> et de quantité de mouvement <span class="m">\(\pv '\)</span>. La conservation de l’énergie et de
+la quantité de mouvement impose </p><div class="equation">\begin{equation*} E' = m_ec^2 + h\nu \Quad \pv ' = \pv _\gamma \quad \implies \quad |\pv '| = \frac {h\nu }c \end{equation*}</div>
+<p>Or l’électron final doit satisfaire à la relation entre énergie et quantité de mouvement <span class="m">\(E'^2 = p'^2c^2 + m_e^2c^4\)</span>. En substituant,
+</p><div class="equation">\begin{equation*} \left (m_ec^2 + h\nu \right )^2 = (h\nu )^2 + m_e^2c^4 \quad \implies \quad 2m_ec^2\,h\nu = 0 \end{equation*}</div>
+<p>ce qui est impossible pour un photon d’énergie non nulle. Un électron libre ne peut donc pas absorber un
+photon.
+</p><p>On peut aussi raisonner avec la masse invariante : le quadrivecteur énergie-impulsion total avant l’absorption a
+une grandeur au carré <span class="m">\((m_ec^2+h\nu )^2 - (h\nu )^2 = m_e^2c^4 + 2m_ec^2h\nu &gt; m_e^2c^4\)</span>. Après l’absorption, il ne reste qu’un électron, dont la masse invariante est <span class="m">\(m_e\)</span>. Les deux ne
+peuvent pas être égales.
+</p><p>Ce n’est plus vrai si l’électron est lié à un atome ou à un matériau : l’atome ou le réseau peut alors absorber une
+partie de la quantité de mouvement (c’est le cas dans l’effet photoélectrique). Un électron libre peut par contre
+<em>diffuser </em>un photon, en émettant un autre photon : c’est l’effet Compton.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77026r7"></a>
+<a id="x37-77027x7"></a>
+<p><span class="boite-num">Problème 6.7</span> Refroidissement par rayonnement
+</p>
+</div>
+<p><span class="partie">A</span> Une boule uniforme de rayon <span class="m">\(R\)</span> possède une capacité calorifique <span class="m">\(C\)</span>. Cette quantité est la dérivée de l’énergie
+thermique par rapport à la température <span class="m">\(T\)</span>, de sorte qu’une variation <span class="m">\(\dr T\)</span> de la température entraine une variation <span class="m">\(C\dr T\)</span> de
+l’énergie interne de la boule. On suppose que <span class="m">\(C\)</span> est indépendante de la température. Cette boule, au temps <span class="m">\(t=0\)</span>, est
+à une température <span class="m">\(T_0\)</span> et perd de l’énergie par rayonnement selon la loi de Stefan-Boltzmann (<a href="#eq-eq-Stefan-Boltzmann">6.19</a>).
+Obtenez une relation entre la température et le temps écoulé. Vous pouvez négliger le temps de
+transport de la chaleur au sein de la boule, c’est-à-dire supposer que la conductivité thermique est très
+grande. Vous pouvez aussi supposer que le rayon de la boule reste constant, indépendamment de la
+                                                                                         
+                                                                                         
+température.
+</p><p><span class="partie">B</span> Si la boule est un boulet de canon (style XVIIIe siècle) en fer de rayon <span class="m">\(R={10\,\mathrm{cm}}\)</span> tout frais sorti de la fonderie à <span class="m">\(T_0={2000\,\mathrm{K}}\)</span>, combien
+de temps faut-il avant qu’il n’atteigne la température ambiante de <span class="m">\({300\,\mathrm{K}}\)</span>? La densité du fer est de <span class="m">\({7{,}874\,\mathrm{g/cm^3}}\)</span> et sa chaleur
+massique (capacité calorifique par unité de masse) est <span class="m">\({440\,\mathrm{J\,kg^{-1}\,K^{-1}}}\)</span>.
+</p><p><span class="partie">C</span> Dans les mêmes conditions qu’à la partie précédente, combien de temps faudrait-il à la Terre (<span class="m">\(R={6380\,\mathrm{km}}\)</span>) pour refroidir?
+On suppose que la Terre est faite essentiellement de fer. Le résultat est-il raisonnable étant donné ce qu’on sait sur
+l’âge de la Terre? Comment expliquer cette énorme différence?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On suppose que la perte d’énergie de la boule se fait par rayonnement, donc </p><div class="equation">\[ \del Et = -\s T^4 (4\pi R^2) \]</div>
+<p>selon la loi de Stefan-Boltzmann. En même temps, </p><div class="equation">\[ \dr E = C\dr T \implies \del Tt = \frac 1C \del Et = -\frac \s C (4\pi R^2)T^4 \]</div>
+<p>ou encore </p><div class="equation">\[ \frac {\dr T}{T^4} = -\dr t \frac \s C (4\pi R^2) \implies \int _{T_0}^{T_f}\frac {\dr T}{T^4} = - \frac \s C (4\pi R^2) t \]</div>
+<p>où <span class="m">\(T_f\)</span> est la température finale au temps <span class="m">\(t\)</span>. L’intégrale est, heureusement, triviale : </p><div class="equation">\[ \frac 1{3T_f^3} - \frac 1{3T_0^3} = \frac \s C (4\pi R^2) t \implies t = \left (\frac 1{T_f^3} - \frac 1{T_0^3}\right ) \frac {C}{12\pi \s R^2} \]</div>
+<p><span class="partie">B</span> On calcule, selon ces données que <span class="m">\(M={32{,}98\,\mathrm{kg}}\)</span>, <span class="m">\(C={14\,512\,\mathrm{J/K}}\)</span> et donc <span class="m">\(t={6{,}96\,\mathrm{h}}\)</span>.
+</p><p><span class="partie">C</span> Pour la Terre, on a plutôt <span class="m">\(M={8{,}56\times 10^{24}\,\mathrm{kg}}\)</span> (trop élevé, car la Terre est moins dense en moyenne que le fer), <span class="m">\(C={3{,}77\times 10^{27}\,\mathrm{J/K}}\)</span> et donc <span class="m">\(t = {50\,662\,\mathrm{ans}}\)</span>. L’âge de la
+Terre est plutôt de <span class="m">\({4{,}5\times 10^{9}\,\mathrm{ans}}\)</span> et les petites imprécisions de notre calcul ne peuvent expliquer cette différence.
+En fait, la Terre contient une source de chaleur : la désintégration des nucléides instables en son
+sein.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x37-77028r8"></a>
+<a id="x37-77029x8"></a>
+<p><span class="boite-num">Problème 6.8</span> Effet photoélectrique dans un modèle classique
+</p>
+</div>
+<p>Une surface de potassium (fonction de travail <span class="m">\(={2{,}0\,\mathrm{eV}}\)</span>) est située à <span class="m">\({75\,\mathrm{cm}}\)</span> d’une ampoule incandescente de <span class="m">\({100\,\mathrm{W}}\)</span>, dont on
+peut affirmer que 5% de la puissance d’entrée est en fait rayonnée. En supposant que chaque atome
+de potassium est l’équivalent d’un disque de diamètre <span class="m">\(2a={1\,\mathrm{Å}}\)</span>, calculez le temps requis pour que chaque
+atome accumule assez d’énergie pour éjecter un électron, dans un modèle classique ondulatoire du
+rayonnement, quand on suppose que tout le rayonnement incident est absorbé. Étant donné que
+dans ces circonstances le photo-courant débute presque immédiatement après l’illumination (<span class="m">\(\sim {1\times 10^{-9}\,\mathrm{s}}\)</span>), que
+concluez-vous?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La puissance de rayonnement incidente sur un atome est l’angle solide sous-tendu par l’atome divisé par <span class="m">\(4\pi \)</span>, fois la
+                                                                                         
+                                                                                         
+puissance rayonnée totale : </p><div class="equation">\[ W = \frac {\pi ({5\times 10^{-11}\,\mathrm{m}})^2}{4\pi ({0{,}75\,\mathrm{m}})^2} 0,05 \times {100\,\mathrm{W}} = {5{,}56\times 10^{-21}\,\mathrm{W}} \]</div>
+<p>Le temps requis pour absorber <span class="m">\({2{,}0\,\mathrm{eV}}\)</span> est </p><div class="equation">\[ t = \frac {{2{,}0\,\mathrm{eV}}\times {1{,}6\times 10^{-19}\,\mathrm{J/eV}}}{W} = {57{,}6\,\mathrm{s}} \]</div>
+<p>C’est <span class="m">\(10^{11}\)</span> fois trop long. On en conclut que l’énergie n’est pas absorbée progressivement, mais par paquets. Bien
+sûr la puissance absorbée totale sur l’échantillon de potassium est la même; c’est la distribution de
+l’absorption dans le temps qui change. Dans le cas quantique, les paquets sont absorbés de manière
+stochastique (aléatoire), et en moyenne le premier paquet est absorbé en deçà d’une nanoseconde pour cet
+exemple.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse28.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="dynamique_relativiste-complet.html">← 5. Dynamique relativiste</a><a class="apres" href="atome-complet.html">7. La structure de l’atome →</a></nav>
+</main>
+</div>
+</body>
+</html>

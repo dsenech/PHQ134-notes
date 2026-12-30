@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.C L’électromagnétisme – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a><ol><li><a href="classique-A.html"><b>A</b> Le paradigme newtonien</a><ol><li><a href="classique-A.html#lespace-et-le-temps-absolu"><b>1</b> L’espace et le temps absolu</a></li></ol></li><li><a href="classique-B.html"><b>B</b> Ondes et particules</a></li><li><a aria-current="page" href="classique-C.html"><b>C</b> L’électromagnétisme</a></li><li><a href="classique-D.html"><b>D</b> La thermodynamique et la mécanique statistique</a></li><li><a href="classique-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="classique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="classique.html">1. La physique classique</a></p>
+
+<h2 id="lelectromagnetisme"><span class="num">C</span>   <a id="x7-7000C"></a>L’électromagnétisme</h2>
+<p>L’un des plus grands succès de la science du XIXe siècle est le développement de l’électromagnétisme en une
+théorie unifiée. Les grands acteurs dans ce domaine sont André-Marie Ampère, Michael <span class="nom">Faraday </span>(1791/1867) et
+James Clerk <span class="nom">Maxwell </span>(1831/1879).
+</p><p><span class="marge">Champs</span>Initialement, la description des phénomènes électriques s’est insérée dans la physique newtonienne, via
+une description des forces électriques par Charles-Augustin <span class="nom">Coulomb </span>(1736/1806) et, plus tard, des forces
+magnétiques par Ampère. Il s’agissait essentiellement de l’ouverture d’un domaine nouveau de la physique
+newtonienne où des forces nouvelles s’ajoutaient à la force gravitationnelle bien connue. Cependant, la
+description intuitive des phénomènes électromagnétiques par Faraday était basée sur le continuum, sur la notion
+de champ et non sur la notion de particule. En ce sens elle se rapprochait des intuitions de Descartes plus que des
+concepts véhiculés par Newton. C’est Maxwell qui formalisera mathématiquement les idées de Faraday en
+fonction de ce qui sera plus tard appelé le champ électrique et le champ magnétique. Il s’agit d’un écart important
+d’avec le paradigme newtonien : les champs sont des objets fondamentaux de la physique, en plus des particules.
+Notons que pour Maxwell et Faraday, ces champs étaient interprétés comme des déformations d’un milieu, l’éther
+(encore lui).
+</p><p><span class="marge">La lumière est une onde électromagnétique</span>Plus important, Maxwell découvrit que les lois de l’électromagnétisme
+qu’il proposait entrainaient l’existence d’ondes se propageant à une vitesse qui, selon les valeurs des constantes
+électriques connues à l’époque, était étrangement proche de celle de la lumière. La conclusion logique était que la
+lumière était un phénomène d’origine électromagnétique et que son milieu de propagation était
+le milieu même abritant les champs électrique et magnétique. Cette unification de l’optique et des
+phénomènes électromagnétiques est sans conteste l’une des plus grandes réussites scientifiques du
+XIXe siècle.
+</p><p><span class="marge">Champs, forces et retard</span>À la différence du paradigme newtonien, au moins en ce qui concerne les forces
+électromagnétiques, les forces ne s’exercent pas directement entre particules (comme la force de gravité
+décrite par Newton) mais par l’intermédiaire des champs. Ainsi, une particule chargée en mouvement
+affecte le champ électromagnétique, le déforme en quelque sorte. Cette déformation se propage à
+la vitesse de la lumière et finit par atteindre d’autres particules chargées qui sont alors affectées,
+indirectement, par le mouvement de la première particule. Bref, les particules interagissent les unes avec les
+autres par l’intermédiaire des champs et de manière retardée en raison de la vitesse de propagation
+finie des déformations de ceux-ci. Cela entraine que les lois de conservation (énergie, quantité de
+mouvement, moment cinétique) ne peuvent plus s’appliquer en tenant compte seulement des particules en
+jeu, mais que les champs contribuent aussi à ces quantités conservées. Bref, les champs ne sont pas
+                                                                                         
+                                                                                         
+seulement un «truc mathématique» pour représenter des forces instantanées, mais des objets physiques
+réels.
+</p><p>Le paradigme newtonien était donc augmenté des éléments suivants :
+     </p><ol><li>En plus des particules, on doit aussi considérer des objets appelés <em>champs</em>, qui sont conçus comme
+     des déformations d’un milieu subtil appelé <em>éther</em>.
+     </li><li>L’éther définit un référentiel absolu dans l’espace.
+     </li><li>La lumière est un phénomène électromagnétique.
+     </li><li>Les particules interagissent entre elles par l’intermédiaire des champs, au moins en ce qui concerne
+     les forces électromagnétiques.</li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse3.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="classique-B.html">← Ondes et particules</a><a class="apres" href="classique-D.html">La thermodynamique et la mécanique statistique →</a></nav>
+</main>
+</div>
+</body>
+</html>

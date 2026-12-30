@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.B Principe d’incertitude – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a aria-current="page" href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="principe-dincertitude"><span class="num">B</span>   <a id="x52-123000B"></a>Principe d’incertitude</h2>
+<p>Cet indéterminisme de la nouvelle mécanique quantique est encapsulé dans le <em>principe d’incertitude</em>, qui stipule
+que certaines quantités physiques ne peuvent pas être déterminées simultanément. Par exemple, la coordonnée <span class="m">\(x\)</span>
+d’une particule ne peut pas être déterminée de manière précise en même temps que la composante <span class="m">\(p_x\)</span> de la quantité
+de mouvement de la même particule. Par <em>déterminée</em>, on veut dire <em>ayant une valeur précise</em>, du moins
+théoriquement, en supposant que tous nos instruments de mesure ont une précision infinie. Pour comprendre au
+moins l’énoncé de ce principe, il faut étudier en détail la notion même d’incertitude et comprendre la relation
+entre la position et la quantité de mouvement dans une onde de matière. C’est ce que nous allons maintenant
+développer.
+</p><p><span class="marge">Incertitude sur la position</span>Pour faciliter la discussion, nous allons nous restreindre au cas d’une dimension
+d’espace et considérer une fonction d’onde <span class="m">\(\psi (x)\)</span> représentant l’état d’une particule à un moment donné. Étant
+donnée la distribution de probabilité concomitante <span class="m">\(|\psi (x)|^2\)</span>, la valeur moyenne de la position <span class="m">\(x\)</span> est définie ainsi :
+</p><div class="equation"><a id="x52-123001r10"></a>\begin{equation} \L x\R = \int \dr x\; x|\psi (x)|^2~~. \tag{9.10}\end{equation}</div>
+<p>De même, la valeur moyenne du carré de <span class="m">\(x\)</span> est définie ainsi : </p><div class="equation"><a id="x52-123002r11"></a>\begin{equation} \L x^2\R = \int \dr x\; x^2|\psi (x)|^2~~. \tag{9.11}\end{equation}</div>
+<p>La <em>variance </em><span class="m">\(\Delta x^2\)</span> de <span class="m">\(x\)</span> est définie comme la valeur moyenne du carré de la déviation de <span class="m">\(x\)</span> par rapport à la moyenne :
+</p><div class="equation"><a id="x52-123003r12"></a>\begin{equation} \Delta x^2 = \L (x-\L x\R )^2\R = \int \dr x\; (x-\L x\R )^2|\psi (x)|^2~~. \tag{9.12}\end{equation}</div>
+<p>En développant le carré, on trouve </p><div class="equation"><a id="x52-123004r13"></a>\begin{equation} \L (x-\L x\R )^2\R = \L x^2\R - 2 \L x\R \L x\R +\L x\R ^2 = \L x^2\R - \L x\R ^2 \tag{9.13}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>La variance <span class="m">\(\Delta x^2\)</span> représente l’étendue spatiale de l’onde. Plus elle est petite, plus la fonction d’onde est resserrée
+autour d’une position et plus la position est définie de manière précise. À l’inverse, plus la variance est grande,
+moins la position de la particule est définie de manière précise. On définit l’<em>incertitude </em><span class="m">\(\Delta x\)</span> comme l’écart-type
+associé, soit la racine carrée de la variance : </p><div class="equation"><a id="x52-123005r14"></a>\begin{equation} \Delta x = \sqrt {\Delta x^2} = \sqrt {\L x^2\R - \L x\R ^2} \tag{9.14}\end{equation}</div>
+<details class="sous-section" open><summary><h4 id="trains-donde"><span class="num">1</span>   <a id="x52-1240001"></a>Trains d’onde</h4></summary>
+<p>Si une particule est décrite par une onde plane monochromatique <span class="m">\(\psi (x) = A\er ^{ikx}\)</span>, c’est-à-dire ayant une valeur
+bien définie du vecteur d’onde <span class="m">\(k\)</span>, alors la position n’est pas définie du tout : le module carré <span class="m">\(|\psi (x)|^2\)</span> est une
+constante, indépendante de <span class="m">\(x\)</span>. On voit immédiatement que la valeur moyenne <span class="m">\(\L x\R \)</span> n’est pas bien définie et que
+la variance est infinie. Il est donc impossible d’argumenter correctement en utilisant un tel état,
+qui est physiquement impossible. Pour pallier ce problème, on introduit un <em>train d’onde </em>(parfois
+appelé <em>paquet d’onde</em>), dont l’amplitude décroit lorsqu’on s’éloigne d’une position centrale. Nous
+allons étudier ici un paquet d’onde gaussien (son amplitude affecte la forme d’une gaussienne) :
+</p><div class="equation" id="eq-eq-traindonde"><a id="x52-124001r15"></a>\begin{equation} \psi (x) = A\er ^{-x^2/2s^2} \er ^{ik_0 x} \tag{9.15}\end{equation}</div>
+<p>Ici <span class="m">\(s\)</span> représente la largeur du train d’onde dans l’espace, soit la largeur de la gaussienne; <span class="m">\(k_0\)</span> représente un vecteur
+d’onde moyen, la partie oscillante de la fonction <span class="m">\(\psi (x)\)</span>. Enfin, la constante <span class="m">\(A\)</span> doit être fixée de manière à ce que la
+probabilité totale soit l’unité. Des trains d’onde associés à différentes valeurs de <span class="m">\(s\)</span> sont illustrés sur la partie gauche
+de la figure <a href="#fig-9.3">9.3</a>.
+</p><p>Pour déterminer <span class="m">\(A\)</span>, signalons le résultat suivant : </p><div class="equation" id="eq-eq-gaussian_integral"><a id="x52-124002r16"></a>\begin{equation} \int _{-\infty }^\infty \dr x\; \er ^{-ax^2 + bx} = \sqrt {\Frac \pi a} \er ^{b^2/4a} \tag{9.16}\end{equation}</div>
+<p>où <span class="m">\(b\)</span> peut être un nombre réel ou complexe (l’intégrale est toujours bien définie si <span class="m">\(a\)</span> est réel positif). À l’aide de cette
+relation, on constate que </p><div class="equation"><a id="x52-124003r17"></a>\begin{equation} \int _{-\infty }^\infty \dr x\; |\psi (x)|^2 = A^2 \int _{-\infty }^\infty \dr x\; \er ^{-x^2/s^2} = A^2 s\sqrt {\pi }~~, \tag{9.17}\end{equation}</div>
+<p>ce qui fixe la valeur de l’amplitude à <span class="m">\(A = (\pi s^2)^{-1/4}\)</span>.
+</p><p>On peut maintenant calculer l’incertitude <span class="m">\(\Delta x\)</span> sans trop de problème. Étant donné que la valeur moyenne de <span class="m">\(x\)</span> est nulle
+par symétrie (<span class="m">\(\L x\R =0\)</span>), la variance de <span class="m">\(x\)</span> est simplement </p><div class="equation"><a id="x52-124004r18"></a>\begin{equation} (\Delta x)^2 = \L x^2\R = \int \dr x \; x^2 |\psi (x)|^2 = A^2\int \dr x \; x^2 \er ^{-x^2/s^2} \tag{9.18}\end{equation}</div>
+<p>On doit calculer l’intégrale suivante : </p><div class="equation"><a id="x52-124005r19"></a>\begin{equation} \int _{-\infty }^\infty \dr x\; x^2 \er ^{-ax^2} = -\pdel {}a \int _{-\infty }^\infty \dr x\;\er ^{-ax^2} = -\pdel {}a \sqrt {\Frac \pi a} = \Frac 12\sqrt {\Frac \pi {a^3}} \tag{9.19}\end{equation}</div>
+<p>Dans le cas qui nous occupe, <span class="m">\(a=1/s^2\)</span> et donc </p><div class="equation"><a id="x52-124006r20"></a>\begin{equation} \L x^2\R = \hf A^2 \sqrt {\pi s^6} = \hf s^2 \implies \Delta x = \frac {s}{\sqrt 2} \tag{9.20}\end{equation}</div>
+<p><span class="marge">Incertitude sur la quantité de mouvement et transformées de Fourier</span>On pourrait aussi calculer l’incertitude dans
+la composante <span class="m">\(p_x\)</span> de la quantité de mouvement, mais cela requiert de considérer l’onde d’un autre point de vue, en
+fonction des vecteurs d’onde qui la composent. Le train d’onde (<a href="#eq-eq-traindonde">9.15</a>) peut être exprimé comme une superposition
+d’ondes planes ayant des vecteurs d’ondes distribués de manière continue autour d’une valeur centrale <span class="m">\(k_0\)</span> :
+</p><div class="equation" id="eq-eq-Fourier"><a id="x52-124007r21"></a>\begin{equation} \psi (x) = \int \frac {\dr k}{2\pi }\;\psit (k)\er ^{ikx} \tag{9.21}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(\psit (k)\)</span> est l’amplitude de la contribution associée au vecteur d’onde <span class="m">\(k\)</span>. On dit aussi que <span class="m">\(\psit (k)\)</span> est la <em>transformée de Fourier </em>de
+la fonction <span class="m">\(\psi (x)\)</span>. Plus la valeur de <span class="m">\(k\)</span> est précise, plus <span class="m">\(\psit (k)\)</span> est resserré autour d’une valeur de <span class="m">\(k\)</span> et plus <span class="m">\(\psi (x)\)</span> forme un long train
+d’onde. Au contraire, plus le train d’onde est étroit dans l’espace, plus la fonction <span class="m">\(\psit (k)\)</span> est évasée dans l’espace des
+nombres d’onde <span class="m">\(k\)</span>.
+</p><p><span class="marge">Calcul de la transformée de Fourier</span>Une relation inverse nous permet d’exprimer la transformée de Fourier en
+fonction de <span class="m">\(\psi (x)\)</span> : </p><div class="equation" id="eq-eq-FourierI"><a id="x52-124008r22"></a>\begin{equation} \psit (k) = \int \dr x\; \psi (x)\er ^{-ikx} \tag{9.22}\end{equation}</div>
+<p>Notez que la relation (<a href="#eq-eq-FourierI">9.22</a>) pourrait être considérée comme une définition de <span class="m">\(\psit (k)\)</span>, mais qu’alors la relation (<a href="#eq-eq-Fourier">9.21</a>) est
+non-triviale et constitue ce qu’on appelle le <em>théorème d’inversion de Fourier</em>.
+</p><p>Calculons la transformée de Fourier de la fonction (<a href="#eq-eq-traindonde">9.15</a>), à l’aide de la relation (<a href="#eq-eq-FourierI">9.22</a>) et de la relation (<a href="#eq-eq-gaussian_integral">9.16</a>) :
+</p><div class="equation"><a id="x52-124009r23"></a>\begin{align} \psit (k) &amp;= A\int _{-\infty }^\infty \dr x\;\er ^{-x^2/2s^2} \er ^{i(k_0-k)x} \notag \\ &amp;= A s\sqrt {2\pi } \er ^{-(k_0-k)^2 s^2/2} = (4\pi s^2)^{1/4} \er ^{-(k_0-k)^2 s^2/2} \tag{9.23}\end{align}</div>
+<p>On peut donc exprimer l’onde initiale comme </p><div class="equation"><a id="x52-124010r24"></a>\begin{equation} \psi (x) = (\pi s^2)^{-1/4} \er ^{-x^2/2s^2} \er ^{ik_0 x} = (4\pi s^2)^{1/4} \int \frac {\dr k}{2\pi } \er ^{-(k_0-k)^2s^2/2} \er ^{ikx}~~. \tag{9.24}\end{equation}</div>
+<p>Physiquement, cela signifie que l’onde est une superposition d’ondes planes dont les vecteurs d’ondes <span class="m">\(k\)</span> sont
+proches de <span class="m">\(k_0\)</span>, avec une amplitude qui décroit rapidement quand <span class="m">\(k\)</span> s’éloigne de <span class="m">\(k_0\)</span> (comme une gaussienne).
+</p><p><span class="marge">Distribution de probabilité pour le nombre d’onde</span>La transformée de Fourier <span class="m">\(\psit (k)\)</span> contient toute l’information sur la
+fonction d’onde, mais exprimée en fonction du vecteur d’onde <span class="m">\(k\)</span> au lieu de la position <span class="m">\(x\)</span>. On dit qu’elle exprime
+l’onde dans la <em>représentation </em><span class="m">\(k\)</span>, alors que <span class="m">\(\psi (x)\)</span> l’exprime dans la <em>représentation </em><span class="m">\(x\)</span>. De la même manière que <span class="m">\(|\psi (x)|^2\dr x\)</span> est la
+probabilité que la particule soit située dans l’intervalle <span class="m">\([x,x+\dr x]\)</span>, <span class="m">\(|\psit (k)|^2\dr k\)</span> est la probabilité que la particule ait un vecteur d’onde
+situé dans l’intervalle <span class="m">\([k,k+\dr k]\)</span>.
+</p><p><span class="marge">Incertitude sur le nombre d’onde</span>On peut calculer l’incertitude en <span class="m">\(k\)</span> à partir de <span class="m">\(\psit (k)\)</span>, comme on calcule <span class="m">\(\Delta x\)</span> à partir de <span class="m">\(\psi (x)\)</span>.
+Dans ce cas, la valeur moyenne de <span class="m">\(k\)</span> est <span class="m">\(k_0\)</span>, donc la variance qui nous intéresse est l’écart autour de cette valeur :
+</p><div class="equation"><a id="x52-124011r25"></a>\begin{align} (\Delta k)^2 &amp;= \L (k-k_0)^2\R \notag \\ &amp;= \int \frac {\dr k}{2\pi } \; (k-k_0)^2 |\psit (k)|^2 \notag \\ &amp;= (4\pi s^2)^{1/2} \int \frac {\dr k}{2\pi } \; (k-k_0)^2 \er ^{-(k_0-k)^2 s^2} \notag \\ &amp;= \frac 1{2s^2} \tag{9.25}\end{align}</div>
+<p>On constate que </p><div class="equation"><a id="x52-124012r26"></a>\begin{equation} (\Delta k)^2(\Delta x)^2 = \frac 14 \implies \Delta k \Delta x = \frac 12 \tag{9.26}\end{equation}</div>
+<p>En fonction de l’écart-type de la quantité de mouvement <span class="m">\(p=\hbar k\)</span>, cette relation devient </p><div class="equation"><a id="x52-124013r27"></a>\begin{equation} \Delta p \Delta x = \frac \hbar 2 \tag{9.27}\end{equation}</div>
+<p><span class="marge">Relation d’incertitude de Heisenberg</span>Plus généralement, on peut montrer la relation suivante, pour une fonction
+d’onde de forme quelconque : </p><div class="equation" id="eq-eq-incertitude"><a id="x52-124014r28"></a>\begin{equation} \boxEq {\Delta x\;\Delta p_x \geq \frac \hbar 2}  \tag{9.28}\end{equation}</div>
+<p>Cette relation est connue sous le nom de <em>relation d’incertitude de Heisenberg </em>: Autrement dit, quelle que soit la
+fonction d’onde de la particule, le produit des incertitudes sur <span class="m">\(x\)</span> et sur <span class="m">\(p_x\)</span> doit être supérieur à <span class="m">\(\hbar /2\)</span>. On ne peut donc
+jamais connaitre précisément à la fois <span class="m">\(x\)</span> et <span class="m">\(p_x\)</span>.
+</p>
+<figure class="dessous" id="fig-9.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/traindonde.svg" alt="Figure 9.3 – À gauche : trois trains d’ondes de la forme \(\er ^{-x^2/s^2}\er ^{ikx}\), où \(k=10\) et \(s=10,~3,~1,5\). La partie réelle \(\er ^{-x^2/s^2}\cos kx\) est portée en graphique. À droite : les transformées de Fourier \(\psit (k)\) correspondantes, centrées en \(k=10\)." loading="lazy" style="width:42.1em;aspect-ratio:488/204"><a id="x52-124015r3"></a>
+
+<figcaption><span class="fig-num"> Figure 9.3 – </span><span class="content">À gauche : trois trains d’ondes de la forme <span class="m">\(\er ^{-x^2/s^2}\er ^{ikx}\)</span>, où <span class="m">\(k=10\) </span>et <span class="m">\(s=10,~3,~1,5\)</span>. La partie réelle <span class="m">\(\er ^{-x^2/s^2}\cos kx\) </span>est portée en graphique. À droite : les transformées de
+ Fourier <span class="m">\(\psit (k)\) </span>correspondantes, centrées en <span class="m">\(k=10\)</span>.                                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Cas tridimensionnel</span>Dans une situation tridimensionnelle, la relation d’incertitude vaut séparément pour chaque
+dimension : </p><div class="equation"><a id="x52-124016r29"></a>\begin{equation} \Delta x\;\Delta p_x \geq \frac \hbar 2 \Quad \Delta y\;\Delta p_y \geq \frac \hbar 2 \Quad \Delta z\;\Delta p_z \geq \frac \hbar 2 \tag{9.29}\end{equation}</div>
+<p>Par contre, rien n’interdit de connaitre précisément <span class="m">\(x\)</span> et <span class="m">\(p_y\)</span>, ou <span class="m">\(p_x\)</span> et <span class="m">\(z\)</span>, etc. Autrement dit, les relations d’incertitudes ne
+sont pas croisées entre des directions différentes.
+</p><p><span class="marge">Perte de la notion de trajectoire</span>Le principe d’incertitude nous force à abandonner la notion de <em>trajectoire </em>en
+mécanique quantique. Une particule quantique ne peut pas suivre un mouvement précis, <span class="m">\(\rv (t)\)</span>, comme en mécanique
+classique, car un tel mouvement mène invariablement à une valeur précise de la vitesse <span class="m">\(\vv (t)\)</span>, et donc à une valeur
+précise de la quantité de mouvement <span class="m">\(\pv (t)\)</span>, qui serait déterminée en même temps que la position <span class="m">\(\rv (t)\)</span>. On ne peut donc pas
+suivre les particules quantiques à la trace, du moins pas au delà d’une précision dictée par le principe
+d’incertitude.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="effet-dobservateur"><span class="num">2</span>   <a id="x52-1250002"></a>Effet d’observateur</h4></summary>
+<p>Heisenberg insistait sur des exemples concrets inspirés de processus de mesure pour expliquer ce principe. Par exemple, si on
+désire mesurer la position d’une particule en la regardant au microscope, alors il faut nécessairement que des photons soient
+envoyés sur la particule et qu’ils soient réfléchis vers l’observateur, un peu comme un radar nous permet d’évaluer la
+position d’un avion avec des ondes de plus grande longueur d’onde. Bien sûr, les photons qui collisionnent ainsi avec la
+particule vont lui transférer une certaine quantité de mouvement qui va dès lors changer la quantité de mouvement initiale
+de la particule de manière imprévisible, etc. Le défaut de cette argumentation est qu’elle est purement classique et qu’elle
+ramène l’incertitude à un problème technique de mesure qu’on peut qualifier d’<em>effet de l’observateur</em>, alors que l’incertitude
+est une propriété fondamentale du système quantique. Cette argumentation de Heisenberg est aujourd’hui considérée
+désuète et trompeuse. Autrement dit, on ne peut pas <em>démontrer </em>le principe d’incertitude à l’aide d’un argument purement
+classique.
+</p><p>Par contre, il est indéniable que le fait d’effectuer une mesure va en général modifier l’état du système. Mais cette discussion
+doit être menée dans le cadre de la mécanique quantique et non par des arguments classiques.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="notion-detat-physique"><span class="num">3</span>   <a id="x52-1260003"></a>Notion d’état physique</h4></summary>
+<p>Terminons cette section par une remarque importante sur la notion d’<em>état physique</em>. Généralement, on désigne par
+l’<em>état </em>d’un système physique l’ensemble des quantités nécessaires à décrire de manière unique l’évolution dans le
+temps du système. Cette notion est donc intimement liée au déterminisme. En mécanique classique, l’état
+physique d’une particule est défini par sa position <span class="m">\(\rv \)</span> et sa vitesse <span class="m">\(\vv \)</span> (la position seule ne suffit pas). Si on connait ces
+deux quantités au temps <span class="m">\(t=0\)</span>, alors la solution à la deuxième loi de Newton <span class="m">\(\Fv = m\av \)</span> détermine de manière unique la position <span class="m">\(\rv (t)\)</span>
+et la vitesse <span class="m">\(\vv (t)\)</span> pour les temps ultérieurs. Connaitre la vitesse <span class="m">\(\vv (0)\)</span> au temps initial est crucial car la deuxième loi de
+Newton constitue mathématiquement une équation différentielle du deuxième ordre dans le temps :
+</p><div class="equation"><a id="x52-126001r30"></a>\begin{equation} m\del {^2\rv }{t^2} = \Fv (\rv ,\vv ) \tag{9.30}\end{equation}</div>
+<p>où la force dépend en général de la position et de la vitesse de la particule. La solution à cette équation
+différentielle est unique si on spécifie les valeurs initiales de la position et de ses dérivées aux ordres inférieurs à
+l’ordre de l’équation, soit la position (<span class="m">\(\rv \)</span>) et sa première dérivée (<span class="m">\(\vv \)</span>). Plus généralement, l’état d’un système de <span class="m">\(N\)</span>
+particules est spécifié par les positions <span class="m">\(\rv _i\)</span> et les vitesses <span class="m">\(\vv _i\)</span> (<span class="m">\(i=1,2,\dots ,N\)</span>) des particules impliquées, soit <span class="m">\(6N\)</span> variables en dimension
+3.
+</p><p><span class="marge">La fonction d’onde définit l’état</span> En mécanique quantique, l’état d’une particule est décrit par la fonction d’onde <span class="m">\(\psi (\rv )\)</span> à
+un instant donné. L’évolution temporelle du système est alors gouvernée par l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) ou
+(<a href="quantique-C.html#eq-eq-H">9.48</a>). Cette équation est du premier ordre en temps, contrairement à la deuxième loi de Newton. Donc la
+connaissance de <span class="m">\(\psi (\rv )\)</span> au temps <span class="m">\(t=0\)</span> suffit en principe pour déterminer la fonction d’onde <span class="m">\(\psi (\rv ,t)\)</span> aux temps ultérieurs. De ce
+point de vue, la mécanique quantique est une théorie <em>déterministe</em>, c’est-à-dire que l’état futur est
+déterminé par son état présent, tant que le système évolue librement, sans l’intervention d’un appareil de
+mesure. C’est lors d’une interaction avec un appareil de mesure macroscopique que l’évolution devient
+<em>catastrophique </em>et que l’état du système change brusquement, de manière imprévisible. On parle alors
+d’<em>effondrement </em>de la fonction d’onde et le résultat de cet effondrement ne peut être prédit que de manière
+probabiliste.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse40.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quantique-A.html">← Interprétation probabiliste des ondes de matière</a><a class="apres" href="quantique-C.html">Espace vectoriel des fonctions d’onde →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.D Annexes : démonstrations – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a><ol><li><a href="quanta-A.html"><b>A</b> Le rayonnement du corps noir</a></li><li><a href="quanta-B.html"><b>B</b> L’effet photoélectrique</a></li><li><a href="quanta-C.html"><b>C</b> La chaleur spécifique des solides</a></li><li><a aria-current="page" href="quanta-D.html"><b>D</b> Annexes : démonstrations</a><ol><li><a href="quanta-D.html#denombrement-des-vecteurs-donde"><b>1</b> Dénombrement des vecteurs d’onde</a></li><li><a href="quanta-D.html#relation-entre-luminance-et-densite-denergie"><b>2</b> Relation entre luminance et densité d’énergie</a></li><li><a href="quanta-D.html#le-theoreme-dequipartition"><b>3</b> Le théorème d’équipartition</a></li><li><a href="quanta-D.html#demonstration-de-la-loi-de-planck"><b>4</b> Démonstration de la loi de Planck</a></li></ol></li><li><a href="quanta-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quanta-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quanta.html">6. Premières manifestations des quanta</a></p>
+
+<h2 id="annexes-demonstrations"><span class="num">D</span>   <a id="x36-72000D"></a>Annexes : démonstrations</h2>
+
+<details class="sous-section" open><summary><h4 id="denombrement-des-vecteurs-donde"><span class="num">1</span>   <a id="x36-730001"></a>Dénombrement des vecteurs d’onde</h4></summary>
+<p>Afin d’appliquer les principes de la mécanique statistiques aux ondes, il faut être en mesure de compter ou de
+sommer sur les différents «états» d’une onde, c’està-dire les différents modes d’oscillations. Pour ce faire,
+considérons un volume cubique de côté <span class="m">\(L\)</span> au sein de l’espace considéré. Ce volume est purement géométrique, pas
+physique. Son seul rôle est de nous aider à compter les modes d’oscillation possibles. On considère une onde plane
+monochromatique dont l’amplitude est </p><div class="equation"><a id="x36-73001r29"></a>\begin{equation} \psi (\rv ,t) = \psi _0 \er ^{i(\kv \cdot \rv -\omega t)} \tag{6.29}\end{equation}</div>
+<p>où <span class="m">\(\kv \)</span> est le vecteur d’onde. Nous n’allons considérer que les ondes qui sont périodiques au sein de ce volume,
+c’est-à-dire dont l’amplitude est la même sur les côtés opposés du cube. Cette condition de périodicité s’exprime
+ainsi : </p><div class="equation"><a id="x36-73002r30"></a>\begin{equation} k_x L = 2\pi n_x \qquad k_y L = 2\pi n_y \qquad k_z L = 2\pi n_z \tag{6.30}\end{equation}</div>
+<p>où <span class="m">\(n_x\)</span>, <span class="m">\(n_y\)</span> et <span class="m">\(n_z\)</span> sont des entiers. Ainsi, si <span class="m">\(x\)</span> (ou <span class="m">\(y\)</span>, ou <span class="m">\(z\)</span>) est remplacé par <span class="m">\(x+L\)</span>, la fonction <span class="m">\(\psi (\rv ,t)\)</span> ne change pas. La condition de
+périodicité dans un volume <span class="m">\(V\)</span> permet de <em>discrétiser </em>les modes d’oscillation, un peu comme les modes de vibration
+d’une corde vibrante de longueur fixe, sans toutefois avoir à se soucier des conditions aux limites physiques au
+sein de l’enceinte, soit les conditions que doit respecter l’onde électromagnétique à la surface interne de la cavité.
+Un mode donné est associé à des valeurs précises des entiers <span class="m">\((n_x,n_y,n_z)\)</span> et est séparé des modes suivants par des intervalles
+</p><div class="equation"><a id="x36-73003r31"></a>\begin{equation} \Delta k_x = \frac {2\pi }L \qquad \Delta k_y = \frac {2\pi }L \qquad \Delta k_z = \frac {2\pi }L ~~. \tag{6.31}\end{equation}</div>
+<p>Si on désire sommer une fonction quelconque du vecteur d’onde <span class="m">\(f(\kv )\)</span> sur les différents modes possibles, on doit
+sommer sur les entiers <span class="m">\((n_x,n_y,n_z)\)</span>, ce qui revient à intégrer sur les vecteurs d’ondes <span class="m">\((k_x,k_y,k_z)\)</span> si <span class="m">\(L\)</span> est suffisamment grand :
+</p><div class="equation"><a id="x36-73004r32"></a>\begin{equation} \sum _{n_x,n_y,n_z} f(\kv ) = \int \frac L{2\pi }\dr k_x\; \frac L{2\pi }\dr k_y\; \frac L{2\pi }\dr k_z\; f(\kv ) = V\int \frac {\dr ^3 k}{(2\pi )^3}f(\kv ) \tag{6.32}\end{equation}</div>
+<p>où <span class="m">\(V=L^3\)</span> est le volume de la boite fictive. On exprime souvent cette relation de la manière concise suivante :
+</p><div class="equation" id="eq-eq-k_décompte"><a id="x36-73005r33"></a>\begin{equation} \boxEq {\sum _\kv f(\kv ) = V\int \frac {\dr ^3 k}{(2\pi )^3}f(\kv ) } \tag{6.33}\end{equation}</div>
+<p>Cette partie du raisonnement peut paraitre abstruse, mais révèle simplement que le nombre de modes possibles
+s’obtient simplement en intégrant dans l’espace des vecteurs d’onde et en multipliant par le volume divisé
+                                                                                         
+                                                                                         
+par <span class="m">\((2\pi )^3\)</span>. Plus le volume d’une enceinte est élevé, plus le nombre de modes d’oscillation possibles est
+élevé. Notons aussi que le vecteur d’onde a les unités d’une longueur inverse. Donc l’élément <span class="m">\(\dr ^3k\)</span> a
+les unités d’un volume inverse, unités compensées par le facteur <span class="m">\(V\)</span> pour donner une quantité sans
+unités.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="relation-entre-luminance-et-densite-denergie"><span class="num">2</span>   <a id="x36-740002"></a>Relation entre luminance et densité d’énergie</h4></summary>
+<p>Introduisons une densité d’énergie résolue en vecteur d’onde, <span class="m">\(u_\nu (\kv ,T)\)</span>, définie de telle sorte que <span class="m">\(u_\nu (\kv ,T)\,\dr ^3k\)</span> est la portion de la
+densité d’énergie attribuée aux vecteurs d’onde contenus dans un élément de volume de l’espace des vecteurs
+d’onde <span class="m">\(\dr ^3k\)</span> autour du vecteur d’onde <span class="m">\(\kv \)</span>. En coordonnées sphériques dans l’espace des vecteurs d’ondes, l’élément de
+volume s’écrit </p><div class="equation"><a id="x36-74001r34"></a>\begin{equation} \dr ^3 k = k^2 \dr k\,\dr \Om ~~, \tag{6.34}\end{equation}</div>
+<p>où <span class="m">\(\dr \Om \)</span> est un élément d’angle solide autour de la direction de <span class="m">\(\kv \)</span> et <span class="m">\(k=|\kv |\)</span> est le nombre d’onde. Comme <span class="m">\(\nu = ck/2\pi \)</span>, la densité d’énergie
+associée au voisinage du vecteur d’onde <span class="m">\(\kv \)</span> est donc </p><div class="equation"><a id="x36-74002r35"></a>\begin{equation} u_\nu (\kv ,T)\,\dr ^3k = \frac {2\pi }c u_\nu (\kv ,T)\,k^2 \dr \nu \,\dr \Om ~~. \tag{6.35}\end{equation}</div>
+<p>Si on applique la définition de <span class="m">\(u_\nu (\nu ,T)\)</span>, on trouve donc </p><div class="equation"><a id="x36-74003r36"></a>\begin{equation} u_\nu (\nu ,T) = \int \frac {2\pi }c u_\nu (\kv ,T)\,k^2\, \dr \Om = 4\pi \frac {2\pi }c u_\nu (\kv ,T)\,k^2 \tag{6.36}\end{equation}</div>
+<p>où on a supposé que <span class="m">\(u_\nu (\kv ,T)\)</span> ne dépend pas de la direction de <span class="m">\(\kv \)</span>, ce qui nous permet de remplacer l’intégrale sur les angle
+solides par <span class="m">\(4\pi \)</span>.
+</p><p>D’un autre côté, l’énergie qui traverse une aire infinitésimale <span class="m">\(\dr A\)</span> perpendiculaire à <span class="m">\(\kv \)</span> dans un temps <span class="m">\(\dr t\)</span> et qui provient
+des vecteurs d’onde contenue dans l’élément <span class="m">\(\dr ^3k\)</span> autour de <span class="m">\(\kv \)</span> est celle qui est contenu dans un volume <span class="m">\(\dr V = c\dr A \dr t\)</span>, car
+cette énergie se déplace à la vitesse <span class="m">\(c\)</span> dans la direction perpendiculaire à <span class="m">\(\dr A\)</span>. Cette énergie est donc
+</p><div class="equation"><a id="x36-74004r37"></a>\begin{equation} c\frac {2\pi }c u_\nu (\kv ,T)\,k^2 \dr \nu \,\dr \Om \,\dr A\,\dr t~~. \tag{6.37}\end{equation}</div>
+<p>Par obtenir la luminance, on divise par <span class="m">\(\dr \nu \,\dr \Om \,\dr A\,\dr t\)</span>, car la luminance est une puissance par unité de surface, d’angle solide et
+de fréquence. On trouve alors </p><div class="equation"><a id="x36-74005r38"></a>\begin{equation} L_\nu (\nu ,T) = c \frac {2\pi }c u_\nu (\kv ,T)\,k^2 = \frac c{4\pi } u_\nu (\nu ,T)~~, \tag{6.38}\end{equation}</div>
+<p>soit la relation qu’on cherche à démontrer.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="le-theoreme-dequipartition"><span class="num">3</span>   <a id="x36-750003"></a>Le théorème d’équipartition</h4></summary>
+<p>Le théorème d’équipartition est un résultat important de la mécanique statistique classique qui stipule que chaque
+contribution à l’énergie d’un système physique qui est quadratique en fonction d’une variable donnée (une
+composante de la position ou de la vitesse) a une valeur moyenne égale à <span class="m">\(\hff k_B T\)</span>, où <span class="m">\(T\)</span> est la température absolue et <span class="m">\(k_B\)</span> la
+constante de Boltzmann.
+                                                                                         
+                                                                                         
+</p><p>Par exemple, dans le cas d’un gaz, l’énergie cinétique de translation de chaque molécule est <span class="m">\(K_{\rm trans.}=\hff m(v_x^2 +v_y^2 +v_z^2)\)</span> en fonction des 3
+composantes de la vitesse. Cela entraine que l’énergie cinétique de translation moyenne par molécule est <span class="m">\(\langle K_{\rm trans.}\rangle = \ffrac 32 k_BT\)</span>. Autre
+exemple : un oscillateur harmonique en une dimension. L’énergie totale <span class="m">\(E\)</span> de l’oscillateur est la somme
+de son énergie cinétique <span class="m">\(\hff mv_x^2\)</span> et de son énergie potentielle <span class="m">\(\hf kx^2\)</span>. Il y a donc deux termes quadratiques dans
+l’énergie totale et sa valeur moyenne sera donc <span class="m">\(\langle E\rangle = k_BT\)</span>. Un mode d’oscillation d’une onde électromagnétique se
+comporte exactement comme un oscillateur et par conséquent devrait avoir une énergie moyenne
+<span class="m">\(k_BT\)</span>.
+</p><p>Ce théorème se démontre facilement à l’aide de la loi de probabilité de Boltzmann, qui stipule que la probabilité
+relative d’un état d’énergie <span class="m">\(E\)</span> est <span class="m">\(\exp -E/k_BT\)</span>. En effet, concentrons-nous sur une variable (par exemple la position <span class="m">\(x\)</span>) qui est
+associée à une énergie quadratique, comme par exemple <span class="m">\(E=\hf kx^2\)</span>. Si on ne considère que cette variable, et en supposant
+qu’elle n’intervient que dans cette contribution à l’énergie et nulle part ailleurs, alors la valeur moyenne de cette
+contribution à l’énergie est </p><div class="equation"><a id="x36-75001r39"></a>\begin{equation} \langle E\rangle = \Frac {\int _{-\infty }^\infty \dr x\; \hff k x^2 \exp - kx^2/2k_B T}{\int _{-\infty }^\infty \dr x\; \exp - kx^2/2k_B T}~~. \tag{6.39}\end{equation}</div>
+<p>Cette expression découle de la définition générale d’une valeur moyenne et tient compte du fait que la probabilité <span class="m">\(\er ^{-E/k_BT}\)</span>
+est une probabilité <em>relative </em>et non <em>absolue</em>; il faut donc diviser par la probabilité totale, qui serait égale à 1 si la
+distribution de probabilité était d’emblée correctement normalisée.
+</p><p>Il est courant d’exprimer la température <span class="m">\(T\)</span> en fonction de la variable <span class="m">\(\beta = 1/k_BT\)</span>. Dans ce cas, on peut récrire l’expression
+ci-dessus comme </p><div class="equation"><a id="x36-75002r40"></a>\begin{equation} \langle E\rangle = \Frac {\int _{-\infty }^\infty \dr x\; \hff k x^2 \exp - \hff k\beta x^2}{\int _{-\infty }^\infty \dr x\; \exp - \hff k\beta x^2}~~. \tag{6.40}\end{equation}</div>
+<p>Considérons en particulier le dénominateur, qui est une fonction de <span class="m">\(\beta \)</span> qu’on désigne par <span class="m">\(Z\)</span> : </p><div class="equation"><a id="x36-75003r41"></a>\begin{equation} Z(\beta ) = \int _{-\infty }^\infty \dr x\; \exp - \hff k\beta x^2~~. \tag{6.41}\end{equation}</div>
+<p>Calculons sa dérivée par rapport à <span class="m">\(\beta \)</span> : </p><div class="equation"><a id="x36-75004r42"></a>\begin{equation} Z'(\beta ) = -\int _{-\infty }^\infty \dr x \; \left (\hff k x^2\right )\exp - \hff k\beta x^2~~. \tag{6.42}\end{equation}</div>
+<p>Clairement, on peut exprimer la valeur moyenne de l’énergie comme </p><div class="equation"><a id="x36-75005r43"></a>\begin{equation} \langle E\rangle = - \Frac {Z'(\beta )}{Z(\beta )}~~. \tag{6.43}\end{equation}</div>
+<p>Procédons maintenant au changement de variable d’intégration suivant : </p><div class="equation"><a id="x36-75006r44"></a>\begin{equation} y = \sqrt {\beta k} x \implies \dr y = \sqrt {\beta k} \dr x ~~. \tag{6.44}\end{equation}</div>
+<p>On trouve alors </p><div class="equation"><a id="x36-75007r45"></a>\begin{equation} Z(\beta ) = \frac 1{\sqrt {\beta k}} \int _{-\infty }^\infty \dr y \;\exp - \hff y^2 = \frac C{\sqrt {\beta k}} ~~, \tag{6.45}\end{equation}</div>
+<p>où <span class="m">\(C\)</span> est une constante numérique pure (en fait égale à <span class="m">\(\sqrt \pi \)</span>, quoique sa valeur ne soit pas importante ici). Il s’ensuit que
+</p><div class="equation"><a id="x36-75008r46"></a>\begin{equation} Z'(\beta ) = -\hf \frac C{\beta \sqrt {\beta k}} \mtext {et donc} - \frac {Z'(\beta )}{Z(\beta )} = \frac 1{2\beta } = \hf k_B T \tag{6.46}\end{equation}</div>
+<p>ce qui achève la démonstration du théorème d’équipartition.
+</p><p>Insistons cependant sur le fait que ce théorème s’inscrit dans la physique classique : il suppose que la variable
+considérée (<span class="m">\(x\)</span>) peut prendre toutes les valeurs réelles possibles. C’est une condition essentielle qui ne sera plus
+valable dans la domaine quantique.
+
+</p>
+                                                                                         
+                                                                                         
+</details><details class="sous-section" open><summary><h4 id="demonstration-de-la-loi-de-planck"><span class="num">4</span>   <a id="x36-760004"></a>Démonstration de la loi de Planck</h4></summary>
+<p>Les principes de la physique statistique stipulent que la probabilité relative qu’un système physique soit dans un
+état d’énergie <span class="m">\(E\)</span> est </p><div class="equation"><a id="x36-76001r47"></a>\begin{equation} P(E) = \exp -\frac E{k_B T} = \exp -\beta E \qquad \mbox {où}\qquad \beta \define \frac 1{k_BT}~~. \tag{6.47}\end{equation}</div>
+<p>C’est le principe en jeu dans la distribution de Maxwell des vitesses des molécules d’un gaz parfait, à l’éq. (<a href="classique-D.html#eq-eq-maxwell-distribution">1.1</a>),
+ainsi que dans la démonstration ci-dessus du théorème d’équipartition. Dans le cas qui nous occupe,
+l’hypothèse de base est qu’un mode d’oscillation du champ électromagnétique dans la cavité peut contenir
+un nombre quelconque de <em>paquets </em>(les futurs photons), ou <em>quanta</em>, chacun portant une énergie <span class="m">\(\eps =h\nu \)</span>. La
+probabilité relative qu’un mode d’oscillation contienne <span class="m">\(n\)</span> paquets d’énergie, soit une énergie <span class="m">\(nh\nu \)</span>, est donc <span class="m">\(p_n = \exp -\beta n\eps \)</span>. Le
+nombre moyen de paquets d’énergie dans ce mode s’obtient de la définition habituelle de la moyenne :
+</p><div class="equation"><a id="x36-76002r48"></a>\begin{equation} \langle n\rangle = \Frac {\sum _{n=0}^\infty n p_n}{\sum _{n=0}^\infty p_n}~~. \tag{6.48}\end{equation}</div>
+<p>Il est alors pratique de définir la quantité suivante, appelée <em>fonction de partition </em>(ou <em>somme sur les états</em>) :
+</p><div class="equation"><a id="x36-76003r49"></a>\begin{equation} Z = \sum _{n=0}^\infty p_n = \sum _{n=0}^\infty \er ^{-n\beta \eps }~~. \tag{6.49}\end{equation}</div>
+<p>La somme ci-dessus se fait facilement, car il s’agit d’une série géométrique : </p><div class="equation"><a id="x36-76004r50"></a>\begin{equation} Z = \frac 1{1-\er ^{-\beta \eps }}~~. \tag{6.50}\end{equation}</div>
+<p>Or la valeur moyenne ci-dessus peut s’exprimer ainsi, comme on le constate par substitution directe :
+</p><div class="equation"><a id="x36-76005r51"></a>\begin{equation} \langle n\rangle = -\frac 1\beta \frac 1Z \pdel Z\eps ~~. \tag{6.51}\end{equation}</div>
+<p>Or </p><div class="equation"><a id="x36-76006r52"></a>\begin{equation} \pdel Z\eps = -\frac 1{\left (1-\er ^{-\beta \eps }\right )^2} \er ^{-\beta \eps }\beta ~~. \tag{6.52}\end{equation}</div>
+<p>On calcule donc que </p><div class="equation"><a id="x36-76007r53"></a>\begin{equation} \langle n\rangle = -\frac 1\beta \left (1-\er ^{-\beta \eps }\right ) \pdel Z\eps = \frac {\er ^{-\beta \eps }}{1-\er ^{-\beta \eps }} = \frac 1{\er ^{\beta \eps }-1}~~. \tag{6.53}\end{equation}</div>
+<p>L’énergie moyenne dans le mode d’oscillation est alors le nombre moyen de quanta, multiplié par l’énergie d’un
+quantum, soit </p><div class="equation" id="eq-eq-preuvePlanck2"><a id="x36-76008r54"></a>\begin{equation} \langle E\rangle = \frac {h\nu }{\er ^{\beta \eps }-1} = \frac {h\nu }{\er ^{h\nu /k_BT}-1} ~~. \tag{6.54}\end{equation}</div>
+<p>Cependant, cette valeur ne s’applique qu’à un seul mode d’oscillation. Plusieurs modes d’oscillation, de vecteurs
+d’ondes différents, possèdent la même énergie <span class="m">\(\eps \)</span>.
+</p><p>Il nous reste donc à compter le nombre de vecteurs d’onde correspondant à une fréquence située entre <span class="m">\(\nu \)</span> et <span class="m">\(\nu +\dr \nu \)</span> et à
+multiplier ce nombre par la valeur moyenne (<a href="#eq-eq-preuvePlanck2">6.54</a>) pour obtenir l’énergie électromagnétique moyenne. Le
+dénombrement a été fait ci-haut pour la loi de Rayleigh-Jeans et il suffit de remplacer, dans cette loi, <span class="m">\(k_BT\)</span> par
+l’expression (<a href="#eq-eq-preuvePlanck2">6.54</a>) : </p><div class="equation"><a id="x36-76009r55"></a>\begin{equation} u_\nu (\nu ,T) = \frac {8\pi h\nu ^3}{c^3}\frac 1{\er ^{h\nu /k_BT}-1}~~. \tag{6.55}\end{equation}</div>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un <em>corps noir </em>est un absorbeur parfait; le rayonnement qu’il émet ne dépend que de sa température.
+     On le décrit par la <em>luminance </em><span class="m">\(L_\nu \)</span>, ou par la densité d’énergie <span class="m">\(u_\nu \)</span> à l’intérieur d’une cavité.
+     </li><li>L’analyse classique – dénombrement des modes de la cavité (<a href="#eq-eq-k_décompte">6.33</a>), puis théorème d’équipartition
+     – mène à la loi de Rayleigh-Jeans (<a href="quanta-A.html#eq-eq-uRayleigh-Jeans">6.6</a>), dont l’intégrale sur les fréquences diverge (<a href="quanta-A.html#eq-eq-Rayleigh-Jeans">6.8</a>) : c’est la
+     <em>catastrophe ultraviolette</em>.
+     </li><li>On peut dénombrer les vecteurs d’ondes possibles grâce à la formule (<a href="#eq-eq-k_décompte">6.33</a>).
+     </li><li>Le  théorème  d’équipartition  en  mécanique  statistique  classique  stipule  que  toute  contribution
+     élémentaire à l’énergie totale qui est quadratique en fonction d’une des variables du système (une
+     composante de la position ou de la vitesse) a une valeur moyenne <span class="m">\(\hff k_B T\)</span>.
+     </li><li>Planck (1900) obtient la loi correcte (<a href="quanta-A.html#eq-eq-luminance_Planck">6.10</a>) en supposant que l’énergie d’un mode de fréquence <span class="m">\(\nu \)</span> ne
+     peut prendre que des valeurs multiples de <span class="m">\(h\nu \)</span>. L’énergie moyenne d’un mode (<a href="quanta-A.html#eq-eq-preuvePlanck1">6.9</a>) remplace alors <span class="m">\(k_BT\)</span>, et
+     la loi de Rayleigh-Jeans en devient la limite <span class="m">\(h\nu \ll k_BT\)</span>.
+     </li><li>De la loi de Planck découlent la loi de Stefan-Boltzmann (<a href="quanta-A.html#eq-eq-Stefan-Boltzmann">6.19</a>) pour la luminance intégrée, ainsi
+     que la loi du déplacement de Wien (<a href="quanta-A.html#eq-eq-Wien_lambda">6.22</a>), exprimée à partir de la luminance par unité de longueur
+     d’onde (<a href="quanta-A.html#eq-eq-luminance_lambda">6.21</a>).
+     </li><li>L’<em>effet  photoélectrique  </em>confirme  l’hypothèse  des  quanta  sous  une  forme  plus  radicale  :  l’énergie
+     maximale  des  électrons  émis  dépend  de  la  fréquence  et  non  de  l’intensité (<a href="quanta-B.html#eq-eq-photoelectrique">6.24</a>),  l’ordonnée  à
+     l’origine définissant le <em>travail de sortie </em>du métal. Einstein (1905) en conclut que la lumière elle-même
+     est quantifiée en <em>photons</em>.
+     </li><li>La chaleur spécifique molaire <span class="m">\(C_p\)</span> des solides est une constante <span class="m">\(3R\)</span> selon la loi classique de Dulong et
+     Petit. Cette loi est inadéquate aux basses températures car <span class="m">\(C_p\)</span> tend alors vers zéro. Einstein expliqua ce
+     comportement en appliquant la loi de Planck aux modes vibratoires des solides, ce qui fit beaucoup
+     pour convaincre la communauté scientifique de la réalité des quanta et de leur pertinence à autre
+     chose que la lumière.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse27.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quanta-C.html">← La chaleur spécifique des solides</a><a class="apres" href="quanta-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

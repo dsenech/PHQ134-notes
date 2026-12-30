@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.B L’effet photoélectrique – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a><ol><li><a href="quanta-A.html"><b>A</b> Le rayonnement du corps noir</a></li><li><a aria-current="page" href="quanta-B.html"><b>B</b> L’effet photoélectrique</a></li><li><a href="quanta-C.html"><b>C</b> La chaleur spécifique des solides</a></li><li><a href="quanta-D.html"><b>D</b> Annexes : démonstrations</a><ol><li><a href="quanta-D.html#denombrement-des-vecteurs-donde"><b>1</b> Dénombrement des vecteurs d’onde</a></li><li><a href="quanta-D.html#relation-entre-luminance-et-densite-denergie"><b>2</b> Relation entre luminance et densité d’énergie</a></li><li><a href="quanta-D.html#le-theoreme-dequipartition"><b>3</b> Le théorème d’équipartition</a></li><li><a href="quanta-D.html#demonstration-de-la-loi-de-planck"><b>4</b> Démonstration de la loi de Planck</a></li></ol></li><li><a href="quanta-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quanta-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quanta.html">6. Premières manifestations des quanta</a></p>
+
+<h2 id="leffet-photoelectrique"><span class="num">B</span>   <a id="x34-69000B"></a>L’effet photoélectrique</h2>
+<figure class="cote" id="fig-6.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/effet_photo_relation.svg" alt="Figure 6.6 – Relation entre l’énergie cinétique maximale \(E\) des photoélectrons et la fréquence de l’illumination, pour trois métaux différents. La pente de chaque droite est \(h = {4{,}135\,667\,\mathrm{eV/PHz}}\). L’ordonnée à l’origine est l’énergie qu’il faut fournir pour extraire un électron du métal, soit le travail de sortie." loading="lazy" style="width:29.3em;aspect-ratio:339.84/226.08"><a id="x34-69001r6"></a>
+
+<figcaption><span class="fig-num"> Figure 6.6 – </span><span class="content">Relation entre l’énergie cinétique maximale <span class="m">\(E\) </span>des photoélectrons et la fréquence de l’illumination, pour trois métaux
+ différents. La pente de chaque droite est <span class="m">\(h = {4{,}135\,667\,\mathrm{eV/PHz}}\)</span>. L’ordonnée à l’origine est l’énergie qu’il faut fournir pour extraire un électron du métal, soit le
+ travail de sortie.                                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>L’effet photoélectrique, découvert principalement par Heinrich <span class="nom">Hertz </span>(1857/1894) en 1887, consiste en l’émission
+d’électrons par un métal lorsque celui-ci est illuminé par de la lumière (et, par extension, dans l’ultraviolet). Voir
+la figure <a href="quanta-A.html#fig-6.5">6.5</a> à cet effet. Une version sophistiquée de l’expérience nécessaire fut réalisée par Robert <span class="nom">Millikan</span>
+(1868/1953).<span class="footnote-mark"><a href="#fn1x9" id="fn1x9-bk"><sup class="textsuperscript">1</sup></a></span><a id="x34-69002f1"></a>
+L’appareil permet de mesurer l’énergie cinétique maximale donnée aux électrons par la lumière absorbée. Le fait
+capital est le suivant : l’énergie cinétique donnée aux électrons ne dépend pas de l’intensité de la
+lumière incidente, mais seulement de sa fréquence, et cela selon la relation linéaire illustrée sur la
+fig. <a href="#fig-6.6">6.6</a>.
+</p><p><span class="marge">Un défi pour la physique classique</span>Ce comportement est incompréhensible en physique classique. Expliquons. Une
+onde électromagnétique classique comporte un champ électrique oscillant qui peut agir sur une particule chargée
+comme l’électron et pourrait en principe exercer une force suffisante pour l’éjecter de son milieu métallique. Plus
+l’intensité de l’onde est grande, plus le champ électrique est important et plus il devient possible d’éjecter un
+électron. La fréquence de l’onde importe peu. À la rigueur, une fréquence trop élevée serait nuisible, car l’électron
+n’aurait pas le temps d’accélérer sous l’effet du champ que déjà celui-ci aurait changé de direction et son effet
+serait en quelque sorte nul; en d’autres termes, une fréquence trop élevée nous éloignerait de la
+situation de résonance, et en plus rendrait la pénétration de l’onde électromagnétique dans le métal plus
+problématique.
+</p><p><span class="marge">Travail de sortie</span> Or, l’intensité de l’onde n’a pas d’effet. C’est la fréquence qui compte. En deçà d’une certaine
+fréquence <span class="m">\(\nu _0\)</span> qui dépend du métal considéré, aucun électron n’est émis. Au-delà de cette fréquence, la relation entre
+l’énergie et la fréquence est linéaire : </p><div class="equation" id="eq-eq-photoelectrique"><a id="x34-69004r24"></a>\begin{equation} E = h(\nu - \nu _0) = h\nu - E_0  \tag{6.24}\end{equation}</div>
+<p>où <span class="m">\(E_0\)</span> est l’énergie qu’on doit fournir pour extraire l’électron, ou <em>travail de sortie </em>(angl. <em>work function</em>).
+</p><p><span class="marge">Interprétation par Einstein</span>L’interprétation correcte de ce comportement est due à Einstein, dans un célèbre article de
+1905.<span class="footnote-mark"><a href="#fn2x9" id="fn2x9-bk"><sup class="textsuperscript">2</sup></a></span><a id="x34-69005f2"></a> À
+l’instar des oscillateurs de Planck, les électrons du métal ne peuvent absorber de l’énergie lumineuse que par
+paquets d’énergie <span class="m">\(h\nu \)</span>. Si <span class="m">\(h\nu &lt; E_0\)</span>, alors ils ne pourront pas être extraits du métal, quelle que soit l’intensité de l’onde. Par
+contre, même si l’intensité est faible, ils pourront être extraits (en petit nombre si l’intensité est faible) si <span class="m">\(h\nu &gt; E_0\)</span>. Leur
+énergie après la sortie du métal sera simplement la différence <span class="m">\(h\nu -E_0\)</span>. L’intensité du photo-courant sera, quant à elle,
+proportionnelle à l’intensité de la lumière incidente, soit le nombre de paquets d’énergie disponibles. On ne parle
+pas à l’époque de «photons», mais le concept est le même. On dit plutôt «paquets de lumière» ou «quanta de
+lumière» (all. <em>Lichtquanta</em>). Il s’agit d’une manifestation du caractère corpusculaire de la lumière, donc de la
+dualité onde-corpuscule, qui sera en 1923 étendue aux particules de matière (donc aux électrons eux-mêmes) par
+de Broglie.<span class="footnote-mark"><a href="#fn3x9" id="fn3x9-bk"><sup class="textsuperscript">3</sup></a></span><a id="x34-69007f3"></a>
+</p><p><span class="marge">ARPES</span>L’effet photoélectrique n’est pas qu’une curiosité historique. Il est couramment utilisé pour étudier les
+propriétés des matériaux, sous une forme plus sophistiquée où la quantité de mouvement des électrons
+émis est mesurée, en plus de l’énergie : c’est la <em>spectroscopie de photo-émission résolue en angle </em>(angl.
+<em>Angle-resolved photoemission spectroscopy</em>), mieux connue sous son acronyme ARPES. De plus, les cellules
+photovoltaïques qui forment la base matérielle de la conversion d’énergie solaire en électricité mettent à
+profit un avatar de l’effet photoélectrique au sein des semi-conducteurs, dans lequel les électrons ne
+sont pas émis dans le vide, mais plutôt demeurent dans le matériau, dans un état d’énergie plus
+élevé.
+
+                                                                                         
+                                                                                         
+</p>
+<p><span class="paragraphHead" id="absorption-multiphoton"> <a id="x34-70000"></a><strong>Absorption multi-photon</strong></span>
+En réalité, il est possible qu’un électron absorbe plus qu’un photon en même temps. C’est simplement
+beaucoup moins probable que l’absorption d’un seul photon à la fois. On montre cependant que cette
+probabilité d’absorber deux photons (ou trois photons, etc.) simultanément est proportionnelle à l’intensité de
+la lumière, pourvu que la lumière soit très <em>cohérente</em>, c’est-à-dire qu’elle a une longueur d’onde vraiment
+précise, comme celle produite par un laser. Certains lasers pulsés peuvent produire des champs électriques de
+courte durée très intenses et dans ce cas les électrons se comportent d’une manière plus proche des attentes
+classiques. <span class="footnote-mark"><a href="#fn4x9" id="fn4x9-bk"><sup class="textsuperscript">4</sup></a></span><a id="x34-70001f4"></a>
+</p><p><span class="marge">La quantité de mouvement du photon</span>Les quanta de lumière possèdent une énergie <span class="m">\(E=h\nu \)</span>. Si ces objets se comportent
+comme des particules, alors ils doivent aussi posséder une quantité de mouvement <span class="m">\(p\)</span>. La logique relativiste impose
+que ces particules ont une masse nulle car elles se déplacent à la vitesse <span class="m">\(c\)</span>. Donc leur quantité de mouvement doit
+être <span class="m">\(p=E/c=h\nu /c=h/\lambda \)</span>, où <span class="m">\(\lambda \)</span> est la longueur d’onde associée : </p><div class="equation"><a id="x34-70003r25"></a>\begin{equation} \boxEq {p = \frac h\lambda }~~. \tag{6.25}\end{equation}</div>
+<p>Cette relation semble évidente, mais n’a pas été relevée par Einstein. Elle
+apparait pour le première fois dans les travaux de Johannes <span class="nom">Stark </span>sur les rayons
+X.<span class="footnote-mark"><a href="#fn5x9" id="fn5x9-bk"><sup class="textsuperscript">5</sup></a></span><a id="x34-70004f5"></a> Par contre,
+il était déjà connu à cette époque que la lumière porte une quantité de mouvement, donc qu’elle exerce une pression. Cet
+aspect est déjà clair dans la théorie électromagnétique de Maxwell et a été confirmé expérimentalement par Piotr <span class="nom">Lebedev</span>
+en 1899.<span class="footnote-mark"><a href="#fn6x9" id="fn6x9-bk"><sup class="textsuperscript">6</sup></a></span><a id="x34-70006f6"></a>
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69003xB"></a><span class="note-num"><a href="#fn1x9-bk" id="fn1x9">1.</a></span>Voir cette <a href="https://www.youtube.com/watch?v=fQzirkrXOxk">vidéo</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69006xB"></a><span class="note-num"><a href="#fn2x9-bk" id="fn2x9">2.</a></span>Albert Einstein, <em>Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt</em>, Annalen der Physik, vol.
+322, no 6, 9 juin 1905, p. 132-148.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-69008xB"></a><span class="note-num"><a href="#fn3x9-bk" id="fn3x9">3.</a></span>C’est officiellement pour cette explication simple de l’effet photoélectrique qu’Einstein s’est vu décerner le prix Nobel de physique en
+1921. Il semble que la raison véritable de son prix soit la théorie de la relativité (en particulier de la relativité générale, qui venait de se voir
+confirmer de manière spectaculaire par l’observation de la déviation des rayons lumineux par le Soleil lors de l’éclipse de 1919), mais que
+des réticences importantes de certains membres du comité Nobel n’aient pas permis de lui accorder le prix sur cette base. Ces travaux sur
+l’effet photoélectrique ont donc servi de position de repli aux membres du comité qui tenaient absolument à lui accorder le
+prix.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70002x"></a><span class="note-num"><a href="#fn4x9-bk" id="fn4x9">4.</a></span>Voir, par exemple, ce court <a href="https://en.wikipedia.org/wiki/Photoionization">article</a>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70005x"></a><span class="note-num"><a href="#fn5x9-bk" id="fn5x9">5.</a></span>Johannes Stark, <em>Über Röntgenstrahlen und die atomistische Konstitution der Strahlung</em>, Physikalische Zeitschrift <strong>10 </strong>579–586
+(1909).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x34-70007x"></a><span class="note-num"><a href="#fn6x9-bk" id="fn6x9">6.</a></span>P. Lebedew, <em>Les forces de Maxwell-Bartoli dues à la pression de la lumière</em>, Rapports présentés au Congrès International de Physique <strong>2</strong>, 133
+(1900).</p></aside> 
+                                                                                     </div> 
+<a id="tailtse25.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quanta-A.html">← Le rayonnement du corps noir</a><a class="apres" href="quanta-C.html">La chaleur spécifique des solides →</a></nav>
+</main>
+</div>
+</body>
+</html>

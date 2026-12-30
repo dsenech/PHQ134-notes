@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paquet d'ondes sur une marche de potentiel</title>
+<style>
+  body { margin: 0; background: #fff; color: #222; font: 16px/1.45 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 18px 20px 28px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  p { margin: 4px 0; }
+  i, .m { font-family: "Latin Modern Math", "STIX Two Text", "Times New Roman", serif; font-size: 1.06em; }
+  .tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+  .legende { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: .92rem; }
+  .legende span::before { content: ""; display: inline-block; vertical-align: middle; margin-right: 8px; width: 28px; }
+  .l1::before { border-top: 2px solid #1f5fa8; }
+  .l2::before { border-top: 2px dashed #444; }
+  .legende .l3::before { width: 12px; height: 12px; border-radius: 50%; background: #2ca02c; }
+  .legende .l4::before { height: 12px; background: #2ca02c33; }
+  canvas { display: block; width: 100%; height: min(62vh, 600px); min-height: 340px; margin: 8px 0 12px; }
+  .reglages { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px 32px; }
+  label { display: flex; justify-content: space-between; gap: 12px; }
+  output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  input[type=range] { width: 100%; margin: 6px 0 0; accent-color: #1f5fa8; }
+  .boutons { display: flex; gap: 10px; align-items: end; }
+  button { font: inherit; padding: 6px 16px; border: 1px solid #999; border-radius: 6px; background: #f5f5f5; cursor: pointer; }
+  button:hover { background: #e8e8e8; }
+  #lecture { min-width: 6.5em; }
+  .note { margin-top: 16px; font-size: .88rem; color: #555; max-width: 85ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Paquet d'ondes sur une marche de potentiel</h1>
+  <div class="tete">
+    <p>Dispersion : <i>ħω = ħ²k²/2m</i>, donc <i>v<sub>g</sub> = ħk/m = 2v<sub>p</sub></i></p>
+    <p>Réflexion <i>R</i> = <output id="R"></output> &emsp; Transmission <i>T</i> = <output id="T"></output></p>
+  </div>
+  <div class="legende">
+    <span class="l1">Re <i>ψ(x,t)</i></span>
+    <span class="l2">enveloppe ±|<i>ψ(x,t)</i>|</span>
+    <span class="l3">particule classique de même énergie</span>
+    <span class="l4">dispersion en énergie ⟨<i>E</i>⟩ ± Δ<i>E</i></span>
+  </div>
+  <canvas id="toile" role="img" aria-label="Animation du paquet d'ondes et diagramme d'énergie"></canvas>
+  <div class="reglages">
+    <div>
+      <label for="rapport"><span>Énergie moyenne</span><output id="vRapport"></output></label>
+      <input type="range" id="rapport" min="0.1" max="3" step="0.01" value="0.5">
+    </div>
+    <div>
+      <label for="sigma"><span>Largeur du paquet, <i>σ</i></span><output id="vSigma"></output></label>
+      <input type="range" id="sigma" min="3" max="12" step="0.1" value="7">
+    </div>
+    <div>
+      <label for="temps"><span>Temps</span><output id="vTemps"></output></label>
+      <input type="range" id="temps" min="0" max="1" step="0.001" value="0">
+    </div>
+    <div class="boutons">
+      <button id="lecture">Pause</button>
+      <button id="debut">Recommencer</button>
+    </div>
+  </div>
+  <p class="note"><i>σ</i> est l'écart-type initial de |<i>ψ</i>|², et <i>λ</i><sub>0</sub> = 2π/<i>k</i><sub>0</sub>
+  la longueur d'onde centrale. Celle-ci est la même à l'écran pour tous les réglages : c'est la hauteur
+  de la marche qui change avec le rapport ⟨<i>E</i>⟩/<i>V</i><sub>0</sub>. Un paquet plus étroit contient un plus
+  large éventail d'énergies et s'étale plus vite.</p>
+</main>
+
+<script>
+/* ---------- physique ----------
+   Superposition exacte (spectre gaussien centré en k0) des états stationnaires :
+     x < 0 : exp(ikx) + r exp(-ikx),   r = (k-q)/(k+q)
+     x > 0 : t exp(iqx),               t = 2k/(k+q),   q = sqrt(k² - 2V0)
+   (q imaginaire si E < V0 : onde évanescente).  Unités : hbar = m = 1, k0 = 1. */
+const K0 = 1, X0 = -55, XM = 110, TMAX = 115;   // fenêtre : -XM < x < XM
+const NG = 600, DX = XM / NG, NX = 2 * NG + 1;  // grille en x ; x = 0 à l'indice NG
+const NK = 1000;
+const mRe = new Float64Array(NX * NK), mIm = new Float64Array(NX * NK);
+const ks = new Float64Array(NK), pRe = new Float64Array(NX), pIm = new Float64Array(NX);
+const phRe = new Float64Array(NK), phIm = new Float64Array(NK);
+let E, dE, V0, PT, A0;
+
+function preparer(rapport, sigma) {
+  const s = 1 / (2 * sigma);                    // écart-type en k
+  E = (K0 * K0 + s * s) / 2;
+  dE = Math.sqrt(K0 * K0 * s * s + s ** 4 / 2);
+  V0 = E / rapport;
+  const k1 = Math.max(1e-3, K0 - 4 / sigma), k2 = K0 + 4 / sigma;
+  let num = 0, den = 0;
+  A0 = 0;
+  for (let j = 0; j < NK; j++) {
+    const k = ks[j] = k1 + (k2 - k1) * j / (NK - 1);
+    const g = Math.exp(-(((k - K0) * sigma) ** 2));
+    const ar = g * Math.cos(k * X0), ai = -g * Math.sin(k * X0);
+    A0 += g;
+    const q2 = k * k - 2 * V0, q = Math.sqrt(Math.abs(q2));
+    let rr, ri, tr, ti, fr, fi;                 // r, t, exp(iq DX)
+    if (q2 >= 0) {
+      rr = (k - q) / (k + q); ri = 0;
+      fr = Math.cos(q * DX); fi = Math.sin(q * DX);
+      num += g * g * q / k * (1 + rr) ** 2;
+    } else {
+      const d = k * k + q * q;
+      rr = (k * k - q * q) / d; ri = -2 * k * q / d;
+      fr = Math.exp(-q * DX); fi = 0;
+    }
+    den += g * g;
+    tr = 1 + rr; ti = ri;
+    // x >= 0
+    let br = ar * tr - ai * ti, bi = ar * ti + ai * tr, u;
+    for (let n = NG; n < NX; n++) {
+      mRe[n * NK + j] = br; mIm[n * NK + j] = bi;
+      u = br * fr - bi * fi; bi = br * fi + bi * fr; br = u;
+    }
+    // x < 0 : onde incidente (a) et onde réfléchie (b), par pas de -DX
+    const c = Math.cos(k * DX), d = Math.sin(k * DX);
+    let cr = ar, ci = ai;
+    br = ar * rr - ai * ri; bi = ar * ri + ai * rr;
+    for (let n = NG - 1; n >= 0; n--) {
+      u = cr * c + ci * d; ci = ci * c - cr * d; cr = u;
+      u = br * c - bi * d; bi = br * d + bi * c; br = u;
+      mRe[n * NK + j] = cr + br; mIm[n * NK + j] = ci + bi;
+    }
+  }
+  PT = num / den;
+}
+
+function evoluer(t) {                           // psi(x,t), normalisée au maximum initial
+  for (let j = 0; j < NK; j++) {
+    const w = ks[j] * ks[j] / 2 * t;
+    phRe[j] = Math.cos(w) / A0; phIm[j] = -Math.sin(w) / A0;
+  }
+  for (let n = 0, l = 0; n < NX; n++) {
+    let a = 0, b = 0;
+    for (let j = 0; j < NK; j++, l++) {
+      a += mRe[l] * phRe[j] - mIm[l] * phIm[j];
+      b += mRe[l] * phIm[j] + mIm[l] * phRe[j];
+    }
+    pRe[n] = a; pIm[n] = b;
+  }
+}
+
+function classique(t) {                         // rebondit si <E> < V0, ralentit sinon
+  const x = X0 + K0 * t;
+  if (x <= 0) return x;
+  return E < V0 ? -x : x * Math.sqrt(1 - V0 / E);
+}
+/* ---------- fin physique ---------- */
+
+const $ = id => document.getElementById(id);
+const toile = $("toile"), ctx = toile.getContext("2d");
+const BLEU = "#1f5fa8", VERT = "#2ca02c", MARCHE = "#f0e9da";
+const SERIF = '"Latin Modern Math", "STIX Two Text", "Times New Roman", serif';
+const nb = (v, d) => v.toLocaleString("fr-CA", { minimumFractionDigits: d, maximumFractionDigits: d });
+const DUREE = 12;                               // secondes pour un passage complet
+let temps = 0, enMarche = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+let modesPerimes = true, aDessiner = true, dernier = null;
+
+function trait(pts, couleur, ep, tirets = []) {
+  ctx.beginPath();
+  pts.forEach(([a, b], i) => i ? ctx.lineTo(a, b) : ctx.moveTo(a, b));
+  ctx.strokeStyle = couleur; ctx.lineWidth = ep; ctx.setLineDash(tirets); ctx.stroke();
+  ctx.setLineDash([]);
+}
+function texte(base, indice, x, y, couleur) {
+  ctx.fillStyle = couleur; ctx.textBaseline = "middle";
+  ctx.font = `italic 19px ${SERIF}`; ctx.fillText(base, x, y);
+  const l = ctx.measureText(base).width;
+  ctx.font = `13px ${SERIF}`; ctx.fillText(indice, x + l + 1, y + 6);
+}
+
+function dessiner() {
+  const L = toile.clientWidth, Hh = toile.clientHeight, dpr = window.devicePixelRatio || 1;
+  if (toile.width !== Math.round(L * dpr) || toile.height !== Math.round(Hh * dpr)) {
+    toile.width = Math.round(L * dpr); toile.height = Math.round(Hh * dpr);
+  }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, L, Hh);
+  const larg = L - 46, X = x => (x + XM) / (2 * XM) * larg;
+  const h1 = Hh * 0.70, Y = y => h1 / 2 - y / 2.1 * h1 / 2;
+
+  // fonction d'onde
+  ctx.fillStyle = MARCHE; ctx.fillRect(X(0), 0, larg - X(0), h1);
+  trait([[0, Y(0)], [larg, Y(0)]], "#ccc", 1);
+  const haut = [], bas = [], re = [];
+  for (let n = 0; n < NX; n++) {
+    const px = X((n - NG) * DX), a = Math.hypot(pRe[n], pIm[n]);
+    haut.push([px, Y(a)]); bas.push([px, Y(-a)]); re.push([px, Y(pRe[n])]);
+  }
+  trait(haut, "#444", 1.3, [6, 4]); trait(bas, "#444", 1.3, [6, 4]);
+  trait(re, BLEU, 1.9);
+
+  // diagramme d'énergie
+  const M = Math.max(V0, E), y0 = Hh - 26, y1 = h1 + 34, Z = e => y0 - e / M * (y0 - y1);
+  ctx.fillStyle = MARCHE; ctx.fillRect(X(0), Z(V0), larg - X(0), y0 - Z(V0));
+  ctx.fillStyle = VERT + "33"; ctx.fillRect(0, Z(E + dE), larg, Z(E - dE) - Z(E + dE));
+  trait([[0, y0], [X(0), y0], [X(0), Z(V0)], [larg, Z(V0)]], "#000", 2);
+  trait([[0, Z(E)], [larg, Z(E)]], VERT, 1.3, [2, 3]);
+  ctx.beginPath(); ctx.arc(X(classique(temps)), Z(E), 7, 0, 7); ctx.fillStyle = VERT; ctx.fill();
+  const ec = Math.max(0, 22 - Math.abs(Z(V0) - Z(E))) / 2 * (E > V0 ? 1 : -1);
+  texte("V", "0", larg + 8, Z(V0) + ec, "#000");
+  texte("⟨E⟩", "", larg + 6, Z(E) - ec, "#1d7a1d");
+  texte("V(x)", "", 2, y0 + 14, "#000");
+}
+
+function boucle(ms) {
+  const dt = dernier === null ? 0 : Math.min(0.1, (ms - dernier) / 1000);
+  dernier = ms;
+  if (enMarche) {
+    temps += dt * TMAX / DUREE;
+    if (temps > TMAX) temps = 0;
+    $("temps").value = temps / TMAX;
+    aDessiner = true;
+  }
+  if (modesPerimes) {
+    const rapport = +$("rapport").value, sigma = +$("sigma").value;
+    preparer(rapport, sigma);
+    $("vRapport").textContent = `⟨E⟩ = ${nb(rapport, 2)} V₀`;
+    $("vSigma").textContent = `${nb(sigma * K0 / (2 * Math.PI), 2)} λ₀`;
+    $("R").textContent = nb(1 - PT, 3); $("T").textContent = nb(PT, 3);
+    modesPerimes = false; aDessiner = true;
+  }
+  if (aDessiner) {
+    evoluer(temps); dessiner();
+    $("vTemps").textContent = `${nb(temps / TMAX * DUREE, 1)} s`;
+    aDessiner = false;
+  }
+  requestAnimationFrame(boucle);
+}
+function lecture(v) { enMarche = v; $("lecture").textContent = v ? "Pause" : "Lecture"; }
+
+$("rapport").oninput = $("sigma").oninput = () => { modesPerimes = true; };
+$("temps").oninput = e => { lecture(false); temps = e.target.value * TMAX; aDessiner = true; };
+$("lecture").onclick = () => lecture(!enMarche);
+$("debut").onclick = () => { temps = 0; $("temps").value = 0; aDessiner = true; lecture(true); };
+window.addEventListener("resize", () => { aDessiner = true; });
+lecture(enMarche);
+requestAnimationFrame(boucle);
+</script>
+</body>
+</html>

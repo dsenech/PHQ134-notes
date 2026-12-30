@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.D La thermodynamique et la mécanique statistique – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a><ol><li><a href="classique-A.html"><b>A</b> Le paradigme newtonien</a><ol><li><a href="classique-A.html#lespace-et-le-temps-absolu"><b>1</b> L’espace et le temps absolu</a></li></ol></li><li><a href="classique-B.html"><b>B</b> Ondes et particules</a></li><li><a href="classique-C.html"><b>C</b> L’électromagnétisme</a></li><li><a aria-current="page" href="classique-D.html"><b>D</b> La thermodynamique et la mécanique statistique</a></li><li><a href="classique-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="classique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="classique.html">1. La physique classique</a></p>
+
+<h2 id="la-thermodynamique-et-la-mecanique-statistique"><span class="num">D</span>   <a id="x8-8000D"></a>La thermodynamique et la mécanique statistique</h2>
+<p><span class="marge">La thermodynamique</span>L’autre grand chantier de la physique du XIXe siècle est la théorie de la chaleur et des
+échanges de chaleur, aussi appelée <em>thermodynamique</em>. Les travaux de Sadi <span class="nom">Carnot </span>(1796/1832) et de James
+Prescott <span class="nom">Joule </span>(1818/1889) démontrèrent que la chaleur n’est pas une substance, mais plutôt un autre phénomène
+émergent résultant du mouvement désordonné des particules constituant la matière. Il est vrai que la
+thermodynamique évolua au début sans avoir recours à la théorie atomique et que ses principales lois semblent a
+priori indépendantes de cette théorie.
+</p><p><span class="marge">La mécanique statistique</span>Cependant, dans un souci d’unification des lois naturelles, on chercha à réduire la
+thermodynamique à la mécanique, en ayant recours à deux hypothèses : (1) la matière est constituée de parties
+microscopiques : les atomes et les molécules (l’<em>hypothèse atomique</em>) et (2) les lois de la thermodynamique sont la
+conséquence de l’application de la théorie des probabilités au mouvement microscopique des atomes et molécules.
+Les pionniers de cette approche <em>statistique </em>à la thermodynamique sont Maxwell, Ludwig <span class="nom">Boltzmann </span>(1844/1906)
+et Josiah Willard <span class="nom">Gibbs </span>(1839/1903).
+</p><p><span class="marge">Distribution des vitesses de Maxwell</span>L’application la plus simple et en même temps la plus remarquable des idées
+statistiques en thermodynamique est la loi de distribution des probabilités des vitesses dans un gaz, formulée par
+Maxwell en 1860 et plus tard par Boltzmann en 1872 : </p><div class="equation" id="eq-eq-maxwell-distribution"><a id="x8-8001r1"></a>\begin{equation} P(\vv ) = \pfrac {m}{2\pi k_BT}^{3/2} \exp -\frac {m(v_x^2+v_y^2+v_z^2)}{2k_BT} \tag{1.1}\end{equation}</div>
+<p>où <span class="m">\(P(\vv )\)</span> est la densité de probabilité qu’une molécule de masse <span class="m">\(m\)</span> ait une vitesse <span class="m">\(\vv =(v_x,v_y,v_z)\)</span> dans le gaz; <span class="m">\(k_B\)</span> est la constante dite de
+Boltzmann et <span class="m">\(T\)</span> la température absolue. Notons que la probabilité qu’une molécule ait une vitesse <span class="m">\(v = |\vv |\)</span> sans égard à sa
+direction est plutôt </p><div class="equation"><a id="x8-8002r2"></a>\begin{equation} P(v) = 4\pi v^2\pfrac {m}{2\pi k_BT}^{3/2} \exp -\frac {m(v^2)}{2k_BT}~~. \tag{1.2}\end{equation}</div>
+<p>La mécanique statistique pouvait en principe s’appliquer à l’émission et l’absorption des ondes électromagnétiques.
+Les tentatives en ce sens seront décrites brièvement à la section <a href="quanta-A.html#le-rayonnement-du-corps-noir">6.A</a> et se sont soldées par des contradictions,
+jusqu’à ce que Max <span class="nom">Planck </span>(1858/1947) propose un embryon de théorie qui constitua un écart important d’avec le
+paradigme newtonien.
+</p><p><span class="marge">Impossibilité de définir l’entropie de manière absolue</span>Enfin, une difficulté de la mécanique statistique que Lord
+Kelvin aurait pu ajouter aux deux nuages qu’il a décrits lors de sa célèbre allocution est l’impossibilité de définir
+la notion d’entropie de manière absolue, c’est-à-dire sans l’ajout d’une constante arbitraire. Il s’agit d’une
+difficulté en apparence théorique, formelle, mais qui n’est pas sans conséquence et qui figure au cœur de la
+<em>troisième loi </em>de la thermodynamique. Cette difficulté fut, comme celle de la description du rayonnement du corps
+noir, résolue par la physique quantique.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+                                                                                         
+                                                                                         
+</p>
+</div>
+<ol><li>Le  cours  porte  sur  les  deux  révolutions  de  la  physique  du  XXe siècle,  annoncées  par  les  «deux
+     nuages» de Kelvin (1900) : l’échec de l’expérience de Michelson et Morley et le rayonnement du
+     corps noir. Elles s’organisent autour de deux constantes, <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span>; la physique newtonienne correspond
+     aux limites <span class="m">\(c\to \infty \)</span> et <span class="m">\(\hbar \to 0\)</span>.
+     </li><li>Le <em>paradigme newtonien </em>repose sur trois piliers : un espace et un temps absolus, indépendants de
+     l’observateur; la décomposition de tous les corps en particules soumises aux lois du mouvement; le
+     déterminisme classique, illustré par le démon de Laplace et par la découverte de Neptune.
+     </li><li>La théorie ondulatoire de la lumière s’impose au début du XIXe siècle, mais exige un milieu de
+     propagation, l’<em>éther luminifère</em>, dont les propriétés requises (rigidité extrême, ondes transversales,
+     référentiel absolu) sont difficiles à concilier avec la mécanique newtonienne.
+     </li><li>L’électromagnétisme de Faraday et Maxwell ajoute au paradigme newtonien un objet fondamental
+     nouveau, le <em>champ </em>: la lumière est une onde électromagnétique, les interactions entre particules sont
+     retardées et les quantités conservées appartiennent aussi aux champs.
+     </li><li>La  thermodynamique  est  ramenée  à  la  mécanique  par  les  méthodes  statistiques  de  Maxwell,
+     Boltzmann et Gibbs, dont la distribution des vitesses (<a href="#eq-eq-maxwell-distribution">1.1</a>) est l’exemple le plus simple. Appliquée
+     au rayonnement, cette approche mènera à une contradiction, et l’entropie y reste définie à une
+     constante arbitraire près : deux difficultés que la physique quantique résoudra.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse4.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="classique-C.html">← L’électromagnétisme</a><a class="apres" href="classique-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

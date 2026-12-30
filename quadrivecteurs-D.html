@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.D Quadrivecteur d’onde – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a><ol><li><a href="quadrivecteurs-A.html"><b>A</b> Quadrivecteurs</a></li><li><a href="quadrivecteurs-B.html"><b>B</b> Invariants et temps propre</a><ol><li><a href="quadrivecteurs-B.html#produit-scalaire-et-invariants"><b>1</b> Produit scalaire et invariants</a></li><li><a href="quadrivecteurs-B.html#ligne-dunivers-et-temps-propre"><b>2</b> Ligne d’univers et temps propre</a></li></ol></li><li><a href="quadrivecteurs-C.html"><b>C</b> Quadrivitesse et quadriaccélération</a><ol><li><a href="quadrivecteurs-C.html#quadrivitesse"><b>1</b> Quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#transformation-des-vitesses-a-laide-de-la-quadrivitesse"><b>2</b> Transformation des vitesses à l’aide de la quadrivitesse</a></li><li><a href="quadrivecteurs-C.html#quadriacceleration"><b>3</b> Quadriaccélération</a></li></ol></li><li><a aria-current="page" href="quadrivecteurs-D.html"><b>D</b> Quadrivecteur d’onde</a><ol><li><a href="quadrivecteurs-D.html#ondes-planes-monochromatiques-et-vecteur-donde"><b>1</b> Ondes planes monochromatiques et vecteur d’onde</a></li><li><a href="quadrivecteurs-D.html#retour-sur-leffet-doppler"><b>2</b> Retour sur l’effet Doppler</a></li></ol></li></ol><p class="vue"><a href="quadrivecteurs-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quadrivecteurs.html">4. Quadrivecteurs</a></p>
+
+<h2 id="quadrivecteur-donde"><span class="num">D</span>   <a id="x26-55000D"></a>Quadrivecteur d’onde</h2>
+
+<details class="sous-section" open><summary><h4 id="ondes-planes-monochromatiques-et-vecteur-donde"><span class="num">1</span>   <a id="x26-560001"></a>Ondes planes monochromatiques et vecteur d’onde</h4></summary>
+<p>Dans cette section nous nous intéressons aux ondes électromagnétiques, à la notion de vecteur d’onde et de
+quadrivecteur d’onde. Commençons par passer en revue certains concepts de base relatifs aux ondes. Désignons
+par <span class="m">\(\psi (\rv ,t)\)</span> l’amplitude de l’onde, qui dépend de la position et du temps; <span class="m">\(\psi \)</span> pourrait être, par exemple, une composante du
+champ électrique ou du champ magnétique de l’onde. <span class="marge">Onde monochromatique plane</span>Une onde est qualifiée de
+<em>monochromatique </em>si elle possède une fréquence bien définie, c’est-à-dire si elle oscille dans le temps de manière
+sinusoïdale. <span class="marge">Onde plane</span>De plus, l’onde est qualifiée de <em>plane </em>si elle possède une direction de propagation bien
+précise, qu’on peut désigner par un vecteur unitaire <span class="m">\(\nh \)</span>. Une onde monochromatique plane possède donc à la fois
+une fréquence <span class="m">\(\nu \)</span> précise, donc une longueur d’onde <span class="m">\(\la = c/\nu \)</span> précise, et une direction de propagation <span class="m">\(\nh \)</span> bien
+définie.
+</p><p><span class="marge">Vecteur d’onde</span>On appelle <em>vecteur d’onde </em>un vecteur <span class="m">\(\kv \)</span> qui pointe dans la direction de propagation de l’onde et dont
+la grandeur est inversement proportionnelle à la longueur d’onde <span class="m">\(\la \)</span> : </p><div class="equation"><a id="x26-56001r40"></a>\begin{equation} \kv = \frac {2\pi }\la \nh \Quad |\kv | = \frac {2\pi }\la ~~. \tag{4.40}\end{equation}</div>
+<p>En fonction de la fréquence <span class="m">\(\nu \)</span> et du vecteur d’onde <span class="m">\(\kv \)</span>, l’amplitude de l’onde a l’expression mathématique suivante :
+</p><div class="equation"><a id="x26-56002r41"></a>\begin{equation} \psi (\rv , t) = A\cos (\kv \cdot \rv -2\pi \nu t) = A\cos \left [2\pi (s/\la - \nu t)\right ] \Quad \kv \cdot \rv = \frac {2\pi s}{\la } \tag{4.41}\end{equation}</div>
+<p>où <span class="m">\(s\)</span> est la coordonnée le long de la direction de propagation de l’onde. Les surfaces à phase <span class="m">\(\phi \)</span> constante sont donc
+déterminées par l’équation </p><div class="equation"><a id="x26-56003r42"></a>\begin{equation} \phi = s/\la -\nu t = \nu (s/c - t)~~, \tag{4.42}\end{equation}</div>
+<p>ce qui entraine que la coordonnée <span class="m">\(s\)</span> du front d’onde est <span class="m">\(s = ct + s_0\)</span>, où <span class="m">\(s_0= c\phi /\nu \)</span>. Bref, les fronts d’onde se déplacent à la vitesse de
+phase <span class="m">\(c=\la \nu \)</span>.
+</p><p><span class="marge">Description complexe</span>On peut tirer profit de la formule d’Euler </p><div class="equation"><a id="x26-56004r43"></a>\begin{equation} \er ^{i\t } = \cos \t + i\sin \t \tag{4.43}\end{equation}</div>
+<p>pour exprimer l’amplitude de l’onde en fonction de nombres complexes : </p><div class="equation"><a id="x26-56005r44"></a>\begin{align} \psi (\rv , t) &amp;= \RE \left [ A \exp (i\kv \cdot \rv -2\pi i\nu t)\right ] \notag \\ &amp;= \RE \left [ A \exp (i\kv \cdot \rv -i\om t)\right ] \Quad (\om =2\pi \nu )\notag \\ &amp;= \RE \left [ |A| \exp (i\kv \cdot \rv -i\om t + i\phi _0)\right ] \notag \\ &amp;= |A|\cos (\kv \cdot \rv -\om t + \phi _0) \tag{4.44}\end{align}</div>
+<p>où <span class="m">\(\RE \)</span> désigne la partie réelle. De cette manière, une phase additionnelle <span class="m">\(\phi _0\)</span> peut être incorporée dans la constante <span class="m">\(A = |A|\er ^{i\phi _0}\)</span>.
+Nous avons aussi introduit la <em>fréquence angulaire </em><span class="m">\(\om = 2\pi \nu \)</span> (en radians/s). Notons que la grandeur du vecteur d’onde est
+reliée simplement à la fréquence angulaire : </p><div class="equation" id="eq-eq-omck"><a id="x26-56006r45"></a>\begin{equation} |\kv | = \frac {2\pi }{\la } = \frac {2\pi \nu }{c} = \frac \om c \mtext {ou encore} \om = c|\kv |~~. \tag{4.45}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Il arrive fréquemment que prendre la partie réelle soit une opération implicite, sous-entendue. Dans ce cas, on
+écrit l’expression de l’amplitude directement comme une exponentielle complexe : </p><div class="equation"><a id="x26-56007r46"></a>\begin{equation} \psi (\rv , t) = A \exp (i\kv \cdot \rv -i\om t)~~. \tag{4.46}\end{equation}</div>
+<p>Si seule la partie réelle nous intéresse, alors le signe de la phase (l’argument de l’exponentielle complexe) n’est pas
+important. <span class="marge">Convention sur le signe de la phase</span>Cela dit, une convention bien établie en physique prescrit la forme
+utilisée ci-dessus, c’est-à-dire que la phase est <span class="m">\(\kv \cdot \rv -\om t\)</span> et non son opposée. Autrement dit, le produit <span class="m">\(\om t\)</span> intervient avec un
+signe <span class="m">\(-\)</span> dans la phase et le produit <span class="m">\(\kv \cdot \rv \)</span> avec un signe <span class="m">\(+\)</span>. Dans le contexte de la mécanique quantique, l’amplitude de
+l’onde sera véritablement complexe (la partie réelle ne sera pas suffisante pour décrire l’onde) et cette convention
+de signe sera d’autant plus importante.
+</p><p><span class="marge">La phase de l’onde est un invariant de Lorentz</span>La phase de l’onde, soit l’argument de l’exponentielle complexe
+ci-dessus, a une réalité objective : ses effets sont visibles dans les expériences d’interférence et de diffraction (plus
+précisément, ce sont les différences de phase entre deux ondes qui sont observables). C’est donc une quantité qui
+ne doit pas changer d’un référentiel à un autre. Autrement dit, la phase de l’onde est un invariant de Lorentz. Ceci
+justifie l’introduction d’un nouveau quadrivecteur, dit <em>quadrivecteur d’onde </em>et noté <span class="m">\(\kq \)</span>, dont la composante
+temporelle est la fréquence angulaire <span class="m">\(\om \)</span> divisée par <span class="m">\(c\)</span>, alors que la partie spatiale est le vecteur d’onde <span class="m">\(\kv \)</span> :
+</p><div class="equation"><a id="x26-56008r47"></a>\begin{equation} \kq = \left ( \frac \om c~,~\kv \right )~~. \tag{4.47}\end{equation}</div>
+<p>En fonction de ce quadrivecteur, la phase de l’onde peut s’écrire comme le produit <span class="m">\(-\kq \cdot \xq \)</span> : </p><div class="equation"><a id="x26-56009r48"></a>\begin{equation} -\kq \cdot \xq = -\frac \om c ct + \kv \cdot \rv = -\om t + \kv \cdot \rv \tag{4.48}\end{equation}</div>
+<p>et l’amplitude de l’onde peut s’écrire </p><div class="equation"><a id="x26-56010r49"></a>\begin{equation} \psi (\rv ,t) = \RE \left [ A\er ^{-i\kq \cdot \xq } \right ]~~. \tag{4.49}\end{equation}</div>
+<p>Comment peut-on affirmer que l’ensemble <span class="m">\((\om /c,\kv )\)</span> forme effectivement un quadrivecteur? En invoquant le <em>théorème du
+quotient</em>, démontré ci-dessous.
+</p><p><span class="marge">Théorème du quotient</span>Étant donné un ensemble <span class="m">\(\Bq \) </span>de 4 quantités telles que <span class="m">\(\Aq \cdot \Bq \) </span>est un invariant de Lorentz, pour tout
+quadrivecteur <span class="m">\(\Aq \)</span>, alors <span class="m">\(\Bq \) </span>est aussi un quadrivecteur. Démontrons ce théorème dans le cas simple d’une transformation de
+Lorentz dans la direction <span class="m">\(x\)</span>. On suppose que <span class="m">\(\Aq \) </span>est un quadrivecteur qui vaut <span class="m">\((1, 0, 0, 0)\) </span>dans le référentiel <span class="m">\(S\)</span>, de sorte que dans un
+référentiel <span class="m">\(S'\) </span>ses composantes sont <span class="m">\((\g , -\b \g ,0,0)\)</span>. L’invariance de <span class="m">\(\Aq \cdot \Bq \) </span>signifie alors que </p><div class="equation"><a id="x26-56011r50"></a>\begin{equation} \Aq \cdot \Bq = B^0 = A^{0\prime } B^{0\prime } - A^{1\prime } B^{1\prime } = \g B^{0\prime } + \b \g B^{1\prime } \tag{4.50}\end{equation}</div>
+<p>De même, si on choisit <span class="m">\(\Aq =(0,-1,0,0)\) </span>dans <span class="m">\(S\)</span>, on a plutôt <span class="m">\(\Aq =(\b \g , -\g , 0, 0)\) </span>dans <span class="m">\(S'\) </span>et l’invariant est alors </p><div class="equation"><a id="x26-56012r51"></a>\begin{equation} \Aq \cdot \Bq = B^1 = A^{0\prime } B^{0\prime } - A^{1\prime } B^{1\prime } = \b \g B^{0\prime } + \g B^{1\prime } \tag{4.51}\end{equation}</div>
+<p>On peut donc, à l’aide des deux dernières équations, isoler <span class="m">\(B^{0\prime }\) </span>et <span class="m">\(B^{1\prime }\) </span>pour trouver </p><div class="equation"><a id="x26-56013r52"></a>\begin{equation} B^{0\prime } = \g B^0 - \b \g B^1 \Quad B^{1\prime } = -\b \g B^0 + \g B^1 \tag{4.52}\end{equation}</div>
+<p>ce qui est précisément la transformation de Lorentz pour les composantes de <span class="m">\(\Bq \)</span>. Donc <span class="m">\(\Bq \) </span>est un quadrivecteur.
+</p><p><span class="marge">Quadrivecteur de genre lumière</span>On note que </p><div class="equation"><a id="x26-56014r53"></a>\begin{equation} \kq \cdot \kq = \kq ^2 = \frac {\om ^2}{c^2} - \kv ^2 = 0 \tag{4.53}\end{equation}</div>
+<p>en vertu de la relation (<a href="#eq-eq-omck">4.45</a>). On dit alors que le quadrivecteur d’onde est de <em>genre lumière</em>, du moins en ce
+qui concerne les ondes électromagnétiques. Autrement dit, si on considère tous les quadrivecteurs
+d’onde possibles pour des ondes électromagnétiques, de toutes les fréquences et vecteurs d’onde
+possibles, ils forment un cône dans l’espace généré par les composantes <span class="m">\((\om /c,k_x,k_y,k_z)\)</span>, comme le cône de lumière dans
+l’espace-temps. Cette relation est bien sûr valable dans tous les référentiels, puisque <span class="m">\(\kq ^2\)</span> est un invariant de
+Lorentz.
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="retour-sur-leffet-doppler"><span class="num">2</span>   <a id="x26-570002"></a>Retour sur l’effet Doppler</h4></summary>
+<p>La notion de quadrivecteur d’onde nous permet de comprendre l’effet Doppler comme une conséquence de la
+transformation de Lorentz sur les quadrivecteurs. Lors du passage d’un référentiel <span class="m">\(S\)</span> à un référentiel <span class="m">\(S'\)</span> se déplaçant à
+une vitesse <span class="m">\(V\xh \)</span> par rapport à <span class="m">\(S\)</span>, les composantes du quadrivecteur d’onde doivent naturellement se transformer selon
+la transformation de Lorentz habituelle : </p><div class="equation" id="eq-LorentzEM2"><a id="x26-57001r54"></a>\begin{equation} \begin{aligned} &amp;k_x' = \g (k_x-\beta \om /c)&amp;\Quad k_y'&amp;=k_y\\ &amp;\om ' = \g (\om -\beta ck_x) &amp; k_z'&amp;=k_z \end{aligned} \tag{4.54}\end{equation}</div>
+<p>Si on applique cette transformation à une onde électromagnétique, on doit appliquer la contrainte <span class="m">\(\om = c|\kv |\)</span>. Supposons
+que l’onde se propage dans la direction <span class="m">\(x\)</span>, qui est aussi la direction de la vitesse relative des deux référentiels : <span class="m">\(k_x=\pm k=\pm \om /c\)</span>, <span class="m">\(k_y=k_z=0\)</span>. On
+trouve alors </p><div class="equation"><a id="x26-57002r55"></a>\begin{equation} \om ' = \om \frac {1\mp \b }{\sqrt {1-\b ^2}} = \om \sqrt \frac {1\mp \b }{1\pm \b } \tag{4.55}\end{equation}</div>
+<p>Ceci coïncide avec la formule (<a href="Lorentz-E.html#eq-eq-Doppler3">3.52</a>) : si la source est au repos dans <span class="m">\(S\)</span> et que l’observateur est dans
+<span class="m">\(S'\)</span>, alors elle s’approche de l’observateur si <span class="m">\(k_x=-k\)</span> (signe inférieur) et s’éloigne de l’observateur si <span class="m">\(k_x=+k\)</span> (signe
+supérieur).
+</p><p><span class="marge">Effet Doppler transverse</span>L’effet Doppler transverse (<a href="Lorentz-E.html#eq-eq-DopplerTrans">3.56</a>) est aussi explicable de cette manière. Si l’onde se
+propage dans la direction <span class="m">\(y\)</span> dans <span class="m">\(S\)</span>, alors <span class="m">\(k_x=0\)</span> et <span class="m">\(\om ' = \g \om \)</span> (voir à cet effet le problème <a href="dynamique_relativiste-D.html#x31-66022x11">5.11</a>). Bref, l’effet Doppler qui se
+manifeste lorsqu’un observateur se déplace perpendiculairement à l’onde ne tient compte que de la
+dilatation du temps et affecte la fréquence de l’onde de la même manière que pour une horloge en
+mouvement.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un <em>quadrivecteur </em>est un ensemble de quatre quantités qui se transforment d’un référentiel à l’autre
+     exactement  comme  les  coordonnées  d’espace-temps (<a href="quadrivecteurs-A.html#eq-4-vec">4.2</a>).  Le  prototype  en  est  le  quadrivecteur
+     position <span class="m">\(\xq =(ct,\rv )\)</span>.
+     </li><li>Le  produit  scalaire  de  deux  quadrivecteurs,  défini  avec  un  signe  relatif  entre  la  composante
+     temporelle et les composantes spatiales, est un <em>invariant  </em>de Lorentz : sa valeur est la même dans
+     tous les référentiels. L’intervalle en est un cas particulier.
+     </li><li>Le <em>temps propre </em><span class="m">\(\tau \)</span> est le temps mesuré dans le référentiel de la particule; relié au temps du laboratoire
+     par <span class="m">\(\dr \tau =\dr t/\g \)</span>, il constitue le paramètre naturel de la <em>ligne d’univers </em>d’une particule.
+     </li><li>La <em>quadrivitesse</em> (<a href="quadrivecteurs-C.html#eq-eq-4vitesse">4.19</a>) est la dérivée du quadrivecteur position par rapport au temps propre; sa
+     norme  est  toujours  <span class="m">\(c\)</span>.  Sa  loi  de  transformation  redonne  immédiatement  l’addition  relativiste  des
+                                                                                         
+                                                                                         
+     vitesses.
+     </li><li>La <em>quadriaccélération</em> (<a href="quadrivecteurs-C.html#eq-eq-4accel">4.30</a>), obtenue à l’aide de (<a href="quadrivecteurs-C.html#eq-eq-dgammadt">4.27</a>), se réduit à l’accélération ordinaire dans le
+     référentiel propre de la particule; son invariant (<a href="quadrivecteurs-C.html#eq-eq-quadriA">4.32</a>) caractérise donc l’accélération propre.
+     </li><li>Une  onde  plane  monochromatique  est  caractérisée  par  un  <em>quadrivecteur  d’onde  </em><span class="m">\(\kq =(\om /c,\kv )\)</span>.  C’est  bien  un
+     quadrivecteur parce que la phase de l’onde est un invariant (théorème du quotient). Pour la lumière,
+     <span class="m">\(\om =c|\kv |\)</span> (<a href="#eq-eq-omck">4.45</a>) : le quadrivecteur est de genre lumière. Sa transformation (<a href="#eq-LorentzEM2">4.54</a>) redonne l’effet Doppler, y
+     compris l’effet Doppler transverse, qui n’a pas d’équivalent classique.</li></ol>
+</div>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x26-57009r1"></a>
+<a id="x26-57010x1"></a>
+<p><span class="boite-num">Problème 4.1</span> Ligne d’univers et cône de lumière
+</p>
+</div>
+<p>Considérons la ligne d’univers d’une particule et un évènement <span class="m">\(E\)</span> le long de cette ligne. Démontrez que la
+fraction de ligne d’univers associée aux temps ultérieurs à <span class="m">\(E\)</span> (<span class="m">\(t&gt;t_E\)</span>) est entièrement contenue dans le futur de
+<span class="m">\(E\)</span> (c’est-à-dire à l’intérieur du cône futur) et que la fraction de ligne d’univers associée aux temps
+antérieurs à <span class="m">\(E\)</span> (<span class="m">\(t&lt;t_E\)</span>) est entièrement contenue dans le passé de <span class="m">\(E\)</span> (c’est-à-dire à l’intérieur du cône passé).
+Autrement dit, une ligne d’univers ne peut pas franchir le cône de lumière associé à aucun de ses
+points.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Soit <span class="m">\(\rv (t)\)</span> la position de la particule en fonction du temps, dans un référentiel inertiel donné, et <span class="m">\(E=(ct_E,\rv _E)\)</span> un évènement de sa
+ligne d’univers, avec <span class="m">\(\rv _E = \rv (t_E)\)</span>. Une particule physique se déplace toujours à une vitesse inférieure à celle de la lumière : <span class="m">\(|\vv (t)|&lt;c\)</span> à
+tout instant.
+</p><p>Considérons un évènement ultérieur de la ligne d’univers, au temps <span class="m">\(t&gt;t_E\)</span>. Le déplacement de la particule entre les
+deux évènements est </p><div class="equation">\begin{equation*} \rv (t)-\rv _E = \int _{t_E}^t\vv (t')\,\dr t' \quad \implies \quad |\rv (t)-\rv _E| \le \int _{t_E}^t|\vv (t')|\,\dr t' &lt; c\,(t-t_E) \end{equation*}</div>
+<p>(la norme d’une intégrale est inférieure ou égale à l’intégrale de la norme). L’intervalle entre les deux évènements
+est donc </p><div class="equation">\begin{equation*} s^2 = c^2(t-t_E)^2 - |\rv (t)-\rv _E|^2 &gt; 0 \end{equation*}</div>
+<p>Il est de genre temps, et comme <span class="m">\(t&gt;t_E\)</span>, l’évènement est à l’intérieur du cône futur de <span class="m">\(E\)</span>. Pour un évènement antérieur (<span class="m">\(t&lt;t_E\)</span>),
+le même raisonnement donne <span class="m">\(|\rv (t)-\rv _E| &lt; c\,(t_E-t)\)</span> : l’intervalle est encore de genre temps, et comme <span class="m">\(t&lt;t_E\)</span>, l’évènement est à l’intérieur du
+cône passé de <span class="m">\(E\)</span>.
+</p><p>Ce résultat ne dépend pas du référentiel : l’intervalle est invariant, et le signe de <span class="m">\(t-t_E\)</span> est le même dans tous les
+référentiels pour deux évènements séparés par un intervalle de genre temps (seul l’ordre temporel d’évènements
+séparés par un intervalle de genre espace peut être inversé). Une ligne d’univers ne peut donc pas sortir
+du cône de lumière de l’un de ses points : elle ne pénètre jamais dans l’<em>ailleurs </em>de ce point. Si elle
+le faisait, la particule aurait dû se déplacer plus vite que la lumière à un certain moment. Dans le
+cas limite d’un rayon lumineux (<span class="m">\(|\vv |=c\)</span>), l’inégalité devient une égalité : la ligne d’univers est sur le cône
+                                                                                         
+                                                                                         
+lui-même.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse19.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quadrivecteurs-C.html">← Quadrivitesse et quadriaccélération</a><a class="apres" href="dynamique_relativiste.html">5. Dynamique relativiste →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14.C Les quarks – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a><ol><li><a href="subatomique-A.html"><b>A</b> L’électrodynamique quantique</a><ol><li><a href="subatomique-A.html#particules-virtuelles"><b>1</b> Particules virtuelles</a></li><li><a href="subatomique-A.html#principe-dincertitude-tempsenergie"><b>2</b> Principe d’incertitude temps-énergie</a></li><li><a href="subatomique-A.html#le-moment-magnetique-anormal-de-lelectron"><b>3</b> Le moment magnétique anormal de l’électron</a></li></ol></li><li><a href="subatomique-B.html"><b>B</b> Le méson et le muon</a></li><li><a aria-current="page" href="subatomique-C.html"><b>C</b> Les quarks</a></li><li><a href="subatomique-D.html"><b>D</b> Le modèle standard des interactions fondamentales</a><ol><li><a href="subatomique-D.html#classification-des-particules-elementaires"><b>1</b> Classification des particules élémentaires</a></li><li><a href="subatomique-D.html#fermions"><b>2</b> Fermions</a></li><li><a href="subatomique-D.html#bosons"><b>3</b> Bosons</a></li><li><a href="subatomique-D.html#lois-de-conservation"><b>4</b> Lois de conservation</a></li></ol></li><li><a href="subatomique-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="subatomique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="subatomique.html">14. Les particules subatomiques</a></p>
+
+<h2 id="les-quarks"><span class="num">C</span>   <a id="x88-232000C"></a>Les quarks</h2>
+<p>Suite à la mise au point des premiers accélérateurs de particules, le nombre de particules nouvelles qu’on put
+identifier augmenta rapidement. Toutes ces nouvelles particules sont instables : elles ont des vies moyennes qui
+vont de <span class="m">\({1\times 10^{-6}\,\mathrm{s}}\)</span> (pour le muon) à <span class="m">\({1\times 10^{-24}\,\mathrm{s}}\)</span> pour les plus instables. Au cours des années 1950 et 1960, un certain agacement se fit
+sentir à propos du grand nombre de particules subatomiques, d’où la citation anonyme suivante, rapportée par
+Willis Lamb en 1955 :
+     </p><blockquote class="quote">
+     <p><em>The finder of a new elementary particle used to be rewarded by a Nobel Prize, but such a discovery
+     now ought to be punished by a $10,000 fine.</em><br class="newline">Celui qui découvrait une nouvelle particule élémentaire recevait habituellement le prix Nobel,
+     alors qu’on devrait maintenant lui imposer une amende de 10 000$.</p></blockquote>
+<p><span class="marge">Classification des particules subatomiques</span>Il y avait tout de même un certain ordre dans ce chaos. On distinguait
+les catégories suivantes :
+     </p><dl class="description"><dt class="description"><a id="x88-232001xC"></a>
+<strong>Hadrons</strong> </dt><dd class="description">
+     <p>Particules qui sont sujettes à l’interaction nucléaire forte, comme le proton, le neutron et le pion.
+     </p></dd><dt class="description"><a id="x88-232002xC"></a>
+<strong>Baryons</strong> </dt><dd class="description">
+     <p>Sous-ensemble des hadrons formé des particules de spin demi-entier (donc des fermions), tels le
+     proton et le neutron.
+     </p></dd><dt class="description"><a id="x88-232003xC"></a>
+<strong>Mésons</strong> </dt><dd class="description">
+     <p>Sous-ensemble des hadrons formé des particules de spin entier (donc des bosons), tel le pion.
+     </p></dd><dt class="description"><a id="x88-232004xC"></a>
+<strong>Leptons</strong> </dt><dd class="description">
+     <p>Particules qui ne sont pas sujettes à l’interaction nucléaire forte, comme l’électron, le muon et les
+     neutrinos.
+                                                                                         
+                                                                                         
+     </p></dd><dt class="description"><a id="x88-232005xC"></a>
+<strong>Photon</strong> </dt><dd class="description">
+     <p>Boson intermédiaire de l’interaction électromagnétique.</p></dd></dl>
+<p>C’est parmi les hadrons que la grande variété de particules était inquiétante.
+</p><p><span class="marge">Étrangeté</span>Certains hadrons, quoiqu’instables, avaient une vie moyenne considérablement plus longue que le
+hadron typique : on les qualifiait de <em>particules étranges</em>. La raison de cette disparité est que l’interaction
+responsable de leur désintégration n’était pas l’interaction nucléaire forte, mais plutôt l’<em>interaction faible</em>, la même
+interaction responsable de l’émission bêta (section <a href="radioactivite-C.html#emission-beta">11.C</a>) et de la première des réactions (<a href="fission_fusion-D.html#eq-cyclepp">12.7</a>). Certaines particules
+sont même doublement étranges, en ce sens que même les produits de leur désintégration sont étranges. On
+inventa un <em>nombre quantique </em>(c’est-à-dire  une propriété quantifiée) appelé <em>étrangeté </em>et noté <span class="m">\(S\)</span>, qui vaut 1 pour les
+particules étranges, 2 pour les particules doublement étranges, avec des valeurs opposées (<span class="m">\(-1\)</span>, <span class="m">\(-2\)</span>, etc.) pour les
+antiparticules. Bref, l’étrangeté est une propriété qui est préservée par l’interaction forte, mais pas par
+l’interaction faible.
+</p>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous">
+                                                                                         
+                                                                                         
+<div class="center">
+
+<div class="tabular"> <table><tr><td> <span class="m">\(\text {symbole}\)</span> </td><td> nom           </td><td> <span class="m">\(\text {spin}\)</span> </td><td> masse (MeV)  </td><td> <span class="m">\(\text {composition}\)</span> </td><td> <span class="m">\(\text {vie moyenne (s)}\)</span> </td>
+</tr><tr><td> <span class="m">\(e^-\)</span>  </td><td> électron    </td><td> <span class="m">\(1/2\)</span> </td><td> 0,511               </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(\infty \)</span> </td>
+</tr><tr><td> <span class="m">\(\mu ^-\)</span>  </td><td> muon        </td><td> <span class="m">\(1/2\)</span> </td><td> 105,65             </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(2,20\ala {-6}\)</span> </td>
+</tr><tr><td> <span class="m">\(\tau ^-\)</span>  </td><td> tauon        </td><td> <span class="m">\(1/2\)</span> </td><td> 1777                </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(2,90\ala {-13}\)</span> </td></tr><tr><td> <span class="m">\(\nu _e, \nu _\mu , \nu _\tau \)</span> </td><td> neutrinos </td><td> <span class="m">\(1/2\)</span> </td><td> <span class="m">\(&gt;5\ala {-8}\)</span> </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(\infty \)</span> </td>
+</tr><tr><td>   </td><td>          </td><td>  </td><td> <span class="m">\(&lt;4,5\ala {-7}\)</span>           </td><td>  </td><td>  </td></tr><tr><td>
+ <span class="m">\(p^+\)</span>  </td><td> proton       </td><td> <span class="m">\(1/2\)</span> </td><td> 938,27             </td><td> <span class="m">\(uud\)</span> </td><td> <span class="m">\(\infty \)</span> </td></tr><tr><td>
+ <span class="m">\(n\)</span>  </td><td> neutron     </td><td> <span class="m">\(1/2\)</span> </td><td> 939,56             </td><td> <span class="m">\(udd\)</span> </td><td> <span class="m">\(878\)</span> </td></tr><tr><td> <span class="m">\(\Delta ^{++}, \Delta ^+, \Delta ^0, \Delta ^-\)</span> </td><td> </td><td> <span class="m">\(3/2\)</span> </td><td> 1232–1233 </td><td> <span class="m">\(uuu, uud, udd, ddd\)</span> </td><td> <span class="m">\(5,7\ala {-24}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Sigma ^\pm \)</span>  </td><td>          </td><td> <span class="m">\(1/2\)</span> </td><td> 1189                </td><td> <span class="m">\(uus, dds\)</span> </td><td> <span class="m">\(8,02\ala {-11}\)</span> </td></tr><tr><td> <span class="m">\(\Sigma ^0\)</span> </td><td> </td><td> <span class="m">\(1/2\)</span> </td><td> 1193 </td><td> <span class="m">\(uds\)</span> </td><td> <span class="m">\(7\ala {-20}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Lambda \)</span>  </td><td>          </td><td> <span class="m">\(1/2\)</span> </td><td> 1115,68           </td><td> <span class="m">\(uds\)</span> </td><td> <span class="m">\(2,62\ala {-10}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Xi ^0\)</span>  </td><td> Cascade     </td><td> <span class="m">\(1/2\)</span> </td><td> 1314,86           </td><td> <span class="m">\(uss\)</span> </td><td> <span class="m">\(2,9\ala {-10}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Xi ^-\)</span>  </td><td> Cascade     </td><td> <span class="m">\(1/2\)</span> </td><td> 1321,71           </td><td> <span class="m">\(dss\)</span> </td><td> <span class="m">\(1,6\ala {-10}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Omega ^-\)</span>  </td><td>          </td><td> <span class="m">\(3/2\)</span> </td><td> 1672,45           </td><td> <span class="m">\(sss\)</span> </td><td> <span class="m">\(8,2\ala {-11}\)</span> </td>
+</tr><tr><td> <span class="m">\(\pi ^\pm \)</span>  </td><td> pion           </td><td> <span class="m">\(0\)</span> </td><td> 139,57             </td><td> <span class="m">\(u\bar d, d\bar u\)</span> </td><td> <span class="m">\(2,6\ala {-8}\)</span> </td>
+</tr><tr><td> <span class="m">\(\pi ^0\)</span>  </td><td> pion           </td><td> <span class="m">\(0\)</span> </td><td> 134,98             </td><td> <span class="m">\(u\bar u, d\bar d\)</span> </td><td> <span class="m">\(8,4\ala {-17}\)</span> </td>
+</tr><tr><td> <span class="m">\(\eta \)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 547,85             </td><td> <span class="m">\(u\bar u, d\bar d, s\bar s\)</span> </td><td> <span class="m">\(5,0\ala {-19}\)</span> </td>
+</tr><tr><td> <span class="m">\(K^\pm \)</span>  </td><td> kaon          </td><td> <span class="m">\(0\)</span> </td><td> 493,7               </td><td> <span class="m">\(u\bar s, s\bar u\)</span> </td><td> <span class="m">\(1,24\ala {-8}\)</span> </td>
+</tr><tr><td> <span class="m">\(K^0, \bar K^0\)</span>  </td><td> kaon          </td><td> <span class="m">\(0\)</span> </td><td> 497,6               </td><td> <span class="m">\(d\bar s, s\bar d\)</span> </td><td>  </td>
+</tr><tr><td> <span class="m">\(D^\pm \)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 1869,6             </td><td> <span class="m">\(d\bar c, c\bar d\)</span> </td><td> <span class="m">\(1,0\ala {-12}\)</span> </td>
+</tr><tr><td> <span class="m">\(D^0, \bar D^0\)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 1864,8             </td><td> <span class="m">\(u\bar c, c\bar u\)</span> </td><td> <span class="m">\(4,1\ala {-13}\)</span> </td>
+</tr><tr><td> <span class="m">\(B^\pm \)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 5279                </td><td> <span class="m">\(u\bar b, b\bar u\)</span> </td><td> <span class="m">\(1,64\ala {-12}\)</span> </td>
+</tr><tr><td> <span class="m">\(B^0, \bar B^0\)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 5279                </td><td> <span class="m">\(d\bar b, b\bar d\)</span> </td><td> <span class="m">\(1,52\ala {-12}\)</span> </td>
+</tr><tr><td> <span class="m">\(\eta _c\)</span>  </td><td>          </td><td> <span class="m">\(0\)</span> </td><td> 2980                </td><td> <span class="m">\(c\bar c\)</span> </td><td> <span class="m">\(2,2\ala {-23}\)</span> </td>
+</tr><tr><td> <span class="m">\(J/\psi \)</span>  </td><td>          </td><td> <span class="m">\(1\)</span> </td><td> 3097                </td><td> <span class="m">\(c\bar c\)</span> </td><td> <span class="m">\(7,1\ala {-24}\)</span> </td>
+</tr><tr><td> <span class="m">\(\Upsilon (1S)\)</span>  </td><td>          </td><td> <span class="m">\(1\)</span> </td><td> 9460                </td><td> <span class="m">\(b\bar b\)</span> </td><td> <span class="m">\(1,2\ala {-20}\)</span> </td>
+</tr><tr><td> <span class="m">\(\gamma \)</span>  </td><td> photon      </td><td> <span class="m">\(1\)</span> </td><td> 0                     </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(\infty \)</span> </td>
+</tr><tr><td> <span class="m">\(W\)</span>  </td><td>          </td><td> <span class="m">\(1\)</span> </td><td> 80 385            </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(3,2\ala {-25}\)</span> </td>
+</tr><tr><td> <span class="m">\(Z\)</span>  </td><td>          </td><td> <span class="m">\(1\)</span> </td><td> 91 188            </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(2,6\ala {-25}\)</span> </td>
+</tr><tr><td> <span class="m">\(H^0\)</span>  </td><td> Higgs        </td><td> <span class="m">\(0\)</span> </td><td> 125 090          </td><td> <span class="m">\(-\)</span> </td><td> <span class="m">\(2\ala {-22}\)</span> </td>
+</tr></table>                                                                                    </div></div>
+</figure>
+</div>
+<figure class="dessous" id="fig-14.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/baryons2.svg" alt="Figure 14.2 – En haut : Diagramme de composition des baryons en fonction des quarks \(u\), \(d\), \(s\). En bas : baryons de spin \(\hf \) (à gauche) et de spin \(\frac 32\) (à droite). Les directions des axes de la charge électrique et de l’étrangeté sont indiquées en rouge. La particule \(\Omega ^-\) a été prédite par Gell-Mann sur la base de ce diagramme et découverte par la suite. Pour cette raison, on compare souvent Gell-Mann à Mendeleïev, qui a prédit l’existence d’éléments chimiques nouveaux sur la base de son tableau périodique. Voir à cet effet la figure 14.4." loading="lazy" style="width:22.1em;aspect-ratio:229.955/218.856"><br class="newline"><img src="figs/baryons.svg" alt="Figure 14.2 – En haut : Diagramme de composition des baryons en fonction des quarks \(u\), \(d\), \(s\). En bas : baryons de spin \(\hf \) (à gauche) et de spin \(\frac 32\) (à droite). Les directions des axes de la charge électrique et de l’étrangeté sont indiquées en rouge. La particule \(\Omega ^-\) a été prédite par Gell-Mann sur la base de ce diagramme et découverte par la suite. Pour cette raison, on compare souvent Gell-Mann à Mendeleïev, qui a prédit l’existence d’éléments chimiques nouveaux sur la base de son tableau périodique. Voir à cet effet la figure 14.4." loading="lazy" style="width:37.4em;aspect-ratio:390.468/194.309"> <a id="x88-232006r2"></a>
+
+<figcaption><span class="fig-num"> Figure 14.2 – </span><span class="content">En haut : Diagramme de composition des baryons en fonction des quarks <span class="m">\(u\)</span>, <span class="m">\(d\)</span>, <span class="m">\(s\)</span>. En bas : baryons de spin <span class="m">\(\hf \) </span>(à gauche) et de
+ spin <span class="m">\(\frac 32\) </span>(à droite). Les directions des axes de la charge électrique et de l’étrangeté sont indiquées en rouge. La particule <span class="m">\(\Omega ^-\) </span>a été prédite par
+ Gell-Mann sur la base de ce diagramme et découverte par la suite. Pour cette raison, on compare souvent Gell-Mann à Mendeleïev, qui
+ a prédit l’existence d’éléments chimiques nouveaux sur la base de son tableau périodique. Voir à cet effet la figure <a href="#fig-14.4">14.4</a>.           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-14.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/mesons2.svg" alt="Figure 14.3 – En haut : Diagramme de composition des mésons en fonction des quarks \(u\), \(d\), \(s\) et de leurs antiquarks. En bas : mésons de spin \(0\) (à gauche) et de spin \(1\) (à droite)." loading="lazy" style="width:16.7em;aspect-ratio:174.218/158.856"><br class="newline"><img src="figs/mesons.svg" alt="Figure 14.3 – En haut : Diagramme de composition des mésons en fonction des quarks \(u\), \(d\), \(s\) et de leurs antiquarks. En bas : mésons de spin \(0\) (à gauche) et de spin \(1\) (à droite)." loading="lazy" style="width:30.7em;aspect-ratio:320.5/168.688"> <a id="x88-232007r3"></a>
+
+<figcaption><span class="fig-num"> Figure 14.3 – </span><span class="content">En haut : Diagramme de composition des mésons en fonction des quarks <span class="m">\(u\)</span>, <span class="m">\(d\)</span>, <span class="m">\(s\) </span>et de leurs antiquarks. En bas : mésons de
+ spin <span class="m">\(0\) </span>(à gauche) et de spin <span class="m">\(1\) </span>(à droite).                                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-14.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Omega_baryon.svg" alt="Figure 14.4 – Représentation simplifiée des trajectoires observées dans une chambre à bulles du laboratoire Brookhaven (NY) en 1964, qui démontrent l’existence du baryon \(\Omega ^-\). L’impact d’un méson \(K^-\) sur un proton crée un \(\Omega ^-\), un \(K^0\) et un \(K^+\). Le \(\Omega ^-\) se désintègre en un \(\pi ^-\) et un \(\Xi ^0\), ce dernier se désintégrant à son tour en un \(\Lambda ^0\) et un \(\pi ^0\). Le \(\Lambda ^0\) se désintègre en un proton et un \(\pi ^-\), alors que le \(\pi ^0\), dont la trace, trop courte, est invisible, se désintègre en deux photons, qui chacun produit une paire \(e\bar e\). Les lignes pointillées sont déduites, car les particules neutres ne produisent pas de trace dans une chambre à bulles. [source: wikimedia.]" loading="lazy" style="width:19.1em;aspect-ratio:2422/3082"><a id="x88-232008r4"></a>
+
+<figcaption><span class="fig-num"> Figure 14.4 – </span><span class="content">Représentation simplifiée des trajectoires observées dans une chambre à bulles du laboratoire Brookhaven (NY) en 1964,
+ qui démontrent l’existence du baryon <span class="m">\(\Omega ^-\)</span>. L’impact d’un méson <span class="m">\(K^-\) </span>sur un proton crée un <span class="m">\(\Omega ^-\)</span>, un <span class="m">\(K^0\) </span>et un <span class="m">\(K^+\)</span>. Le <span class="m">\(\Omega ^-\) </span>se désintègre en un <span class="m">\(\pi ^-\) </span>et un <span class="m">\(\Xi ^0\)</span>, ce dernier
+ se désintégrant à son tour en un <span class="m">\(\Lambda ^0\) </span>et un <span class="m">\(\pi ^0\)</span>. Le <span class="m">\(\Lambda ^0\) </span>se désintègre en un proton et un <span class="m">\(\pi ^-\)</span>, alors que le <span class="m">\(\pi ^0\)</span>, dont la trace, trop courte, est invisible, se
+ désintègre en deux photons, qui chacun produit une paire <span class="m">\(e\bar e\)</span>. Les lignes pointillées sont déduites, car les particules neutres ne produisent
+ pas de trace dans une chambre à bulles.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Omega_Baryon.svg">wikimedia</a>.]</span>                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Gell-Mann et les quarks</span>Murray <span class="nom">Gell-Mann </span>(1929/2019) réussit à comprendre cette diversité de particules en 1963 en
+proposant que les hadrons connus ne sont pas élémentaires, mais plutôt composés de particules plus simples qu’il appela
+<em>quarks</em>.<span class="footnote-mark"><a href="#fn9x19" id="fn9x19-bk"><sup class="textsuperscript">9</sup></a></span><a id="x88-232009f9"></a>.
+Gell-Mann proposa qu’il existe trois quarks, appelés <em>up</em>, <em>down </em>et <em>strange</em>, symbolisés respectivement par les lettres
+<span class="m">\(u\)</span>, <span class="m">\(d\)</span> et <span class="m">\(s\)</span> et que chaque baryon est formé de trois quarks et chaque méson d’un quark et d’un antiquark. Les quarks
+sont des fermions de spin <span class="m">\(\hf \)</span> décrits par l’équation de Dirac, mais ont des charges électriques fractionnaires : <span class="m">\(u\)</span> a une
+charge <span class="m">\(\frac 23\)</span> (en multiple de la charge élémentaire <span class="m">\(e\)</span>) alors que <span class="m">\(d\)</span> et <span class="m">\(s\)</span> ont une charge <span class="m">\(-\frac 13\)</span>. Le proton est composé de deux
+quarks <span class="m">\(u\)</span> et d’un quark <span class="m">\(d\)</span> (<span class="m">\(uud\)</span>), alors que le neutron est composé de deux quarks <span class="m">\(d\)</span> et d’un quark <span class="m">\(u\)</span> (<span class="m">\(udd\)</span>). Les particules
+étranges comportent un quark <span class="m">\(s\)</span> et les particules doublement étranges deux quarks <span class="m">\(s\)</span>. En fait, par un
+accident de l’histoire, le quark <span class="m">\(s\)</span> possède une étrangeté <span class="m">\(S=-1\)</span>, alors que l’antiquark <span class="m">\(\bar s\)</span> possède une étrangeté
+<span class="m">\(S=+1\)</span>.
+</p><p>La figure <a href="#fig-14.2">14.2</a> illustre la composition des différents baryons en fonction des quarks <span class="m">\(u\)</span>, <span class="m">\(d\)</span>, <span class="m">\(s\)</span> dans un diagramme
+bidimensionnel comportant un axe oblique pour la charge électrique et un axe vertical pour l’étrangeté. Les
+baryons physiques de ces compositions peuvent avoir un spin <span class="m">\(\frac 32\)</span> (l’addition maximale de trois spins <span class="m">\(\hf \)</span>) ou un spin <span class="m">\(\hf \)</span>
+(combinaison différente de trois spins <span class="m">\(\hf \)</span>).
+</p><p>La figure <a href="#fig-14.3">14.3</a> illustre la composition des différents mésons en fonction des quarks <span class="m">\(u\)</span>, <span class="m">\(d\)</span>, <span class="m">\(s\)</span> et de leurs
+antiquarks dans le même type de diagramme. Les mésons physiques de ces compositions peuvent avoir
+un spin <span class="m">\(1\)</span> (l’addition maximale de deux spins <span class="m">\(\hf \)</span>) ou un spin <span class="m">\(0\)</span> (combinaison différente de deux spins
+<span class="m">\(\hf \)</span>).
+</p><p><span class="marge">Réactions au modèle des quarks</span>Ce modèle fut initialement reçu avec scepticisme, car les quarks n’étaient pas
+observables directement. Mais vers la fin des années 1960 des expériences de collisions à très hautes énergies ont
+convaincu les physiciens que le proton est en effet composé de particules plus élémentaires. Plus important
+encore, en novembre 1974, deux laboratoires (SLAC et Brookhaven) ont en même temps découvert de nouveaux
+mésons composés en partie d’un nouveau quark (surnommé <em>charme</em>, dont le symbole est <span class="m">\(c\)</span>) et ils ont réussi à
+interpréter un ensemble de mésons de masses très proches les unes des autres comme différents états excités d’un
+quark et d’un antiquark. C’est depuis cette date que le modèle des quarks est accepté dans la communauté
+scientifique.
+</p><p><span class="marge">Couleur</span>Les quarks possèdent une autre propriété, capitale celle-là, appelée <em>couleur </em>(décidément les physiciens
+aiment recycler des mots courants pour désigner des concepts abstraits), qui peut prendre trois valeurs, comme le
+spin peut prendre deux valeurs. Ces trois valeurs sont souvent notées <span class="m">\(R\)</span>, <span class="m">\(G\)</span>, <span class="m">\(B\)</span>, comme les initiales anglaises des
+couleurs primaires, mais cette nomenclature n’a pas vraiment d’importance. La <em>couleur </em>est à l’interaction forte ce
+que la charge électrique est à l’interaction électromagnétique : elle détermine son action et son intensité.
+Contrairement à la charge électrique, elle n’est pas quantifiable par un nombre additif lorsqu’on forme des objets
+comportant plusieurs quarks; elle suit plutôt les règles de la <em>théorie des groupes</em>, comme il sera expliqué dans un
+cours plus avancé du programme. La théorie qui décrit l’interaction forte en fonction de la couleur porte le nom
+de <em>chromodynamique quantique </em>(angl. <em>quantum chromodynamics</em>), ou QCD. Les bosons intermédiaires qui
+portent cette interaction sont appelés <em>gluons</em>. Comme les photons, ce sont des particules de spin 1, mais
+là s’arrête la ressemblance. Contrairement aux photons, les gluons interagissent fortement entre
+eux.
+</p><p>La conservation de l’étrangeté par l’interaction forte revient à dire que la QCD ne peut pas changer une espèce de
+quark en une autre espèce. Les physiciens des particules appellent <em>saveur </em>le type de quarks; c’est un autre choix
+terminologique idiosyncratique propre à cette discipline. Depuis la proposition de Gell-Mann, trois autres saveurs
+de quarks ont été découvertes, pour un total de 6 : <span class="m">\(u\)</span>, <span class="m">\(d\)</span>, <span class="m">\(s\)</span>, <span class="m">\(c\)</span>, <span class="m">\(b\)</span> et <span class="m">\(t\)</span> (voir le tableau <a href="subatomique-D.html#fig-14.5">14.5</a>). Par contre, l’interaction faible ne
+                                                                                         
+                                                                                         
+conserve pas la saveur des quarks; les processus correspondants étant moins probables, la vie moyenne des
+particules qui ne peuvent se désintégrer que par un changement de saveur est relativement plus
+longue.
+</p><p><span class="marge">Confinement de la couleur</span>La propriété peut-être la plus marquante de la QCD est le <em>confinement de la couleur</em>, qui
+stipule que tous les objets physiques visibles ne peuvent pas avoir de couleur, c’est-à-dire qu’ils doivent être
+<em>neutres </em>en couleur, ou encore <em>blancs</em>. Il est hors de portée de ce cours d’expliquer précisément ce concept, mais
+disons simplement que les seules façons d’y arriver sont les suivantes :
+     </p><ol><li>Combiner 3 quarks (ou 3 antiquarks) en un seul objet, de trois couleurs différentes. Par analogie avec
+     l’optique, la superposition des trois couleurs primaires produit un objet blanc...
+     </li><li>Combiner un quark et un antiquark (en fait une combinaison de bleu/anti-bleu, rouge/anti-rouge et
+     vert/anti-vert).
+     </li><li>Combiner deux gluons, ou trois gluons, pour former ce qu’on appelle des <em>boules de glu</em>.
+     </li><li>Toute combinaison des objets ci-dessus est bien sûr également neutre en couleur.</li></ol>
+<p><span class="marge">Liberté asymptotique</span>Si les quarks isolés ne peuvent donc se propager librement, comment être sûr de
+leur existence? Il se trouve que l’envers de la médaille du confinement de la couleur est une autre
+propriété de la QCD appelée <em>liberté asymptotique</em>, qui fait que les quarks se comportent comme
+des particules quasi libres lorsqu’ils reçoivent un très grand transfert de quantité de mouvement,
+comme lors d’une collision très violente. Ainsi, des expériences d’impacts d’électrons de très haute
+énergie sur des protons ont démontré dans les années 1960 que ces derniers sont formés de trois
+sous-particules.<span class="footnote-mark"><a href="#fn10x19" id="fn10x19-bk"><sup class="textsuperscript">10</sup></a></span><a id="x88-232015f10"></a>
+On compare souvent un proton à un sac de billes parfaitement fermé, qu’on ne peut pas ouvrir; en agitant le sac,
+on peut cependant déterminer qu’il contient des billes, et même en déterminer le nombre (3, dans ce
+cas).
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x88-232010xC"></a><span class="note-num"><a href="#fn9x19-bk" id="fn9x19">9.</a></span>Gell-Mann raconte qu’il a choisi ce mot pour s’amuser d’une phrase énigmatique du roman <em>Finnegan’s wake </em>de James Joyce : <em>Three
+quarks for Muster Mark !/ Sure he hasn’t got much of a bark/And sure any he has it’s all beside the mark.</em></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x88-232016xC"></a><span class="note-num"><a href="#fn10x19-bk" id="fn10x19">10.</a></span>On appela ces composantes des <em>partons</em>, de l’anglais <em>part</em>, afin précisément de ne pas les appeler <em>quarks</em>. Il faut dire que Feynman, l’un des
+auteurs de cette nomenclature, était un rival de Gell-Mann, presque son voisin de bureau à CalTech.</p></aside> 
+                    </div> 
+<a id="tailtse71.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="subatomique-B.html">← Le méson et le muon</a><a class="apres" href="subatomique-D.html">Le modèle standard des interactions fondamentales →</a></nav>
+</main>
+</div>
+</body>
+</html>

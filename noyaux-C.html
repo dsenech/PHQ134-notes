@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.C Masses des noyaux – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a><ol><li><a href="noyaux-A.html"><b>A</b> Taille des noyaux</a><ol><li><a href="noyaux-A.html#facteur-de-forme"><b>1</b> Facteur de forme</a></li></ol></li><li><a href="noyaux-B.html"><b>B</b> Composition des noyaux : le neutron</a><ol><li><a href="noyaux-B.html#le-numero-atomique"><b>1</b> Le numéro atomique</a></li><li><a href="noyaux-B.html#les-isotopes"><b>2</b> Les isotopes</a></li><li><a href="noyaux-B.html#le-proton"><b>3</b> Le proton</a></li><li><a href="noyaux-B.html#le-neutron"><b>4</b> Le neutron</a></li><li><a href="noyaux-B.html#linteraction-nucleaire-forte"><b>5</b> L’interaction nucléaire forte</a></li><li><a href="noyaux-B.html#terminologie"><b>6</b> Terminologie</a></li></ol></li><li><a aria-current="page" href="noyaux-C.html"><b>C</b> Masses des noyaux</a><ol><li><a href="noyaux-C.html#les-noyaux-stables"><b>1</b> Les noyaux stables</a></li><li><a href="noyaux-C.html#energie-de-liaison"><b>2</b> Énergie de liaison</a></li><li><a href="noyaux-C.html#termes-de-volume-et-de-surface"><b>3</b> Termes de volume et de surface</a></li><li><a href="noyaux-C.html#terme-de-coulomb"><b>4</b> Terme de Coulomb</a></li><li><a href="noyaux-C.html#terme-dasymetrie"><b>5</b> Terme d’asymétrie</a></li><li><a href="noyaux-C.html#terme-dappariement"><b>6</b> Terme d’appariement</a></li><li><a href="noyaux-C.html#modele-en-couches-et-ile-de-stabilite"><b>7</b> Modèle en couches et île de stabilité</a></li></ol></li><li><a href="noyaux-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="noyaux-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="noyaux.html">10. Le noyau atomique</a></p>
+
+<h2 id="masses-des-noyaux"><span class="num">C</span>   <a id="x60-150000C"></a>Masses des noyaux</h2>
+
+<details class="sous-section" open><summary><h4 id="les-noyaux-stables"><span class="num">1</span>   <a id="x60-1510001"></a>Les noyaux stables</h4></summary>
+<p>On doit distinguer les noyaux stables, qui ne se désintègrent jamais, des noyaux instables. Ces derniers ont des
+vies moyennes variables, allant du milliard d’années (comme \(\ce {^{238}_{~92}U}\) ou \(\ce
+{^{235}_{~92}U}\)) jusqu’au milliardième de seconde. Il est bien sûr impossible de dire qu’un noyau est
+absolument stable : il suffit de dire qu’aucune désintégration de ce noyau n’a jamais été observée.
+Les noyaux stables sont répartis étroitement autour d’une courbe dans le plan <span class="m">\(Z-N\)</span>, appelée <em>courbe de
+stabilité</em>, comme illustré à la figure <a href="#fig-10.5">10.5</a>. Plus on s’éloigne de cette courbe, plus les nucléides instables
+qui s’y retrouvent ont une demi-vie courte. On note que cette courbe tend vers la droite <span class="m">\(Z=N\)</span> pour les
+petites valeurs de <span class="m">\(Z\)</span>, mais s’en écarte pour les <span class="m">\(Z\)</span> plus élevés, et que le nombre de neutrons peut alors être
+jusqu’à 50% plus élevé que le nombre de protons. L’un des problèmes fondamentaux de la physique
+nucléaire est de comprendre justement pourquoi certains noyaux sont stables – en particulier le
+long de cette courbe – et de comprendre les différents mécanismes de désintégration des noyaux
+instables.
+</p>
+<figure class="cote" id="fig-10.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/isotopes_demi-vies.svg" alt="Figure 10.5 – Répartition des nucléides sur le plan \(Z-N\). Chaque carré noir sur ce plan représente un noyau stable. Le code de couleur indique les demi-vies des nucléides instables. Plus le noyau est lourd, plus la proportion de neutrons est élevée. La droite \(N=Z\) est indiquée. [source: wikimedia]" loading="lazy" style="width:27.3em;aspect-ratio:619/735"><a id="x60-151001r5"></a>
+
+<figcaption><span class="fig-num"> Figure 10.5 – </span><span class="content">Répartition des nucléides sur le plan <span class="m">\(Z-N\)</span>. Chaque carré noir sur ce plan représente un noyau stable. Le code de couleur
+ indique les demi-vies des nucléides instables. Plus le noyau est lourd, plus la proportion de neutrons est élevée. La droite <span class="m">\(N=Z\) </span>est indiquée.
+ <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Isotopes_and_half-life.svg">wikimedia</a>]</span>                                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="energie-de-liaison"><span class="num">2</span>   <a id="x60-1520002"></a>Énergie de liaison</h4></summary>
+<p>Soit <span class="m">\(M(A,Z)\)</span> la masse d’un noyau (et non d’un atome) de nombre de masse <span class="m">\(A\)</span> et de numéro atomique <span class="m">\(Z\)</span>. Si <span class="m">\(m_p\)</span> et <span class="m">\(m_n\)</span>
+désignent respectivement la masse du proton et du neutron, alors on définit l’<em>énergie de liaison </em><span class="m">\(B(A,Z)\)</span> comme
+</p><div class="equation"><a id="x60-152001r18"></a>\begin{equation} \frac 1{c^2}B(A,Z) = Z m_p + (A-Z) m_n - M(A,Z) \tag{10.18}\end{equation}</div>
+<p>L’énergie de liaison est l’énergie qu’il faudrait fournir pour dissocier complètement un noyau en ses constituants,
+protons et neutrons. On définit également le <em>défaut de masse </em><span class="m">\(\Delta (A,Z)\)</span> comme l’énergie de liaison par nucléon, ou
+<span class="m">\(\Delta (A,Z)=B(A,Z)/A\)</span>.
+</p>
+<figure class="cote" id="fig-10.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/BE.svg" alt="Figure 10.6 – Énergie de liaison par nucléon (\(B(A,Z)/A\)), pour les noyaux stables, en fonction du nombre de masse \(A\)." loading="lazy" style="width:27.3em;aspect-ratio:311.76/226.08"><a id="x60-152002r6"></a>
+
+<figcaption><span class="fig-num"> Figure 10.6 – </span><span class="content">Énergie de liaison par nucléon (<span class="m">\(B(A,Z)/A\)</span>), pour les noyaux stables, en fonction du nombre de masse <span class="m">\(A\)</span>.                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Énergie de liaison par nucléon</span>La figure <a href="#fig-10.6">10.6</a> illustre l’énergie de liaison par nucléon (<span class="m">\(B(A,Z)/A\)</span>) en fonction de <span class="m">\(A\)</span>, pour une
+série de noyaux représentatifs. Cette quantité (<span class="m">\(B/A\)</span>) est pertinente, car elle permet d’identifier les noyaux
+les plus stables, situés autour de <span class="m">\(A\sim 60\)</span>. En principe, il serait avantageux pour un noyau plus lourd (<span class="m">\(A\gg 60\)</span>) de
+se scinder en fragments plus petits (de l’ordre de <span class="m">\(A\sim 60\)</span>), comme il serait avantageux pour des noyaux
+plus petits (<span class="m">\(A\ll 60\)</span>) de fusionner en noyaux plus grands. Comme les noyaux illustrés sont stables, aucun
+mécanisme naturel n’est à l’œuvre pour effectuer ces transformations, au moins dans l’environnement
+terrestre.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="termes-de-volume-et-de-surface"><span class="num">3</span>   <a id="x60-1530003"></a>Termes de volume et de surface</h4></summary>
+<p>Dans les années 1930, un modèle phénoménologique fut proposé pour comprendre comment l’énergie de liaison des noyaux
+dépend de <span class="m">\(Z\)</span> et de <span class="m">\(A\)</span>.<span class="footnote-mark"><a href="#fn4x15" id="fn4x15-bk"><sup class="textsuperscript">4</sup></a></span><a id="x60-153001f4"></a>
+Le fait que la densité nucléaire soit à peu près la même pour tous les noyaux porte naturellement à comparer la
+matière nucléaire à un liquide incompressible. La cohésion d’un liquide est due à des forces intermoléculaires de
+courte portée. Ces forces n’agissent efficacement que d’une molécule vers une molécule voisine et ne se
+transmettent pas « à travers » une molécule vers d’autres molécules plus éloignées. En conséquence, chaque
+molécule du volume de la goutte est liée à un nombre donné de molécules, c’est-à-dire ses voisines immédiates, en
+nombre fixe si le liquide est incompressible. C’est donc dire que l’énergie de liaison d’une goutte de liquide est en
+première approximation proportionnelle au nombre de molécules qui la composent. Cependant, les molécules qui
+forment la surface de la goutte ont un nombre de voisines plus petit (environ la moitié) et donc on doit soustraire
+de l’énergie de liaison une contribution proportionnelle à la surface pour tenir compte de cet effet.
+On écrirait donc l’énergie de liaison de la goutte ainsi, si <span class="m">\(n\)</span> est le nombre de molécules de la goutte :
+</p><div class="equation"><a id="x60-153003r19"></a>\begin{equation} B = \alpha n - \b n^{2/3} \tag{10.19}\end{equation}</div>
+<p>où <span class="m">\(\alpha \)</span> et <span class="m">\(\b \)</span> sont des constantes, car <span class="m">\(n^{1/3}\)</span> est proportionnel au rayon de la goutte et <span class="m">\(n^{2/3}\)</span> à sa surface.
+</p><p>Par analogie, l’énergie de liaison d’un noyau aurait la forme suivante en première approximation :
+</p><div class="equation"><a id="x60-153004r20"></a>\begin{equation} B(A,Z) = a_v A -a_s A^{2/3} \tag{10.20}\end{equation}</div>
+<p>Ces deux termes sont respectivement appelés <em>terme de volume </em>et <em>terme de surface</em>. On voit que, d’après cette
+formule, le terme dominant de l’énergie de liaison par nucléon <span class="m">\(B/A\)</span> est une constante (<span class="m">\(a_v\)</span>), ce qui est grosso modo
+conforme aux observations (fig.  <a href="#fig-10.6">10.6</a>). Cette observation démontre que la portée de l’interaction nucléaire forte
+est très courte : elle ne s’étend pas plus loin que le nucléon voisin. Nous reviendrons sur cette propriété
+importante à la section <a href="subatomique-B.html#le-meson-et-le-muon">14.B</a>
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="terme-de-coulomb"><span class="num">4</span>   <a id="x60-1540004"></a>Terme de Coulomb</h4></summary>
+                                                                                         
+                                                                                         
+<p>Cependant, comme les noyaux sont chargés, l’énergie de liaison doit aussi être diminuée par l’énergie potentielle
+électrostatique. Par exemple, une sphère uniformément chargée de charge <span class="m">\(q\)</span> et de rayon <span class="m">\(a\)</span> crée un champ électrique
+donné par </p><div class="equation"><a id="x60-154001r21"></a>\begin{equation} E = \begin{cases} \Frac {qr}{4\pi \eps _0 a^3} \qquad &amp; (r&lt;a) \\[16pt] \Frac {q}{4\pi \eps _0 r^2} &amp; (r&gt;a) \end{cases} \tag{10.21}\end{equation}</div>
+<p>On montre en électrostatique que la densité d’énergie potentielle électrique associée à une distribution de charge
+est donnée par <span class="m">\(\eps _0 \Ev ^2/2\)</span>, où <span class="m">\(\Ev \)</span> est le champ électrique créé par ladite distribution. L’énergie potentielle associée à
+la sphère uniformément chargée est donc l’intégrale de cette densité sur tout l’espace : <span class="marge">Prob. <a href="noyaux-D.html#x61-158007x2">10.2</a></span>
+</p><div class="equation" id="eq-eq-CoulombE"><a id="x60-154002r22"></a>\begin{equation} U = \frac {\eps _0}2\int \dr ^3r\, \Ev ^2 = \frac 3{20\pi \eps _0} \frac {q^2}a \tag{10.22}\end{equation}</div>
+<p>De toute manière, quelle que soit la distribution de charge à l’intérieur de la sphère, cette énergie doit être
+proportionnelle au carré de la charge et inversement proportionnelle au rayon de la sphère (ou à une taille
+caractéristique), ne serait-ce que pour des raisons dimensionnelles. Cette énergie électrostatique est
+l’énergie nécessaire pour assembler la distribution de charge à partir de constituants initialement
+infiniment éloignés. On ajoute donc un terme électrostatique à l’énergie de liaison nucléaire, dit <em>terme de
+Coulomb</em>, proportionnel à la charge au carré (<span class="m">\(Z^2\)</span>) et inversement proportionnel au rayon (<span class="m">\(A^{1/3}\)</span>) du noyau :
+</p><div class="equation"><a id="x60-154003r23"></a>\begin{equation} B(A,Z) = a_v A -a_s A^{2/3}-a_c\frac {Z^2}{A^{1/3}} \tag{10.23}\end{equation}</div>
+</details><details class="sous-section" open><summary><h4 id="terme-dasymetrie"><span class="num">5</span>   <a id="x60-1550005"></a>Terme d’asymétrie</h4></summary>
+<p>Les trois contributions à l’énergie de liaison que nous avons identifiées jusqu’ici proviennent toutes d’une forme
+d’énergie potentielle. Or l’énergie cinétique des nucléons va aussi diminuer l’énergie de liaison. Cette
+contribution doit être évaluée en mécanique quantique. Le modèle utilisé à cette fin est celui d’un gaz de fermions
+dégénéré. Un calcul soigné, dans le cadre de ce modèle, montre que l’énergie de liaison doit être diminuée encore
+d’un terme proportionnel à <span class="m">\((N-Z)^2/A\)</span>. On peut intuitivement comprendre la nécessité de ce terme par l’argument suivant.
+En supposant qu’on puisse représenter les états quantiques d’un noyau comme ceux d’un atome, c’est-à-dire par
+un ensemble de niveaux d’énergie occupés par des particules obéissant au principe d’exclusion de Pauli, on
+arrive à la conclusion que, pour une valeur fixe de <span class="m">\(A\)</span>, ce sont les noyaux qui ont <span class="m">\(N=Z\)</span> qui ont la plus basse
+énergie.
+</p><p>En effet, les protons et les neutrons sont des fermions de spin <span class="m">\(\hf \)</span> qui obéissent au principe d’exclusion. On ne peut
+donc placer plus de deux protons (de spins opposés) dans un même niveau, ou plus de deux neutrons, mais les
+protons et les neutrons ne s’excluent pas mutuellement. Un niveau d’énergie donné peut donc contenir au plus 2
+protons et 2 neutrons. Si un noyau contient trop de protons par rapport au nombre de neutrons, alors le dernier
+niveau occupé est plus élevé, en raison de l’accumulation des protons et de leur exclusion mutuelle dans les
+niveaux. La même chose se dit des noyaux qui contiennent un nombre trop élevé de neutrons. Voir à cet effet la
+fig. <a href="#fig-10.7">10.7</a>.
+</p><p>La modélisation quantitative de cet effet se fait dans le cadre d’un modèle très simple (mais différent de celui
+illustré à la fig. <a href="#fig-10.7">10.7</a>) où les nucléons sont traités comme des particules libres dans un volume restreint (celui du
+noyau). L’énergie de ce gaz de nucléons comporte deux termes (en supposant que <span class="m">\(N-Z\)</span> n’est pas trop grand) : (i) un
+terme de volume proportionnel à <span class="m">\(A\)</span> et qui s’ajoute au terme de volume déjà obtenu plus haut et (ii) une correction
+en <span class="m">\((N-Z)^2/A\)</span>, qui définit ce qu’on appelle le <em>terme d’asymétrie</em>.
+</p>
+                                                                                         
+                                                                                         
+<figure class="dessous" id="fig-10.7"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/BW_asymetrie.svg" alt="Figure 10.7 – Explication de l’origine du terme d’asymétrie dans le cadre d’un modèle très simplifié. Les cercles bleus représentent les protons et les rouges les neutrons, qui occupent des niveaux d’énergie également espacés (séparés de \(\epsilon \)) en conformité avec le principe de Pauli. La valeur de \(A\) est fixe et égale à \(20\). La différence d’énergie \(\Delta E\) d’une configuration par rapport à la configuration de base (\(N=Z\)) augmente comme \(|Z-N|^2\)." loading="lazy" style="width:31.8em;aspect-ratio:368.264/159.973"><a id="x60-155001r7"></a>
+
+<figcaption><span class="fig-num"> Figure 10.7 – </span><span class="content">Explication de l’origine du terme d’asymétrie dans le cadre d’un modèle très simplifié. Les cercles bleus représentent les
+ protons et les rouges les neutrons, qui occupent des niveaux d’énergie également espacés (séparés de <span class="m">\(\epsilon \)</span>) en conformité avec le principe
+ de Pauli. La valeur de <span class="m">\(A\) </span>est fixe et égale à <span class="m">\(20\)</span>. La différence d’énergie <span class="m">\(\Delta E\) </span>d’une configuration par rapport à la configuration de base (<span class="m">\(N=Z\)</span>) augmente
+ comme <span class="m">\(|Z-N|^2\)</span>.                                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="dessous" id="fig-10.8"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/BW.svg" alt="Figure 10.8 – Contribution de chaque terme dans la formule de Bethe-Weizsäcker pour l’énergie de liaison par nucléon, en MeV. Les paramètres utilisés sont ceux de l’éq. (10.26), et la valeur de \(Z\) choisie pour chaque valeur de \(A\) est celle qui maximise \(B/A\)." loading="lazy" style="width:30.0em;aspect-ratio:311.76/198"><a id="x60-155002r8"></a>
+
+<figcaption><span class="fig-num"> Figure 10.8 – </span><span class="content">Contribution de chaque terme dans la formule de Bethe-Weizsäcker pour l’énergie de liaison par nucléon, en MeV. Les
+ paramètres utilisés sont ceux de l’éq. (<a href="#eq-BWparam">10.26</a>), et la valeur de <span class="m">\(Z\) </span>choisie pour chaque valeur de <span class="m">\(A\) </span>est celle qui maximise <span class="m">\(B/A\)</span>.            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+</details><details class="sous-section" open><summary><h4 id="terme-dappariement"><span class="num">6</span>   <a id="x60-1560006"></a>Terme d’appariement</h4></summary>
+<p>Enfin, on ajoute un dernier terme à l’énergie de liaison, lié à l’observation que cette énergie est toujours plus
+grande quand le nombre de protons ou le nombre de neutrons est pair. On note cette contribution
+</p><div class="equation"><a id="x60-156001r24"></a>\begin{equation} \delta (A,Z) = a_p/A^{1/2} \mtext {où} a_p = \left \{ \begin{array}{lll} -12\,{\rm MeV}\quad &amp;\mtext {($Z$ et $N$ impairs, cas impair-impair)} \\ 0 &amp; \mtext {($Z+N$ impair, cas pair-impair ou impair-pair)} \\ 12\,{\rm MeV} &amp; \mtext {($Z$ et $N$ pairs, cas pair-pair)} \end{array} \right . \tag{10.24}\end{equation}</div>
+<p>La formule complète pour l’énergie de liaison des noyaux est appelée <em>formule de
+Bethe-Weizsäcker </em>:<span class="footnote-mark"><a href="#fn5x15" id="fn5x15-bk"><sup class="textsuperscript">5</sup></a></span><a id="x60-156002f5"></a>
+</p><div class="equation" id="eq-eq-BW"><a id="x60-156004r25"></a>\begin{equation} \boxEq {B(A,Z) = a_v A -a_s A^{2/3}-a_c\frac {Z^2}{A^{1/3}} -a_a \frac {(A-2Z)^2}{A}+\delta (A,Z) } \tag{10.25}\end{equation}</div>
+<p>On l’appelle aussi la <em>formule semi-empirique </em>des masses nucléaires (car l’énergie de liaison détermine la masse des
+noyaux). Les paramètres de cette formule empirique ont été déterminés par un lissage sur les données observées :
+</p><div class="equation" id="eq-BWparam"><a id="x60-156005r26"></a>\begin{equation} a_v = 15,56\,{\rm MeV}\qquad a_s = 17,23\,{\rm MeV}\qquad a_c = 0,697\,{\rm MeV}\qquad a_a = 23,285\,{\rm MeV}  \tag{10.26}\end{equation}</div>
+<p>et leurs rôles sont illustrés à la figure <a href="#fig-10.8">10.8</a>.
+</p>
+<figure class="dessous" id="fig-10.9"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/BE_odd.svg" alt="Figure 10.9 – Comparaison entre l’énergie de liaison par nucléon décrite par la formule de Bethe-Weizsäcker et les observations, pour les noyaux à \(A\) impair (ce qui permet d’exclure le terme d’appariement). Notons les déviations occasionnelles autour de ce qu’on appelle les « nombres magiques »." loading="lazy" style="width:33.1em;aspect-ratio:384/222"><a id="x60-156006r9"></a>
+
+<figcaption><span class="fig-num"> Figure 10.9 – </span><span class="content">Comparaison entre l’énergie de liaison par nucléon décrite par la formule de Bethe-Weizsäcker et les observations, pour
+ les noyaux à <span class="m">\(A\) </span>impair (ce qui permet d’exclure le terme d’appariement). Notons les déviations occasionnelles autour de ce qu’on appelle
+ les « nombres magiques ».                                                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Il est clair que la formule de Bethe-Weizsäcker n’est pas dérivée d’un modèle fondamental du noyau. Elle n’est
+qu’une formule empirique qui repose sur un modèle vaguement collectif du noyau, c’est-à-dire un modèle où les
+nucléons n’agissent pas de manière quasi indépendante, mais comme un ensemble. Cette formule a le
+mérite de faire ressortir certaines caractéristiques physiques importantes, mais simples du noyau et de
+bien représenter les masses observées. La figure <a href="#fig-10.9">10.9</a> démontre à quel point elle s’approche de la
+réalité.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="modele-en-couches-et-ile-de-stabilite"><span class="num">7</span>   <a id="x60-1570007"></a>Modèle en couches et île de stabilité</h4></summary>
+<p>La figure <a href="#fig-10.9">10.9</a> compare les défauts de masse observés à ceux tirés de la formule semi-empirique. Les déviations
+importantes entre les deux se manifestent autour de certaines valeurs de <span class="m">\(N\)</span> ou de <span class="m">\(Z\)</span> qu’on appelle les <em>nombres
+magiques</em>. Ceux-ci sont : </p><div class="equation"><a id="x60-157001r27"></a>\begin{equation} 2~,~8~,~20~,~28~,~50~,~82~,~126~,~184 \tag{10.27}\end{equation}</div>
+<p>(le dernier nombre, 184, est une prédiction et non une observation). Ces nombres magiques se manifestent dans
+plusieurs quantités :
+     </p><ol><li>L’énergie de liaison montre des déviations par rapport à la formule de Bethe-Weizsäcker quand <span class="m">\(N\)</span> ou
+     <span class="m">\(Z\)</span> est magique, comme illustré.
+     </li><li>L’énergie  de  séparation  des  protons  a  un  maximum  local  aux  nombres  magiques;  l’énergie  de
+     séparation est l’énergie requise pour enlever un proton au noyau. La même remarque s’applique à
+     l’énergie de séparation des neutrons.
+     </li><li>Les éléments à <span class="m">\(Z\)</span> magique possèdent plus d’isotopes que la moyenne. De même, les nucléides à <span class="m">\(N\)</span>
+     magique possèdent plus d’isotones que la moyenne.
+     </li><li>Les éléments à <span class="m">\(Z\)</span> magique ont une abondance plus grande que celle des éléments voisins dans le
+     tableau périodique.
+     </li><li>Les  nucléides  à  <span class="m">\(N\)</span>  magique  ont  une  section  d’absorption  de  neutrons  plus  petite  que  la  normale.
+     Autrement dit, ils ont une probabilité plus faible d’absorber un neutron qui passe.
+     </li><li>L’énergie nécessaire pour faire passer le noyau à un état excité est plus élevée lorsque <span class="m">\(N\)</span> ou <span class="m">\(Z\)</span> est
+     magique.</li></ol>
+<p>Une version plus sophistiquée du modèle en couches prédit que le nombre magique de protons qui suit 82 est
+114 et non 126 comme pour les neutrons, en raison de corrections apportées par l’interaction de
+Coulomb.
+</p>
+<figure class="dessous" id="fig-10.10"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ile_de_stabilite.pdf.png" alt="Figure 10.10 – Stabilité des nucléides vers la fin de la courbe de stabilité. Les nucléides instables synthétisés artificiellement sont indiqués et ressortent de la « mer d’instabilité »." loading="lazy" style="width:32.7em;aspect-ratio:515.1/285.1"><a id="x60-157008r10"></a>
+
+<figcaption><span class="fig-num"> Figure 10.10 – </span><span class="content">Stabilité des nucléides vers la fin de la courbe de stabilité. Les nucléides instables synthétisés artificiellement sont
+ indiqués et ressortent de la « mer d’instabilité ».                                                         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>L’existence de nombres magiques avec ces propriétés nous indique que le noyau est arrangé en couches
+nucléaires, comme l’atome est arrangé en couches électroniques. Ces couches s’appliquent séparément aux
+protons et aux neutrons, car ceux-ci obéissent indépendamment au principe de Pauli. Le modèle en couches des
+noyaux a été développé principalement par Maria <span class="nom">Goeppert Mayer </span>(1906/1972), J. Hans D. <span class="nom">Jensen </span>(1907/1973) et
+Eugene <span class="nom">Wigner </span>(1902/1995).
+</p><p>L’une des conséquences du modèle en couches est l’existence d’une <em>île de stabilité</em>, c’est-à-dire d’une région dans
+le diagramme <span class="m">\((N,Z)\)</span> où les nucléides pourraient être relativement stables (voir fig. <a href="#fig-10.10">10.10</a>). Cette île se situerait autour
+de <span class="m">\((Z,N) = (114,184)\)</span>. Les nucléides y figurant, non encore synthétisés, pourraient avoir des demi-vies nettement plus longues que
+les éléments transuraniens déjà synthétisés. Les estimations vont de quelques secondes à des milliers, voire des
+millions d’années, pour les plus optimistes.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>La taille des noyaux se mesure par diffusion d’électrons de haute énergie : la section efficace de
+     Mott (<a href="noyaux-A.html#eq-eq-Mott">10.1</a>) corrige celle de Rutherford, et l’écart observé définit le <em>facteur de forme</em>, transformée
+     de Fourier de la distribution de charge. On en tire un rayon nucléaire qui croit comme <span class="m">\(A^{1/3}\)</span> (<a href="noyaux-A.html#eq-eq-rayon_noyau">10.10</a>) : la
+     densité nucléaire est pratiquement la même pour tous les noyaux.
+     </li><li>Le noyau est composé de <span class="m">\(Z\)</span> protons et de <span class="m">\(N=A-Z\)</span> neutrons. Le numéro atomique <span class="m">\(Z\)</span> fixe les propriétés chimiques,
+     alors que les <em>isotopes </em>d’un même élément diffèrent par leur nombre de neutrons. La découverte du
+     neutron par Chadwick (1932) complète ce tableau.
+     </li><li>La cohésion du noyau est assurée par l’<em>interaction nucléaire forte </em>: attractive, de courte portée et
+     indépendante de la charge, elle doit vaincre la répulsion coulombienne entre protons.
+     </li><li>L’<em>énergie de liaison </em><span class="m">\(B(A,Z)\)</span> est la différence entre la masse des constituants libres et celle du noyau. L’énergie
+     de liaison par nucléon est maximale au voisinage du fer, ce qui rend la fusion favorable pour les
+     noyaux légers et la fission pour les noyaux lourds.
+     </li><li>La  formule  de  Bethe-Weizsäcker (<a href="#eq-eq-BW">10.25</a>)  rend  compte  de  <span class="m">\(B(A,Z)\)</span>  au  moyen  de  cinq  termes  ayant
+     chacun une interprétation physique : volume et surface (analogie de la goutte liquide), répulsion
+     coulombienne (<a href="#eq-eq-CoulombE">10.22</a>), asymétrie entre protons et neutrons (d’origine quantique, par le principe de
+     Pauli) et appariement.
+     </li><li>Les écarts systématiques à cette formule révèlent des <em>nombres magiques </em>et mènent au modèle en
+     couches du noyau, qui prédit l’existence d’une île de stabilité chez les éléments superlourds.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x60-153002x3"></a><span class="note-num"><a href="#fn4x15-bk" id="fn4x15">4.</a></span>Le modèle de la goutte liquide a été suggéré par G. Gamow, et ensuite développé par N. Bohr et J.A. Wheeler.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x60-156003x6"></a><span class="note-num"><a href="#fn5x15-bk" id="fn5x15">5.</a></span>Weizsäcker, Carl Friedrich von, <em>Zur Theorie der Kernmassen</em>, Zeitschrift für Physik <strong>96 </strong>(1935) 431–458. H.A. Bethe and R.F. Bacher
+<em>Nuclear Physics. A. Stationary States of Nuclei. </em>Reviews of Modern Physics, 8, 82–229 (1936).</p></aside> 
+                          </div> 
+<a id="tailtse47.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="noyaux-B.html">← Composition des noyaux : le neutron</a><a class="apres" href="noyaux-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

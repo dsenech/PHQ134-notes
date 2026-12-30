@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.C Espace vectoriel des fonctions d’onde – Relativité et physique moderne</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Relativité et physique moderne</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="classique.html"><b>1</b> La physique classique</a></li><li><a href="principe_relativite.html"><b>2</b> Le principe de relativité</a></li><li><a href="Lorentz.html"><b>3</b> La transformation de Lorentz</a></li><li><a href="quadrivecteurs.html"><b>4</b> Quadrivecteurs</a></li><li><a href="dynamique_relativiste.html"><b>5</b> Dynamique relativiste</a></li><li><a href="quanta.html"><b>6</b> Premières manifestations des quanta</a></li><li><a href="atome.html"><b>7</b> La structure de l’atome</a></li><li><a href="ondulatoire.html"><b>8</b> La mécanique ondulatoire</a></li><li><a href="quantique.html"><b>9</b> La mécanique quantique</a><ol><li><a href="quantique-A.html"><b>A</b> Interprétation probabiliste des ondes de matière</a><ol><li><a href="quantique-A.html#la-mecanique-des-matrices"><b>1</b> La mécanique des matrices</a></li><li><a href="quantique-A.html#lexperience-des-fentes-de-young"><b>2</b> L’expérience des fentes de Young</a></li><li><a href="quantique-A.html#linterpretation-statistique"><b>3</b> L’interprétation statistique</a></li><li><a href="quantique-A.html#mesure-et-effondrement-de-la-fonction-donde"><b>4</b> Mesure et effondrement de la fonction d’onde</a></li></ol></li><li><a href="quantique-B.html"><b>B</b> Principe d’incertitude</a><ol><li><a href="quantique-B.html#trains-donde"><b>1</b> Trains d’onde</a></li><li><a href="quantique-B.html#effet-dobservateur"><b>2</b> Effet d’observateur</a></li><li><a href="quantique-B.html#notion-detat-physique"><b>3</b> Notion d’état physique</a></li></ol></li><li><a aria-current="page" href="quantique-C.html"><b>C</b> Espace vectoriel des fonctions d’onde</a><ol><li><a href="quantique-C.html#produit-scalaire"><b>1</b> Produit scalaire</a></li><li><a href="quantique-C.html#espaces-de-hilbert"><b>2</b> Espaces de Hilbert</a></li><li><a href="quantique-C.html#operateurs-lineaires-et-matrices"><b>3</b> Opérateurs linéaires et matrices</a></li><li><a href="quantique-C.html#application-au-puits-infini"><b>4</b> Application au puits infini</a></li></ol></li><li><a href="quantique-D.html"><b>D</b> États à plusieurs particules, bosons et fermions</a><ol><li><a href="quantique-D.html#lespace-des-configurations"><b>1</b> L’espace des configurations</a></li><li><a href="quantique-D.html#le-probleme-a-deux-corps-dans-latome-dhydrogene"><b>2</b> Le problème à deux corps dans l’atome d’hydrogène</a></li><li><a href="quantique-D.html#particules-identiques"><b>3</b> Particules identiques</a></li><li><a href="quantique-D.html#etats-a-plusieurs-fermions-explication-du-principe-de-pauli"><b>4</b> États à plusieurs fermions : explication du principe de Pauli</a></li></ol></li><li><a href="quantique-E.html"><b>E</b> L’équation de Dirac</a><ol><li><a href="quantique-E.html#mer-de-dirac-et-antimatiere"><b>1</b> Mer de Dirac et antimatière</a></li></ol></li><li><a href="quantique-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="quantique-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="noyaux.html"><b>10</b> Le noyau atomique</a></li><li><a href="radioactivite.html"><b>11</b> La radioactivité</a></li><li><a href="fission_fusion.html"><b>12</b> Fission et fusion</a></li><li><a href="instruments.html"><b>13</b> Accélérateurs et détecteurs</a></li><li><a href="subatomique.html"><b>14</b> Les particules subatomiques</a></li><li><a href="RG.html"><b>15</b> La relativité générale</a></li><li><a href="annexes.html"><b>16</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li><li><a href="declarationIA.html">Utilisation de l'IA générative</a></li><li><a href="constantes.html">Constantes physiques</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantique.html">9. La mécanique quantique</a></p>
+
+<h2 id="espace-vectoriel-des-fonctions-donde"><span class="num">C</span>   <a id="x53-127000C"></a>Espace vectoriel des fonctions d’onde</h2>
+<p>Dans ce section nous allons couvrir quelques aspects plus formels de la mécanique quantique, qui peuvent servir
+de prélude à un cours plus complet sur le sujet.
+</p><p><span class="marge">L’équation de Schrödinger est linéaire</span>Remarquons d’abord que l’équation de Schrödinger dépendante du temps
+(<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) est <em>linéaire</em>, ce qui signifie la chose suivante :
+     </p><ol><li>Si <span class="m">\(\psi (\rv , t)\)</span> est une solution à l’équation (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>), alors <span class="m">\(\lambda \psi (\rv , t)\)</span> est aussi une solution, <span class="m">\(\lambda \)</span> étant un nombre complexe
+     quelconque.
+     </li><li>Si <span class="m">\(\psi _1(\rv , t)\)</span> et <span class="m">\(\psi _2(\rv , t)\)</span> sont deux solutions différentes à l’équation (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>), alors leur somme <span class="m">\(\psi _1(\rv , t)+\psi _2(\rv , t)\)</span> est aussi une solution.</li></ol>
+<p>Mathématiquement, cet aspect est représenté par la notion d’espace vectoriel : les solutions à l’équation de
+Schrödinger sont des vecteurs au sens abstrait du terme, c’est-à-dire qu’on peut les combiner par addition ou les
+multiplier par un scalaire. Il existe aussi un vecteur nul, à savoir la fonction d’onde qui s’annule
+partout : <span class="m">\(\psi (\rv )\equiv 0~(\forall \rv )\)</span>. Les notions d’algèbre linéaire sont donc fondamentales dans l’étude des solutions à cette
+équation.
+</p><p>Dans ce qui suit, nous allons supposer que la notation de Dirac est familière. La fonction <span class="m">\(\psi (\rv )\)</span>, considérée comme un
+vecteur, sera notée <span class="m">\(\ket \psi \)</span>. L’espace vectoriel des fonctions de <span class="m">\(n\)</span> variables sera noté <span class="m">\(\Ecal (\RR ^n)\)</span> si aucune condition particulière n’est
+imposée aux fonctions.
+
+</p>
+<details class="sous-section" open><summary><h4 id="produit-scalaire"><span class="num">1</span>   <a id="x53-1280001"></a>Produit scalaire</h4></summary>
+<p>On peut définir un produit scalaire <span class="m">\(\braket {\psi _1}{\psi _2}\)</span> sur un espace de fonctions comme suit : </p><div class="equation" id="eq-eq-prod_scal_L2"><a id="x53-128001r31"></a>\begin{equation} \braket {\psi _1}{\psi _2} = \int \dr ^3 r\; \psi _1^*(\rv ) \psi _2(\rv ) \tag{9.31}\end{equation}</div>
+<p>Cette expression respecte bien la propriété de linéarité d’un produit scalaire : </p><div class="equation"><a id="x53-128002r32"></a>\begin{align} \braket {\psi _1+\psi _2}{\chi } &amp;= \braket {\psi _1}{\chi } + \braket {\psi _2}{\chi } \notag \\ \braket {\psi }{\chi _1+\chi _2} &amp;= \braket {\psi }{\chi _1} + \braket {\psi }{\chi _2} \notag \\ \braket {\la \psi }{\chi } &amp;= \la ^*\braket \psi \chi \quad ,\quad \braket {\psi }{\la \chi } = \la \braket \psi \chi \tag{9.32}\end{align}</div>
+<p>De plus, ce produit scalaire est défini positif, c’est-à-dire que <span class="m">\(\braket \psi \psi &gt;0\)</span>, ce qui est évident d’après sa définition :
+</p><div class="equation" id="eq-eq-psi2int"><a id="x53-128003r33"></a>\begin{equation} \braket {\psi }{\psi } = \int \dr ^3 r\; |\psi (\rv )|^2 &gt; 0 \tag{9.33}\end{equation}</div>
+<p>Cette définition suppose bien sûr que l’intégrale (<a href="#eq-eq-prod_scal_L2">9.31</a>) existe, c’est-à-dire qu’elle est finie. Cela doit faire partie de
+                                                                                         
+                                                                                         
+la définition de l’espace <span class="m">\(\Ecal (\RR ^3)\)</span>. Généralement, on demande pour cela que l’espace <span class="m">\(\Ecal (\RR ^3)\)</span> ne contienne que des fonctions <em>à
+carré intégrable</em>, c’est-à-dire telles que (<a href="#eq-eq-psi2int">9.33</a>) est fini. Cette définition exclut, par exemple, une solution à onde
+plane <span class="m">\(\psi (\rv )=\er ^{i\kv \cdot \rv }\)</span>. On montre facilement que si deux fonctions <span class="m">\(\psi _1(\rv )\)</span> et <span class="m">\(\psi _2(\rv )\)</span> sont à carré intégrable, alors leur somme l’est
+aussi.<span class="marge">Prob. <a href="quantique-F.html#x56-139002x1">9.1</a></span> De même, la multiplication par une constante préserve évidemment cette propriété. Donc les
+fonctions à carré intégrable de <span class="m">\(n\)</span> variables forment un espace vectoriel, qu’on note généralement
+<span class="m">\(\Lcal ^2(\RR ^n)\)</span>.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="espaces-de-hilbert"><span class="num">2</span>   <a id="x53-1290002"></a>Espaces de Hilbert</h4></summary>
+<p>La dimension d’un espace vectoriel est le nombre maximum de vecteurs linéairement indépendants qu’on peut
+choisir. Rappelons que <span class="m">\(N\)</span> vecteurs <span class="m">\(\ket n\)</span> (<span class="m">\(n=1,2,\dots ,N\)</span>) sont linéairement indépendants si la relation </p><div class="equation"><a id="x53-129001r34"></a>\begin{equation} \sum _{n=1}^N a_n \ket n = 0 \tag{9.34}\end{equation}</div>
+<p>n’est possible que si <span class="m">\(a_n=0,~\forall n\)</span>. L’application de cette définition au cas d’un espace vectoriel de fonctions <span class="m">\(\Ecal (\RR ^3)\)</span> revient à stipuler
+que </p><div class="equation"><a id="x53-129002r35"></a>\begin{equation} \sum _{n=1}^N a_n \psi _n(\rv ) = 0 \quad \forall \rv ~~. \tag{9.35}\end{equation}</div>
+<p>Or on peut montrer que cette relation est impossible pour un nombre <span class="m">\(N\)</span> fini de fonctions, à moins que tous les
+coefficients <span class="m">\(a_n\)</span> s’annulent. Autrement dit, la dimension de l’espace <span class="m">\(\Ecal (\RR ^n)\)</span> est infinie! Un tel espace porte le nom d’<em>espace de
+Hilbert</em>, d’après le mathématicien David <span class="nom">Hilbert </span>(1862/1943).
+</p><p><span class="marge">Base de Hilbert</span>On dit qu’un ensemble infini de fonctions <span class="m">\(\p _n(\rv )\)</span> (<span class="m">\(n=1,2,3,\ldots \)</span>) constitue une <em>base de Hilbert complète </em>si toute
+fonction <span class="m">\(\chi (\rv )\)</span> de <span class="m">\(\Lcal ^2(\RR ^3)\)</span> peut être représentée comme une série infinie </p><div class="equation" id="eq-eq-base_Hilbert"><a id="x53-129003r36"></a>\begin{equation} \chi (\rv ) = \sum _{n=1}^\infty \chi _n \p _n(\rv ) \tag{9.36}\end{equation}</div>
+<p>Cette série doit converger, dans le sens suivant : </p><div class="equation" id="eq-eq-convergence_Hilbert"><a id="x53-129004r37"></a>\begin{equation} \lim _{N\to \infty } \braket \chi {\chi -\chi ^{(N)}} = 0 \mtext {où} \chi ^{(N)}(\rv ) \define \sum _{n=1}^N \chi _n\p _n(\rv ) ~~. \tag{9.37}\end{equation}</div>
+<p>Autrement dit, on peut tronquer le développement (<a href="#eq-eq-base_Hilbert">9.36</a>) à un nombre fini <span class="m">\(N\)</span> de termes pour obtenir une
+approximation de la fonction <span class="m">\(\chi (\rv )\)</span>, mais le reste doit tendre vers zéro (au sens du produit scalaire avec <span class="m">\(\chi \)</span>) quand
+<span class="m">\(N\to \infty \)</span>.
+</p><p><span class="marge">Coefficients obtenus par produit scalaire</span>Si la base de fonctions <span class="m">\(\p _n(\rv )\)</span> est orthonormée, c’est-à-dire si elle respecte la
+relation <span class="m">\(\braket {\p _n}{\p _m}=\delta _{mn}\)</span>, alors les coefficients <span class="m">\(\chi _n\)</span> se trouvent simplement en calculant le produit scalaire de <span class="m">\(\chi (x)\)</span> avec <span class="m">\(\p _n(\rv )\)</span> :
+</p><div class="equation" id="eq-eq-base_Hilbert2"><a id="x53-129005r38"></a>\begin{equation} \chi _n = \braket {\p _n}\chi = \int _{-\infty }^\infty \dr ^3r\; \p _n^*(\rv )\chi (\rv )~~. \tag{9.38}\end{equation}</div>
+<p>Bien sûr, dans une situation où la fonction d’onde est physiquement définie dans un intervalle plus restreint,
+comme pour le puits infini, le domaine d’intégration est modifié de manière appropriée. Si on impose que la
+fonction d’onde <span class="m">\(\chi \)</span> est normalisée, soit <span class="m">\(\braket \chi \chi =1\)</span>, alors le caractère orthonormal de la base des fonctions <span class="m">\(\p _n\)</span> entraine que
+</p><div class="equation" id="eq-eq-normalisation2"><a id="x53-129006r39"></a>\begin{equation} \braket \chi \chi = \sum _{n,m} \braket {\chi _n\p _n}{\chi _m\p _m} = \sum _{n,m} \chi _n^*\chi _m \braket {\p _n}{\p _m} = \sum _{n,m} \chi _n^*\chi _m \delta _{mn} = \sum _{n} |\chi _n|^2 = 1 \tag{9.39}\end{equation}</div>
+<p><span class="marge">Utilité générale de la notion d’espace de Hilbert</span>Les notions ci-dessus ne sont pas propres à la mécanique
+quantique, mais s’appliquent à la théorie générale des équations différentielles dans ses applications en
+mécanique classique. Par exemple, elles sont utiles dans la théorie de l’élasticité des solides, en acoustique et en
+électromagnétisme.
+                                                                                         
+                                                                                         
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="operateurs-lineaires-et-matrices"><span class="num">3</span>   <a id="x53-1300003"></a>Opérateurs linéaires et matrices</h4></summary>
+<p>Un opérateur linéaire <span class="m">\(\hat A\)</span> sur un espace vectoriel <span class="m">\(\Ecal \)</span> est un objet qui transforme un vecteur en un autre vecteur :
+</p><div class="equation"><a id="x53-130001r40"></a>\begin{equation} \hat A : \Ecal \to \Ecal ~~. \tag{9.40}\end{equation}</div>
+<p>On note son action comme suit : <span class="m">\(\ket \chi = \hat A\ket \psi \)</span>. L’opérateur étant <em>linéaire</em>, étant donnés deux vecteurs quelconques <span class="m">\(\ket {\psi _1}\)</span> et <span class="m">\(\ket {\psi _2}\)</span> et une
+constante <span class="m">\(\la \)</span>, on doit avoir </p><div class="equation"><a id="x53-130002r41"></a>\begin{equation} \hat A(\ket {\psi _1} + \ket {\psi _2}) = \hat A\ket {\psi _1} + \hat A\ket {\psi _2} \qquad \qquad \hat A(\la \ket {\psi _1}) = \la \hat A\ket {\psi _1} ~~. \tag{9.41}\end{equation}</div>
+<p>Cela entraine que l’action d’un opérateur linéaire peut être représenté par une matrice, dans une base donnée.
+En effet, si on désigne par <span class="m">\(\{\ket n\}\)</span> un base de l’espace vectoriel, un vecteur quelconque s’exprime ainsi :
+</p><div class="equation"><a id="x53-130003r42"></a>\begin{equation} \ket \psi = \sum _n \psi _n \ket n \mtext {et} \ket \chi = \sum _m \chi _m \ket m~~. \tag{9.42}\end{equation}</div>
+<p>Donc </p><div class="equation"><a id="x53-130004r43"></a>\begin{equation} \ket \chi = \hat A\ket \psi = \sum _n \psi _n \hat A\ket n~~. \tag{9.43}\end{equation}</div>
+<p>À son tour, le vecteur <span class="m">\(\hat A\ket n\)</span> s’exprime dans la même base : </p><div class="equation"><a id="x53-130005r44"></a>\begin{equation} \hat A\ket n = \sum _m A_{mn} \ket m~~, \tag{9.44}\end{equation}</div>
+<p>de sorte que </p><div class="equation"><a id="x53-130006r45"></a>\begin{equation} \ket \chi = \hat A\ket \psi = \sum _{n,m} \psi _n A_{mn}\ket m \implies \chi _m = \sum _n A_{mn} \psi _n~~. \tag{9.45}\end{equation}</div>
+<p>Donc, à tout opérateur linéaire <span class="m">\(\hat A\)</span> on peut associer une matrice <span class="m">\([A_{mn}]\)</span>, dont les composantes dépendent de la base utilisée.
+Pour un espace de fonctions <span class="m">\(\Ecal \)</span>, la dimension étant infinie, la matrice <span class="m">\([A_{mn}]\)</span> aussi comporte un nombre infini de rangées
+et de colonnes. En pratique, on procède à des approximations qui tronquer l’espace de Hilbert en
+un espace de dimension finie. C’est le cas dans toutes les applications numériques de la mécanique
+quantique.
+</p><p><span class="marge">Exemples d’opérateurs linéaires</span>Dans l’espace <span class="m">\(\Ecal \)</span>, on peut définir un opérateur purement multiplicatif à partir d’une
+fonction quelconque <span class="m">\(V(\rv )\)</span>, de la manière suivante : <span class="m">\(\hat V\ket \psi = \ket {V\psi }\)</span>, c’est-à-dire qu’il transforme la fonction <span class="m">\(\psi (\rv )\)</span> en une fonction <span class="m">\(\chi (\rv ) = V(\rv )\psi (\rv )\)</span>. Cet
+opérateur est manifestement linéaire, puisque <span class="m">\(V(\rv )(\psi _1(\rv )+\psi _2(\rv )) = V(\rv )\psi _1(\rv )+V(\rv )\psi _2(\rv )\)</span>. Cependant, si <span class="m">\(\ket \psi \in \Ecal \)</span>, il faut aussi s’assurer que <span class="m">\(\hat V\ket \psi \in \Ecal \)</span>, ce qui peut imposer
+certaines contraintes. On définit par exemple l’<em>espace de Schwarz </em><span class="m">\(\Scal (\RR )\)</span> qui contient les fonctions d’une variable réelle
+qui décroissent plus rapidement à l’infini que toute puissance inverse, de sorte que si <span class="m">\(\psi (x)\in \Scal (\RR )\)</span>, alors <span class="m">\(x^m\psi (x)\)</span> aussi appartient à <span class="m">\(\Scal (\RR )\)</span>.
+Notons que <span class="m">\(\Scal (\RR )\subset \Lcal ^2(\RR )\)</span>.
+</p><p><span class="marge">Opérateur dérivée</span>On peut aussi définir l’opérateur dérivée <span class="m">\(\hat \partial _x\)</span>, tel que <span class="m">\(\hat \partial _x\ket \psi = \ket {\partial _x\psi }\)</span>, c’est-à-dire qu’il transforme la fonction <span class="m">\(\psi (\rv )\)</span> en
+une fonction <span class="m">\(\chi (\rv ) = \partial _x\psi (\rv )\)</span>. C’est manifestement un opérateur linéaire. On peut de même définir les opérateurs <span class="m">\(\hat \d _y\)</span> et
+<span class="m">\(\hat \d _z\)</span>.
+</p><p>On peut combiner les opérateurs linéaires et les multiplier. Ainsi l’opérateur <span class="m">\(\hat \d _x^2\)</span> applique deux dérivées premières
+en succession, c’est-à-dire une dérivée deuxième. L’opérateur de Laplace, ou laplacien, est donc
+</p><div class="equation"><a id="x53-130007r46"></a>\begin{equation} \hat \lap = \hat \partial _x \hat \partial _x + \hat \partial _y \hat \partial _y + \hat \partial _z \hat \partial _z = \hat \partial _x^2 + \hat \partial _y^2 + \hat \partial _z^2 ~~. \tag{9.46}\end{equation}</div>
+<p>Signalons que L’emploi de l’accent circonflexe pour désigner les opérateurs est très souvent relaxé ou implicite, et
+on écrit généralement </p><div class="equation"><a id="x53-130008r47"></a>\begin{equation} \lap = \partial _x^2 + \partial _y^2 + \partial _z^2 ~~, \tag{9.47}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>ce qui simplifie la notation et améliore la lisibilité.
+</p><p><span class="marge">Hamiltonien</span>L’équation de Schrödinger dépendante du temps (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) est souvent exprimée de la manière suivante :
+</p><div class="equation" id="eq-eq-H"><a id="x53-130009r48"></a>\begin{equation} i\hbar \pdel {} t\ket \psi = \hat H\ket \psi \quad \mtext {où}\quad \hat H = -\frac {\hbar ^2}{2m}\lap + V(\rv )~~. \tag{9.48}\end{equation}</div>
+<p>L’opérateur <span class="m">\(\hat H\)</span> porte le nom de <em>hamiltonien</em>. Il représente l’énergie du système étudié. L’équation de Schrödinger
+indépendante du temps s’écrit alors </p><div class="equation"><a id="x53-130010r49"></a>\begin{equation} \hat H \ket \psi = E\ket \psi ~~. \tag{9.49}\end{equation}</div>
+<p>Sous cette forme, l’équation de Schrödinger indépendante du temps est manifestement une équation aux valeurs
+propres, c’est-à-dire que l’énergie <span class="m">\(E\)</span> est une valeur propre de l’opérateur <span class="m">\(\hat H\)</span> dans l’espace vectoriel <span class="m">\(\Lcal ^2\)</span>, et <span class="m">\(\ket \psi \)</span> est un vecteur
+propre correspondant à cette valeur propre.
+</p><p><span class="marge">Observables et opérateurs hermitiens</span>En mécanique quantique, on appelle <em>observable </em>toute quantité physique
+susceptible d’être mesurée. Par exemple, l’énergie, la quantité de mouvement, la position, le moment cinétique
+sont des observables. C’est un principe générale de la mécanique quantique que toute observable est représentée
+par un opérateur linéaire <em>hermitien</em>. Un opérateur <span class="m">\(\hat A\)</span> est hermitien s’il respecte la relation suivante : <span class="m">\(\braket {\chi }{\hat A\psi } = \braket {\hat A\chi }{\psi }\)</span>, pour toute
+paire de vecteurs <span class="m">\(\ket \psi \)</span> et <span class="m">\(\ket \chi \)</span>. Cette définition peut paraitre obscure, mais elle entraine que les valeurs propres de
+l’opérateur <span class="m">\(\hat A\)</span> sont réelles (et non complexes en général). On montre sans peine que le hamiltonien défini en (<a href="#eq-eq-H">9.48</a>)
+est hermitien.
+</p><p>Un principe général de la mécanique quantique est que la mesure d’une observable ne peut avoir comme résultat
+que l’une des valeurs propres de cette observable. Ainsi, la mesure de l’énergie ne peut donner comme résultat
+que l’une des valeurs propres <span class="m">\(E_n\)</span> du hamiltonien.
+
+</p>
+</details><details class="sous-section" open><summary><h4 id="application-au-puits-infini"><span class="num">4</span>   <a id="x53-1310004"></a>Application au puits infini</h4></summary>
+<p>Revenons à l’exemple du puits de potentiel infini (section <a href="ondulatoire-B.html#exemple-le-puits-de-potentiel-infini">8.B.5</a>). Les solutions à l’équation de Schrödinger
+indépendante du temps (<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>) sont </p><div class="equation"><a id="x53-131001r50"></a>\begin{equation} \p _n(x) = \sin \frac {n\pi x}{L} \qquad E_n = \frac {n^2 \hbar ^2 \pi ^2}{2mL^2} \qquad n=1,2,3,\ldots \tag{9.50}\end{equation}</div>
+<p>(nous pourrions aussi multiplier cette expression par une amplitude arbitraire <span class="m">\(A_n\)</span>). Calculons le produit
+scalaire de ces différentes solutions. Commençons par le cas où les deux solutions sont différentes (<span class="m">\(m\ne n\)</span>) :
+</p><div class="equation"><a id="x53-131002r51"></a>\begin{align} \braket {\p _n}{\p _m} &amp;= \int _0^L \dr x\; \sin \frac {n\pi x}{L}\sin \frac {m\pi x}{L} \notag \\ &amp;= \int _0^L \dr x\; \hf \left [\cos \frac {(n-m)\pi x}{L} - \cos \frac {(n+m)\pi x}{L}\right ] \notag \\ &amp;= \hf \left \{\frac L{(n-m)\pi }\left [\sin \frac {(n-m)\pi x}{L}\right ]^L_0 - \frac L{(n+m)\pi }\left [\sin \frac {(n+m)\pi x}{L}\right ]^L_0 \right \}\notag \\ &amp;= 0 \tag{9.51}\end{align}</div>
+<p>Expliquons les étapes de ce calcul. À la deuxième ligne, nous avons utilisé l’identité trigonométrique <span class="m">\(2\sin a\sin b = \cos (a-b)-\cos (a+b)\)</span>. À la
+troisième ligne, on constate que le résultat s’annule si <span class="m">\(m\ne n\)</span>, car <span class="m">\(n\pm m\)</span> est un entier. Les solutions associées à des énergies
+différentes sont orthogonales, au sens du produit scalaire défini plus haut.
+</p><p>Continuons notre calcul, cette fois quand <span class="m">\(m=n\)</span> : </p><div class="equation"><a id="x53-131003r52"></a>\begin{align} \braket {\p _n}{\p _n} &amp;= \int _0^L \dr x\; \sin ^2\frac {n\pi x}{L} \notag \\ &amp;= \int _0^L \dr x\; \hf \left [1 - \cos \frac {2n\pi x}{L}\right ] \notag \\ &amp;= \frac L2 - \frac L{4\pi n}\left [\sin \frac {2\pi nx}{L}\right ]^L_0 \notag \\ &amp;= \frac L2 \tag{9.52}\end{align}</div>
+<p>Nous avons utilisé l’identité trigonométrique <span class="m">\(\sin ^2 x = \hf (1-\cos 2x)\)</span> à la deuxième ligne. Au total, on peut donc écrire
+</p><div class="equation" id="eq-eq-ortho"><a id="x53-131004r53"></a>\begin{equation} \braket {\p _n}{\p _m} = \frac L2\delta _{mn}~~, \tag{9.53}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où nous avons introduit le symbole appelé <em>delta de Kronecker </em>: </p><div class="equation"><a id="x53-131005r54"></a>\begin{equation} \delta _{mn} = \begin{cases}1 \mtext {si} m=n \\ 0 \mtext {si} m\ne n \end{cases} \tag{9.54}\end{equation}</div>
+<p>On pourrait même choisir un facteur multiplicatif <span class="m">\(A_n\)</span> pour rendre les fonctions d’ondes <em>orthonormées</em>, c’est-à-dire
+telles que <span class="m">\(\braket {\p _n}{\p _m}= \delta _{mn}\)</span>. D’après le calcul ci-dessus, il suffit de choisir <span class="m">\(A_n = \sqrt {2/L}\)</span> : </p><div class="equation" id="eq-eq-base_puits"><a id="x53-131006r55"></a>\begin{equation} \p _n(x) = \sqrt {\Frac 2L} \sin \frac {n\pi x}{L}~~. \tag{9.55}\end{equation}</div>
+<p><span class="marge">Cas d’un potentiel quelconque</span>On peut facilement démontrer que la propriété d’orthogonalité n’est pas spécifique
+au cas d’un puits de potentiel infini, mais qu’elle est générale, c’est-à-dire valable pour un potentiel
+quelconque. Donnons-en une preuve dans le cas unidimensionnel. Soit <span class="m">\(\p _n(x)\)</span> et <span class="m">\(\p _m(x)\)</span> deux solutions à l’équation
+de Schrödinger (<a href="ondulatoire-B.html#eq-eq-SchrödingerE">8.44</a>) pour une particule dans un puits de potentiel <span class="m">\(V(x)\)</span>, avec des <em>énergies différentes </em><span class="m">\(E_n\ne E_m\)</span> :
+</p><div class="equation"><a id="x53-131007r56"></a>\begin{equation} -\frac {\hbar ^2}{2m}\p ''_n + V(x)\p _n = E_n\p _n \qquad -\frac {\hbar ^2}{2m}\p ''_m + V(x)\p _m = E_m\p _m~~. \tag{9.56}\end{equation}</div>
+<p>Considérons maintenant l’expression suivante : </p><div class="equation" id="eq-eq-ortho1"><a id="x53-131008r57"></a>\begin{equation} \int _{-\infty }^{\infty }\dr x\; \p _m^*(x)\left [ -\frac {\hbar ^2}{2m}\del {^2}{x^2} + V(x) \right ]\p _n(x)~~. \tag{9.57}\end{equation}</div>
+<p>En vertu des opérations s’appliquant sur <span class="m">\(\p _n\)</span>, cette expression vaut simplement </p><div class="equation" id="eq-eq-ortho2"><a id="x53-131009r58"></a>\begin{equation} E_n\int _{-\infty }^{\infty }\dr x\; \p ^*_m(x)\p _n(x)~~. \tag{9.58}\end{equation}</div>
+<p>Par contre, on peut appliquer deux fois de suite la procédure d’intégration par parties sur le premier terme.
+Rappelons de quoi il s’agit : étant données deux fonctions quelconques <span class="m">\(f(x)\)</span> et <span class="m">\(g(x)\)</span>, </p><div class="equation"><a id="x53-131010r59"></a>\begin{equation} \int _a^b f(x) \del {g(x)}x = [f(x)g(x)]^b_a - \int _a^b \del {f(x)}x g(x) \tag{9.59}\end{equation}</div>
+<p>et donc, en répétant le processus, </p><div class="equation"><a id="x53-131011r60"></a>\begin{align} \int _a^b f(x) \del {^2 g(x)}{x^2} &amp;= \left [f(x)\del {g(x)}x\right ]^b_a - \int _a^b \del {f(x)}x \del {g(x)}x \notag \\ &amp;= \left [f(x)\del {g(x)}x\right ]^b_a - \left [\del {f(x)}x g(x)\right ]^b_a + \int _a^b \del {^2f(x)}{x^2}g(x) \tag{9.60}\end{align}</div>
+<p>Si on suppose alors que les fonctions <span class="m">\(\p _m(x)\)</span> et <span class="m">\(\p _n(x)\)</span> et leurs dérivées premières s’annulent à l’infini, on peut tirer de
+l’intégration par parties que l’expression (<a href="#eq-eq-ortho1">9.57</a>) vaut également </p><div class="equation"><a id="x53-131012r61"></a>\begin{equation} \int _{-\infty }^{\infty }\dr x\; \p _n(x)\left [ -\frac {\hbar ^2}{2m}\del {^2}{x^2} + V(\rv ) \right ]\p _m^*(x)~~. \tag{9.61}\end{equation}</div>
+<p>Or, cette expression vaut aussi </p><div class="equation"><a id="x53-131013r62"></a>\begin{equation} E_m\int _{-\infty }^{\infty }\dr x\; \p ^*_m(x)\p _n(x)~~. \tag{9.62}\end{equation}</div>
+<p>Comme ceci doit être égal à (<a href="#eq-eq-ortho2">9.58</a>) et que <span class="m">\(E_m\ne E_n\)</span>, on doit conclure que </p><div class="equation"><a id="x53-131014r63"></a>\begin{equation} \int _{-\infty }^{\infty }\dr x\; \p ^*_m(x)\p _n(x) = 0 \qquad (n\ne m)~~, \tag{9.63}\end{equation}</div>
+<p>donc que les fonctions d’ondes associées à des énergies différentes sont orthogonales. La propriété (<a href="#eq-eq-ortho">9.53</a>) est donc
+générale.
+</p>
+<figure class="cote" id="fig-9.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/serie_Fourier.svg" alt="Figure 9.4 – Approximations de la fonction \(\psi (x)\) définie en (9.65) par une série tronquée (\(n\leq N\)) de fonction de base \(\p _n(x)\) dans le problème du puits infini." loading="lazy" style="width:26.9em;aspect-ratio:311.76/198"><a id="x53-131015r4"></a>
+
+<figcaption><span class="fig-num"> Figure 9.4 – </span><span class="content">Approximations de la fonction <span class="m">\(\psi (x)\) </span>définie en (<a href="#eq-eq-chi">9.65</a>) par une série tronquée (<span class="m">\(n\leq N\)</span>) de fonction de base <span class="m">\(\p _n(x)\) </span>dans le problème du puits
+ infini.                                                                                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p><span class="marge">Développement sur la base des fonctions propres de l’énergie</span>Nous avons identifié en (<a href="#eq-eq-base_puits">9.55</a>) un ensemble de
+solutions de l’équation de Schrödinger qui forme en fait une base de Hilbert sur l’ensemble des fonctions définies
+dans le puits. On peut considérer cette base au temps <span class="m">\(t=0\)</span> : </p><div class="equation" id="eq-eq-psi_puits"><a id="x53-131016r64"></a>\begin{equation} \p _n(x) = \sqrt {\Frac 2L}\sin \frac {n\pi x}{L} \qquad n=1,2,3,\ldots \tag{9.64}\end{equation}</div>
+<p>Toute fonction <span class="m">\(\psi (x)\)</span> définie dans le puits et respectant la condition <span class="m">\(\psi (0)=\psi (L)=0\)</span> peut donc être développée selon cette base, selon
+l’éq. (<a href="#eq-eq-base_Hilbert">9.36</a>), et les coefficients <span class="m">\(\psi _n\)</span> peuvent être calculés par la formule (<a href="#eq-eq-base_Hilbert2">9.38</a>).
+</p><p>Considérons par exemple la fonction suivante : </p><div class="equation" id="eq-eq-chi"><a id="x53-131017r65"></a>\begin{equation} \psi (x) = \begin{cases} Ax &amp;\mtext {si} 0&lt;x&lt;\Frac L2 \\[6pt] A(L-x) &amp;\mtext {si} \Frac L2 &lt; x &lt; L \end{cases} \tag{9.65}\end{equation}</div>
+<p>Cette fonction affecte la forme d’une tente (ou d’un <span class="m">\(\Lambda \)</span>). La constante <span class="m">\(A\)</span> peut être ajustée afin que la fonction soit
+normalisée, c’est-à-dire telle que <span class="m">\(\braket \psi \psi =1\)</span>. Dans ce cas, on montre sans peine que <span class="m">\(A=\sqrt {12/L^3}\)</span>. Calculons les coefficients <span class="m">\(\psi _n\)</span>. Seuls les
+coefficients à <span class="m">\(n\)</span> impair seront non nuls, car pour ceux-ci les fonctions <span class="m">\(\p _n(x)\)</span> sont symétriques par rapport à <span class="m">\(x=L/2\)</span>, tout comme
+la fonction <span class="m">\(\psi (x)\)</span>, alors que les fonctions <span class="m">\(\p _n(x)\)</span> pour <span class="m">\(n\)</span> pair sont antisymétriques, ce qui annule <span class="m">\(\braket {\p _n}{\psi }\)</span> dans ce cas. Les coefficients <span class="m">\(\psi _n\)</span> (<span class="m">\(n\)</span>
+impair) sont alors </p><div class="equation"><a id="x53-131018r66"></a>\begin{align} \psi _n &amp;= \int _0^L \dr x\; \p ^*_n(x) \psi (x) = 2A\sqrt {\Frac 2L} \int _0^{L/2} \dr x\; x\sin \frac {n\pi x}{L} \notag \\ &amp;= 2A\sqrt {\Frac 2L}\pfrac {L}{n\pi }^2 \int _0^{n\pi /2}\dr u\; u \sin u \qquad (u=n\pi x/L) \notag \\ &amp;= 2A\sqrt {\Frac 2L}\pfrac {L}{n\pi }^2 \left [\sin u - u\cos u\right ]^{n\pi /2}_0 = \frac {4\sqrt 6}{n^2\pi ^2} (-1)^{(n-1)/2} \tag{9.66}\end{align}</div>
+<p>On illustre à la figure <a href="#fig-9.4">9.4</a> comment une somme partielle <span class="m">\(\sum _{n=1}^N \psi _n\p _n(x)\)</span> représente la fonction <span class="m">\(\psi (x)\)</span> de mieux en mieux quand <span class="m">\(N\)</span>
+augmente. La série (<a href="#eq-eq-base_Hilbert">9.36</a>) dans ce cas est un exemple de <em>série de Fourier</em>.
+</p><p><span class="marge">Évolution temporelle d’un état non stationnaire</span>Remarquons enfin qu’une fonction d’onde générale du type (<a href="#eq-eq-base_Hilbert">9.36</a>)
+évoluera dans le temps de la manière suivante : </p><div class="equation" id="eq-eq-evol_chi"><a id="x53-131019r67"></a>\begin{equation} \psi (x,t) = \sum _{n=1}^\infty \psi _n \p _n(x)\er ^{-iE_nt/\hbar }~~, \tag{9.67}\end{equation}</div>
+<p>c’est-à-dire que chaque terme de la série oscillera à sa propre fréquence en fonction du temps, ce qui changera
+certainement la distribution spatiale <span class="m">\(|\psi (x)|^2\)</span> de l’intensité de l’onde. L’onde <span class="m">\(\psi \)</span> n’est pas <em>stationnaire</em>. Cette solution
+générale à l’équation de Schrödinger (<a href="ondulatoire-B.html#eq-eq-Schrödinger">8.43</a>) n’ayant pas une fréquence d’oscillation bien déterminée, elle ne peut
+donc pas décrire une particule dont l’énergie est bien définie. Cette indétermination de l’énergie est un cas
+particulier de l’indétermination des quantités physiques en général, telle que décrite plus haut dans ce
+chapitre.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse41.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quantique-B.html">← Principe d’incertitude</a><a class="apres" href="quantique-D.html">États à plusieurs particules, bosons et fermions →</a></nav>
+</main>
+</div>
+</body>
+</html>
